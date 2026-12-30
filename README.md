@@ -1,25 +1,25 @@
 # Prépa Radioamateur : télécharger la version d'essai
 
-## [Télécharger l'application pour Android (45 Mo)](https://github.com/DrPLG/50ohm-fr-app/raw/telechargement/prepa-radioamateur-0.10.0-essai.apk)
+## [Télécharger l'application pour Android (45 Mo)](https://github.com/DrPLG/50ohm-fr-app/raw/telechargement/prepa-radioamateur-0.11.0-essai.apk)
 
 1. Touchez le lien ci-dessus.
 2. Ouvrez le fichier téléchargé.
 3. Si Android le demande, autorisez l'installation depuis votre navigateur.
 
-Version 0.10.0, du 30 décembre 2026. Le nom est provisoire et toutes les
+Version 0.11.0, du 30 décembre 2026. Le nom est provisoire et toutes les
 questions n'ont pas encore été relues. Application non officielle, qui n'est
 éditée ni par l'ANFR ni par le DARC.
 
 - 1 884 questions : 600 françaises et 1 284 traduites du catalogue allemand.
 - Examen blanc au format de l'ANFR.
-- Cours intégré : cent leçons en neuf chapitres (électricité de base, groupements de résistances, courant alternatif et ondes, condensateurs, bobines et transformateurs, diodes et transistors, alimentations, filtres et circuits oscillants, oscillateurs, décibels et amplificateurs). Installez cette version
+- Cours intégré : cent vingt et une leçons en dix chapitres (électricité de base, groupements de résistances, courant alternatif et ondes, condensateurs, bobines et transformateurs, diodes et transistors, alimentations, filtres et circuits oscillants, oscillateurs, décibels et amplificateurs, modulations). Installez cette version
   par-dessus la précédente pour garder votre progression.
 
 [Signaler une erreur](https://github.com/DrPLG/50ohm-fr-app/issues) avec le numéro de la question, par exemple
 `T5-003`.
 
-[Code source de cette version](https://github.com/DrPLG/50ohm-fr-app/tree/a4804178f4ea3264d31b5eeccdd42ffa6d04d765), d'après
+[Code source de cette version](https://github.com/DrPLG/50ohm-fr-app/tree/335ae780a781bdd0a5febf39821fbf955bf3d54f), d'après
 [50ohm-pocket](https://github.com/DARC-e-V/50ohm-pocket) du DARC e. V.,
 licence GNU GPL version 3. Attributions dans [NOTICE.md](https://github.com/DrPLG/50ohm-fr-app/blob/main/NOTICE.md).
 
-SHA-256 de l'APK : `ae08c93d62ecef0d330a46f71f6a0bd14eafb01af28dfccf5e1dbd8836e59ad9`
+SHA-256 de l'APK : `6d574e0e89eb63bd880762fb91666b90e480bf5115eb798120bc521a5376b5aa`
