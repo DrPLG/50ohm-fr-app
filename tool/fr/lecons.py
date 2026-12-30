@@ -12,10 +12,12 @@ Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 - « corriges » : corrections écrites pour l'application ; « corriges_suivants » :
   questions dont la correction est le texte qui les suit dans le livre ;
 - « pastilles » : une pastille devant les noms de couleur des tableaux ;
-- « ajouter » : étapes propres à l'application (DARCdown).
+- « ajouter » : étapes propres à l'application (DARCdown) ;
+- « texte » : leçon entière écrite pour l'application (DARCdown).
 """
 
 from lecons_alimentations import LECONS as ALIMENTATIONS
+from lecons_amplis import LECONS as AMPLIS
 from lecons_composants import LECONS as COMPOSANTS
 from lecons_filtres import LECONS as FILTRES
 from lecons_oscillateurs import LECONS as OSCILLATEURS
@@ -127,6 +129,17 @@ CHAPITRES = [
                    'oszillator_gpsdo', 'frequenzvervielfacher_1',
                    'frequenzvervielfacher_2', 'oszillator_pll',
                    'oszillator_dds'],
+    },
+    {
+        'titre': 'Décibels et amplificateurs',
+        'icone': 'volume_up',
+        'lecons': ['dezibel_1', 'dezibel_2', 'dezibel_2b', 'dezibel_2c',
+                   'verstaerker', 'kollektorschaltung', 'emitterschaltung',
+                   'basisschaltung', 'verstaerker_wirkungsgrad',
+                   'verstaerker_klasse', 'verstaerker_klasse_2',
+                   'leistungsvertaerker', 'leistungsvertaerker_2',
+                   'leistungsvertaerker_3', 'verstaerker_eigenschwingung',
+                   'daempfungsglieder', 'operationsverstaerker'],
     },
 ]
 
@@ -1831,3 +1844,4 @@ LECONS.update(SEMICONDUCTEURS)
 LECONS.update(ALIMENTATIONS)
 LECONS.update(FILTRES)
 LECONS.update(OSCILLATEURS)
+LECONS.update(AMPLIS)

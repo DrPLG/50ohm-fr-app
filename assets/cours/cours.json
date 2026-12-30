@@ -29808,6 +29808,5066 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Décibels et amplificateurs",
+   "icone": "volume_up",
+   "lecons": [
+    {
+     "id": "dezibel_1",
+     "titre": "Le décibel",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Comprendre à quoi sert le décibel et connaître les valeurs les plus utiles."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des nombres trop longs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En de nombreux points de la technique haute fréquence, les rapports de puissance jouent un rôle important, par exemple pour le gain d'une antenne ou d'un amplificateur, ou pour l'atténuation d'un câble. On peut les donner sous la forme de simples facteurs, par exemple : « l'antenne a un gain de facteur 2 »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces rapports peuvent prendre des valeurs numériques très grandes ou très petites. Ainsi, un récepteur d'ondes courtes peut amplifier un signal d'un facteur 1 000 000 000 000 : un 1 suivi de douze zéros. Avec de tels nombres, le calcul devient vite peu lisible, et l'on se met inévitablement à compter les zéros."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe un outil mathématique pour ce « comptage des zéros » : les logarithmes. Grâce à eux, on peut en outre transformer les multiplications en additions et les divisions en soustractions. Cela rend très simple le calcul avec de grands nombres."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le logarithme",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il est donc devenu d'usage d'indiquer les rapports de puissance sur une échelle logarithmique. Le logarithme est l'opération inverse de l'élévation à une puissance. En radioamateurisme, nous utilisons en règle générale le logarithme décimal (« logarithme en base dix ») de base 10 :"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "a =\\log_{10} (b)"
+          },
+          {
+           "t": ", si "
+          },
+          {
+           "m": "b=10^{a}"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le logarithme de 100 vaut "
+          },
+          {
+           "m": "\\log_{10}(100)=2"
+          },
+          {
+           "t": ", car "
+          },
+          {
+           "m": "10^2 = 100"
+          },
+          {
+           "t": ". Autrement dit : le nombre 100 possède deux zéros."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "warning",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une calculatrice technique et scientifique propose, à côté du logarithme décimal (inscription "
+            },
+            {
+             "m": "\\lg"
+            },
+            {
+             "t": " ou "
+            },
+            {
+             "m": "\\log"
+            },
+            {
+             "t": "), aussi le logarithme naturel "
+            },
+            {
+             "m": "\\ln",
+             "b": true
+            },
+            {
+             "t": ", qui a pour base le nombre d'Euler "
+            },
+            {
+             "m": "e=2{,}7182818\\dots",
+             "b": true
+            },
+            {
+             "t": ". À ne pas confondre !"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Du bel au décibel",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Du logarithme décimal est dérivé le "
+          },
+          {
+           "t": "bel",
+           "b": true
+          },
+          {
+           "t": " (B). Ce nom rend hommage à Alexander Graham Bell, pionnier du téléphone. Le logarithme d'un rapport de puissance "
+          },
+          {
+           "t": "b",
+           "i": true
+          },
+          {
+           "t": " donne sa valeur en bels :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "a = \\log_{10}(b)"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En règle générale, on utilise plutôt le "
+          },
+          {
+           "t": "décibel",
+           "b": true
+          },
+          {
+           "t": " (symbole d'unité dB) que le bel, c'est-à-dire le dixième d'un bel :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "a = 10 \\cdot \\log_{10}(b)"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour convertir un rapport de puissance, on utilise cette formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g = 10\\cdot \\log_{10}\\left(\\frac{P_2}{P_1}\\right)\\mathrm{dB}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "où "
+          },
+          {
+           "m": "P_1"
+          },
+          {
+           "t": " correspond à la puissance d'entrée et "
+          },
+          {
+           "m": "P_2"
+          },
+          {
+           "t": " à la puissance de sortie. Supposons maintenant que nous ayons un amplificateur qui amplifie la puissance d'entrée "
+          },
+          {
+           "m": "P_1=\\mathrm{50\\ W}"
+          },
+          {
+           "t": " jusqu'à "
+          },
+          {
+           "m": "P_2=\\mathrm{100\\ W}"
+          },
+          {
+           "t": ", c'est-à-dire qui la double. D'après notre formule, il en résulte le facteur d'amplification suivant en dB :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g = 10\\cdot \\log_{10}\\left(\\frac{\\mathrm{100\\ W}}{\\mathrm{50\\ W}}\\right)\\mathrm{dB} = 10\\cdot \\log_{10}\\left(2\\right)\\mathrm{dB} = 10\\cdot \\mathrm{0{,}301\\ dB} \\approx \\mathrm{3\\ dB}"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les valeurs à connaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un facteur de puissance de 2 correspond donc à 3 dB. Quelques valeurs suffisent pour calculer de tête :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Facteurs de puissance importants en décibels",
+         "entete": [
+          [
+           {
+            "t": "dB"
+           }
+          ],
+          [
+           {
+            "t": "≈ facteur de puissance"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "-10"
+            }
+           ],
+           [
+            {
+             "t": "0,1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "-3"
+            }
+           ],
+           [
+            {
+             "t": "0,5"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "0"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "6"
+            }
+           ],
+           [
+            {
+             "t": "4"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "10"
+            }
+           ],
+           [
+            {
+             "t": "10"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "20"
+            }
+           ],
+           [
+            {
+             "t": "100"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les facteurs se multiplient, les décibels s'additionnent. Un facteur 4, c'est 2 fois 2, donc 3 dB + 3 dB = 6 dB."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On peut estimer sans aucune calculatrice les valeurs en décibels qui se terminent par « 0 » : il suffit de cacher le dernier zéro ; le chiffre indique alors le nombre de zéros du facteur de rapport. Exemple : "
+            },
+            {
+             "m": "\\mathrm{30\\ dB} \\rightarrow 3 \\rightarrow 3~\\text{zéros} \\rightarrow \\text{facteur de rapport}~1\\,000"
+            },
+            {
+             "t": " !"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un facteur 2 en puissance correspond à "
+            },
+            {
+             "m": "10 \\cdot \\log_{10}(2) \\approx 3"
+            },
+            {
+             "t": " dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le décibel exprime un rapport : "
+       },
+       {
+        "m": "g = 10 \\cdot \\log_{10}(P_2/P_1)"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Puissance doublée : +3 dB. Puissance divisée par 2 : −3 dB."
+       }
+      ],
+      [
+       {
+        "t": "Puissance multipliée par 10 : +10 dB. Par 100 : +20 dB."
+       }
+      ],
+      [
+       {
+        "t": "Les facteurs se multiplient, les décibels s'additionnent."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "dezibel_2",
+     "titre": "Calculer un gain",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Passer d'un facteur de puissance aux décibels, et inversement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Du facteur aux décibels",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le gain d'un amplificateur compare la puissance de sortie "
+          },
+          {
+           "m": "P_2"
+          },
+          {
+           "t": " à la puissance d'entrée "
+          },
+          {
+           "m": "P_1"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g = 10\\cdot \\log_{10}\\left(\\frac{P_2}{P_1}\\right)\\mathrm{dB}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec 2 W à l'entrée et 50 W à la sortie, le facteur vaut 25. Le gain est de "
+          },
+          {
+           "m": "10\\cdot \\log_{10}(25) \\approx 14"
+          },
+          {
+           "t": " dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD428",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "38 / 2,5 = 15,2. Le gain vaut "
+            },
+            {
+             "m": "10 \\cdot \\log_{10}(15{,}2) \\approx 11{,}8"
+            },
+            {
+             "t": " dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Des décibels au facteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour retrouver le facteur "
+          },
+          {
+           "t": "x",
+           "i": true
+          },
+          {
+           "t": " à partir du gain "
+          },
+          {
+           "t": "g",
+           "i": true
+          },
+          {
+           "t": " en décibels, on divise par 10, puis on élève 10 à cette puissance :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "x = 10^{\\frac{g}{10}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec 13 dB : "
+          },
+          {
+           "m": "x = 10^{1{,}3} \\approx 20"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "40 = 4 × 10. En décibels : 6 + 10 = 16 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "16 dB = 10 dB + 6 dB, soit un facteur 10 × 4 = 40. La sortie donne 40 W, moins que le maximum de 100 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD426",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "16 dB = 10 dB + 6 dB, soit un facteur 40 : 1 W × 40 = 40 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Sans calculatrice",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une valeur qui se termine par 0 est immédiate : 30 dB, trois zéros, facteur 1 000."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour des valeurs en dB qui ne se terminent pas par 0, on peut déterminer le facteur correspondant par décomposition :"
+            }
+           ]
+          },
+          {
+           "type": "puces",
+           "elements": [
+            [
+             {
+              "t": "On peut décomposer 9 dB en 6 dB + 3 dB, soit un facteur "
+             },
+             {
+              "m": "4\\cdot 2 = 8"
+             },
+             {
+              "t": "."
+             }
+            ],
+            [
+             {
+              "t": "Quel facteur correspond à un rapport de puissances de 17 dB ? 17 dB = 20 dB - 3 dB, donc 100 divisé par 2, soit un facteur 50."
+             }
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le décibel décrit fondamentalement un rapport sans dimension, par exemple de puissances ou de tensions. C'est pourquoi le dB est surtout utilisé pour indiquer des amplifications et des atténuations. Dans ces cas, aucune mention supplémentaire n'est nécessaire, puisque seul le rapport de deux grandeurs est indiqué. Les valeurs négatives en décibels caractérisent d'ailleurs des rapports inférieurs à 1. Ainsi, −3 dB correspond à un rapport de "
+          },
+          {
+           "m": "\\frac{1}{2} = 0{,}5"
+          },
+          {
+           "t": "."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Du facteur aux décibels : "
+       },
+       {
+        "m": "g = 10 \\cdot \\log_{10}(P_2/P_1)"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Des décibels au facteur : "
+       },
+       {
+        "m": "x = 10^{g/10}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Pour aller vite, décomposez : 16 dB = 10 + 6, soit 10 × 4 = 40."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "dezibel_2b",
+     "titre": "dBm et dBW",
+     "niveau": "A",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Lire une puissance en dBm ou en dBW et suivre un signal le long d'une chaîne."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une référence fixe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un décibel seul compare deux puissances. Il peut aussi indiquer une puissance précise, si l'on fixe une référence "
+          },
+          {
+           "m": "P_0"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "p = 10\\cdot \\log_{10}\\left(\\frac{P}{P_0}\\right)\\mathrm{dB}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette grandeur de référence peut par exemple être une puissance de 1 mW. Dans ce cas, la valeur en décibels reçoit un suffixe correspondant : si le niveau se rapporte à 1 mW, on parle de dBm. Il est ainsi établi sans ambiguïté à quelle valeur absolue de puissance se rapporte le niveau en décibels."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De dBm à watts",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on rencontre par exemple l'indication « l'émetteur a une puissance de sortie de 20 dBm », cette valeur se convertit facilement en milliwatts. Un niveau de 20 dB correspond à un facteur de puissance de 100 (donc deux zéros). Ce facteur est multiplié par la grandeur de référence de 1 mW :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = 100 \\cdot \\mathrm{1\\ mW} = \\mathrm{100\\ mW}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux références servent pour les puissances :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Références des puissances",
+         "entete": [
+          [
+           {
+            "t": "Abréviation"
+           }
+          ],
+          [
+           {
+            "t": "Valeur de référence"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "dBm"
+            }
+           ],
+           [
+            {
+             "t": "1 mW"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "dBW"
+            }
+           ],
+           [
+            {
+             "t": "1 W"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "1 W vaut 1 000 mW. Un niveau de 0 dBW correspond donc à 30 dBm : on ajoute 30 pour passer des dBW aux dBm."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 W = 1 000 mW, soit 30 dBm. On ajoute le gain : 30 + 10 = 40 dBm."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0 dBm : facteur 1, donc 1 mW. 3 dBm : facteur 2, donc 2 mW. 20 dBm : facteur 100, donc 100 mW."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 W correspond à 0 dBW. On ajoute le gain : 0 + 10 = 10 dBW."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "20 dB : facteur 100. La puissance vaut 100 × 1 W = 100 W, soit "
+            },
+            {
+             "m": "10^2"
+            },
+            {
+             "t": " W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Additionner au lieu de multiplier",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pourquoi fait-on tout cela et indique-t-on des puissances absolues en dBm et dBW ? Grâce à la représentation des amplifications et des atténuations en décibels, on suit un signal d'étage en étage par de simples additions et soustractions."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre une telle chaîne de signal avec trois étages amplificateurs. Le signal d'entrée possède une puissance de 1 mW, ce qui correspond à 0 dBm. Par les trois étages amplificateurs, le signal est amplifié au total jusqu'à 60 dBm (soit "
+          },
+          {
+           "m": "1\\,000\\,000\\cdot \\mathrm{1\\ mW}"
+          },
+          {
+           "t": "), ce qui correspond à une puissance de 1 000 W."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-877",
+         "legende": [
+          {
+           "t": "Chaîne de signal avec trois amplificateurs"
+          }
+         ],
+         "description": "Trois amplificateurs à la suite : gains de 10, 20 et 30 dB. Le signal passe de 0 dBm, soit 1 mW, à 60 dBm, soit 1000 W."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un atténuateur se compte de la même façon, avec un signe moins. Ici, il affaiblit le signal de 20 dB. Le signal passe de 0 dBm à 10 dBm, puis à −10 dBm, et revient à 0 dBm, soit 1 mW."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1053",
+         "legende": [
+          {
+           "t": "Chaîne de signal avec deux amplificateurs et un atténuateur"
+          }
+         ],
+         "description": "Un amplificateur de 10 dB, un atténuateur de 20 dB et un amplificateur de 10 dB. Le signal part de 0 dBm et revient à 0 dBm."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour déterminer le gain total d'un amplificateur de puissance à plusieurs étages, on soustrait le niveau d'entrée du niveau de sortie, tous deux en dBm, en respectant les signes. Exemple : une puissance d'entrée de −5 dBm et une puissance de sortie de 20 dBm donnent un gain total de 25 dB (20 dBm - (−5 dBm) = 25 dB)"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF428",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le niveau passe de −5 dBm à 43 dBm. Le gain vaut 43 − (−5) = 48 dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "0 dBm = 1 mW. 0 dBW = 1 W = 30 dBm."
+       }
+      ],
+      [
+       {
+        "t": "On ajoute les gains et on retranche les atténuations."
+       }
+      ],
+      [
+       {
+        "t": "Le gain total est le niveau de sortie moins le niveau d'entrée."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "dezibel_2c",
+     "titre": "Décibels et tensions",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Calculer un gain en tension en décibels."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "20 au lieu de 10",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le décibel sert aussi à comparer des "
+          },
+          {
+           "t": "tensions",
+           "b": true
+          },
+          {
+           "t": ". On part de la formule "
+          },
+          {
+           "m": "P = \\frac{U^2}{R}"
+          },
+          {
+           "t": ". La puissance dépend du carré de la tension. À résistances égales :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g = 10 \\cdot \\log_{10}\\left(\\left(\\frac{U_2}{U_1}\\right)^2\\right)"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le logarithme d'un carré est le double du logarithme. Pour des tensions, on multiplie donc par 20 et non par 10 :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g = 20 \\cdot \\log_{10}\\left(\\frac{U_2}{U_1}\\right)\\mathrm{dB}"
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Rapports de tensions importants en décibels",
+         "entete": [
+          [
+           {
+            "t": "dB"
+           }
+          ],
+          [
+           {
+            "t": "≈ Rapport de tensions"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "-20"
+            }
+           ],
+           [
+            {
+             "t": "0,1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "-6"
+            }
+           ],
+           [
+            {
+             "t": "0,5"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "-3"
+            }
+           ],
+           [
+            {
+             "t": "0,71"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "0"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "1,41"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "6"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "10"
+            }
+           ],
+           [
+            {
+             "t": "3,16"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "20"
+            }
+           ],
+           [
+            {
+             "t": "10"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "20 \\cdot \\log_{10}(15) \\approx 23{,}5"
+            },
+            {
+             "t": " dB. Avec 10 au lieu de 20, on trouverait 11,8 dB : c'est le piège."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD427",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le rapport des tensions est 4 = 2 × 2. En décibels : 6 + 6 = 12 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lors du calcul en décibels, toujours bien vérifier s'il s'agit de rapports de puissances ou de rapports de tensions !"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Niveaux de tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un niveau de tension se donne par rapport à une tension de référence. Pour les signaux reçus, la référence est 1 µV, et le niveau se donne en dBµV. Pour 10 µV :"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "20 \\cdot \\log_{10}\\left(\\frac{10}{1}\\right) = 20"
+          },
+          {
+           "t": " dBµV"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un champ électrique se mesure de la même façon, avec 1 µV/m comme référence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "120 dB pour une tension ou un champ : facteur "
+            },
+            {
+             "m": "10^{120/20} = 10^6"
+            },
+            {
+             "t": ". Un million de microvolts par mètre, c'est 1 V/m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À combien de décibels correspond un rapport de tensions de 4 ? "
+            },
+            {
+             "m": "4 = 2 \\cdot 2 \\rightarrow \\mathrm{6\\ dB} + \\mathrm{6\\ dB} = \\mathrm{12\\ dB}"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Puissances : "
+       },
+       {
+        "m": "10 \\cdot \\log_{10}"
+       },
+       {
+        "t": ". Tensions : "
+       },
+       {
+        "m": "20 \\cdot \\log_{10}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Tension doublée : +6 dB. Tension multipliée par 10 : +20 dB."
+       }
+      ],
+      [
+       {
+        "t": "0 dBµV correspond à 1 µV."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "verstaerker",
+     "titre": "À quoi sert un amplificateur ?",
+     "niveau": "E",
+     "duree": 12,
+     "objectif": [
+      {
+       "t": "Reconnaître un amplificateur et savoir pourquoi il doit souvent être linéaire."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un petit signal en commande un grand",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons vu qu'un petit courant de base "
+          },
+          {
+           "m": "I_\\text{B}"
+          },
+          {
+           "t": " permet de commander un courant de collecteur "
+          },
+          {
+           "m": "I_\\text{C}"
+          },
+          {
+           "t": " nettement plus grand. Ce principe peut être mis à profit pour construire un amplificateur de signaux électriques. Selon le type de montage, les transistors permettent d'amplifier des signaux de toute nature : signaux numériques, signaux basse fréquence (BF) ou haute fréquence (HF). Une amplification signifie que la puissance de sortie d'un signal est supérieure à sa puissance d'entrée, ce qui constitue la caractéristique fondamentale d'un amplificateur."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En BF et en HF",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre un amplificateur basse fréquence (amplificateur BF) destiné à amplifier les signaux audio de l'appareil radio pour un haut-parleur. Cela se reconnaît facilement au symbole du haut-parleur dans le circuit. Les amplificateurs de puissance HF sont employés, par exemple, pour rehausser le signal d'émission."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-763",
+         "legende": [
+          {
+           "t": "Schéma d'un amplificateur BF"
+          }
+         ],
+         "description": "Un transistor avec un condensateur d'entrée, deux résistances de polarisation et un haut-parleur sur le collecteur."
+        },
+        {
+         "type": "question",
+         "id": "ED402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le haut-parleur montre que l'étage amplifie un signal audio : c'est un amplificateur BF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ils augmentent la puissance du signal avant l'antenne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme la puissance de sortie est plus élevée que la puissance d'entrée, il faut toujours apporter de l'énergie à un amplificateur. Une source de tension de capacité suffisante est donc nécessaire."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'énergie ajoutée au signal vient de l'alimentation."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Linéaire ou non",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour qu'un amplificateur puisse être qualifié de "
+          },
+          {
+           "t": "linéaire",
+           "b": true
+          },
+          {
+           "t": ", il doit posséder la propriété suivante : lorsque le signal d'entrée double, le signal de sortie de l'amplificateur double lui aussi. Les écarts de linéarité sont en règle générale indésirables et ne sont tolérables que pour des modes comme la FM (dans lesquels l'information du signal n'est pas transmise par l'amplitude, mais uniquement par la fréquence). Si un amplificateur ne travaille pas linéairement, son signal de sortie contient des fréquences qui n'existent pas dans le signal d'entrée. En BLU, ces débordements sur les fréquences voisines s'appellent des "
+          },
+          {
+           "t": "splatters",
+           "b": true
+          },
+          {
+           "t": ". Dans le domaine BF, ce comportement se manifeste par de la distorsion. Dans le domaine HF, des harmoniques du signal amplifié apparaissent. Les deux sont indésirables. La figure ci-dessous montre à titre d'exemple comment un signal sinusoïdal est déformé par un comportement non linéaire."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-828",
+         "legende": [
+          {
+           "t": "Un signal trop amplifié est écrêté, et donc déformé"
+          }
+         ],
+         "description": "Trois courbes : un petit signal d'entrée, le signal amplifié qui dépasse une limite, et le signal de sortie aux sommets coupés."
+        },
+        {
+         "type": "question",
+         "id": "AD431",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal de sortie est plus grand, mais il a la même forme."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il faut un amplificateur linéaire chaque fois que l'information se trouve dans l'amplitude du signal, comme en AM et en BLU (SSB)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En BLU, l'information se trouve aussi dans l'amplitude. Il ne faut pas la déformer."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la linéarité d'un émetteur, une alimentation stabilisée et découplée des autres étages est également nécessaire, afin d'éviter les réactions parasites indésirables."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans découplage, la HF revient dans les autres étages par les fils d'alimentation."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'amplificateur de microphone",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On ne trouve pas des amplificateurs BF uniquement au niveau du haut-parleur de l'appareil radio, mais aussi dès le microphone. Ils servent alors, par exemple, à amplifier le signal du microphone. Cet amplificateur supprime le plus souvent les fréquences situées sous 300 Hz, comme le ronflement du secteur, et celles situées au-dessus de 3 kHz. C'est un "
+          },
+          {
+           "t": "passe-bande",
+           "b": true
+          },
+          {
+           "t": ". La bande occupée par l'émission reste ainsi étroite. Pour une bonne intelligibilité de la parole, une largeur de bande BF d'environ 2,5 à 3 kHz est nécessaire en communication vocale."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-246",
+         "legende": [
+          {
+           "t": "Réponse en fréquence typique d'un amplificateur de microphone radioamateur"
+          }
+         ],
+         "description": "Gain constant entre 0,3 et 3 kHz, qui chute des deux côtés."
+        },
+        {
+         "type": "question",
+         "id": "EF308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De 300 Hz à 3 kHz environ, soit à peu près 2,5 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La courbe garde la bande de 0,3 à 3 kHz et coupe des deux côtés."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD433",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut couper les graves et les aigus, donc garder une bande au milieu."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Amplifier, c'est augmenter la puissance d'un signal avec l'énergie de l'alimentation."
+       }
+      ],
+      [
+       {
+        "t": "Linéaire : la sortie a la même forme que l'entrée."
+       }
+      ],
+      [
+       {
+        "t": "AM et BLU demandent un amplificateur linéaire."
+       }
+      ],
+      [
+       {
+        "t": "Parole : une bande de 300 Hz à 3 kHz suffit."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "kollektorschaltung",
+     "titre": "Le collecteur commun",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Reconnaître un collecteur commun et savoir à quoi il sert."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Reconnaître le montage",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un transistor a trois bornes. Selon la borne commune à l'entrée et à la sortie, on obtient des montages différents. Voici les deux plus utilisés :"
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1118",
+         "legende": [
+          {
+           "t": "Montages émetteur commun et collecteur commun, avec les désignations base (B), collecteur (C) et émetteur (E)"
+          }
+         ],
+         "description": "À gauche, émetteur commun : sortie sur le collecteur. À droite, collecteur commun : sortie sur l'émetteur."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le montage porte le nom de la borne qui ne sert ni d'entrée ni de sortie. Dans le montage collecteur commun, c'est le collecteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sortie est prise sur l'émetteur. Le collecteur est relié directement au plus."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cherchez la sortie. Si elle est prise sur l'émetteur, c'est un collecteur commun. Si elle est prise sur le collecteur, c'est un émetteur commun."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'émetteur suit la base",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme le collecteur est habituellement relié à la tension d'alimentation et se trouve, pour les tensions alternatives, à un potentiel approximativement fixe, la tension à l'émetteur suit la tension à la base. Le montage collecteur commun est donc aussi souvent appelé "
+          },
+          {
+           "t": "émetteur suiveur",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la tension d'entrée à la base augmente par exemple pendant une alternance positive, le courant d'émetteur croît. La chute de tension aux bornes de la résistance d'émetteur augmente alors, et la tension de sortie croît elle aussi. Le signal d'entrée et le signal de sortie sont donc en phase ; le déphasage vaut 0°."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'émetteur suit la base : les deux tensions montent et descendent ensemble."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le schéma complet",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre un montage collecteur commun simple, avec son alimentation, sa résistance d'émetteur et ses condensateurs de liaison."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-140",
+         "legende": [
+          {
+           "t": "Montage collecteur commun avec alimentation, résistance d'émetteur et condensateurs de liaison"
+          }
+         ],
+         "description": "Deux résistances polarisent la base. Le collecteur est relié au plus, la sortie est prise sur l'émetteur par un condensateur."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour le fonctionnement en amplificateur de courant linéaire, le transistor en montage collecteur commun a besoin d'un point de fonctionnement défini (de l'anglais "
+          },
+          {
+           "t": "bias",
+           "b": true
+          },
+          {
+           "t": ", tension de polarisation), qui est normalement fixé par un diviseur de tension à la base."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La résistance d'émetteur convertit le courant qui traverse le trajet collecteur-émetteur en une chute de tension, prélevée à l'émetteur. Le courant d'émetteur du transistor circule (avec la composante de courant de base, normalement négligeable) via l'émetteur à travers la résistance d'émetteur vers la masse. Le courant qui traverse la résistance d'émetteur provoque, par la chute de tension qui en résulte, une élévation du potentiel d'émetteur (tension d'émetteur) et agit donc comme une contre-réaction pour la tension de base. Le point de fonctionnement du transistor s'en trouve en outre stabilisé, car les variations du courant de collecteur d'origine thermique sont ainsi régulées."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'injection et le prélèvement des signaux à la base et à l'émetteur s'effectuent via des condensateurs dits de liaison. Ceux-ci ont pour tâche de tenir éloignées de l'étage amplificateur les composantes continues, qui conduiraient à une modification du point de fonctionnement."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le condensateur de découplage placé sur la tension de service (+) sert à évacuer les signaux HF et BF indésirables, afin d'éviter les effets de réaction sur l'étage et sur la tension d'alimentation. De plus, le collecteur est, par le condensateur de découplage, mis en commun avec l'entrée et la sortie du point de vue du signal (pour la tension alternative)."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un gain inférieur à 1 ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le gain en tension du montage collecteur commun se situe, pour un dimensionnement approprié, dans la plage de 0,9 à 0,98 et est toujours un peu inférieur à 1."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On pourrait se demander à quoi sert un amplificateur dont le gain en tension est inférieur à 1. Le montage collecteur commun possède pourtant un avantage décisif."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sortie est prise sur l'émetteur : gain un peu inférieur à 1, et pas de déphasage."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le montage collecteur commun présente un gain en courant important. Son impédance d'entrée est relativement élevée, car un faible courant seulement peut circuler dans la base. L'impédance de sortie est en revanche relativement faible. Si la tension de sortie est modifiée par une charge raccordée, la tension base-émetteur s'en trouve modifiée et le transistor réajuste son courant d'émetteur de manière à s'opposer à cette variation. Grâce à cette contre-réaction, le montage collecteur commun peut attaquer une charge de faible impédance sans que sa tension de sortie varie fortement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est l'intérêt du montage : entrée à haute impédance, sortie à basse impédance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-022"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est pour cette raison que le montage collecteur commun est fréquemment utilisé comme "
+          },
+          {
+           "t": "étage tampon",
+           "b": true
+          },
+          {
+           "t": ", aussi appelé "
+          },
+          {
+           "t": "étage séparateur",
+           "b": true
+          },
+          {
+           "t": ", entre l'oscillateur et la suite du montage. L'oscillateur est alors peu chargé, et sa fréquence reste plus stable."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il charge peu l'oscillateur et peut alimenter une charge de faible impédance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-009"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sortie sur l'émetteur : c'est un collecteur commun, ou émetteur suiveur."
+       }
+      ],
+      [
+       {
+        "t": "Gain en tension un peu inférieur à 1, sans déphasage."
+       }
+      ],
+      [
+       {
+        "t": "Impédance d'entrée élevée, impédance de sortie faible."
+       }
+      ],
+      [
+       {
+        "t": "Il sert d'étage tampon après un oscillateur."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "emitterschaltung",
+     "titre": "L'émetteur commun",
+     "niveau": "A",
+     "duree": 17,
+     "objectif": [
+      {
+       "t": "Connaître le rôle de chaque composant d'un émetteur commun."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Reconnaître le montage",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le "
+          },
+          {
+           "t": "montage émetteur commun",
+           "b": true
+          },
+          {
+           "t": ", la sortie est prise sur le collecteur. C'est le montage de gauche :"
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1118",
+         "legende": [
+          {
+           "t": "Montages émetteur commun et collecteur commun, avec les désignations base (B), collecteur (C) et émetteur (E)"
+          }
+         ],
+         "description": "À gauche, émetteur commun : sortie sur le collecteur. À droite, collecteur commun : sortie sur l'émetteur."
+        },
+        {
+         "type": "tableau",
+         "legende": "Les deux montages",
+         "entete": [
+          [
+           {
+            "t": "Propriété"
+           }
+          ],
+          [
+           {
+            "t": "Émetteur commun"
+           }
+          ],
+          [
+           {
+            "t": "Collecteur commun"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Déphasage"
+            }
+           ],
+           [
+            {
+             "t": "180°"
+            }
+           ],
+           [
+            {
+             "t": "0°"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Gain en tension"
+            }
+           ],
+           [
+            {
+             "t": "100 à 300"
+            }
+           ],
+           [
+            {
+             "t": "0,9 à 0,98"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Impédance d'entrée"
+            }
+           ],
+           [
+            {
+             "t": "moyenne"
+            }
+           ],
+           [
+            {
+             "t": "élevée"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Impédance de sortie"
+            }
+           ],
+           [
+            {
+             "t": "élevée"
+            }
+           ],
+           [
+            {
+             "t": "faible"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD409",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sortie est prise sur le collecteur. L'émetteur est commun à l'entrée et à la sortie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le point de fonctionnement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre un montage émetteur commun simple, avec son alimentation, sa résistance de collecteur et ses condensateurs de liaison."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour le fonctionnement en amplificateur de tension linéaire, le transistor en montage émetteur commun a besoin d'un point de fonctionnement défini (de l'anglais "
+          },
+          {
+           "t": "bias",
+           "b": true
+          },
+          {
+           "t": ", tension de polarisation), qui est normalement fixé par un diviseur de tension à la base."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-136",
+         "legende": [
+          {
+           "t": "Montage émetteur commun"
+          }
+         ],
+         "description": "Deux résistances polarisent la base. La sortie est prise sur le collecteur par un condensateur. Un autre condensateur est en parallèle sur la résistance d'émetteur."
+        },
+        {
+         "type": "question",
+         "id": "AD411",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " forment un diviseur de tension. Il fixe la tension de la base au repos."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La résistance de collecteur convertit le courant qui traverse le trajet collecteur-émetteur en une chute de tension, prélevée au collecteur. Le courant de collecteur du transistor circule (avec la composante de courant de base, normalement négligeable) via l'émetteur à travers la résistance d'émetteur vers la masse. Le courant qui traverse la résistance d'émetteur provoque, par la chute de tension qui en résulte, une élévation du potentiel d'émetteur (tension d'émetteur) et agit donc comme une contre-réaction pour la tension de base. Le point de fonctionnement du transistor s'en trouve en outre stabilisé, car les variations du courant de collecteur d'origine thermique sont ainsi régulées."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'injection et le prélèvement des signaux à la base et au collecteur s'effectuent via des condensateurs dits de liaison. Ceux-ci ont pour tâche de tenir éloignées de l'étage amplificateur les composantes continues, qui conduiraient à une modification du point de fonctionnement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD412",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un condensateur laisse passer le signal alternatif et bloque la tension continue."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le condensateur de découplage placé sur la tension de service (+) sert à évacuer les signaux HF et BF indésirables, afin d'éviter les effets de réaction sur l'étage et sur la tension d'alimentation."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un signal inversé",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le déphasage entre le signal d'entrée et le signal de sortie est, pour le montage émetteur commun, de 180°, car lors d'une alternance positive de la tension d'entrée à la base, le courant de collecteur augmente et donc la chute de tension aux bornes de la résistance de collecteur croît. La tension aux bornes du condensateur de sortie diminue ainsi. Il en résulte une alternance négative à la sortie de l'étage amplificateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD407",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension monte sur la base, elle descend sur le collecteur : 180°."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-023"
+        },
+        {
+         "type": "question",
+         "id": "AD408",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le courant de collecteur suit l'entrée. La tension du collecteur et celle de la sortie sont inversées. Le condensateur de sortie retire la composante continue."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le gain en tension du montage émetteur commun se situe, pour un dimensionnement approprié, entre 100 et 300. Il est donc bien plus élevé que celui du montage collecteur commun."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD410",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sortie est prise sur le collecteur : gain élevé et phase inversée."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le condensateur d'émetteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le condensateur placé à l'émetteur court-circuite la résistance d'émetteur pour les tensions alternatives, ce qui réduit la contre-réaction et augmente le gain en tension alternative, tandis que le point de fonctionnement en courant continu reste inchangé."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD413",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "C_1"
+            },
+            {
+             "t": " court-circuite la résistance d'émetteur pour le signal. La contre-réaction disparaît et le gain est maximal."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on retire cependant le condensateur d'émetteur, le facteur d'amplification du montage diminue considérablement (par ex. de 100 à 10). Il n'est en fin de compte plus défini que par le rapport de la résistance de collecteur à la résistance d'émetteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD414",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans "
+            },
+            {
+             "m": "C_1"
+            },
+            {
+             "t": ", la résistance d'émetteur freine le signal : le gain diminue."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD415",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le gain vaut à peu près le rapport des deux résistances : 22 kΩ / 2,2 kΩ = 10."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Sans polarisation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'un montage émetteur commun est exploité sans préréglage du point de fonctionnement par un diviseur de tension, la commande du transistor s'effectue uniquement par le signal d'entrée appliqué. Ce n'est que lorsque celui-ci dépasse la valeur d'env. 0,6 V que le trajet base-émetteur du transistor devient passant. De ce fait, un courant de collecteur ne circule que dans les crêtes de tension, ce qui provoque une chute de tension à la sortie. Comme signal de sortie apparaît la tension d'alimentation, qui chute aux instants où le transistor entre dans la zone conductrice."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD406",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au repos, le transistor est bloqué et la sortie reste à +10 V. Elle ne baisse que pendant les crêtes positives de l'entrée."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sortie sur le collecteur : c'est un émetteur commun."
+       }
+      ],
+      [
+       {
+        "t": "Gain en tension élevé, signal inversé (180°)."
+       }
+      ],
+      [
+       {
+        "t": "Un diviseur de tension fixe le point de fonctionnement."
+       }
+      ],
+      [
+       {
+        "t": "Sans condensateur d'émetteur, le gain tombe à peu près à "
+       },
+       {
+        "m": "R_C/R_E"
+       },
+       {
+        "t": "."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "basisschaltung",
+     "titre": "Base commune et liaisons",
+     "niveau": "E",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Comparer les trois montages et connaître les liaisons entre étages."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La base commune",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le transistor connaît un troisième montage : la "
+          },
+          {
+           "t": "base commune",
+           "b": true
+          },
+          {
+           "t": ". Le signal entre par l'émetteur et sort par le collecteur. La base est reliée à la masse pour le signal, souvent par un condensateur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Son impédance d'entrée est très faible. Le courant qui entre par l'émetteur ressort presque entier par le collecteur : le gain en courant est un peu inférieur à 1. Le gain en tension, lui, est élevé. On l'emploie surtout en haute fréquence, car l'entrée et la sortie y sont bien séparées."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les trois montages du transistor bipolaire",
+         "entete": [
+          [
+           {
+            "t": "Montage"
+           }
+          ],
+          [
+           {
+            "t": "Gain en tension"
+           }
+          ],
+          [
+           {
+            "t": "Impédance d'entrée"
+           }
+          ],
+          [
+           {
+            "t": "Phase"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Émetteur commun"
+            }
+           ],
+           [
+            {
+             "t": "élevé"
+            }
+           ],
+           [
+            {
+             "t": "moyenne"
+            }
+           ],
+           [
+            {
+             "t": "inversée"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Collecteur commun"
+            }
+           ],
+           [
+            {
+             "t": "un peu moins de 1"
+            }
+           ],
+           [
+            {
+             "t": "élevée"
+            }
+           ],
+           [
+            {
+             "t": "conservée"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Base commune"
+            }
+           ],
+           [
+            {
+             "t": "élevé"
+            }
+           ],
+           [
+            {
+             "t": "faible"
+            }
+           ],
+           [
+            {
+             "t": "conservée"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-024"
+        }
+       ]
+      },
+      {
+       "titre": "Relier deux étages",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un seul étage suffit rarement. On en place plusieurs à la suite, et on les relie de trois façons."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par condensateur.",
+           "b": true
+          },
+          {
+           "t": " Le condensateur laisse passer le signal alternatif et bloque le continu. Chaque étage garde ainsi son propre point de fonctionnement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-016"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par transformateur.",
+           "b": true
+          },
+          {
+           "t": " Lui aussi bloque le continu. Il peut en plus adapter l'impédance de sortie d'un étage à l'impédance d'entrée du suivant."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-017"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par liaison directe.",
+           "b": true
+          },
+          {
+           "t": " Un simple fil relie les deux étages. Le continu passe aussi. On peut alors amplifier des signaux très lents, mais les points de fonctionnement dépendent les uns des autres."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-018"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Base commune : entrée à faible impédance, gain en courant un peu inférieur à 1."
+       }
+      ],
+      [
+       {
+        "t": "Condensateur ou transformateur : le continu ne passe pas."
+       }
+      ],
+      [
+       {
+        "t": "Liaison directe : le continu passe aussi."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "verstaerker_wirkungsgrad",
+     "titre": "Le rendement d'un amplificateur",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Calculer le rendement d'un amplificateur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Où va la puissance ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un amplificateur prélève sur son alimentation une puissance en courant continu et en convertit une partie en puissance de sortie haute fréquence (cf. figure ci-dessous). Une autre partie est principalement dissipée en chaleur dans le transistor et dans d'autres composants. Le courant de repos, qui circule même en l'absence de signal d'entrée, y contribue tout particulièrement. La leçon suivante y revient."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1120",
+         "legende": [
+          {
+           "t": "Flux de puissance d'un amplificateur, avec la puissance continue fournie, la puissance de sortie HF et la puissance dissipée"
+          }
+         ],
+         "description": "Une flèche de puissance continue entre dans l'amplificateur. Il en sort une flèche de puissance HF utile et une flèche de pertes."
+        }
+       ]
+      },
+      {
+       "titre": "Calculer le rendement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "rendement",
+           "b": true
+          },
+          {
+           "t": " "
+          },
+          {
+           "m": "\\eta"
+          },
+          {
+           "t": " indique quelle part de la puissance continue fournie est disponible en puissance HF utile à la sortie de l'amplificateur :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\eta = \\frac{P_\\mathrm{HF}}{P_\\mathrm{DC}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "où "
+          },
+          {
+           "m": "P_\\mathrm{HF}"
+          },
+          {
+           "t": " est la puissance de sortie haute fréquence et "
+          },
+          {
+           "m": "P_\\mathrm{DC}"
+          },
+          {
+           "t": " la puissance en courant continu prélevée sur l'alimentation. Cette dernière se calcule à partir de la tension d'alimentation et du courant absorbé :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_\\mathrm{DC} = U_\\mathrm{alim} \\cdot I_\\mathrm{alim}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rendement est un rapport sans unité et peut atteindre au maximum la valeur 1. Il est cependant le plus souvent exprimé en pourcentage :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\eta_\\mathrm{\\%} = \\eta \\cdot \\mathrm{100\\ \\%}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La puissance utile est la HF de sortie. La puissance payée est le continu fourni par l'alimentation."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un rendement élevé signifie qu'une faible part seulement de la puissance absorbée est perdue en chaleur. Avec un rendement faible, il faut en revanche évacuer une puissance dissipée d'autant plus grande, au moyen de dissipateurs ou d'autres dispositions."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans les questions qui suivent, le rendement est considéré comme le rapport de la puissance de sortie HF à la puissance en courant continu absorbée. Une puissance d'entrée HF éventuellement indiquée en plus n'est pas prise en compte dans ce calcul simplifié."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD430",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "P_{DC} = 12{,}5 \\cdot 16 = 200"
+            },
+            {
+             "t": " W. Le rendement vaut 90 / 200 = 0,45, soit 45 %."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD429",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "10 / 25 = 0,4, soit 40 %. La puissance d'entrée de 1 W ne compte pas dans ce calcul."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Rendement = puissance HF de sortie / puissance continue fournie."
+       }
+      ],
+      [
+       {
+        "t": "Puissance continue : "
+       },
+       {
+        "m": "P = U \\cdot I"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Le reste devient de la chaleur."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "verstaerker_klasse",
+     "titre": "Les classes A et B",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Relier le point de fonctionnement à la classe d'un amplificateur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Quatre points de fonctionnement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un transistor ne conduit qu'à partir d'une certaine tension d'entrée. Au-delà, son courant de sortie augmente à peu près en ligne droite : c'est la partie "
+          },
+          {
+           "t": "linéaire",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1085",
+         "legende": [
+          {
+           "t": "Caractéristique d'entrée simplifiée d'un transistor, avec différents points de fonctionnement"
+          }
+         ],
+         "description": "Courbe du courant de collecteur selon la tension base-émetteur. De gauche à droite : C à zéro, B au seuil, AB puis A sur la partie droite."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La tension de polarisation appliquée à la base ou à la grille fixe d'abord le point de repos du transistor. Il détermine pendant quelle part de chaque période le transistor conduit. On distingue ainsi les classes A, AB, B et C."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD416",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus la polarisation est élevée, plus le transistor conduit longtemps. De gauche à droite : C, B, AB, A."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La classe A",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En "
+          },
+          {
+           "t": "classe A",
+           "b": true
+          },
+          {
+           "t": ", le point de fonctionnement est choisi de telle sorte que le transistor reste conducteur pendant toute la période du signal (angle de conduction de 360°). Le point de repos se trouve à peu près au milieu de la partie linéaire. Le choix du point de fonctionnement détermine un courant de repos correspondant ("
+          },
+          {
+           "m": "I_\\mathrm{A}"
+          },
+          {
+           "t": ") du transistor. Celui-ci circule même en l'absence de signal d'entrée. Le courant de repos influence de façon déterminante l'efficacité d'un amplificateur, car il augmente sa puissance dissipée thermique et réduit donc son rendement. En classe A, on atteint ainsi habituellement un rendement d'environ "
+          },
+          {
+           "m": "\\eta = \\mathrm{40\\ \\%}"
+          },
+          {
+           "t": ", ce qui est une bonne valeur pour un amplificateur linéaire. Le taux d'harmoniques est très faible en classe A, puisque le transistor travaille entièrement dans la zone linéaire."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Résumé du fonctionnement en classe A :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "rendement d'environ 40 %"
+           }
+          ],
+          [
+           {
+            "t": "taux d'harmoniques très faible"
+           }
+          ],
+          [
+           {
+            "t": "convient bien à l'AM et à la SSB"
+           }
+          ],
+          [
+           {
+            "t": "un courant de sortie circule pendant toute la période (angle de conduction "
+           },
+           {
+            "m": "\\Theta =\\mathrm{360°}"
+           },
+           {
+            "t": ") du signal d'entrée"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1086",
+         "legende": [
+          {
+           "t": "Tension d'entrée"
+          }
+         ],
+         "description": "Une sinusoïde complète."
+        },
+        {
+         "type": "figure",
+         "id": "cours-1087",
+         "legende": [
+          {
+           "t": "Classe A : le courant de sortie circule toujours"
+          }
+         ],
+         "description": "Une sinusoïde complète autour du courant de repos, toujours au-dessus de zéro."
+        },
+        {
+         "type": "question",
+         "id": "AD419",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le transistor conduit toujours : peu de déformation, mais un courant de repos élevé et un rendement faible."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-025"
+        }
+       ]
+      },
+      {
+       "titre": "La classe B",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque le point de fonctionnement est choisi pour la "
+          },
+          {
+           "t": "classe B",
+           "b": true
+          },
+          {
+           "t": ", le transistor se trouve idéalement juste au point de blocage. En l'absence de signal d'entrée, il ne circule donc pratiquement aucun courant de repos. Pour une commande sinusoïdale, le transistor ne commence à conduire qu'à partir d'une certaine tension d'entrée. Un transistor seul n'est donc actif que pendant une alternance, c'est-à-dire sur un angle de conduction de 180°. Comme la puissance absorbée au repos est presque nulle, le rendement théorique d'un amplificateur de classe B idéal peut atteindre environ 80 %. L'allure du courant d'un transistor seul n'est cependant plus sinusoïdale et contient beaucoup d'harmoniques."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1089",
+         "legende": [
+          {
+           "t": "Classe B : courant d'un seul transistor"
+          }
+         ],
+         "description": "Une seule alternance, puis un courant nul."
+        },
+        {
+         "type": "question",
+         "id": "T5-001"
+        }
+       ]
+      },
+      {
+       "titre": "Retrouver une sinusoïde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En pratique, on rétablit la sinusoïde de deux façons."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Le montage "
+           },
+           {
+            "t": "push-pull",
+            "b": true
+           },
+           {
+            "t": ", ou montage symétrique, emploie deux transistors. Chaque transistor amplifie alors une alternance, de sorte que les deux alternances sont recomposées en un signal sinusoïdal complet et que le taux d'harmoniques est nettement réduit."
+           }
+          ],
+          [
+           {
+            "t": "On peut aussi placer un circuit oscillant accordé en sortie. Le transistor ne délivre alors des impulsions de courant que pendant une alternance. Le circuit oscillant emmagasine de l'énergie et continue d'osciller entre les impulsions de courant, de sorte qu'un signal à nouveau quasiment sinusoïdal apparaît en sortie sur la période complète. Il agit comme un filtre qui supprime les harmoniques. Cette solution ne convient toutefois qu'aux amplificateurs HF à bande étroite, car un circuit oscillant n'est résonant que dans une plage de fréquences restreinte."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1091",
+         "legende": [
+          {
+           "t": "Étage push-pull à deux transistors, amplifiant chacun une alternance"
+          }
+         ],
+         "description": "Deux transistors en opposition. L'un donne l'alternance positive, l'autre l'alternance négative."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Résumé du fonctionnement en classe B :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "faible tension de polarisation jusqu'à l'apparition du courant de collecteur"
+           }
+          ],
+          [
+           {
+            "t": "courant de repos presque nul"
+           }
+          ],
+          [
+           {
+            "t": "rendement pouvant atteindre environ 80 %"
+           }
+          ],
+          [
+           {
+            "t": "taux d'harmoniques faible avec un étage push-pull ou un circuit oscillant"
+           }
+          ],
+          [
+           {
+            "t": "chaque transistor conduit pendant une demi-période (180°)"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD420",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le transistor est au bord de la conduction : presque pas de courant au repos, et un meilleur rendement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD417",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En classe B, le transistor est au seuil. Dès que la tension base-émetteur monte, le courant augmente vite."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Classe A : le transistor conduit toute la période. Rendement d'environ 40 %."
+       }
+      ],
+      [
+       {
+        "t": "Classe B : il conduit une demi-période. Rendement jusqu'à 80 %."
+       }
+      ],
+      [
+       {
+        "t": "En push-pull, deux transistors amplifient chacun une alternance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "verstaerker_klasse_2",
+     "titre": "Les classes AB et C",
+     "niveau": "A",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Choisir la bonne classe selon le signal à amplifier."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La classe AB",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En "
+          },
+          {
+           "t": "classe AB",
+           "b": true
+          },
+          {
+           "t": ", le point de fonctionnement se situe entre la classe A et la classe B. Le courant de repos ("
+          },
+          {
+           "m": "I_\\mathrm{A/B}"
+          },
+          {
+           "t": ") y est plus élevé qu'en classe B, mais nettement plus faible qu'en classe A. Le rendement se situe entre 50 % et 80 % et le taux d'harmoniques est lui aussi faible avec une technique de montage appropriée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Résumé du fonctionnement de l'amplificateur en classe AB"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "tension de polarisation plus élevée qu'en classe B, mais plus faible qu'en classe A"
+           }
+          ],
+          [
+           {
+            "t": "courant de repos plus élevé qu'en classe B, mais nettement plus faible qu'en classe A"
+           }
+          ],
+          [
+           {
+            "t": "rendement entre 50 % et 80 %"
+           }
+          ],
+          [
+           {
+            "t": "taux d'harmoniques faible"
+           }
+          ],
+          [
+           {
+            "t": "angle de conduction : "
+           },
+           {
+            "m": "\\mathrm{180°} < \\Theta < \\mathrm{360°}"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En particulier lors du fonctionnement en classe AB ou B d'un amplificateur, il faut éviter la saturation, car celle-ci peut rapidement conduire à des distorsions du signal. Celles-ci se manifestent en SSB sous la forme de splatter sur les fréquences voisines."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD423",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Saturé, l'amplificateur n'est plus linéaire. Le signal déborde sur les fréquences voisines."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1088",
+         "legende": [
+          {
+           "t": "Classe AB : courant de sortie d'un transistor"
+          }
+         ],
+         "description": "Plus d'une alternance, puis un courant nul pendant le reste de la période."
+        }
+       ]
+      },
+      {
+       "titre": "La classe C",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le fonctionnement dit en "
+          },
+          {
+           "t": "classe C",
+           "b": true
+          },
+          {
+           "t": " est fortement non linéaire, car le transistor ne conduit que pendant une petite partie de l'oscillation d'entrée. L'angle de conduction est inférieur à 180° et, en l'absence de signal d'entrée, il ne circule idéalement aucun courant de repos. On peut ainsi atteindre des rendements élevés, typiquement de l'ordre de 80 à 87 %."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme le transistor ne produit que de brèves impulsions de courant, son signal de sortie contient de fortes composantes harmoniques. Un circuit oscillant accordé ou un filtre placé en aval sélectionne la fréquence de sortie souhaitée et supprime les harmoniques indésirables. Comme ces harmoniques peuvent encore présenter des puissances considérables à l'intérieur de l'amplificateur de puissance et du filtre, le montage et ses liaisons doivent être réalisés et blindés avec soin, afin qu'aucun signal indésirable ne soit rayonné."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La classe C convient particulièrement aux signaux à enveloppe constante, par exemple à la FM et à la CW. Elle ne convient pas à l'AM et à la SSB sans mesures supplémentaires, car l'information d'amplitude serait distordue par l'amplification non linéaire. C'est pourquoi on utilise en règle générale, pour les amplificateurs AM et SSB, un fonctionnement en classe A, B ou AB."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Résumé : fonctionnement de l'amplificateur en classe C"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "tension de polarisation inférieure au seuil de conduction"
+           }
+          ],
+          [
+           {
+            "t": "courant de repos nul"
+           }
+          ],
+          [
+           {
+            "t": "rendement d'environ 80 à 87 %"
+           }
+          ],
+          [
+           {
+            "t": "produit, de toutes les classes d'amplificateurs, le taux d'harmoniques le plus élevé"
+           }
+          ],
+          [
+           {
+            "t": "angle de conduction "
+           },
+           {
+            "m": "\\Theta < \\mathrm{180°}"
+           },
+           {
+            "t": ", c'est-à-dire qu'une petite partie seulement de l'onde sinusoïdale est amplifiée"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1090",
+         "legende": [
+          {
+           "t": "Classe C : de brèves impulsions de courant"
+          }
+         ],
+         "description": "Une impulsion plus courte qu'une alternance."
+        },
+        {
+         "type": "question",
+         "id": "AD418",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le transistor est bloqué au repos : le courant est nul."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD421",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De brèves impulsions de courant : très bon rendement, mais beaucoup d'harmoniques."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-026"
+        },
+        {
+         "type": "question",
+         "id": "AF402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus la conduction est brève, plus le signal est déformé."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les harmoniques sont fortes dans cette partie du montage. Le blindage les empêche de rayonner."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Quelle classe choisir ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voici les quatre classes côte à côte :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les classes d'amplification",
+         "entete": [
+          [
+           {
+            "t": "Classe"
+           }
+          ],
+          [
+           {
+            "t": "Conduction"
+           }
+          ],
+          [
+           {
+            "t": "Repos"
+           }
+          ],
+          [
+           {
+            "t": "Rendement"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "A"
+            }
+           ],
+           [
+            {
+             "t": "toute la période"
+            }
+           ],
+           [
+            {
+             "t": "élevé"
+            }
+           ],
+           [
+            {
+             "t": "40 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "AB"
+            }
+           ],
+           [
+            {
+             "t": "plus d'une demi-période"
+            }
+           ],
+           [
+            {
+             "t": "faible à moyen"
+            }
+           ],
+           [
+            {
+             "t": "50 à 80 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "B"
+            }
+           ],
+           [
+            {
+             "t": "une demi-période"
+            }
+           ],
+           [
+            {
+             "t": "presque nul"
+            }
+           ],
+           [
+            {
+             "t": "jusqu'à 80 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "C"
+            }
+           ],
+           [
+            {
+             "t": "moins d'une demi-période"
+            }
+           ],
+           [
+            {
+             "t": "nul"
+            }
+           ],
+           [
+            {
+             "t": "80 à 87 %"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un signal BLU ou AM demande une classe A, AB ou B. La classe C déformerait son amplitude."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD422",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La BLU demande un amplificateur linéaire. Seule la classe C est exclue."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La classe C déforme l'amplitude, donc la voix."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-027"
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la puissance de sortie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance de sortie d'un amplificateur peut être calculée approximativement par la connaissance du point de fonctionnement et donc de son rendement approximatif. On calcule d'abord la puissance en courant continu fournie à l'amplificateur, à partir du produit de la tension et du courant. On multiplie ensuite cette puissance par le rendement. Un amplificateur de classe AB alimenté sous 13,8 V et 20 A reçoit 276 W. Avec un rendement de 60 %, il en fournit 0,6 × 276 ≈ 166 W."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD424",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "50 V × 2 A = 100 W fournis. En classe A, environ 40 % : 40 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD425",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "50 V × 2 A = 100 W fournis. En classe C, de 80 à 87 % : environ 85 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Outre les classes d'amplificateurs classiques A, B, AB et C, il existe d'autres classes à haut rendement, comme les classes D, E et F. Dans les amplificateurs de classe D et de classe E, le transistor est délibérément exploité en commutateur, de sorte que le moins de puissance possible soit perdue dans le transistor lui-même. Les amplificateurs de classe F utilisent en outre des réseaux accordés sur la fréquence fondamentale et sur des harmoniques choisies, afin de mettre en forme favorablement les allures du courant et de la tension au niveau du transistor. On peut atteindre de cette manière des rendements très élevés."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Classe AB : un compromis entre A et B, courant en BLU."
+       }
+      ],
+      [
+       {
+        "t": "Classe C : moins d'une demi-période, meilleur rendement, le plus d'harmoniques."
+       }
+      ],
+      [
+       {
+        "t": "La classe C convient à la FM et à la CW, pas à la BLU."
+       }
+      ],
+      [
+       {
+        "t": "Puissance de sortie = "
+       },
+       {
+        "m": "U \\cdot I"
+       },
+       {
+        "t": " × rendement."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leistungsvertaerker",
+     "titre": "L'amplificateur de puissance",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Distinguer un amplificateur à large bande d'un amplificateur sélectif."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Avant l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'"
+          },
+          {
+           "t": "amplificateur de puissance",
+           "b": true
+          },
+          {
+           "t": ", ou étage final, amène le signal HF à la puissance de sortie de l'émetteur. L'étage placé juste avant s'appelle "
+          },
+          {
+           "t": "étage d'excitation",
+           "b": true
+          },
+          {
+           "t": ", ou "
+          },
+          {
+           "t": "driver",
+           "b": true
+          },
+          {
+           "t": ". Il fournit la puissance nécessaire pour commander l'étage final."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-010"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe deux grands types d'amplificateurs de puissance HF :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Les "
+           },
+           {
+            "t": "amplificateurs HF à large bande",
+            "b": true
+           },
+           {
+            "t": " présentent un gain aussi constant que possible sur une plage de fréquences relativement large, par exemple sur une grande partie du domaine décamétrique de 1 à 30 MHz."
+           }
+          ],
+          [
+           {
+            "t": "Les "
+           },
+           {
+            "t": "amplificateurs HF sélectifs",
+            "b": true
+           },
+           {
+            "t": " sont en revanche accordés sur une plage de fréquences comparativement étroite, par exemple sur une seule bande radioamateur."
+           }
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À large bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les amplificateurs à large bande se reconnaissent souvent à leurs transformateurs de couplage large bande entre les différents étages amplificateurs. Ceux-ci ne forment pas, avec des condensateurs, de circuits oscillants accordés sur une fréquence particulière. Beaucoup sont montés en push-pull."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-491",
+         "legende": [
+          {
+           "t": "Amplificateur de puissance HF à large bande, montage push-pull"
+          }
+         ],
+         "description": "Deux transistors en opposition, entre un transformateur d'entrée et un transformateur de sortie."
+        },
+        {
+         "type": "question",
+         "id": "AF412",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux transistors en opposition entre deux transformateurs, sans circuit accordé : push-pull à large bande."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Sélectif",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les amplificateurs HF sélectifs se reconnaissent en revanche à leurs circuits oscillants, placés sur le trajet du signal HF."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-778",
+         "legende": [
+          {
+           "t": "Amplificateur HF sélectif"
+          }
+         ],
+         "description": "Un transistor avec un circuit oscillant à l'entrée et un autre à la sortie."
+        },
+        {
+         "type": "question",
+         "id": "AF408",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les bobines sont montées avec des condensateurs : ce sont des circuits accordés sur une fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À plusieurs étages",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les amplificateurs des types précités peuvent aussi être réalisés en plusieurs étages, par mise en cascade d'étages individuels."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF413",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux transistors à la suite, reliés par un transformateur, sans circuit accordé."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les tubes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avant les transistors, les amplificateurs employaient des "
+          },
+          {
+           "t": "tubes électroniques",
+           "b": true
+          },
+          {
+           "t": ". On en trouve encore dans des amplificateurs HF de forte puissance."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un tube, un filament chauffe la "
+          },
+          {
+           "t": "cathode",
+           "b": true
+          },
+          {
+           "t": ", qui émet des électrons. L'"
+          },
+          {
+           "t": "anode",
+           "b": true
+          },
+          {
+           "t": ", portée à une tension positive élevée, les attire. Entre les deux, une "
+          },
+          {
+           "t": "grille",
+           "b": true
+          },
+          {
+           "t": " de commande, négative, règle le courant."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les électrodes équivalentes",
+         "entete": [
+          [
+           {
+            "t": "Tube"
+           }
+          ],
+          [
+           {
+            "t": "Transistor à effet de champ"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "cathode"
+            }
+           ],
+           [
+            {
+             "t": "source"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "grille"
+            }
+           ],
+           [
+            {
+             "t": "grille"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "anode"
+            }
+           ],
+           [
+            {
+             "t": "drain"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-028"
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un amplificateur à tubes contient des tensions mortelles, de plusieurs centaines à plusieurs milliers de volts. Ses condensateurs restent chargés après la coupure du secteur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "L'étage d'excitation commande l'étage final."
+       }
+      ],
+      [
+       {
+        "t": "Large bande : des transformateurs, sans circuit accordé."
+       }
+      ],
+      [
+       {
+        "t": "Sélectif : des circuits oscillants accordés sur une bande."
+       }
+      ],
+      [
+       {
+        "t": "Tube : la cathode émet les électrons."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leistungsvertaerker_2",
+     "titre": "Adapter les impédances",
+     "niveau": "A",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Savoir comment relier les étages d'un amplificateur de puissance, puis l'antenne."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Pourquoi adapter ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Entre les étages amplificateurs d'un amplificateur de puissance, ainsi qu'à leurs entrées et sorties, il faut adapter les impédances. Chaque étage transmet alors le mieux possible sa puissance au suivant, avec un bon rendement et peu de distorsion."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'adaptation d'impédance peut se faire soit à large bande, par l'emploi d'un transformateur de rapport de transformation approprié, soit de façon sélective en fréquence, par un circuit oscillant à prise."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec un circuit accordé",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un circuit accordé adapte l'impédance de deux façons :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "avec une bobine à prise, et un condensateur en parallèle ;"
+           }
+          ],
+          [
+           {
+            "t": "avec deux condensateurs en série, et une bobine en parallèle."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La prise partage la tension, comme un diviseur. Plus elle est proche de la masse, plus l'impédance est faible."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF409",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une prise sur la bobine d'entrée adapte l'impédance de l'étage précédent."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF410",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "C_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "C_2"
+            },
+            {
+             "t": " forment un diviseur de tension capacitif : c'est une adaptation d'impédance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF407",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Placés entre l'entrée et la base, ils adaptent l'impédance de l'étage précédent à celle du transistor."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF406",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Placés entre le collecteur et la sortie, ils adaptent l'impédance de la charge."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec un transformateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À large bande, on emploie un transformateur. Le rapport des impédances est le carré du rapport des spires."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF414",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "T_1"
+            },
+            {
+             "t": " relie le collecteur du premier transistor à la base du second. Ce sont deux émetteurs communs."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les amplificateurs modernes emploient souvent des transistors à effet de champ de type LDMOS, montés en push-pull."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-786",
+         "legende": [
+          {
+           "t": "Amplificateur décamétrique à transistors à effet de champ"
+          }
+         ],
+         "description": "Deux transistors à effet de champ entre les transformateurs T1 et T2. En bas, les résistances qui fixent la tension de grille."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En tension continue, la grille ne laisse pratiquement passer aucun courant et présente donc une impédance d'entrée très élevée. Aux fréquences élevées, en revanche, les capacités parasites du transistor jouent un rôle important, en particulier les capacités entre grille et source ainsi qu'entre grille et drain. Leur réactance capacitive diminue lorsque la fréquence augmente, de sorte qu'un courant HF peut circuler dans la grille. Pour les transistors de puissance HF, l'impédance d'entrée peut donc être nettement plus faible que ne le laisserait attendre l'examen en courant continu d'un FET. Le transformateur d'entrée "
+          },
+          {
+           "m": "T_1"
+          },
+          {
+           "t": " adapte donc les 50 Ω à cette faible impédance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF417",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un transistor de puissance HF a de faibles impédances à l'entrée comme à la sortie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le filtre en pi",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "filtre en pi",
+           "b": true
+          },
+          {
+           "t": " peut adapter les impédances à son entrée et à sa sortie par le rapport des deux capacités. La bobine du filtre définit, conjointement avec les deux capacités, la fréquence de conception du filtre. Le filtre supprime en même temps, par son caractère de passe-bas, les harmoniques supérieures indésirables du signal émis."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1100",
+         "legende": [
+          {
+           "t": "Filtre en pi"
+          }
+         ],
+         "description": "Une bobine en série, avec un condensateur vers la masse de chaque côté."
+        },
+        {
+         "type": "question",
+         "id": "AF405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux condensateurs et une bobine : le filtre adapte l'impédance et agit en passe-bas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-012"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un montage LC placé après un amplificateur de puissance HF a une fonction analogue. Celui-ci sert lui aussi à l'adaptation d'impédance et, en même temps, à la suppression des harmoniques supérieures."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Comme le filtre en pi : adapter l'impédance et réduire les harmoniques."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Adapter les impédances, c'est bien transmettre la puissance."
+       }
+      ],
+      [
+       {
+        "t": "Bobine à prise ou deux condensateurs : adaptation sur une bande."
+       }
+      ],
+      [
+       {
+        "t": "Transformateur : adaptation à large bande."
+       }
+      ],
+      [
+       {
+        "t": "Le filtre en pi adapte et réduit les harmoniques."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leistungsvertaerker_3",
+     "titre": "Découpler l'alimentation",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Savoir comment empêcher la HF de passer par l'alimentation."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une bobine et des condensateurs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les amplificateurs de puissance, la HF ne doit pas passer d'un étage à l'autre par l'alimentation commune. Elle pourrait provoquer des oscillations. On place donc une bobine en série dans chaque arrivée d'alimentation, et des condensateurs de découplage vers la masse. Cet ensemble est un "
+          },
+          {
+           "t": "passe-bas",
+           "b": true
+          },
+          {
+           "t": " : le continu passe, la HF est bloquée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF411",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bobine laisse passer le courant continu et bloque la HF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF419",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bobine bloque la HF, "
+            },
+            {
+             "m": "C_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "C_3"
+            },
+            {
+             "t": " l'envoient à la masse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF418",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Bobine en série, condensateurs vers la masse : c'est un passe-bas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un petit et un gros condensateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les propriétés HF des condensateurs réels dépendent de la fréquence. Les grandes capacités, comme les condensateurs électrolytiques, ne peuvent être employées qu'aux basses fréquences et ne sont que d'une efficacité limitée dans le domaine HF. Pour découpler également les fréquences plus élevées au moyen de condensateurs, on utilise fréquemment une combinaison de types de condensateurs et de valeurs de capacité différents, qui peuvent ensemble découpler une plage de fréquences plus large."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF415",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le petit condensateur reste efficace aux fréquences élevées. Le gros s'occupe des fréquences basses."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Bobine en série et condensateurs vers la masse : un passe-bas pour l'alimentation."
+       }
+      ],
+      [
+       {
+        "t": "Petite capacité pour les fréquences élevées, grande capacité pour les basses."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "verstaerker_eigenschwingung",
+     "titre": "Éviter les oscillations",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir pourquoi un amplificateur se met à osciller, et comment l'en empêcher."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Quand la sortie revient à l'entrée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des oscillations propres d'un amplificateur peuvent apparaître lorsque de la puissance est ramenée à l'intérieur des étages ou de la sortie de l'amplificateur vers son entrée. C'est pourquoi il est important que les circuits d'entrée et de sortie des amplificateurs soient découplés aussi bien que possible les uns des autres. Les différents étages d'un amplificateur devraient donc être bien blindés. Plus le facteur d'amplification d'un amplificateur est élevé, plus il risque d'osciller."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est l'effet Larsen des sonorisations. Si le microphone (l'entrée) s'approche trop d'un haut-parleur (la sortie), l'ensemble se met à siffler. On éloigne alors le microphone, ou on baisse le volume."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD432",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une partie du signal de sortie revient à l'entrée et se trouve amplifiée de nouveau."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le blindage empêche un étage de capter le signal d'un autre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans couplage entre la sortie et l'entrée, l'oscillation ne peut pas s'entretenir."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les oscillations parasites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "oscillations parasites",
+           "b": true
+          },
+          {
+           "t": " naissent surtout dans les étages de puissance HF. De petites capacités ou des couplages entre les composants ramènent une partie du signal vers l'entrée. Leur fréquence n'a en général aucun rapport avec la fréquence de travail de l'émetteur. On les repère par exemple à des fluctuations de la puissance de sortie pendant l'accord."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Elles dépendent des petites capacités du montage, pas de la fréquence d'émission."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des sauts brusques pendant l'accord sont un signe typique d'oscillations parasites."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un émetteur VHF, on peut les supprimer avec une perle de ferrite, enfilée sur la connexion d'émetteur du transistor de puissance, aussi près que possible du transistor."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-351",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Perles de ferrite enfilées sur les pattes de deux transistors"
+          }
+         ],
+         "description": "Petites perles de ferrite enfilées sur les pattes de deux transistors, vissés à un dissipateur."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un étage final décamétrique à large bande, une résistance placée en parallèle sur le transformateur amortit les oscillations."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La perle amortit la HF au plus près du transistor."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF416",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La résistance amortit le transformateur : il oscille moins facilement."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un amplificateur oscille quand sa sortie revient à son entrée."
+       }
+      ],
+      [
+       {
+        "t": "Remèdes : blinder les étages, séparer l'entrée de la sortie."
+       }
+      ],
+      [
+       {
+        "t": "Oscillations parasites : perle de ferrite ou résistance d'amortissement."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "daempfungsglieder",
+     "titre": "L'atténuateur",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Reconnaître un atténuateur et calculer la puissance qu'il absorbe."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "En T ou en pi",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les atténuateurs sont souvent nécessaires en technique HF pour affaiblir de façon définie le niveau des signaux. Un atténuateur de puissance permet par exemple de réduire la puissance de sortie d'un émetteur au point que son signal de sortie n'endommage ni ne sature les appareils de mesure raccordés. On utilise également des atténuateurs pour ramener les niveaux d'entrée des amplificateurs et des récepteurs à une valeur définie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un atténuateur est toujours conçu pour une impédance système définie en entrée comme en sortie. Dans les atténuateurs de structure symétrique, les impédances d'entrée et de sortie sont identiques. Il s'agit souvent des 50 Ω usuels en technique HF. Pour qu'un atténuateur présente les impédances requises à son entrée et à sa sortie, une terminaison d'impédance correcte est nécessaire des deux côtés."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les deux montages les plus courants portent le nom de la lettre que dessinent leurs résistances : l'atténuateur en π et l'atténuateur en T. La puissance absorbée devient de la chaleur."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-342",
+         "legende": [
+          {
+           "t": "Atténuateur en π, avec la source et la charge"
+          }
+         ],
+         "description": "Source de 50 ohms, R1 vers la masse, R2 en série, R3 vers la masse, puis la charge."
+        },
+        {
+         "type": "figure",
+         "id": "cours-341",
+         "legende": [
+          {
+           "t": "Atténuateur en T, avec la source et la charge"
+          }
+         ],
+         "description": "Source de 50 ohms, R1 et R3 en série, R2 vers la masse au milieu, puis la charge."
+        },
+        {
+         "type": "question",
+         "id": "AD801",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois résistances en T, sans bobine ni condensateur ni transistor : il ne filtre pas et n'amplifie pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD802",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois résistances en π : c'est aussi un atténuateur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer avec un atténuateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'atténuation d'un atténuateur est habituellement indiquée en dB (décibels) et se rapporte à la puissance. Ainsi 20 dB signifient par exemple une atténuation de la puissance d'entrée d'un facteur 100. La puissance de sortie après cet atténuateur ne vaut donc plus que "
+          },
+          {
+           "m": "\\frac{1}{100}"
+          },
+          {
+           "t": " de la puissance d'entrée, ce qui, dans le cas d'une puissance d'entrée de 100 W, correspond à une puissance de sortie de 1 W."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les atténuateurs ohmiques, l'atténuation se fait par transformation en chaleur de la puissance injectée. Si l'on atténue par exemple de 20 dB un signal de 100 W comme décrit précédemment, 99 W sont transformés en chaleur dans l'atténuateur. La puissance restante de 1 W est alors encore disponible à la sortie de l'atténuateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD806",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "20 dB : la sortie reçoit 100 W / 100 = 1 W. Les 99 W restants deviennent de la chaleur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD803",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "20 dB correspondent à un facteur 100 en puissance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD804",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "6 dB = 3 dB + 3 dB, soit un facteur 2 × 2 = 4."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD805",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un atténuateur de 50 Ω terminé par 50 Ω présente aussi 50 Ω à son entrée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les résistances se calculent. Pour un atténuateur en T de 6 dB et 50 Ω, il faut deux résistances de 16,6 Ω sur la ligne et une de 66,9 Ω vers la masse."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Trois résistances en T ou en π : un atténuateur."
+       }
+      ],
+      [
+       {
+        "t": "20 dB d'atténuation : il reste un centième de la puissance."
+       }
+      ],
+      [
+       {
+        "t": "La puissance absorbée devient de la chaleur."
+       }
+      ],
+      [
+       {
+        "t": "Bien terminé, il garde une impédance de 50 Ω."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "operationsverstaerker",
+     "titre": "L'amplificateur opérationnel",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Calculer le gain d'un montage inverseur ou non-inverseur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un amplificateur presque parfait",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "amplificateur opérationnel",
+           "b": true
+          },
+          {
+           "t": " est un circuit intégré. Sur un schéma, c'est un triangle. Il a deux entrées, notées − et +, et une sortie. Il amplifie énormément la différence de tension entre ses deux entrées."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'amplificateur "
+          },
+          {
+           "t": "idéal",
+           "b": true
+          },
+          {
+           "t": " a trois propriétés :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "son impédance d'entrée est infinie : aucun courant n'entre par ses entrées ;"
+           }
+          ],
+          [
+           {
+            "t": "son impédance de sortie est nulle ;"
+           }
+          ],
+          [
+           {
+            "t": "son gain propre est infini."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-011"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un gain aussi grand ne s'emploie pas tel quel. On ramène une partie de la sortie vers l'entrée −, par une résistance. C'est une "
+          },
+          {
+           "t": "contre-réaction",
+           "b": true
+          },
+          {
+           "t": ". Deux résistances suffisent alors à fixer le gain du montage."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le montage inverseur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signal arrive sur l'entrée −, à travers "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": ". L'entrée + est à la masse."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-9001",
+         "legende": [
+          {
+           "t": "Montage inverseur"
+          }
+         ],
+         "description": "Triangle. L'entrée E passe par R1 vers la borne moins. R2 relie la sortie S à la borne moins. La borne plus est à la masse."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La contre-réaction maintient l'entrée − à 0 V. Le courant qui traverse "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " continue donc tout entier dans "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": ". On en tire le gain :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "G = -\\frac{R_2}{R_1}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signe moins indique que la sortie est inversée. Avec "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " = 10 kΩ et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " = 20 kΩ, le gain vaut −2. Pour 1 V à l'entrée, la sortie donne −2 V."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-008"
+        },
+        {
+         "type": "question",
+         "id": "T10-010"
+        }
+       ]
+      },
+      {
+       "titre": "Le montage non-inverseur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signal arrive cette fois sur l'entrée +. La résistance "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " relie l'entrée − à la masse."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-9002",
+         "legende": [
+          {
+           "t": "Montage non-inverseur"
+          }
+         ],
+         "description": "Triangle. L'entrée E arrive sur la borne plus. R1 relie la borne moins à la masse, R2 relie la sortie S à la borne moins."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La contre-réaction maintient les deux entrées à la même tension. "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " forment un diviseur de tension entre la sortie et la masse. On en tire le gain :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "G = 1 + \\frac{R_2}{R_1}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La sortie n'est pas inversée. Avec "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " = 10 kΩ et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " = 20 kΩ, le gain vaut 3."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-009"
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Regardez où arrive le signal. Sur l'entrée −, le gain est négatif : "
+            },
+            {
+             "m": "-R_2/R_1"
+            },
+            {
+             "t": ". Sur l'entrée +, il est positif : on n'oublie pas d'ajouter 1."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Idéal : impédance d'entrée infinie, impédance de sortie nulle."
+       }
+      ],
+      [
+       {
+        "t": "Montage inverseur : "
+       },
+       {
+        "m": "G = -R_2/R_1"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Montage non-inverseur : "
+       },
+       {
+        "m": "G = 1 + R_2/R_1"
+       },
+       {
+        "t": "."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

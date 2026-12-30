@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=0.36cm,y=0.75cm]
+  \foreach \k/\titre/\g in {0/Signal d'entrée/0.35, 1/Amplifié/1.15, 2/Signal de sortie/1.15} {
+    \begin{scope}[shift={(\k*7.6,0)}]
+      \draw[-Triangle] (0,0) -- (7,0) node[below] {$t$};
+      \draw[-Triangle] (0,-1.4) -- (0,1.7);
+      \node at (3.3,2.1) {\titre};
+      \begin{scope}
+        \ifnum\k=2 \clip (0,-0.6) rectangle (6.4,0.6); \fi
+        \draw[thick, DARCblue, smooth, domain=0:6.28, samples=80] plot (\x,{\g*sin(deg(\x))});
+      \end{scope}
+      \ifnum\k=1
+        \draw[DARCred, dashed] (0,0.6) -- (6.6,0.6);
+        \draw[DARCred, dashed] (0,-0.6) -- (6.6,-0.6);
+        \node[DARCred, anchor=south] at (5.2,0.6) {limite};
+      \fi
+      \ifnum\k=2
+        \draw[thick, DARCblue] (0.55,0.6) -- (2.59,0.6) (3.69,-0.6) -- (5.73,-0.6);
+      \fi
+    \end{scope}
+  }
+\end{tikzpicture}

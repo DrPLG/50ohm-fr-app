@@ -24,7 +24,9 @@ PREFIXES = {'pico': 'p', 'nano': 'n', 'micro': 'µ', 'milli': 'm', 'centi': 'c',
 UNITES = {'volt': 'V', 'V': 'V', 'ampere': 'A', 'A': 'A', 'ohm': 'Ω',
           'watt': 'W', 'hertz': 'Hz', 'meter': 'm', 'farad': 'F', 'henry': 'H',
           'second': 's', 'hour': 'h', 'percent': '%', 'dB': 'dB', 'joule': 'J',
-          'coulomb': 'C', 'degree': '°', 'liter': 'L', 'gram': 'g', 'kelvin': 'K'}
+          'coulomb': 'C', 'degree': '°', 'liter': 'L', 'gram': 'g', 'kelvin': 'K',
+          'bel': 'B', 'dBm': 'dBm', 'dBW': 'dBW', 'dBu': 'dBu', 'dBuV': 'dBµV',
+          'dBi': 'dBi', 'dBd': 'dBd'}
 COULEURS = {'Argent': '#BDBDBD', 'Or': '#C9A227', 'Noir': '#000000', 'Marron': '#7B4A24',
             'Rouge': '#D62828', 'Orange': '#F57C00', 'Jaune': '#FFEB3B', 'Vert': '#2E9E44',
             'Bleu': '#1E5BD6', 'Violet': '#7B2FBE', 'Gris': '#808080', 'Blanc': '#FFFFFF'}
@@ -93,7 +95,9 @@ def formule(source):
             return valeur['qty'](m.group(2), m.group(3))
         return valeur[m.group(4)](m.group(5))
 
-    source = source.strip()
+    # « de 80 à 87 % »
+    source = re.sub(r'\\qtyrange\{([^{}]*)\}\{([^{}]*)\}\{([^{}]*)\}',
+                    r'\\num{\1} à \\qty{\2}{\3}', source.strip())
     simple = motif.sub(valeurs, source)
     simple = re.sub(r'(?<![\w,.])\d{4,}(?![\w,.])', lambda m: nombre(m.group()), simple)
     if re.fullmatch(r'[A-Za-z]', source):
@@ -336,7 +340,8 @@ def questions_connues():
 def construire(ident, traductions, connues, figures):
     lecon = LECONS[ident]
     dossier = traductions / lecon['niveau']
-    texte = (dossier / 'sections' / f'{lecon.get("section", ident)}.md').read_text('utf-8')
+    texte = lecon.get('texte') or (
+        dossier / 'sections' / f'{lecon.get("section", ident)}.md').read_text('utf-8')
     texte = re.sub(r' ?\[index:[^\]]*\]', '', texte)
     texte = re.sub(r'(?ms)^<latexonly>.*?^</latexonly>\n', '', texte)
     texte = re.sub(rf'(?m)^</?(?:{TRANSPARENTES})>\s*$', '', texte)
