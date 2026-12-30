@@ -19,6 +19,7 @@ Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 from lecons_alimentations import LECONS as ALIMENTATIONS
 from lecons_amplis import LECONS as AMPLIS
 from lecons_antennes import LECONS as ANTENNES
+from lecons_complements import AJOUTS, LECONS as COMPLEMENTS
 from lecons_composants import LECONS as COMPOSANTS
 from lecons_emetteurs import LECONS as EMETTEURS
 from lecons_filtres import LECONS as FILTRES
@@ -76,18 +77,22 @@ CHAPITRES = [
     {
         'titre': 'Électricité de base',
         'icone': 'power',
-        'lecons': ['spannung', 'strom', 'leiter_nichtleiter', 'halbleiter',
+        'lecons': ['spannung', 'strom', 'physikalische_stromrichtung',
+                   'leiter_nichtleiter', 'halbleiter',
                    'stromkreis', 'gefahren', 'spannungsmessung',
                    'strommessung', 'ohmsches_gesetz', 'widerstandsfarbcode',
-                   'leistung', 'zehnerpotenzen', 'leistung_2',
-                   'ladung_energie'],
+                   'widerstand_toleranz', 'couleurs_entrainement',
+                   'leiterwiderstand', 'widerstand_materialien',
+                   'widerstand_ntc_ptc', 'leistung', 'zehnerpotenzen', 'leistung_2',
+                   'ladung_energie', 'bauelemente'],
     },
     {
         'titre': 'Groupements de résistances',
         'icone': 'device_hub',
         'lecons': ['reihe_parallel_widerstand',
                    'reihe_parallel_widerstandsnetz_1',
-                   'reihe_parallel_widerstandsnetz_2', 'spannungsteiler_1',
+                   'reihe_parallel_widerstandsnetz_2', 'lois_kirchhoff',
+                   'groupements_entrainement', 'spannungsteiler_1',
                    'spannungsteiler_2', 'brueckenschaltung', 'spannungsquelle',
                    'innenwiderstand'],
     },
@@ -95,7 +100,8 @@ CHAPITRES = [
         'titre': 'Courant alternatif et ondes',
         'icone': 'graphic_eq',
         'lecons': ['sinusschwingung', 'frequenz', 'amplitude_periode',
-                   'spitze_effektiv_wert', 'wechselstrom_leistung',
+                   'spitze_effektiv_wert', 'signaux_entrainement',
+                   'wechselstrom_leistung',
                    'nicht_sinus_signale', 'funkwellen', 'wellenlaenge',
                    'wellenlaenge_2', 'frequenzspektrum'],
     },
@@ -172,6 +178,7 @@ CHAPITRES = [
                    'trennschaerfe_2', 'demodulator', 'demodulator_fm',
                    'demodulator_ssb', 'agc_1', 'squelch', 's_meter',
                    'vorverstaerker_daempfungsglied', 'snr_rauschzahl',
+                   'rauschen',
                    'intermodulation_kreuzmodulation', 'noise_reduction',
                    'rit', 'wasserfall', 'mikrofon'],
     },
@@ -221,6 +228,7 @@ CHAPITRES = [
         'icone': 'settings_ethernet',
         'lecons': ['uebertragungsleitungen', 'koaxsteckverbinder',
                    'uebertragungsleitungen_2', 'kabeldaempfung_1',
+                   'skineffekt',
                    'uebertragungsleitungen_3', 'wellenwiderstand',
                    'vitesse_dans_le_cable', 'swr', 'swr_2', 'ros_et_tos',
                    'swr_3', 'ros_trompeur', 'swr_meter_1', 'swr_meter_2',
@@ -1999,3 +2007,6 @@ LECONS.update(PERTURBATIONS)
 LECONS.update(SECURITE)
 LECONS.update(MESURES)
 LECONS.update(NUMERIQUE)
+LECONS.update(COMPLEMENTS)
+for _lecon, _etapes in AJOUTS.items():
+    LECONS[_lecon]['ajouter'] = LECONS[_lecon].get('ajouter', []) + _etapes

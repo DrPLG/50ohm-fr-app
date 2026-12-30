@@ -108,12 +108,19 @@ LECONS = {
         'objectif': "Savoir ce que fait le VOX.",
         'etapes': ['Émettre sans les mains'],
         'remplacer': [
+            ["pour faire passer un émetteur-récepteur en émission. Sur",
+             "pour faire passer un émetteur-récepteur en émission. PTT "
+             "signifie « push to talk », c'est-à-dire « appuyer pour "
+             "parler ». Cette touche se trouve en général sur le "
+             "microphone. Quand on la relâche, l'appareil repasse en "
+             "réception.\n\n[question:NF108]\n\nSur"],
             ["[question:NF109]", "<attention>\nLe VOX réagit à tous les "
              "bruits : une toux, une porte, le son du haut-parleur. Coupez-le "
              "quand vous ne vous en servez pas.\n</attention>\n\n"
              "[question:NF109]"],
         ],
         'corriges': {
+            'NF108': "PTT : « push to talk », appuyer pour parler.",
             'NF109': "VOX : voice-operated exchange. Le PTT est la touche "
                      "d'émission.",
             'NF110': "Avec le VOX, un simple bruit suffit à déclencher "

@@ -585,6 +585,110 @@
      ]
     },
     {
+     "id": "physikalische_stromrichtung",
+     "titre": "Dans quel sens va le courant ?",
+     "niveau": "A",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Distinguer le sens conventionnel du courant et le sens de déplacement des électrons."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux sens opposés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un schéma, le courant va du plus vers le moins, à l'extérieur de la pile. C'est une convention, choisie avant la découverte des électrons. On l'appelle le "
+          },
+          {
+           "t": "sens conventionnel du courant",
+           "b": true
+          },
+          {
+           "t": ", et c'est celui des calculs. Mais si l'on regarde la physique d'un peu plus près, il apparaît que les véritables porteurs de charge, les électrons, se déplacent dans le sens opposé."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1002",
+         "legende": [
+          {
+           "t": "Sens conventionnel et sens physique du courant"
+          }
+         ],
+         "description": "Une pile alimente un conducteur. Les électrons vont du pôle moins vers le pôle plus. Le sens conventionnel du courant est à l'opposé."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les circuits électriques sont presque toujours construits avec des conducteurs métalliques, par exemple des fils de cuivre. Les électrons chargés négativement ("
+          },
+          {
+           "m": "e^{-}"
+          },
+          {
+           "t": ") qui s'y déplacent sont repoussés par le pôle moins de la source de tension et attirés par le pôle plus. Ce sens de déplacement des porteurs de charge est appelé "
+          },
+          {
+           "t": "sens physique du courant",
+           "b": true
+          },
+          {
+           "t": ". Dans les métaux, il va du moins vers le plus."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans la plupart des circuits électriques, les charges sont transportées par des électrons chargés négativement. Cela vaut pour tous les métaux. Dans les liquides conducteurs, il arrive aussi que des ions positifs portent les charges. Le sens physique du courant coïncide alors avec le sens conventionnel."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB601",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les électrons quittent le pôle moins, le trait court et épais du symbole de la pile. Ils traversent la résistance et reviennent au pôle plus."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sens conventionnel : du plus vers le moins."
+       }
+      ],
+      [
+       {
+        "t": "Sens physique, celui des électrons : du moins vers le plus."
+       }
+      ]
+     ]
+    },
+    {
      "id": "leiter_nichtleiter",
      "titre": "Conducteurs et non-conducteurs",
      "niveau": "N",
@@ -3811,6 +3915,1482 @@
      ]
     },
     {
+     "id": "widerstand_toleranz",
+     "titre": "La tolérance d'une résistance",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer entre quelles valeurs se situe une résistance."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une valeur jamais exacte",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La tolérance d'une résistance décrit de combien sa valeur réelle peut s'écarter de la valeur nominale, c'est-à-dire de la valeur indiquée. Elle s'exprime en pour cent."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les tolérances les plus courantes sont ± 1 %, ± 2 %, ± 5 % et ± 10 %. Les résistances les plus précises sont souvent aussi les plus chères. On les emploie surtout dans les appareils de mesure."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'anneau de tolérance est le dernier :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les tolérances à connaître",
+         "entete": [
+          [
+           {
+            "t": "Couleur"
+           }
+          ],
+          [
+           {
+            "t": "Tolérance"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Argent"
+            }
+           ],
+           [
+            {
+             "t": "± 10 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Or"
+            }
+           ],
+           [
+            {
+             "t": "± 5 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Rouge"
+            }
+           ],
+           [
+            {
+             "t": "± 2 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Marron"
+            }
+           ],
+           [
+            {
+             "t": "± 1 %"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-021"
+        },
+        {
+         "type": "question",
+         "id": "T2-022"
+        }
+       ]
+      },
+      {
+       "titre": "Calculer les deux limites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une tolérance de ± 5 % signifie que la valeur réelle se situe entre 95 % et 105 % de la valeur indiquée."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une résistance de 2,2 kΩ a un anneau or."
+            }
+           ]
+          },
+          {
+           "type": "numeros",
+           "elements": [
+            [
+             {
+              "t": "L'écart possible est de 5 % de 2200 Ω, soit 110 Ω."
+             }
+            ],
+            [
+             {
+              "t": "La limite basse est de 2200 − 110 = 2090 Ω."
+             }
+            ],
+            [
+             {
+              "t": "La limite haute est de 2200 + 110 = 2310 Ω."
+             }
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour trouver 10 %, on décale la virgule d'un rang. Pour 5 %, on prend la moitié de ces 10 %."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "10 % de 5600 Ω font 560 Ω. La valeur va de 5600 − 560 = 5040 Ω à 5600 + 560 = 6160 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Vert 5, bleu 6, rouge deux zéros : 5600 Ω. Argent : ± 10 %, soit 560 Ω d'écart."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On vérifie une résistance à l'ohmmètre. Si la valeur mesurée sort de l'intervalle, la résistance est défectueuse."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-001"
+        },
+        {
+         "type": "question",
+         "id": "T2-024"
+        },
+        {
+         "type": "question",
+         "id": "T2-026"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Or : ± 5 %. Argent : ± 10 %."
+       }
+      ],
+      [
+       {
+        "t": "Calculer l'écart, puis le retrancher et l'ajouter à la valeur indiquée."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "couleurs_entrainement",
+     "titre": "S'entraîner : le code couleur",
+     "niveau": "N",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Lire une résistance et retrouver ses couleurs, comme à l'examen français."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une couleur, un chiffre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les questions parlent d'anneaux ou de "
+          },
+          {
+           "t": "bagues",
+           "b": true
+          },
+          {
+           "t": " : c'est la même chose."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Rappel, de 0 à 9 : noir, marron, rouge, orange, jaune, vert, bleu, violet, gris, blanc."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Du rouge au violet, l'ordre est celui de l'arc-en-ciel. Le noir et le marron viennent avant, le gris et le blanc après."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-017"
+        },
+        {
+         "type": "question",
+         "id": "T2-018"
+        },
+        {
+         "type": "question",
+         "id": "T2-019"
+        },
+        {
+         "type": "question",
+         "id": "T2-020"
+        },
+        {
+         "type": "question",
+         "id": "T2-030"
+        }
+       ]
+      },
+      {
+       "titre": "Lire une résistance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour lire une résistance à quatre bagues :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Placez la bague de tolérance, or ou argent, à droite."
+           }
+          ],
+          [
+           {
+            "t": "Notez les deux premiers chiffres."
+           }
+          ],
+          [
+           {
+            "t": "Ajoutez autant de zéros que l'indique la troisième bague."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une troisième bague noire n'ajoute aucun zéro. Une troisième bague or ne donne pas de zéros non plus : on divise par 10."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-029"
+        },
+        {
+         "type": "question",
+         "id": "T2-003"
+        },
+        {
+         "type": "question",
+         "id": "T2-006"
+        },
+        {
+         "type": "question",
+         "id": "T2-008"
+        },
+        {
+         "type": "question",
+         "id": "T2-005"
+        },
+        {
+         "type": "question",
+         "id": "T2-009"
+        },
+        {
+         "type": "question",
+         "id": "T2-007"
+        },
+        {
+         "type": "question",
+         "id": "T2-010"
+        }
+       ]
+      },
+      {
+       "titre": "Trouver les couleurs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans l'autre sens, on écrit d'abord la valeur en ohms. Les deux premiers chiffres donnent les deux premières bagues. Le nombre de zéros qui restent donne la troisième."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Quelles sont les couleurs d'une résistance de 6,8 kΩ ?"
+            }
+           ]
+          },
+          {
+           "type": "numeros",
+           "elements": [
+            [
+             {
+              "t": "6,8 kΩ = 6800 Ω."
+             }
+            ],
+            [
+             {
+              "t": "6 : bleu. 8 : gris."
+             }
+            ],
+            [
+             {
+              "t": "Il reste deux zéros : rouge."
+             }
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-011"
+        },
+        {
+         "type": "question",
+         "id": "T2-013"
+        },
+        {
+         "type": "question",
+         "id": "T2-015"
+        },
+        {
+         "type": "question",
+         "id": "T2-016"
+        },
+        {
+         "type": "question",
+         "id": "T2-014"
+        }
+       ]
+      },
+      {
+       "titre": "Cinq bagues, deux résistances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec "
+          },
+          {
+           "t": "cinq",
+           "b": true
+          },
+          {
+           "t": " bagues, les trois premières sont des chiffres. La quatrième donne le nombre de zéros et la cinquième la tolérance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-027"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut aussi vous demander de lire deux résistances, puis de les grouper. En série, leurs valeurs s'ajoutent."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-028"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Noir 0, marron 1, rouge 2, orange 3, jaune 4, vert 5, bleu 6, violet 7, gris 8, blanc 9."
+       }
+      ],
+      [
+       {
+        "t": "Quatre bagues : deux chiffres, le nombre de zéros, la tolérance."
+       }
+      ],
+      [
+       {
+        "t": "Cinq bagues : trois chiffres, le nombre de zéros, la tolérance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leiterwiderstand",
+     "titre": "La résistance d'un fil",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Calculer la résistance d'un fil selon sa longueur, sa section et sa matière."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Longueur, section, matière",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un fil conduit bien le courant, mais pas parfaitement. Les électrons y rencontrent des atomes, qui les freinent."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-713",
+         "legende": [
+          {
+           "t": "Atomes (+) et électrons mobiles (−) dans un conducteur métallique"
+          }
+         ],
+         "description": "Des atomes marqués plus, rangés sur deux lignes. Des électrons marqués moins se trouvent entre eux."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La résistance du fil dépend de trois choses :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "sa "
+           },
+           {
+            "t": "longueur",
+            "b": true
+           },
+           {
+            "t": " "
+           },
+           {
+            "t": "l",
+            "i": true
+           },
+           {
+            "t": " : si le fil est deux fois plus long, sa résistance double ;"
+           }
+          ],
+          [
+           {
+            "t": "sa "
+           },
+           {
+            "t": "section",
+            "b": true
+           },
+           {
+            "t": " "
+           },
+           {
+            "t": "A",
+            "i": true
+           },
+           {
+            "t": ", c'est-à-dire la surface de sa coupe : si elle double, la résistance est divisée par deux ;"
+           }
+          ],
+          [
+           {
+            "t": "sa "
+           },
+           {
+            "t": "matière",
+            "b": true
+           },
+           {
+            "t": ", décrite par la "
+           },
+           {
+            "t": "résistivité",
+            "b": true
+           },
+           {
+            "t": " "
+           },
+           {
+            "m": "\\rho"
+           },
+           {
+            "t": " (lire « rô »)."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R = \\frac{\\rho \\cdot l}{A}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-011"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Attention au "
+          },
+          {
+           "t": "diamètre",
+           "b": true
+          },
+          {
+           "t": ". La section est un disque : "
+          },
+          {
+           "m": "A = \\pi \\cdot \\frac{d^2}{4}"
+          },
+          {
+           "t": ". Avec un diamètre trois fois plus grand, la section est neuf fois plus grande, et la résistance neuf fois plus petite."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-012"
+        }
+       ]
+      },
+      {
+       "titre": "Calculer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voici les résistivités de quelques métaux. L'unité est pratique : c'est la résistance, en ohms, d'un fil de 1 m de long et de 1 mm² de section."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Résistivité de quelques métaux, en Ω·mm²/m",
+         "entete": [
+          [
+           {
+            "t": "Matériau"
+           }
+          ],
+          [
+           {
+            "m": "\\rho"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Argent"
+            }
+           ],
+           [
+            {
+             "t": "0,016"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Cuivre"
+            }
+           ],
+           [
+            {
+             "t": "0,018"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Or"
+            }
+           ],
+           [
+            {
+             "t": "0,022"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Aluminium"
+            }
+           ],
+           [
+            {
+             "t": "0,028"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Laiton"
+            }
+           ],
+           [
+            {
+             "t": "0,07"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Fer"
+            }
+           ],
+           [
+            {
+             "t": "0,1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Étain"
+            }
+           ],
+           [
+            {
+             "t": "0,11"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un fil de cuivre a une longueur de 10 m et une section de 1,5 mm²."
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "R = \\frac{0{,}018 \\cdot 10}{1{,}5} = \\mathrm{0{,}12\\ \\Omega }"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Section : π × 0,2² / 4 = 0,0314 mm². Résistance : 0,018 × 1,8 / 0,0314 ≈ 1,03 Ω. La réponse la plus proche est 1,02 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour trouver la longueur, on retourne la formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "l = \\frac{R \\cdot A}{\\rho}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "l = 1,5 × 0,5 / 0,018 ≈ 41,7 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'effet de la température",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Quand un métal chauffe, ses atomes s'agitent davantage et gênent plus les électrons. Sa résistance augmente. On dit que son "
+          },
+          {
+           "t": "coefficient de température",
+           "b": true
+          },
+          {
+           "t": " est positif."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Beaucoup de semi-conducteurs font l'inverse : ils conduisent mieux à chaud."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans un métal chaud, les électrons sont plus freinés."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Plus un fil est long, plus il résiste. Plus il est gros, moins il résiste."
+       }
+      ],
+      [
+       {
+        "t": "Diamètre double : section quatre fois plus grande."
+       }
+      ],
+      [
+       {
+        "t": "Un métal chaud résiste plus."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "widerstand_materialien",
+     "titre": "Les familles de résistances",
+     "niveau": "E",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Choisir le bon type de résistance, en particulier pour une charge fictive."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois familles à connaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les résistances sont fabriquées avec différents matériaux. Chaque famille a son usage."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les familles de résistances",
+         "entete": [
+          [
+           {
+            "t": "Résistances"
+           }
+          ],
+          [
+           {
+            "t": "Usage"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "bobinées"
+            }
+           ],
+           [
+            {
+             "t": "forte puissance"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "à couche métallique"
+            }
+           ],
+           [
+            {
+             "t": "précision"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "à couche d'oxyde métallique"
+            }
+           ],
+           [
+            {
+             "t": "hautes fréquences"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "à couche de carbone"
+            }
+           ],
+           [
+            {
+             "t": "usage courant"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "résistances bobinées",
+           "b": true
+          },
+          {
+           "t": " sont faites d'un fil résistif enroulé sur un corps en céramique. Elles supportent une forte puissance. Mais un fil enroulé est aussi une bobine : elles ont une "
+          },
+          {
+           "t": "inductance",
+           "b": true
+          },
+          {
+           "t": ". Elles conviennent donc au courant continu et aux basses fréquences."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un fil enroulé supporte une forte puissance. Son inductance ne gêne pas en basse fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "résistances à couche d'oxyde métallique",
+           "b": true
+          },
+          {
+           "t": " n'ont presque pas d'inductance et supportent bien la chaleur. Elles conviennent aux fréquences élevées."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La couche d'oxyde métallique n'a presque pas d'inductance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "résistances à couche métallique",
+           "b": true
+          },
+          {
+           "t": " sont fabriquées avec une faible tolérance. Leur valeur change peu avec la température. Ce sont les résistances de précision."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Précision et stabilité : couche métallique, sans le mot « oxyde »."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "résistances à couche de carbone",
+           "b": true
+          },
+          {
+           "t": " sont bon marché, mais moins précises. Elles ont peu d'inductance."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pour une charge fictive",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une "
+          },
+          {
+           "t": "charge fictive",
+           "b": true
+          },
+          {
+           "t": " remplace l'antenne pendant un réglage. Elle transforme en chaleur la puissance de l'émetteur. Elle doit garder la même valeur, en général 50 Ω, à toutes les fréquences."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il faut donc des résistances sans enroulement, avec le moins possible d'inductance et de capacité :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "en VHF et au-dessus, de préférence des résistances à couche d'oxyde métallique ;"
+           }
+          ],
+          [
+           {
+            "t": "jusqu'à 50 MHz environ, des résistances à couche de carbone conviennent aussi."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une résistance bobinée ne convient jamais."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pas d'enroulement, donc pas d'inductance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une inductance ou une capacité ferait varier la valeur avec la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une seule résistance ne supporte souvent pas toute la puissance. On en monte alors plusieurs en parallèle. Dix résistances de 500 Ω en parallèle donnent 500 / 10 = 50 Ω, et chacune ne reçoit qu'un dixième de la puissance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "500 / 10 = 50 Ω, sans enroulement. Les autres réponses contiennent toutes un enroulement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Montées en parallèle, elles donnent 50 Ω. Les autres réponses emploient des résistances bobinées."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Bobinée : forte puissance en basse fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Couche métallique : précision. Oxyde métallique : hautes fréquences."
+       }
+      ],
+      [
+       {
+        "t": "Charge fictive : jamais de résistance bobinée."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "widerstand_ntc_ptc",
+     "titre": "Les thermistances CTN et CTP",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Reconnaître une résistance sensible à la température."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Plus chaud, plus ou moins résistant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La valeur d'une "
+          },
+          {
+           "t": "thermistance",
+           "b": true
+          },
+          {
+           "t": " change fortement avec la température. Il en existe deux sortes :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la "
+           },
+           {
+            "t": "CTN",
+            "b": true
+           },
+           {
+            "t": " (coefficient de température négatif), ou "
+           },
+           {
+            "t": "NTC",
+            "b": true
+           },
+           {
+            "t": " en anglais : quand la température monte, sa résistance "
+           },
+           {
+            "t": "diminue",
+            "b": true
+           },
+           {
+            "t": " ;"
+           }
+          ],
+          [
+           {
+            "t": "la "
+           },
+           {
+            "t": "CTP",
+            "b": true
+           },
+           {
+            "t": " (coefficient de température positif), ou "
+           },
+           {
+            "t": "PTC",
+            "b": true
+           },
+           {
+            "t": " en anglais : quand la température monte, sa résistance "
+           },
+           {
+            "t": "augmente",
+            "b": true
+           },
+           {
+            "t": "."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On les utilise pour mesurer une température, ou pour limiter le courant à la mise en marche d'un appareil."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le T de NTC est celui de « température ». Une LDR est sensible à la lumière."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Lire le symbole",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-9102",
+         "legende": [
+          {
+           "t": "Symboles d'une thermistance CTP et d'une thermistance CTN"
+          }
+         ],
+         "description": "Deux rectangles barrés d'un trait oblique, marqués thêta. CTP : deux flèches vers le haut. CTN : une flèche vers le haut, une vers le bas."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La lettre grecque "
+          },
+          {
+           "m": "\\vartheta"
+          },
+          {
+           "t": " (thêta) représente la température. Les deux flèches se lisent dans l'ordre :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "La première montre la température, qui monte."
+           }
+          ],
+          [
+           {
+            "t": "La seconde montre la résistance. Vers le haut, elle augmente : CTP. Vers le bas, elle diminue : CTN."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Flèches opposées : la température monte, la résistance diminue. C'est une NTC, ou CTN."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut le thêta et deux flèches opposées."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EC111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut le thêta et deux flèches de même sens."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux autres symboles leur ressemblent. Avec un U à la place du "
+            },
+            {
+             "m": "\\vartheta"
+            },
+            {
+             "t": ", la résistance dépend de la tension : c'est une "
+            },
+            {
+             "t": "varistance",
+             "b": true
+            },
+            {
+             "t": " (VDR). Avec deux flèches qui arrivent sur le rectangle, elle dépend de la lumière : c'est une "
+            },
+            {
+             "t": "photorésistance",
+             "b": true
+            },
+            {
+             "t": " (LDR)."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "CTN (NTC) : plus chaud, moins de résistance. Flèches opposées."
+       }
+      ],
+      [
+       {
+        "t": "CTP (PTC) : plus chaud, plus de résistance. Flèches de même sens."
+       }
+      ]
+     ]
+    },
+    {
      "id": "leistung",
      "titre": "La puissance",
      "niveau": "N",
@@ -5988,6 +7568,222 @@
        }
       ]
      ]
+    },
+    {
+     "id": "bauelemente",
+     "titre": "Reconnaître les symboles",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Nommer les symboles les plus courants d'un schéma."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le condensateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous connaissons déjà la pile, la résistance et l'interrupteur. Voici trois autres composants importants. Les chapitres suivants expliquent comment ils fonctionnent. Ici, il suffit de reconnaître leur symbole."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la figure ci-dessous, on voit différents condensateurs. Un condensateur stocke une petite quantité d'énergie. Il se compose par exemple de deux plaques parallèles. On le reconnaît d'ailleurs bien dans le symbole électrique."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-206",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Symbole électrique et formes de condensateurs"
+          }
+         ],
+         "description": "Condensateurs de plusieurs formes et tailles, avec leur symbole."
+        },
+        {
+         "type": "question",
+         "id": "NC201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux traits parallèles : les deux plaques d'un condensateur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La bobine",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre différentes bobines. Une bobine stocke, comme le condensateur, une petite quantité d'énergie, mais fonctionne techniquement de manière complètement différente du condensateur. La bobine se compose, dans le cas le plus simple, d'un fil enroulé. Le symbole électrique s'en inspire."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-207",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Symbole électrique et formes de bobines"
+          }
+         ],
+         "description": "Bobines de plusieurs formes et tailles, avec leur symbole."
+        },
+        {
+         "type": "question",
+         "id": "NC301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une suite de boucles : le fil enroulé d'une bobine."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le transistor",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la figure ci-dessous se trouvent différents transistors. Un transistor peut, selon son câblage, être utilisé comme interrupteur électrique ou comme amplificateur. On le reconnaît à ses trois connexions."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-208",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Symbole électrique et formes de transistors"
+          }
+         ],
+         "description": "Le symbole du transistor et quatre transistors, d'un minuscule composant de surface à un gros boîtier de puissance."
+        },
+        {
+         "type": "question",
+         "id": "NC501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois connexions dans un cercle : un transistor."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Tous les symboles",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous récapitule les symboles les plus courants."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-694",
+         "legende": [
+          {
+           "t": "Composants électriques, appareils de mesure et leurs symboles"
+          }
+         ],
+         "description": "Douze symboles avec leur nom : batterie, résistance, condensateur, bobine, diode, LED, interrupteur, transistor, antenne, masse et terre, voltmètre, ampèremètre."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "masse",
+           "b": true
+          },
+          {
+           "t": " est le point de référence des tensions d'un appareil, souvent son boîtier métallique. La "
+          },
+          {
+           "t": "terre",
+           "b": true
+          },
+          {
+           "t": " est une liaison avec le sol."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un trait qui finit sur une barre : la masse. La terre a plusieurs barres."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Condensateur : deux traits parallèles."
+       }
+      ],
+      [
+       {
+        "t": "Bobine : des boucles."
+       }
+      ],
+      [
+       {
+        "t": "Transistor : trois connexions."
+       }
+      ],
+      [
+       {
+        "t": "Masse : une seule barre."
+       }
+      ]
+     ]
     }
    ]
   },
@@ -7192,6 +8988,358 @@
       [
        {
         "t": "Avec une résistance variable, calculer les deux cas extrêmes."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "lois_kirchhoff",
+     "titre": "Loi des nœuds, loi des mailles",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Trouver un courant ou une tension qui manque."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les courants à un nœud",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "nœud",
+           "b": true
+          },
+          {
+           "t": " est un point où plusieurs fils se rejoignent. Le courant ne peut ni s'y accumuler ni s'y perdre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Loi des nœuds",
+           "b": true
+          },
+          {
+           "t": " : la somme des courants qui arrivent est égale à la somme des courants qui repartent."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-9103",
+         "legende": [
+          {
+           "t": "Un nœud et quatre courants"
+          }
+         ],
+         "description": "Quatre fils se rejoignent en un point. Des courants de 6 ampères et 1 ampère arrivent, des courants de 5 ampères et 2 ampères repartent."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici, 6 A et 1 A arrivent, soit 7 A. Il repart 5 A et 2 A, soit 7 A également."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-014"
+        }
+       ]
+      },
+      {
+       "titre": "Les tensions dans une maille",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une "
+          },
+          {
+           "t": "maille",
+           "b": true
+          },
+          {
+           "t": " est un chemin fermé dans un circuit."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Loi des mailles",
+           "b": true
+          },
+          {
+           "t": " : dans une maille avec un seul générateur, les tensions aux bornes des résistances s'ajoutent pour donner la tension du générateur."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une pile de 12 V alimente trois résistances en série. Deux ont à leurs bornes 4 V et 5 V. La troisième a donc 12 − 4 − 5 = 3 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-015"
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ces deux lois s'appellent les lois de Kirchhoff. Les règles des montages en série et en parallèle en découlent."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Nœud : courants entrants = courants sortants."
+       }
+      ],
+      [
+       {
+        "t": "Maille : la tension du générateur est la somme des tensions des résistances."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "groupements_entrainement",
+     "titre": "S'entraîner : série et parallèle",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Traiter les questions de l'examen français sur les groupements."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trouver la résistance qui manque",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des résistances "
+          },
+          {
+           "t": "identiques",
+           "b": true
+          },
+          {
+           "t": " en parallèle se calculent de tête : on divise la valeur par leur nombre. Dans l'autre sens, le nombre de résistances est le quotient des deux valeurs."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-008"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si les résistances sont différentes, on passe par les inverses :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\frac{1}{R_2} = \\frac{1}{R} - \\frac{1}{R_1}"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Que faut-il mettre en parallèle avec 60 Ω pour obtenir 40 Ω ?"
+            }
+           ]
+          },
+          {
+           "type": "numeros",
+           "elements": [
+            [
+             {
+              "m": "\\frac{1}{40} - \\frac{1}{60} = \\frac{3}{120} - \\frac{2}{120} = \\frac{1}{120}"
+             }
+            ],
+            [
+             {
+              "t": "Il faut donc 120 Ω."
+             }
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-007"
+        }
+       ]
+      },
+      {
+       "titre": "Partager un courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En parallèle, toutes les résistances ont la "
+          },
+          {
+           "t": "même tension",
+           "b": true
+          },
+          {
+           "t": ". On calcule le courant de chacune avec la loi d'Ohm, puis on additionne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-023"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on connaît seulement le courant total, on calcule d'abord la résistance équivalente, puis la tension, puis chaque courant. Pour deux résistances, une formule va plus vite :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "I_1 = I \\cdot \\frac{R_2}{R_1 + R_2}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La plus petite résistance reçoit le plus de courant."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-021"
+        },
+        {
+         "type": "question",
+         "id": "T7-025"
+        }
+       ]
+      },
+      {
+       "titre": "Quand un fil se coupe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Imaginez une guirlande de lampes."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "En "
+           },
+           {
+            "t": "série",
+            "b": true
+           },
+           {
+            "t": ", une lampe grillée ouvre le circuit : tout s'éteint."
+           }
+          ],
+          [
+           {
+            "t": "En "
+           },
+           {
+            "t": "parallèle",
+            "b": true
+           },
+           {
+            "t": ", les autres lampes restent allumées. Le courant a un chemin de moins, donc la résistance totale augmente."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-027"
+        },
+        {
+         "type": "question",
+         "id": "T7-028"
+        },
+        {
+         "type": "question",
+         "id": "T7-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Série : même courant, les tensions et les résistances s'ajoutent."
+       }
+      ],
+      [
+       {
+        "t": "Parallèle : même tension, les courants s'ajoutent."
+       }
+      ],
+      [
+       {
+        "t": "En parallèle, la plus petite résistance reçoit le plus de courant et chauffe le plus."
        }
       ]
      ]
@@ -9093,6 +11241,62 @@
          ]
         }
        ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les questions françaises parlent souvent de "
+          },
+          {
+           "t": "force électromotrice",
+           "b": true
+          },
+          {
+           "t": ", notée E. C'est la tension à vide d'une pile ou d'un générateur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En charge, la résistance interne r fait perdre une partie de la tension :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U = E - r \\cdot I"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une batterie a une force électromotrice de 12 V et une résistance interne de 0,1 Ω. Elle débite 5 A. La tension à ses bornes est de 12 − 0,1 × 5 = 11,5 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-001"
+        },
+        {
+         "type": "question",
+         "id": "T6-019"
+        }
+       ]
       }
      ],
      "essentiel": [
@@ -10327,6 +12531,245 @@
       [
        {
         "t": "Le secteur : 230 V efficaces, 325 V de crête."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "signaux_entrainement",
+     "titre": "S'entraîner : lire un signal",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Traiter les questions de l'examen français sur les signaux alternatifs."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La tension du secteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une "
+          },
+          {
+           "t": "sinusoïde",
+           "b": true
+          },
+          {
+           "t": ", la valeur maximale est 1,41 fois la valeur efficace :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\text{max} = \\sqrt{2} \\cdot U_\\text{eff}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les 230 V du secteur sont une valeur efficace."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-003"
+        }
+       ]
+      },
+      {
+       "titre": "Carré et triangle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le facteur 1,41 ne vaut que pour une sinusoïde."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un signal "
+          },
+          {
+           "t": "carré",
+           "b": true
+          },
+          {
+           "t": " symétrique garde toujours la même valeur, tantôt positive, tantôt négative. Il chauffe une résistance autant qu'une tension continue de cette valeur. Sa valeur efficace est donc égale à sa valeur maximale."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-015"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La valeur "
+          },
+          {
+           "t": "crête à crête",
+           "b": true
+          },
+          {
+           "t": " se lit de la même façon sur tous les signaux : du point le plus bas au point le plus haut."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-016"
+        }
+       ]
+      },
+      {
+       "titre": "La composante continue",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "composante continue",
+           "b": true
+          },
+          {
+           "t": " d'un signal est sa valeur moyenne. Elle est nulle pour un signal symétrique, qui passe autant de temps en positif qu'en négatif."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "rapport cyclique",
+           "b": true
+          },
+          {
+           "t": " indique quelle part de la période le signal passe à l'état haut."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un signal vaut 8 V pendant un quart de la période, et 0 V le reste du temps. Son rapport cyclique est de 25 %. Sa composante continue est de 8 × 0,25 = 2 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-023"
+        }
+       ]
+      },
+      {
+       "titre": "La pulsation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "pulsation",
+           "b": true
+          },
+          {
+           "t": " ω (lire « oméga ») est une autre façon d'exprimer la fréquence. Elle compte l'angle parcouru en une seconde, en radians. Un tour vaut 2π radians, donc :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\omega = 2\\pi \\cdot f"
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f = \\frac{\\omega}{2\\pi} \\approx \\frac{\\omega}{6{,}28}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-010"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On écrit souvent une tension sinusoïdale ainsi :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "u = U_\\text{max} \\cdot \\sin(\\omega t)"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le nombre placé devant le sinus est la valeur maximale. Celui qui multiplie le temps est la pulsation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-011"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sinusoïde : valeur maximale = 1,41 × valeur efficace."
+       }
+      ],
+      [
+       {
+        "t": "Carré symétrique : valeur efficace = valeur maximale."
+       }
+      ],
+      [
+       {
+        "t": "Composante continue : la valeur moyenne."
+       }
+      ],
+      [
+       {
+        "t": "Pulsation : ω = 2πf, en rad/s."
        }
       ]
      ]
@@ -14068,6 +16511,27 @@
          "id": "T3-030"
         }
        ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux points reviennent souvent : l'effet de l'écartement des armatures, et la polarité."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T3-015"
+        },
+        {
+         "type": "question",
+         "id": "T3-023"
+        }
+       ]
       }
      ],
      "essentiel": [
@@ -15585,6 +18049,30 @@
          "id": "T4-018"
         }
        ]
+      },
+      {
+       "titre": "Avance ou retard ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour savoir lequel de deux signaux est en retard, on cherche sur chacun un passage par zéro "
+          },
+          {
+           "t": "en montant",
+           "b": true
+          },
+          {
+           "t": ". Le signal qui passe le second est en retard sur l'autre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-017"
+        }
+       ]
       }
      ],
      "essentiel": [
@@ -16260,6 +18748,38 @@
            ]
           }
          ]
+        }
+       ]
+      },
+      {
+       "titre": "Bloquer le continu",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une tension continue, la fréquence est nulle. La réactance d'un condensateur est alors infinie : une fois chargé, il ne laisse plus passer aucun courant."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un condensateur placé en série laisse donc passer un signal alternatif et bloque la tension continue. C'est une "
+          },
+          {
+           "t": "liaison capacitive",
+           "b": true
+          },
+          {
+           "t": ". On en trouve entre les étages d'un amplificateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-029"
         }
        ]
       }
@@ -28818,7 +31338,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Les appareils radio modernes atteignent par exemple, avec un TCXO, une précision de fréquence de ± 0,5 ppm, soit 0,5 millionième. Pour une fréquence souhaitée de 10 MHz, la fréquence réelle se situe donc dans la plage de 9,999995 à 10,000005 MHz, soit au plus ± 5 Hz à côté de la fréquence nominale. Cet écart est faible et, en règle générale, plus que suffisant pour le trafic en ondes courtes."
+           "t": "Les appareils radio modernes atteignent par exemple, avec un TCXO, une précision de fréquence de ± 0,5 ppm, soit 0,5 millionième. Pour une fréquence souhaitée de 10 MHz, la fréquence réelle se situe donc dans la plage de 9,999995 à 10,000005 MHz, soit au plus ± 5 Hz à côté de la fréquence nominale. Cet écart est faible et, en règle générale, plus que suffisant pour le trafic en ondes courtes."
           }
          ]
         },
@@ -28826,7 +31346,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Si nous travaillons cependant non pas à 10 MHz mais à 10 GHz, l'écart possible passe à ± 5 000 Hz. C'est plus que la largeur d'un filtre BLU. Lors d'une liaison radio sur une fréquence convenue à l'avance, le signal peut donc se situer en dehors de la plage de réception. Pour de telles applications, par exemple avec le satellite géostationnaire QO-100 qui émet sur 10 GHz, des références de fréquence encore plus précises sont donc nécessaires."
+           "t": "Si nous travaillons cependant non pas à 10 MHz mais à 10 GHz, l'écart possible passe à ± 5 000 Hz. C'est plus que la largeur d'un filtre BLU. Lors d'une liaison radio sur une fréquence convenue à l'avance, le signal peut donc se situer en dehors de la plage de réception. Pour de telles applications, par exemple avec le satellite géostationnaire QO-100 qui émet sur 10 GHz, des références de fréquence encore plus précises sont donc nécessaires."
           }
          ]
         }
@@ -43725,6 +46245,133 @@
      ]
     },
     {
+     "id": "rauschen",
+     "titre": "Bruit et largeur de bande",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Calculer de combien un filtre plus étroit réduit le bruit."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Moins de bande, moins de bruit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le bruit blanc est réparti également sur toutes les fréquences. Un filtre large en laisse donc entrer davantage. La puissance du bruit est "
+          },
+          {
+           "t": "proportionnelle à la largeur de bande",
+           "b": true
+          },
+          {
+           "t": " : si l'on double la largeur de bande, la puissance de bruit double aussi."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB408",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux fois plus de bande laisse entrer deux fois plus de bruit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En décibels, la différence entre deux largeurs de bande "
+          },
+          {
+           "m": "B_1"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "B_2"
+          },
+          {
+           "t": " est :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\Delta P = 10 \\cdot \\log_{10}\\left(\\frac{B_1}{B_2}\\right)"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On remplace un filtre de 2,4 kHz par un filtre de 240 Hz. Le rapport est de 10. Le bruit baisse de 10 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB409",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le rapport des largeurs est de 2,5 / 0,5 = 5. 10 × log(5) ≈ 7 dB. Le filtre est plus étroit, donc le bruit diminue."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est pourquoi un filtre étroit aide à recevoir la télégraphie : le signal passe en entier, et une grande partie du bruit disparaît."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La puissance du bruit est proportionnelle à la largeur de bande."
+       }
+      ],
+      [
+       {
+        "t": "Bande divisée par 10 : 10 dB de bruit en moins."
+       }
+      ]
+     ]
+    },
+    {
      "id": "intermodulation_kreuzmodulation",
      "titre": "Quand les signaux sont trop forts",
      "niveau": "A",
@@ -45205,7 +47852,29 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Normalement, on utilise la touche PTT pour faire passer un émetteur-récepteur en émission. Sur de nombreux émetteurs-récepteurs, il est toutefois aussi possible de déclencher automatiquement l'émission simplement en parlant. Cette fonction s'appelle "
+           "t": "Normalement, on utilise la touche PTT pour faire passer un émetteur-récepteur en émission. PTT signifie « push to talk », c'est-à-dire « appuyer pour parler ». Cette touche se trouve en général sur le microphone. Quand on la relâche, l'appareil repasse en réception."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PTT : « push to talk », appuyer pour parler."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur de nombreux émetteurs-récepteurs, il est toutefois aussi possible de déclencher automatiquement l'émission simplement en parlant. Cette fonction s'appelle "
           },
           {
            "t": "voice-operated exchange",
@@ -56707,6 +59376,107 @@
       [
        {
         "t": "Elles augmentent avec la fréquence."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "skineffekt",
+     "titre": "L'effet de peau",
+     "niveau": "A",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Comprendre pourquoi un conducteur résiste plus en haute fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le courant fuit le centre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les pertes sur les lignes d'alimentation ne proviennent pas seulement d'un éventuel diélectrique, mais aussi des pertes ohmiques dans le métal du conducteur. Ces pertes ohmiques augmentent elles aussi lorsque la fréquence croît, car le courant circule alors de plus en plus uniquement à la surface du conducteur. Nous appelons cet effet « effet de peau », du mot anglais « skin », qui signifie « peau »."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La "
+            },
+            {
+             "t": "cause de l'effet de peau",
+             "b": true
+            },
+            {
+             "t": " est que les champs électromagnétiques de haute fréquence ne peuvent pas pénétrer profondément dans un conducteur métallique, car ils induisent dans le conducteur des courants qui s'opposent au champ. Dans le cas de conducteurs parfaits, l'intérieur serait toujours totalement exempt de champ et le courant ne circulerait qu'en surface."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG318",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« Peau » désigne la surface du conducteur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG319",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le courant n'utilise plus que la surface. La section utile diminue, donc la résistance augmente."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est pourquoi on emploie en haute fréquence des conducteurs de grande surface : de gros fils, des tubes ou du cuivre argenté. L'intérieur d'un tube ne manque pas, puisque le courant n'y passerait pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Effet de peau : en haute fréquence, le courant circule en surface."
+       }
+      ],
+      [
+       {
+        "t": "La section utile diminue, et la résistance augmente."
        }
       ]
      ]

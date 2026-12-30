@@ -133,6 +133,7 @@ def espaces(texte):
     texte = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', FINE, texte)
     texte = re.sub(r'(?<=\d) (?=(?:[pnµmkMG]?(?:V|A|W|Ω|Hz|F|H|Ah|Wh)|mm|cm|m|km|dBm|dB|ms|µs|ns|s|%|°C)(?!\w))',
                    NBSP, texte)
+    texte = texte.replace('± ', '±' + NBSP)
     return texte.replace('« ', '«' + NBSP)
 
 
