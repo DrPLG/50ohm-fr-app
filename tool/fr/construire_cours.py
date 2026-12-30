@@ -346,6 +346,8 @@ def construire(ident, traductions, connues, figures):
     texte = re.sub(r'(?ms)^<latexonly>.*?^</latexonly>\n', '', texte)
     texte = re.sub(rf'(?m)^</?(?:{TRANSPARENTES})>\s*$', '', texte)
     texte = re.sub(r'(?m)^%.*\n', '', texte)
+    if not lecon.get('texte'):
+        texte = re.sub(r'\bSWR\b', 'ROS', texte)  # sigle français
     if lecon.get('sans_separateurs'):
         texte = re.sub(r'(?m)^---\s*$', '', texte)
     titre = lecon.get('titre') or json.loads((dossier / 'titles.json').read_text('utf-8'))['sections'][lecon.get('section', ident)]

@@ -46497,7 +46497,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "La mesure des émissions non désirées d'un émetteur s'effectue — contrairement à la mesure de la PEP — toujours à la sortie de l'émetteur, en incluant le SWR-mètre éventuellement utilisé, les boîtes d'accord supplémentaires et les filtres passe-bas éventuellement mis en œuvre (cf. figure ci-dessous). On garantit ainsi que seules sont mesurées les émissions non désirées qui peuvent effectivement atteindre l'antenne. L'appareil de mesure le mieux adapté est un analyseur de spectre."
+           "t": "La mesure des émissions non désirées d'un émetteur s'effectue — contrairement à la mesure de la PEP — toujours à la sortie de l'émetteur, en incluant le ROS-mètre éventuellement utilisé, les boîtes d'accord supplémentaires et les filtres passe-bas éventuellement mis en œuvre (cf. figure ci-dessous). On garantit ainsi que seules sont mesurées les émissions non désirées qui peuvent effectivement atteindre l'antenne. L'appareil de mesure le mieux adapté est un analyseur de spectre."
           }
          ]
         },
@@ -55692,6 +55692,5414 @@
       [
        {
         "t": "Dans le champ lointain, le rapport de E à H est constant, environ 377 Ω. Les deux champs diminuent en 1/d."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Lignes et ROS",
+   "icone": "settings_ethernet",
+   "lecons": [
+    {
+     "id": "uebertragungsleitungen",
+     "titre": "Le câble coaxial",
+     "niveau": "N",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Connaître la constitution d'un câble coaxial et ses deux caractéristiques principales."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "De l'émetteur à l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On souhaite que la puissance d'émission produite dans l'émetteur soit rayonnée par l'antenne aussi complètement que possible et sans pertes. C'est pourquoi des câbles d'antenne spéciaux sont nécessaires, appelés "
+          },
+          {
+           "t": "lignes de transmission",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-65",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Câble coaxial en détail"
+          }
+         ],
+         "description": "Câble coaxial ouvert : gaine noire, tresse de cuivre, isolant translucide et conducteur central en cuivre."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le plus répandu est le "
+          },
+          {
+           "t": "câble coaxial",
+           "b": true
+          },
+          {
+           "t": " (figure ci-dessus). Dans le langage courant, on parle souvent simplement de câble coax. Les câbles coaxiaux se composent d'un conducteur intérieur et d'un conducteur extérieur isolés l'un de l'autre. Ils sont de forme tubulaire et entourés d'une gaine de protection. Il en existe de différents types :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "épais ou fins"
+           }
+          ],
+          [
+           {
+            "t": "à conducteur intérieur souple ou rigide"
+           }
+          ],
+          [
+           {
+            "t": "à conducteur extérieur en tresse de fils et/ou feuille, voire en tube de cuivre massif"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-66",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Exemples de câbles coaxiaux courants"
+          }
+         ],
+         "description": "Cinq câbles coaxiaux dénudés, de 16,4 mm à 2,8 mm de diamètre, dont le RG213, le RG223, le RG58 et le RG174."
+        }
+       ]
+      },
+      {
+       "titre": "Les pertes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Mais même dans le meilleur câble coaxial, une perte se produit, car une partie de la puissance d'émission est convertie en chaleur. L'ampleur des pertes d'une ligne de transmission est indiquée par l'"
+          },
+          {
+           "t": "affaiblissement du câble",
+           "b": true
+          },
+          {
+           "t": ", exprimé dans les fiches techniques le plus souvent en décibels (dB) pour 100 m. Plus un câble coaxial est long, plus la perte par affaiblissement est grande. La fréquence de l'oscillation électrique joue aussi un rôle : l'affaiblissement du câble augmente avec la fréquence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un câble court et de bonne qualité compte d'autant plus que la fréquence est élevée."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'impédance caractéristique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre caractéristique importante des lignes de transmission est l'"
+          },
+          {
+           "t": "impédance caractéristique",
+           "b": true
+          },
+          {
+           "t": ", exprimée en ohms (Ω). Il s'agit d'une propriété qui dépend de la construction de la ligne, entre autres de la distance entre conducteur intérieur et extérieur. La longueur de la ligne n'a aucun effet sur l'impédance caractéristique."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on raccorde des lignes de transmission d'impédances caractéristiques différentes, des réflexions indésirables des oscillations haute fréquence se produisent au point de jonction. Une partie de la puissance d'émission est alors réfléchie vers l'émetteur : elle ne peut donc pas être rayonnée et peut même, dans le pire des cas, endommager l'émetteur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La prise d'antenne des postes radioamateur est presque toujours prévue pour une impédance caractéristique de 50 Ω. En conséquence, les câbles coaxiaux courants en radioamateurisme ont une impédance caractéristique de 50 Ω. En technique de télévision, des câbles coaxiaux de 75 Ω sont aussi usuels. On trouve plus rarement des câbles de 60 Ω."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "50 Ω pour la radio, 75 Ω pour la télévision, plus rarement 60 Ω. Les valeurs de 240 Ω, 300 Ω ou 600 Ω sont celles de lignes bifilaires."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un câble coaxial a un conducteur intérieur et un conducteur extérieur, le blindage."
+       }
+      ],
+      [
+       {
+        "t": "Les pertes augmentent avec la longueur et avec la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "L'impédance caractéristique ne dépend pas de la longueur. En radio, elle est de 50 Ω."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "koaxsteckverbinder",
+     "titre": "Les connecteurs coaxiaux",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Reconnaître les connecteurs PL, N, BNC et SMA."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Fiche et raccord",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour relier des câbles coaxiaux, on emploie des "
+          },
+          {
+           "t": "connecteurs coaxiaux",
+           "b": true
+          },
+          {
+           "t": " spéciaux. Comme les câbles, ils ont un conducteur intérieur et un conducteur extérieur. On distingue deux parties :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la fiche (mâle), dont la broche de contact pointe vers l'extérieur ;"
+           }
+          ],
+          [
+           {
+            "t": "le raccord (femelle), avec une ouverture de contact tournée vers l'intérieur."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le boîtier métallique est relié au conducteur extérieur du câble, c'est-à-dire au blindage. Les conducteurs intérieurs du connecteur et du câble sont reliés entre eux, le plus souvent par soudure ou sertissage."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les connecteurs coaxiaux sont fragiles. Vissez toujours les fiches soigneusement et fermement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le choix du connecteur dépend surtout de la fréquence et de la puissance d'émission, mais aussi du type de câble. Le connecteur devrait avoir la même "
+          },
+          {
+           "t": "impédance caractéristique",
+           "b": true
+          },
+          {
+           "t": " que le câble, pour éviter des réflexions indésirables."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le connecteur PL",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour l'ensemble des ondes décamétriques, et jusqu'à la bande des 2 m, on emploie fréquemment le connecteur "
+          },
+          {
+           "t": "PL",
+           "b": true
+          },
+          {
+           "t": ". C'est une liaison vissée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-69",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Fiche PL"
+          }
+         ],
+         "description": "Fiche PL : bague moletée et grosse broche centrale."
+        },
+        {
+         "type": "figure",
+         "id": "photo-70",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Embase PL"
+          }
+         ],
+         "description": "Embase PL : filetage extérieur et bord cranté."
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le connecteur PL est aussi appelé "
+            },
+            {
+             "t": "connecteur UHF",
+             "b": true
+            },
+            {
+             "t": ". Ce nom est trompeur : il n'est pas du tout adapté aux fréquences UHF et au-delà."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Fiche PL : grosse broche pleine au centre et bague vissée. L'embase a un bord cranté."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le connecteur N",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les connecteurs PL ne conviennent ni aux fréquences au-dessus de la VHF, ni aux puissances particulièrement élevées. On emploie alors le plus souvent les connecteurs "
+          },
+          {
+           "t": "N",
+           "b": true
+          },
+          {
+           "t": ", de qualité supérieure. Ils s'utilisent jusque dans le domaine du gigahertz et se vissent aussi. On les reconnaît aux contacts à ressort autour de la broche centrale."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-73",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Embase N et fiche N"
+          }
+         ],
+         "description": "À gauche une embase N, à droite une fiche N avec ses contacts à ressort autour de la broche."
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ne confondez jamais les connecteurs PL et N. Une fiche PL enfoncée dans une embase N peut la détruire."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Connecteur N : bague vissée et contacts à ressort autour de la broche."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le connecteur N tient les fortes puissances jusqu'aux gigahertz. Le SMA monte aussi en fréquence, mais il est trop petit pour les fortes puissances."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le connecteur BNC",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les postes de faible puissance, jusqu'à la bande des 70 cm, et sur les appareils de mesure, on emploie les connecteurs "
+          },
+          {
+           "t": "BNC",
+           "b": true
+          },
+          {
+           "t": ". Leur particularité est le verrouillage à baïonnette. Pour l'ouvrir, on tourne simplement le verrou d'environ un quart de tour."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-71",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Adaptateur coudé BNC, fiche à gauche et raccord à droite"
+          }
+         ],
+         "description": "Adaptateur BNC coudé, avec sa bague à baïonnette."
+        },
+        {
+         "type": "question",
+         "id": "NG203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux ergots du raccord et la bague à encoches : c'est la baïonnette du BNC."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le connecteur SMA",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les connecteurs "
+          },
+          {
+           "t": "SMA",
+           "b": true
+          },
+          {
+           "t": " sont de plus en plus employés. Ils sont petits et conviennent aux très hautes fréquences. On les trouve aussi sur les appareils de mesure haute fréquence."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-74",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Fiche SMA, ici fortement agrandie"
+          }
+         ],
+         "description": "Petite fiche SMA dorée avec un écrou à six pans."
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il existe une variante, le connecteur "
+            },
+            {
+             "t": "Reverse-SMA",
+             "b": true
+            },
+            {
+             "t": ". La broche centrale et l'ouverture y sont échangées. Les deux variantes se confondent facilement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un petit connecteur, avec un écrou à six pans : c'est le SMA."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les fréquences hautes et très hautes, les connecteurs N et SMA sont les mieux adaptés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PL, aussi appelé « UHF », ne convient pas au-dessus de la bande des 2 m, malgré son nom."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "PL : vissé, jusqu'à la bande des 2 m."
+       }
+      ],
+      [
+       {
+        "t": "N : vissé, fortes puissances, jusqu'aux gigahertz."
+       }
+      ],
+      [
+       {
+        "t": "BNC : baïonnette, faibles puissances et mesure."
+       }
+      ],
+      [
+       {
+        "t": "SMA : petit, vissé, très hautes fréquences."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "uebertragungsleitungen_2",
+     "titre": "Coaxial ou bifilaire",
+     "niveau": "E",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Comparer le câble coaxial et la ligne bifilaire."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Ce qui fixe l'impédance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'impédance caractéristique est non seulement indépendante de la longueur d'une ligne, mais aussi indépendante de ce qui est raccordé à la ligne. Elle ne dépend pour l'essentiel que de la structure en coupe du conducteur (géométrie des conducteurs et du diélectrique éventuellement présent). En haute fréquence, l'impédance caractéristique est largement constante."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Elle dépend de la forme de la ligne, vue en coupe, et de l'isolant. La longueur et la charge n'y changent rien."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-024"
+        }
+       ]
+      },
+      {
+       "titre": "Deux sortes de lignes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des lignes HF importantes sont le câble coaxial, cf. figure ci-dessous, et la ligne d'alimentation bifilaire (souvent appelée aussi échelle à grenouilles, cf. figure ci-dessous). Le câble coaxial offre, en utilisation conforme, l'avantage d'éviter les rayonnements indésirables du câble."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-65",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Câble coaxial ouvert, composé de la gaine, du blindage, du diélectrique et du conducteur intérieur"
+          }
+         ],
+         "description": "Câble coaxial ouvert : gaine, blindage tressé, diélectrique et conducteur intérieur."
+        },
+        {
+         "type": "figure",
+         "id": "photo-324",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Ligne d'alimentation bifilaire (échelle à grenouilles)"
+          }
+         ],
+         "description": "Un mât au coucher du soleil, avec une longue échelle à grenouilles qui monte en oblique vers l'antenne."
+        },
+        {
+         "type": "question",
+         "id": "EG302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le blindage garde l'énergie à l'intérieur du câble."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les câbles coaxiaux peuvent eux aussi rayonner de manière indésirable lorsque des "
+          },
+          {
+           "t": "ondes de gaine",
+           "b": true
+          },
+          {
+           "t": " sont présentes. Les câbles posés directement à côté de câbles coaxiaux peuvent alors être affectés, et une partie de la puissance peut s'échapper. Les ondes de gaine peuvent être supprimées par exemple avec un bloqueur d'ondes de gaine."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un câble HF peut rayonner un peu. Tout près des câbles du secteur, il peut y injecter de la haute fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Symétrique ou asymétrique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les câbles coaxiaux, les deux conducteurs ont des formes différentes et, en fonctionnement conforme, des tensions différentes y sont présentes (le blindage ne présente pas de tension par rapport à la terre). La ligne est "
+          },
+          {
+           "t": "asymétrique",
+           "b": true
+          },
+          {
+           "t": ". Dans une ligne bifilaire, les deux conducteurs sont identiques : elle est "
+          },
+          {
+           "t": "symétrique",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un conducteur au centre, l'autre autour : la ligne est asymétrique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-021"
+        }
+       ]
+      },
+      {
+       "titre": "Pertes et tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'inconvénient des câbles coaxiaux est qu'une perte se produit dans le diélectrique et qu'un claquage peut survenir en présence de tensions élevées. La ligne d'alimentation bifilaire a l'avantage de présenter une atténuation plus faible et une meilleure tenue en tension."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il y a surtout de l'air entre les deux fils : peu de pertes, et une bonne tenue aux tensions élevées."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-022"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "L'impédance caractéristique dépend de la section de la ligne, pas de sa longueur ni de ce qu'on y raccorde."
+       }
+      ],
+      [
+       {
+        "t": "Coaxial : asymétrique et blindé."
+       }
+      ],
+      [
+       {
+        "t": "Bifilaire : symétrique, moins de pertes, meilleure tenue en tension."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "kabeldaempfung_1",
+     "titre": "L'atténuation d'un câble",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer les pertes d'un câble en décibels."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des pertes en décibels",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'un signal haute fréquence est transmis par un câble, l'intensité du signal diminue avec la longueur croissante. Nous appelons cet effet "
+          },
+          {
+           "t": "atténuation de câble",
+           "b": true
+          },
+          {
+           "t": ", et il est en règle générale indésirable. Les connecteurs peuvent eux aussi contribuer à l'atténuation d'un signal."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'atténuation est en règle générale indiquée en décibels (dB), un nombre positif correspondant à une diminution du signal lorsqu'il est question d'« atténuation »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les questions suivantes, il faut d'abord déterminer le facteur de diminution de la puissance (par exemple facteur 2 pour une réduction de moitié ou facteur 10 pour une diminution de 100 % à 10 %). On convertit ensuite ce facteur en décibels : 2 donne 3 dB, 4 donne 6 dB et 10 donne 10 dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un quart, c'est la moitié de la moitié : 3 dB + 3 dB = 6 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un dixième de la puissance : 10 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De 100 W à 50 W, la puissance est divisée par 2 : 3 dB. Une atténuation s'écrit sans signe moins."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La somme des pertes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par pertes de câble, on entend toutes les pertes qui se produisent dans les câbles. Les amplificateurs supplémentaires ou le gain d'antenne amplifient certes le signal, mais ne modifient pas les pertes de câble."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On n'additionne que les câbles : 2 dB + 3 dB = 5 dB. L'amplificateur et l'antenne ne comptent pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La longueur du câble",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les fiches techniques des câbles donnent leur atténuation à plusieurs fréquences. L'atténuation est souvent indiquée par rapport à 100 m. Si un câble est plus court, nous pouvons convertir l'atténuation en dB en conséquence. Pour cela, nous divisons la longueur réelle du câble par 100 m et multiplions le résultat par l'atténuation qu'aurait un câble de 100 m de long."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "20 m, c'est un cinquième de 100 m : 20 dB / 5 = 4 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-011"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'atténuation peut aussi être donnée par mètre. On la multiplie alors par la longueur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-013"
+        },
+        {
+         "type": "question",
+         "id": "R2-012"
+        },
+        {
+         "type": "question",
+         "id": "R2-014"
+        }
+       ]
+      },
+      {
+       "titre": "Les lignes qui perdent le moins",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ce sont surtout les isolants et les gaines en plastique qui atténuent la haute fréquence. Une ligne bifilaire avec le moins d'isolant possible entre ses conducteurs a donc très peu de pertes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut un grand écartement et le moins de plastique possible, donc des entretoises étroites."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Moitié de la puissance : 3 dB. Quart : 6 dB. Dixième : 10 dB."
+       }
+      ],
+      [
+       {
+        "t": "Les pertes en décibels sont proportionnelles à la longueur."
+       }
+      ],
+      [
+       {
+        "t": "Elles augmentent avec la fréquence."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "uebertragungsleitungen_3",
+     "titre": "Mode différentiel et mode commun",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Comprendre pourquoi une ligne rayonne ou non."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux courants opposés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La ligne à conducteurs parallèles s'appelle aussi échelle à grenouilles. Elle est constituée de deux conducteurs cheminant parallèlement. Les lignes bifilaires se comportent aussi de façon symétrique du point de vue de leur répartition du courant et de la tension, pour autant qu'elles soient alimentées et chargées symétriquement. Autrement dit, en un point donné, le courant et la tension ont sur les deux conducteurs le même module, mais des signes opposés, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les courants des deux conducteurs circulent ainsi à chaque instant en sens opposés. On parle de "
+          },
+          {
+           "t": "courants de mode différentiel",
+           "b": true
+          },
+          {
+           "t": ". Les champs électromagnétiques engendrés par les deux conducteurs agissent de ce fait très largement l'un contre l'autre à plus grande distance et s'annulent pour l'essentiel. Une ligne bifilaire exploitée symétriquement ne rayonne donc que peu."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1107",
+         "legende": [
+          {
+           "t": "Répartition du courant et de la tension sur une ligne bifilaire"
+          }
+         ],
+         "description": "Deux fils parallèles entre un générateur et une résistance. Sur chacun, une courbe de tension U et une courbe de courant I. À chaque endroit, elles sont opposées d'un fil à l'autre."
+        }
+       ]
+      },
+      {
+       "titre": "Le mode commun",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la ligne d'alimentation n'est en revanche pas complètement symétrique, des "
+          },
+          {
+           "t": "courants de mode commun",
+           "b": true
+          },
+          {
+           "t": " peuvent apparaître en plus. Une partie du courant circule alors dans le même sens sur les deux conducteurs. Les champs engendrés par ces courants ne s'annulent pas mutuellement. La ligne d'alimentation peut alors agir elle-même comme une antenne et rayonner de l'énergie haute fréquence. De telles composantes de mode commun peuvent apparaître par exemple lorsqu'un dipôle n'est pas construit exactement symétriquement, lorsqu'une antenne ou une charge dissymétrique est raccordée, ou lorsque la transition entre une antenne symétrique et une ligne d'alimentation dissymétrique n'est pas découplée par un balun approprié ou par un bloqueur d'ondes de gaine."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG312",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même valeur et signe opposé partout : les deux champs s'annulent au loin."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une ligne blindée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le champ proche d'autres lignes ou d'appareils électriques en particulier, un couplage électromagnétique plus fort peut en outre se produire. C'est pourquoi les lignes d'alimentation posées à l'intérieur des bâtiments sont habituellement blindées, par exemple sous forme de câbles coaxiaux. Dans un câble coaxial, les champs électromagnétiques du mode différentiel se trouvent très largement entre le conducteur intérieur et le blindage. Cela réduit aussi bien le rayonnement de la ligne d'alimentation que le couplage des perturbations extérieures."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le blindage évite que la ligne rayonne dans la maison."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les propriétés d'un câble",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le câble blindé le plus courant est le câble coaxial. Les câbles coaxiaux existent en de nombreux modèles. La question suivante porte sur les "
+          },
+          {
+           "t": "propriétés haute fréquence",
+           "b": true
+          },
+          {
+           "t": " des câbles coaxiaux, c'est-à-dire sur leurs propriétés électriques du point de vue des fréquences élevées. Ce sont pour l'essentiel :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "l'impédance caractéristique ;"
+           }
+          ],
+          [
+           {
+            "t": "l'atténuation de câble ;"
+           }
+          ],
+          [
+           {
+            "t": "le coefficient de vélocité."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rayon de courbure, en revanche, est une propriété mécanique, qui indique jusqu'à quel rayon le câble peut être posé dans un coude. L'affaiblissement de réflexion indique combien de réflexions sont présentes, ce qui dépend de la charge raccordée à une ligne et n'est donc pas une propriété du câble."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le rayon de courbure est une propriété mécanique. L'affaiblissement de réflexion dépend de la charge."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'isolant placé entre les deux conducteurs s'appelle le "
+          },
+          {
+           "t": "diélectrique",
+           "b": true
+          },
+          {
+           "t": ". C'est là que se trouve la plus grande partie de l'onde. Les matériaux usuels du diélectrique sont le polyéthylène (PE) et le téflon (PTFE). L'expansion en mousse produit en quelque sorte un mélange avec de l'air, pour lequel l'atténuation de câble se révèle plus faible."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le pertinax et l'époxy servent aux circuits imprimés, pas aux câbles."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Mode différentiel : deux courants égaux et opposés. La ligne rayonne peu."
+       }
+      ],
+      [
+       {
+        "t": "Mode commun : une partie du courant va dans le même sens. La ligne rayonne."
+       }
+      ],
+      [
+       {
+        "t": "Un câble coaxial se décrit par son impédance caractéristique, son atténuation et son coefficient de vélocité."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "wellenwiderstand",
+     "titre": "Calculer l'impédance caractéristique",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Trouver l'impédance d'une ligne à partir de ses dimensions ou de sa fiche technique."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Bobines et condensateurs répartis",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une ligne d'alimentation peut se représenter comme un circuit formé d'une multitude de petites inductances et capacités, comme le montre la figure ci-dessous. De ces inductances dites linéiques "
+          },
+          {
+           "m": "L'"
+          },
+          {
+           "t": " en H/m et de ces capacités linéiques "
+          },
+          {
+           "m": "C'"
+          },
+          {
+           "t": " en F/m résulte l'impédance caractéristique "
+          },
+          {
+           "t": "Z",
+           "i": true
+          },
+          {
+           "t": " de la ligne. De façon générale :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_0 = \\sqrt{\\frac{L'}{C'}}."
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1108",
+         "legende": [
+          {
+           "t": "Impédance caractéristique d'une ligne d'alimentation"
+          }
+         ],
+         "description": "Une ligne dessinée comme une suite de petites bobines L′ en série et de petits condensateurs C′ vers le conducteur de retour."
+        },
+        {
+         "type": "tableau",
+         "legende": "Données techniques d'un câble coaxial RG-58",
+         "entete": [
+          [
+           {
+            "t": "Propriété"
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Impédance"
+            }
+           ],
+           [
+            {
+             "t": "50 Ω"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Capacité par mètre"
+            }
+           ],
+           [
+            {
+             "t": "100 pF"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Inductance par mètre"
+            }
+           ],
+           [
+            {
+             "t": "0,25 µH"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Vitesse de l'onde"
+            }
+           ],
+           [
+            {
+             "t": "66 % de celle de la lumière"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le tableau ci-dessus donne les données techniques d'un câble coaxial RG-58. L'impédance caractéristique vaut 50 Ω, la capacité linéique 100 pF/m et l'inductance linéique 0,25 µH/m. À partir de ces valeurs, l'impédance caractéristique se calcule avec la formule ci-dessus :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_0 = \\sqrt{\\frac{\\mathrm{0{,}25\\ \\mu H/m}}{\\mathrm{100\\ pF/m}}} = \\sqrt{2\\,500} = \\mathrm{50\\ \\Omega }"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-029"
+        }
+       ]
+      },
+      {
+       "titre": "La ligne bifilaire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si ces capacités et inductances linéiques ne sont pas connues, on emploie des formules fondées sur les dimensions géométriques de la ligne et sur la permittivité relative du diélectrique."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'impédance caractéristique "
+          },
+          {
+           "m": "Z_0"
+          },
+          {
+           "t": " d'une ligne bifilaire symétrique dépend de l'entraxe des conducteurs ("
+          },
+          {
+           "t": "a",
+           "i": true
+          },
+          {
+           "t": ") et de leur diamètre ("
+          },
+          {
+           "t": "d",
+           "i": true
+          },
+          {
+           "t": "), ainsi que de la permittivité relative "
+          },
+          {
+           "m": "\\epsilon_\\mathrm{r}"
+          },
+          {
+           "t": " du diélectrique situé entre eux. L'équation suivante vaut pour "
+          },
+          {
+           "m": "a/d > 2{,}5"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_0 = \\dfrac{\\mathrm{120\\ \\Omega }}{\\sqrt{\\epsilon_\\mathrm{r}}} \\cdot \\ln{\\left(\\dfrac{2\\cdot a}{d}\\right)}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici, ln est le logarithme népérien."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "a / d = 200 / 2 = 100. 120 Ω × ln(2 × 100) = 120 Ω × 5,3 ≈ 635 Ω."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le câble coaxial",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'impédance caractéristique "
+          },
+          {
+           "m": "Z_0"
+          },
+          {
+           "t": " d'une ligne coaxiale dépend du rapport entre le diamètre intérieur du conducteur extérieur ("
+          },
+          {
+           "t": "D",
+           "i": true
+          },
+          {
+           "t": ") et le diamètre du conducteur intérieur ("
+          },
+          {
+           "t": "d",
+           "i": true
+          },
+          {
+           "t": "), ainsi que du diélectrique situé entre eux. La formule est :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_0 = \\dfrac{\\mathrm{60\\ \\Omega }}{\\sqrt{\\epsilon_\\mathrm{r}}} \\cdot \\ln{\\left(\\dfrac{D}{d}\\right)}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici, ln est le logarithme népérien et "
+          },
+          {
+           "m": "\\epsilon_\\mathrm{r}"
+          },
+          {
+           "t": " la permittivité relative du diélectrique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-023"
+        },
+        {
+         "type": "question",
+         "id": "AG306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans l'air, la permittivité relative est de 1. 60 Ω × ln(5 / 1) = 60 Ω × 1,61 ≈ 97 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "D est le diamètre de l'isolant : 4,4 mm. Le diamètre extérieur de 7,4 mm est un piège. 60 / √2,29 × ln(4,4 / 0,7) ≈ 73 Ω, donc environ 75 Ω."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'adaptation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'une ligne est fermée sur son impédance caractéristique, c'est-à-dire lorsqu'on raccorde à l'une de ses extrémités un composant ou une antenne présentant exactement la même résistance que l'impédance caractéristique de la ligne, on parle d'adaptation. Dans ce cas, les ondes ne sont pas réfléchies à cette extrémité du câble."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'adaptation compare la charge à la ligne. 50 Ω n'est juste que pour une ligne de 50 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-026"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Impédance caractéristique : racine de L′ / C′."
+       }
+      ],
+      [
+       {
+        "t": "Coaxial : elle dépend du rapport des diamètres et de l'isolant."
+       }
+      ],
+      [
+       {
+        "t": "Adaptation : la charge est égale à l'impédance caractéristique. Rien n'est réfléchi."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "vitesse_dans_le_cable",
+     "titre": "La vitesse de l'onde dans un câble",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Calculer la longueur à laquelle couper un câble."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le coefficient de vélocité",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un câble coaxial, l'onde électromagnétique se trouve pour l'essentiel dans le diélectrique, entre les deux conducteurs. Elle y avance moins vite que dans l'espace libre. Le "
+          },
+          {
+           "t": "coefficient de vélocité",
+           "b": true
+          },
+          {
+           "t": " "
+          },
+          {
+           "m": "k_v"
+          },
+          {
+           "t": " indique le rapport des deux vitesses."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG314",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le diélectrique ralentit l'onde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-027"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Seul le diélectrique joue un rôle. Le diamètre du câble n'en a pas. Avec la permittivité relative "
+          },
+          {
+           "m": "\\epsilon_r"
+          },
+          {
+           "t": " du diélectrique, on trouve :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "k_v = \\frac{1}{\\sqrt{\\epsilon_r}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour le polyéthylène massif, la permittivité relative est de 2,29 :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "k_v = \\frac{1}{\\sqrt{2{,}29}} \\approx 0{,}66"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG315",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 / √2,29 ≈ 0,66 pour le polyéthylène massif."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La ligne à air",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans une ligne bifilaire à l'air, l'onde se trouve pour l'essentiel dans l'air, entre les conducteurs. Le coefficient de vélocité est donc voisin de 1, comme dans l'espace libre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG313",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il n'y a presque que de l'air entre les fils : le coefficient est voisin de 1."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Couper à la bonne longueur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le coefficient de vélocité donne aussi la longueur à laquelle il faut couper un câble. La longueur mécanique est la longueur électrique multipliée par "
+          },
+          {
+           "m": "k_v"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "L_{\\textrm{méc}} = k_v \\cdot L_{\\textrm{élec}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : on cherche un câble long d'une longueur d'onde électrique à 145 MHz. La longueur d'onde est de 300 / 145 ≈ 2,07 m. Le câble doit mesurer 0,66 × 2,07 ≈ 1,37 m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG316",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "300 / 145 ≈ 2,07 m, puis 2,07 m × 0,66 ≈ 1,37 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un quart d'onde, on divise encore par 4."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG317",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2,07 m / 4 ≈ 51,7 cm, puis 51,7 cm × 0,66 ≈ 34,2 cm."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-028"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Dans un câble, l'onde va moins vite que dans l'espace libre."
+       }
+      ],
+      [
+       {
+        "t": "Coefficient de vélocité : 0,66 avec du polyéthylène massif, environ 1 pour une ligne à air."
+       }
+      ],
+      [
+       {
+        "t": "Longueur à couper = longueur électrique × coefficient de vélocité."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "swr",
+     "titre": "L'adaptation et le ROS",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Comprendre ce que dit un ROS-mètre."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'adaptation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les postes radioamateur et leurs lignes ont le plus souvent une impédance caractéristique de 50 Ω. Quand deux impédances différentes se rencontrent, une partie de l'onde est réfléchie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes possèdent elles aussi une propriété analogue à l'impédance caractéristique, qui dépend de la disposition exacte des éléments de l'antenne. Cette propriété s'appelle la résistance d'alimentation, ou résistance au point d'alimentation. Comme pour la jonction de deux lignes d'impédances différentes, la règle vaut ici aussi : si la résistance d'alimentation de l'antenne ne correspond pas à l'impédance caractéristique de la ligne, des réflexions indésirables se produisent. Une partie de la puissance d'émission est réfléchie vers le poste et ne peut pas être rayonnée par l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si, en revanche, la résistance d'alimentation de l'antenne et l'impédance caractéristique de la ligne concordent, garantissant un transfert optimal de la puissance vers l'antenne, on dit qu'il y a "
+          },
+          {
+           "t": "adaptation",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-144",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Un ROS-mètre simple pour déterminer le rapport d'ondes stationnaires"
+          }
+         ],
+         "description": "Boîtier noir avec un cadran gradué en watts et en « SWR », deux commutateurs et un bouton d'étalonnage."
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer le ROS",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La qualité de l'adaptation de l'antenne se mesure. En simplifiant, on détermine pour cela quelle part de la puissance d'émission est réfléchie par l'antenne. La valeur affichée par l'appareil de mesure s'appelle le "
+          },
+          {
+           "t": "rapport d'ondes stationnaires",
+           "b": true
+          },
+          {
+           "t": ". On l'abrège "
+          },
+          {
+           "t": "ROS",
+           "b": true
+          },
+          {
+           "t": ". Sur les appareils, on lit en général « SWR », pour « standing wave ratio » en anglais. Pour déterminer le ROS, on utilise un "
+          },
+          {
+           "t": "mesureur d'ondes stationnaires",
+           "b": true
+          },
+          {
+           "t": ", appelé "
+          },
+          {
+           "t": "ROS-mètre",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un ROS-mètre mesure en même temps la puissance directe, qui va vers l'antenne, et la puissance réfléchie, qui en revient. L'appareil à aiguilles croisées les affiche séparément."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-143",
+         "photo": true,
+         "legende": [
+          {
+           "t": "ROS-mètre à aiguilles croisées, aiguille gauche pour la puissance directe et aiguille droite pour la puissance réfléchie ; pour lire le ROS, on suit la courbe verte depuis le croisement des aiguilles"
+          }
+         ],
+         "description": "Appareil à deux aiguilles qui se croisent sur un cadran. Des courbes vertes donnent le ROS."
+        },
+        {
+         "type": "question",
+         "id": "NI201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le ROS-mètre compare l'onde directe et l'onde réfléchie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le ROS à l'écran",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "photo-67",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Écran d'un émetteur-récepteur"
+          }
+         ],
+         "description": "Écran d'un émetteur-récepteur sur 144,315 MHz. Sous l'échelle « S », une échelle « SWR » va de 1 à l'infini."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les émetteurs-récepteurs modernes ont déjà un ROS-mètre intégré. L'affichage se trouve le plus souvent à l'écran, voir la figure ci-dessus."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ne confondez pas le ROS-mètre (« SWR ») et le S-mètre (« S »). Le premier mesure le rapport d'ondes stationnaires à l'émission, le second la force du signal à la réception."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'écran indique « SWR », de 1 à l'infini : c'est le ROS. L'échelle « S » est celle du S-mètre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Brancher un ROS-mètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'émetteur-récepteur n'a pas de ROS-mètre intégré, on peut aussi utiliser un ROS-mètre externe. Il se raccorde alors entre le poste et l'antenne, comme sur la figure ci-dessous. On dit aussi : « le ROS-mètre est inséré entre l'émetteur-récepteur et l'antenne »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NI202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le ROS-mètre se place entre l'émetteur-récepteur et l'antenne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si une antenne est parfaitement adaptée à sa ligne (par exemple un câble coaxial), le ROS-mètre affiche une valeur de 1. C'est la meilleure valeur possible. Toute la puissance est alors absorbée par l'antenne. Aucune puissance n'est réfléchie vers l'émetteur."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-670",
+         "legende": [
+          {
+           "t": "Le ROS-mètre se place entre émetteur-récepteur et antenne"
+          }
+         ],
+         "description": "Un émetteur-récepteur, un ROS-mètre, puis l'antenne. Une flèche « Incident » va vers l'antenne, une flèche « Réfléchi » en revient."
+        },
+        {
+         "type": "question",
+         "id": "NG301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 est la meilleure valeur possible. Un ROS ne peut pas être inférieur à 1."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NI203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Rien n'est réfléchi : le ROS vaut 1."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un mauvais ROS",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si aucune antenne n'est raccordée à l'émetteur-récepteur, ou si la ligne de transmission est soit interrompue soit court-circuitée, la valeur du ROS est presque infinie ("
+          },
+          {
+           "m": "\\infty"
+          },
+          {
+           "t": "). Un câble ouvert ou en court-circuit réfléchit en effet la totalité de la puissance d'émission. Dans le pire des cas, cela peut même détruire l'émetteur du poste."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux autres valeurs sont utiles à retenir. Pour un ROS de 2, 11 % de la puissance d'émission est réfléchie vers l'émetteur ; pour un ROS de 3, 25 %. Sur les émetteurs-récepteurs modernes, une détérioration de l'émetteur est prévenue par une réduction automatique de la puissance d'émission dans le poste."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un très mauvais ROS, par exemple proche de l'infini, peut aussi s'obtenir quand l'adaptation de l'antenne est très mauvaise ou que la ligne de transmission est endommagée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« SWR » est le nom anglais du ROS. L'affichage est presque à l'infini : l'antenne est mal adaptée, ou la ligne est abîmée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une partie du signal revient vers l'émetteur, et le ROS augmente."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Antenne et ligne de même impédance : adaptation, ROS de 1."
+       }
+      ],
+      [
+       {
+        "t": "Ligne ouverte ou en court-circuit : tout est réfléchi, ROS infini."
+       }
+      ],
+      [
+       {
+        "t": "Le ROS-mètre se place entre l'émetteur et l'antenne."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "swr_2",
+     "titre": "ROS et puissance réfléchie",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Relier le ROS à la part de puissance réfléchie."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Calculer le ROS",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un ROS de 1 signifie que rien n'est réfléchi. Un ROS infini signifie que tout est réfléchi. Voyons les valeurs comprises entre les deux."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rapport d'ondes stationnaires (ROS), de symbole "
+          },
+          {
+           "t": "s",
+           "i": true
+          },
+          {
+           "t": ", peut se calculer à partir de la puissance directe "
+          },
+          {
+           "m": "P_d"
+          },
+          {
+           "t": " et de la puissance réfléchie "
+          },
+          {
+           "m": "P_r"
+          },
+          {
+           "t": ". La formule est :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "s = \\frac{\\sqrt{P_d}+\\sqrt{P_r}} { \\sqrt{P_d}-\\sqrt{P_r}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si, par exemple, l'émetteur délivre une puissance de "
+          },
+          {
+           "m": "P_d=\\mathrm{100\\ W}"
+          },
+          {
+           "t": " et que "
+          },
+          {
+           "m": "P_r=\\mathrm{25\\ W}"
+          },
+          {
+           "t": " sont réfléchis par l'antenne en direction de l'émetteur, on obtient :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "s = \\frac{\\sqrt{100}+\\sqrt{25}}{\\sqrt{100}-\\sqrt{25}} = \\frac{10+5}{10-5} = \\frac{15}{5} = 3"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cela signifie qu'un ROS de 3 correspond à une réflexion de "
+          },
+          {
+           "m": "\\frac{\\mathrm{25\\ W}}{\\mathrm{100\\ W}}=\\mathrm{25\\ \\%}"
+          },
+          {
+           "t": ". D'autres correspondances sont présentées dans le tableau ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Valeurs de ROS en rapport avec la puissance réfléchie",
+         "entete": [
+          [
+           {
+            "t": "ROS"
+           }
+          ],
+          [
+           {
+            "t": "Puissance réfléchie"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "0 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1,5"
+            }
+           ],
+           [
+            {
+             "t": "4 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2"
+            }
+           ],
+           [
+            {
+             "t": "11,1 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2,5"
+            }
+           ],
+           [
+            {
+             "t": "18,4 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3",
+             "b": true
+            }
+           ],
+           [
+            {
+             "t": "25 %",
+             "b": true
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "4"
+            }
+           ],
+           [
+            {
+             "t": "36 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "6"
+            }
+           ],
+           [
+            {
+             "t": "51 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "10"
+            }
+           ],
+           [
+            {
+             "t": "66,9 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "20"
+            }
+           ],
+           [
+            {
+             "t": "81,9 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "\\infty"
+            }
+           ],
+           [
+            {
+             "t": "100 %"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le cas à retenir : un ROS de 3",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour répondre aux questions suivantes, il suffit de savoir qu'un rapport d'ondes stationnaires de 3 correspond à une réflexion de 25 % de l'énergie, c'est-à-dire que l'onde réfléchie transporte un quart de l'énergie de l'onde directe. En conséquence, seuls 75 % de l'énergie sont délivrés à l'extrémité de la ligne, par exemple à une antenne ou à une résistance de perte (donc non réfléchis)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "ROS de 3 : 25 % de la puissance est réfléchie, soit 25 W sur 100 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "ROS de 3 : un quart de la puissance est réfléchi."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "25 % est réfléchi, donc 75 % est délivré."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "ROS de 1 : rien n'est réfléchi."
+       }
+      ],
+      [
+       {
+        "t": "ROS de 2 : 11 % de la puissance est réfléchie."
+       }
+      ],
+      [
+       {
+        "t": "ROS de 3 : 25 % est réfléchi, 75 % est délivré."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ros_et_tos",
+     "titre": "Le TOS",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Distinguer le TOS du ROS et passer de l'un à l'autre."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un pourcentage",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, on emploie deux grandeurs voisines, qu'il ne faut pas confondre : le ROS et le "
+          },
+          {
+           "t": "TOS",
+           "b": true
+          },
+          {
+           "t": ", le taux d'ondes stationnaires."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur la ligne, l'onde directe a une tension "
+          },
+          {
+           "m": "U_d"
+          },
+          {
+           "t": " et l'onde réfléchie une tension "
+          },
+          {
+           "m": "U_r"
+          },
+          {
+           "t": ". Le TOS est le rapport des deux, donné en pour cent :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\textrm{TOS} = \\frac{U_r}{U_d}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sans réflexion, le TOS est de 0 %. Si tout est réfléchi, il est de 100 %."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-006"
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans la conversation, beaucoup de radioamateurs disent « TOS » pour parler du ROS. Regardez la valeur : un nombre à partir de 1 est un ROS, un pourcentage est un TOS."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Du TOS au ROS",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le TOS et le ROS décrivent la même chose. On passe de l'un à l'autre :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\textrm{ROS} = \\frac{1 + \\textrm{TOS}}{1 - \\textrm{TOS}}"
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\textrm{TOS} = \\frac{\\textrm{ROS} - 1}{\\textrm{ROS} + 1}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans ces formules, le TOS s'écrit en nombre décimal : 20 % devient 0,2."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-007"
+        },
+        {
+         "type": "question",
+         "id": "R2-008"
+        },
+        {
+         "type": "question",
+         "id": "R2-005"
+        }
+       ]
+      },
+      {
+       "titre": "Avec des puissances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un wattmètre donne des puissances, pas des tensions. La puissance varie comme le carré de la tension. Il faut donc prendre une racine carrée :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\textrm{TOS} = \\sqrt{\\frac{P_r}{P_d}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : pour un ROS de 3, le TOS est de 50 %. La puissance réfléchie est alors 0,5 × 0,5 = 0,25, soit 25 % de la puissance directe."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-009"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance que la charge reçoit est la différence entre la puissance directe et la puissance réfléchie."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-010"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "TOS : tension réfléchie sur tension directe, en pour cent."
+       }
+      ],
+      [
+       {
+        "t": "ROS = (1 + TOS) / (1 − TOS)."
+       }
+      ],
+      [
+       {
+        "t": "Avec des puissances, on prend la racine carrée du rapport."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "swr_3",
+     "titre": "Trouver le ROS à partir de l'impédance",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer un ROS à partir de la résistance de l'antenne."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les ondes stationnaires",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre la répartition de la tension d'une onde stationnaire sur une ligne. En certains points, la tension atteint un maximum "
+          },
+          {
+           "m": "U_\\mathrm{max}"
+          },
+          {
+           "t": ", en d'autres un minimum "
+          },
+          {
+           "m": "U_\\mathrm{min}"
+          },
+          {
+           "t": ". La distance entre deux maxima de tension voisins, ou entre deux minima de tension voisins, vaut à chaque fois "
+          },
+          {
+           "m": "\\frac{\\lambda}{2}"
+          },
+          {
+           "t": ". Le rapport de la tension maximale à la tension minimale permet lui aussi de déterminer le rapport d'ondes stationnaires :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "s = \\frac{U_{\\textrm{max}}}{U_{\\textrm{min}}}"
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-978",
+         "legende": [
+          {
+           "t": "Onde stationnaire"
+          }
+         ],
+         "description": "Tension le long d'une ligne : l'enveloppe passe par des maximums Umax et des minimums Umin. Deux maximums voisins sont distants de λ/2."
+        },
+        {
+         "type": "question",
+         "id": "R2-028"
+        }
+       ]
+      },
+      {
+       "titre": "Le rapport des résistances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Souvent, on trouve le ROS plus simplement encore. Si l'antenne se comporte comme une résistance pure, sans effet de bobine ni de condensateur, on compare cette résistance à l'impédance caractéristique de la ligne. On divise "
+          },
+          {
+           "t": "la plus grande valeur par la plus petite",
+           "b": true
+          },
+          {
+           "t": " : un ROS est toujours supérieur ou égal à 1."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec un câble de 50 Ω, une antenne de 100 Ω donne un ROS de 100 / 50 = 2. Une antenne de 10 Ω donne un ROS de 50 / 10 = 5."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-004"
+        },
+        {
+         "type": "question",
+         "id": "R2-002"
+        },
+        {
+         "type": "question",
+         "id": "R2-003"
+        },
+        {
+         "type": "question",
+         "id": "R2-030"
+        }
+       ]
+      },
+      {
+       "titre": "À vous de calculer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour répondre à la question suivante, souvenez-vous que la résistance d'un dipôle replié est de 240 Ω à 300 Ω."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un dipôle replié a 240 Ω à 300 Ω. 240 / 75 = 3,2 et 300 / 75 = 4."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "150 Ω / 50 Ω = 3."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-027"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "ROS = tension maximale / tension minimale sur la ligne."
+       }
+      ],
+      [
+       {
+        "t": "Avec une résistance pure : la plus grande des deux impédances divisée par la plus petite."
+       }
+      ],
+      [
+       {
+        "t": "Deux maximums de tension voisins sont distants de λ/2."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ros_trompeur",
+     "titre": "Un bon ROS peut tromper",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Tenir compte des pertes du câble pour lire un ROS."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une ligne qui cache le défaut",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'effet de l'atténuation de la ligne sur le ROS est trompeur. Plus une ligne a de pertes, plus le ROS mesuré à son entrée peut paraître petit, donc « bon ». Une ligne à pertes affaiblit en effet deux fois l'onde réfléchie : à l'aller, puis au retour."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Prenons une ligne dont l'extrémité est ouverte ou en court-circuit. "
+          },
+          {
+           "t": "Là-bas",
+           "b": true
+          },
+          {
+           "t": ", 100 % de l'énergie est réfléchie et le ROS est infini. Si la moitié de la puissance se perd à l'aller, puis encore la moitié au retour, il n'en revient que le quart. Un ROS-mètre placé du côté de l'émetteur indique donc un ROS de 3, ce qui correspond à 25 % de puissance réfléchie."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La ligne retire 3 dB à l'aller : 50 W arrivent au bout. Tout y est réfléchi, que la ligne soit ouverte ou en court-circuit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un ROS de 3 à l'entrée : 25 % de la puissance revient. Avec 3 dB de pertes à l'aller et 3 dB au retour, cela veut dire que tout est réfléchi à l'antenne. La ligne est bonne, puisque la charge fictive donne 1."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le calcul",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec une atténuation de 5 dB, l'onde perd 5 dB à l'aller et 5 dB au retour, soit 10 dB en tout. La puissance réfléchie qui revient à l'entrée n'est plus que le dixième de la puissance directe :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "s = \\frac{\\sqrt{1} + \\sqrt{0{,}1}}{\\sqrt{1} - \\sqrt{0{,}1}} \\approx 1{,}92"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le ROS paraît bon, alors qu'aucune antenne n'est raccordée !"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "5 dB à l'aller et 5 dB au retour : il revient un dixième de la puissance, d'où un ROS d'environ 1,92."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le câble plus long affaiblit davantage l'onde réfléchie. L'antenne n'est pas mieux adaptée pour autant."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Les pertes du câble font paraître le ROS meilleur qu'il n'est."
+       }
+      ],
+      [
+       {
+        "t": "L'onde réfléchie est affaiblie à l'aller et au retour."
+       }
+      ],
+      [
+       {
+        "t": "Pour juger l'antenne, mesurez près d'elle."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "swr_meter_1",
+     "titre": "Où placer le ROS-mètre",
+     "niveau": "E",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Choisir l'endroit de la mesure selon ce que l'on cherche."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "À quoi sert l'appareil",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un ROS-mètre (appareil de mesure d'ondes stationnaires, cf. figure ci-dessous) est utilisé sur les émetteurs pour vérifier l'adaptation de l'antenne et de la ligne d'alimentation à l'antenne. D'après sa construction, on l'appelle aussi "
+          },
+          {
+           "t": "pont de ROS",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-143",
+         "photo": true,
+         "legende": [
+          {
+           "t": "ROS-mètre à aiguilles croisées, aiguille de gauche pour la puissance directe et aiguille de droite pour la puissance réfléchie ; pour lire le ROS, on suit la courbe verte depuis le croisement des aiguilles"
+          }
+         ],
+         "description": "Appareil à deux aiguilles qui se croisent sur un cadran. Des courbes vertes donnent le ROS."
+        },
+        {
+         "type": "question",
+         "id": "EI401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un ROS-mètre juge l'adaptation de l'antenne et de sa ligne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le ROS-mètre compare l'onde directe et l'onde réfléchie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le ROS se mesure avec un pont de ROS, c'est-à-dire un ROS-mètre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-025"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme une ligne d'alimentation présente des pertes, et modifie donc aussi le rapport d'ondes stationnaires, l'endroit "
+          },
+          {
+           "t": "où",
+           "b": true
+          },
+          {
+           "t": " nous insérons un ROS-mètre a son importance."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pour juger l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si nous voulons mesurer la qualité de l'adaptation d'une antenne, nous devrions raccorder le ROS-mètre immédiatement avant l'antenne (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1051",
+         "legende": [
+          {
+           "t": "Position du ROS-mètre pour déterminer l'adaptation de l'antenne"
+          }
+         ],
+         "description": "Émetteur, filtre, câble de 15 m, boîte d'accord, ROS-mètre, antenne."
+        },
+        {
+         "type": "question",
+         "id": "EI404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Placé juste avant l'antenne, il n'est pas trompé par les pertes du câble."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pour juger toute l'installation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si, en revanche, ce qui nous intéresse est la qualité de l'adaptation d'un émetteur à l'ensemble de l'installation d'antenne (y compris les filtres et/ou boîtes d'accord éventuellement présents), nous devrions raccorder le ROS-mètre immédiatement après l'émetteur (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1052",
+         "legende": [
+          {
+           "t": "Position du ROS-mètre pour déterminer l'adaptation de l'ensemble de l'installation d'antenne"
+          }
+         ],
+         "description": "Émetteur, ROS-mètre, filtre, câble de 15 m, boîte d'accord, antenne."
+        },
+        {
+         "type": "question",
+         "id": "EI405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour juger toute l'installation, il se place juste après l'émetteur : au point 1."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Pour juger l'antenne : entre le câble et l'antenne."
+       }
+      ],
+      [
+       {
+        "t": "Pour juger toute l'installation : juste après l'émetteur."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "swr_meter_2",
+     "titre": "Dans un ROS-mètre",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Comprendre le rôle des deux coupleurs directifs."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le coupleur directif",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un ROS-mètre se compose en règle générale de deux coupleurs directifs. Familiarisons-nous d'abord avec leur principe de fonctionnement."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "coupleur directif",
+           "b": true
+          },
+          {
+           "t": " sert à prélever une petite partie d'un signal HF circulant dans une ligne d'alimentation. Sa particularité est qu'il peut distinguer, ce faisant, dans quel sens l'onde se propage sur la ligne. Pour cela, le signal est saisi de deux manières différentes. Un couplage capacitif fournit une tension "
+          },
+          {
+           "m": "U_C"
+          },
+          {
+           "t": ", qui dépend de la tension présente sur la ligne d'alimentation. Simultanément, le couplage inductif engendre une tension "
+          },
+          {
+           "m": "U_I"
+          },
+          {
+           "t": ", qui dépend du courant circulant dans la ligne d'alimentation. Le coupleur directif est dimensionné de telle sorte que les composantes du signal obtenues par voie capacitive et par voie inductive soient d'égale amplitude à ses sorties. Aux deux sorties, ces composantes sont toutefois combinées avec des signes différents."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une onde qui se propage dans un sens déterminé sur la ligne, par exemple de la gauche vers la droite comme le montre la figure ci-dessous, les tensions obtenues par voie capacitive et par voie inductive s'additionnent à l'une des sorties. À l'autre sortie, elles sont en opposition et s'annulent mutuellement dans le cas idéal. Le signal n'apparaît donc principalement qu'à l'une des deux sorties."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1109",
+         "legende": [
+          {
+           "t": "Coupleur directif, l'onde se propage de la gauche vers la droite"
+          }
+         ],
+         "description": "Onde vers la droite. Une ligne est couplée à une ligne voisine par trois condensateurs et par induction. À une sortie, les tensions UC et UI s'ajoutent, à l'autre elles s'opposent."
+        }
+       ]
+      },
+      {
+       "titre": "Quand l'onde revient",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si le sens de propagation de l'onde s'inverse, par exemple de la droite vers la gauche comme sur la figure ci-dessous, le sens du courant s'inverse lui aussi par rapport à la tension. La tension "
+          },
+          {
+           "m": "U_I"
+          },
+          {
+           "t": " obtenue par couplage inductif change alors de signe, tandis que la tension "
+          },
+          {
+           "m": "U_C"
+          },
+          {
+           "t": " obtenue par couplage capacitif suit la tension de la ligne."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1110",
+         "legende": [
+          {
+           "t": "Coupleur directif, l'onde se propage de la droite vers la gauche"
+          }
+         ],
+         "description": "Onde vers la gauche. Le courant est inversé, donc la tension UI aussi. Les deux sorties échangent leur rôle."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les deux sorties du coupleur directif se trouvent ainsi permutées : la sortie où les deux composantes s'additionnaient auparavant est maintenant très largement annulée, tandis qu'elles s'additionnent à l'autre sortie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De cette manière, un coupleur directif peut distinguer une "
+          },
+          {
+           "t": "onde directe",
+           "b": true
+          },
+          {
+           "t": ", en direction de l'antenne, d'une "
+          },
+          {
+           "t": "onde réfléchie",
+           "b": true
+          },
+          {
+           "t": ", en direction de l'émetteur."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Deux coupleurs opposés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette propriété des coupleurs directifs est mise à profit dans un "
+          },
+          {
+           "t": "appareil de mesure d'ondes stationnaires",
+           "b": true
+          },
+          {
+           "t": ", le "
+          },
+          {
+           "t": "ROS-mètre",
+           "b": true
+          },
+          {
+           "t": " : on mesure pour cela les tensions de sortie de deux coupleurs directifs insérés dans la ligne, exploités en sens opposés. Les tensions HF présentes aux sorties des coupleurs directifs sont redressées par des diodes, puis lissées. Il en résulte des tensions continues, que l'on peut afficher au moyen d'un instrument de mesure."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux coupleurs, montés en sens opposés : l'un mesure l'onde directe, l'autre l'onde réfléchie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le schéma",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre la constitution de principe d'un appareil de mesure d'ondes stationnaires à deux coupleurs directifs. Nous supposons ici que l'émetteur se trouve du côté gauche et l'antenne du côté droit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une ligne traverse tout le montage, avec de chaque côté une boucle de couplage, une diode et un indicateur : c'est un ROS-mètre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le conducteur supérieur fait partie de la ligne d'alimentation entre l'émetteur et l'antenne. Deux grandeurs y sont saisies : le couplage capacitif prélève une petite fraction de la tension HF ; le couplage inductif fournit simultanément une composante qui dépend du courant circulant dans la ligne d'alimentation."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le côté de la ligne de couplage qui ne sert pas à la mesure est fermé sur une "
+          },
+          {
+           "t": "résistance de terminaison",
+           "b": true
+          },
+          {
+           "t": ". Cette résistance correspond approximativement à l'impédance caractéristique "
+          },
+          {
+           "m": "Z_0"
+          },
+          {
+           "t": " de la ligne de couplage. La puissance HF qui y parvient est ainsi absorbée, et non renvoyée dans la ligne de couplage. De telles réflexions dégraderaient la séparation entre onde directe et onde réfléchie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces deux composantes du signal sont combinées dans le coupleur directif. Pour une onde qui va de l'émetteur vers l'antenne, elles s'additionnent dans l'un des deux coupleurs, tandis qu'elles s'annulent très largement dans l'autre. Pour une onde de sens opposé, c'est exactement l'inverse."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les deux parties du circuit, de constitution presque symétrique, peuvent ainsi saisir des sens de propagation différents :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "L'un des coupleurs directifs délivre un signal proportionnel à l'"
+           },
+           {
+            "t": "onde directe",
+            "b": true
+           },
+           {
+            "t": ", de l'émetteur vers l'antenne."
+           }
+          ],
+          [
+           {
+            "t": "L'autre coupleur directif délivre un signal proportionnel à l'"
+           },
+           {
+            "t": "onde réfléchie",
+            "b": true
+           },
+           {
+            "t": ", de l'antenne vers l'émetteur."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les signaux prélevés sont d'abord des tensions alternatives HF. Les diodes les redressent et les condensateurs les lissent. Il en résulte des tensions continues, que l'on peut afficher au moyen des deux mouvements d'un instrument à aiguilles croisées, ou mesurer par un microcontrôleur muni d'un convertisseur analogique-numérique. Les résistances ajustables servent au réglage, autrement dit à l'étalonnage de l'affichage. Elles sont à distinguer des résistances de terminaison des lignes de couplage, qui assurent une terminaison peu réfléchissante sur "
+          },
+          {
+           "m": "Z_0"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-499",
+         "legende": [
+          {
+           "t": "ROS-mètre à deux coupleurs directifs"
+          }
+         ],
+         "description": "Schéma d'un ROS-mètre : une ligne coaxiale, deux boucles de couplage symétriques, chacune avec une diode, un condensateur, une résistance, une résistance ajustable et un indicateur."
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un coupleur directif distingue le sens de l'onde."
+       }
+      ],
+      [
+       {
+        "t": "Un ROS-mètre en contient deux, montés en sens opposés."
+       }
+      ],
+      [
+       {
+        "t": "Des diodes redressent les tensions, qui sont ensuite affichées."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leitung_phasenverschiebung",
+     "titre": "Le déphasage d'une ligne",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Passer de la longueur d'une ligne au déphasage."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un retard dans la ligne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La propagation d'une onde électromagnétique se fait à la vitesse de la lumière. En espace libre, il s'agit de la vitesse de la lumière dans le vide ; dans un conducteur, nous devons tenir compte du coefficient de vélocité."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-442",
+         "legende": [
+          {
+           "t": "Câble coaxial de longueur définie"
+          }
+         ],
+         "description": "Un câble coaxial de 50 Ω entre deux paires de bornes, a à gauche et b à droite."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À l'intérieur d'un conducteur, il apparaît donc un retard temporel entre le début et la fin de la ligne, car la vitesse de propagation n'est pas infinie : si, lors de la transmission d'une oscillation sinusoïdale, la tension de crête positive est présente à un instant donné à une extrémité, elle n'apparaît qu'un peu plus tard à l'autre extrémité. Comme les oscillations sinusoïdales se répètent, nous exprimons ce retard sous forme d'un déphasage de 0° à 360°, 360° correspondant à une période d'oscillation. Du fait de la répétition de l'onde, 360° équivaut donc de nouveau à 0°."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De la longueur aux degrés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les questions suivantes, le coefficient de vélocité a déjà été pris en compte, puisqu'il y est question de la "
+          },
+          {
+           "t": "longueur électrique",
+           "b": true
+          },
+          {
+           "t": " d'un câble coaxial, alors que le câble est mécaniquement plus court. Nous pouvons donc convertir directement la longueur en déphasage exprimé en degrés : une longueur d'onde ("
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": ") correspond exactement à 360°, et les fractions de celle-ci à un déphasage proportionnellement plus petit."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Déphasage selon la longueur de la ligne",
+         "entete": [
+          [
+           {
+            "t": "Longueur"
+           }
+          ],
+          [
+           {
+            "t": "Déphasage"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "m": "\\lambda/4"
+            }
+           ],
+           [
+            {
+             "t": "90°"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "\\lambda/2"
+            }
+           ],
+           [
+            {
+             "t": "180°"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "3/4\\,\\lambda"
+            }
+           ],
+           [
+            {
+             "t": "270°"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "\\lambda"
+            }
+           ],
+           [
+            {
+             "t": "360°"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG407",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un quart de longueur d'onde : 360° / 4 = 90°."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG408",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une longueur d'onde entière : 360°, ce qui revient à 0°."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une longueur d'onde correspond à 360°."
+       }
+      ],
+      [
+       {
+        "t": "λ/2 : 180°. λ/4 : 90°."
+       }
+      ],
+      [
+       {
+        "t": "360° revient à 0°."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "lecherleitung",
+     "titre": "La ligne de Lecher",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir ce que devient un court-circuit au bout d'une ligne quart d'onde."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une ligne ouverte",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une "
+          },
+          {
+           "t": "ligne de Lecher",
+           "b": true
+          },
+          {
+           "t": " est constituée de deux conducteurs parallèles sur lesquels se forment des ondes HF stationnaires, par superposition de l'onde directe et de l'onde réfléchie. Son extrémité peut être soit ouverte, soit court-circuitée. Dans les deux cas apparaissent des répartitions caractéristiques du courant et de la tension, que l'on peut utiliser par exemple pour déterminer la longueur d'onde."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1112",
+         "legende": [
+          {
+           "t": "Ligne de Lecher à extrémité ouverte"
+          }
+         ],
+         "description": "Ligne à deux fils ouverte au bout. La tension y est maximale et le courant nul. Tous les quarts d'onde, R = 0 et R = ∞ alternent."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur une ligne de Lecher "
+          },
+          {
+           "t": "ouverte",
+           "b": true
+          },
+          {
+           "t": " à son extrémité, aucun courant ne peut circuler au bout de la ligne. Il s'y trouve donc un minimum de courant et, simultanément, un maximum de tension. De la loi d'Ohm"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R=\\frac{U}{I}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "il découle qu'en cet endroit le rapport de la tension au courant devient, de façon idéalisée, infiniment grand, soit "
+          },
+          {
+           "m": "R=\\infty"
+          },
+          {
+           "t": ". Le courant et la tension sont décalés spatialement l'un par rapport à l'autre de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": " le long de la ligne. À une distance de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": " de l'extrémité ouverte de la ligne se trouve donc un maximum de courant et, simultanément, un minimum de tension. Comme la tension y tend idéalement vers zéro, il vient d'après la loi d'Ohm "
+          },
+          {
+           "m": "R=0"
+          },
+          {
+           "t": ". Tous les "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": " suivants, maximum de courant et maximum de tension alternent. Après un trajet de "
+          },
+          {
+           "m": "\\frac{\\lambda}{2}"
+          },
+          {
+           "t": ", on retrouve la même répartition du courant et de la tension, comme le montre la figure ci-dessus."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une ligne en court-circuit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur une ligne de Lecher "
+          },
+          {
+           "t": "court-circuitée",
+           "b": true
+          },
+          {
+           "t": " à son extrémité, les deux conducteurs ne peuvent pas présenter de tension différente au bout de la ligne. Il y règne donc "
+          },
+          {
+           "m": "U=0"
+          },
+          {
+           "t": ". Il s'y trouve un minimum de tension et, simultanément, un maximum de courant. Avec "
+          },
+          {
+           "m": "R=\\frac{U}{I}"
+          },
+          {
+           "t": ", il vient donc, de façon idéalisée, "
+          },
+          {
+           "m": "R=0"
+          },
+          {
+           "t": ". À une distance de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": " du court-circuit se trouve en revanche un maximum de tension et, simultanément, un minimum de courant. Comme le courant y tend idéalement vers zéro, le rapport "
+          },
+          {
+           "m": "\\frac{U}{I}"
+          },
+          {
+           "t": " devient très grand et l'on a, de façon idéalisée, "
+          },
+          {
+           "m": "R=\\infty"
+          },
+          {
+           "t": ". Sur la ligne de Lecher court-circuitée aussi, les maxima de courant et de tension alternent tous les "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": ". Après un trajet de "
+          },
+          {
+           "m": "\\frac{\\lambda}{2}"
+          },
+          {
+           "t": ", on retrouve la même répartition du courant et de la tension, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1111",
+         "legende": [
+          {
+           "t": "Ligne de Lecher à extrémité court-circuitée"
+          }
+         ],
+         "description": "Ligne à deux fils en court-circuit au bout. Le courant y est maximal et la tension nulle. Tous les quarts d'onde, R = 0 et R = ∞ alternent."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence à laquelle une ligne de Lecher entre en résonance dépend pour l'essentiel de sa longueur. Si la longueur de la ligne change, sa fréquence de résonance change avec elle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG320",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus la ligne est longue, plus la fréquence de résonance est basse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une longueur de ligne de "
+          },
+          {
+           "m": "\\frac{\\lambda}{2}"
+          },
+          {
+           "t": ", la répartition du courant et de la tension se répète intégralement. Une impédance de charge placée au bout de la ligne se retrouve donc à l'entrée de la ligne avec la même valeur."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le quart d'onde ouvert",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un cas particulier spécialement important se présente lorsque la ligne de Lecher possède, à la fréquence considérée, une longueur électrique d'exactement "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": ". Comme nous l'avons vu sur les répartitions du courant et de la tension, un maximum de courant et un maximum de tension s'échangent sur un trajet de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": ". Une impédance élevée s'en trouve donc transformée en une impédance faible, et inversement."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur une ligne "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": " "
+          },
+          {
+           "t": "ouverte",
+           "b": true
+          },
+          {
+           "t": " à son extrémité, l'impédance au bout de la ligne est idéalement infiniment grande. Après un trajet de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": ", on trouve en revanche à l'entrée de la ligne un minimum de tension et un maximum de courant. L'impédance d'entrée est donc quasiment nulle ("
+          },
+          {
+           "m": "Z_\\mathrm{in} \\approx \\mathrm{0\\ \\Omega }"
+          },
+          {
+           "t": "). Une extrémité de ligne ouverte est ainsi transformée approximativement en un court-circuit par une ligne longue de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG411",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le quart d'onde inverse l'impédance : une extrémité ouverte devient presque un court-circuit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-025"
+        }
+       ]
+      },
+      {
+       "titre": "Le quart d'onde en court-circuit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Inversement, une ligne "
+          },
+          {
+           "t": "court-circuitée",
+           "b": true
+          },
+          {
+           "t": " à son extrémité présente au bout de la ligne l'impédance 0 Ω. Après un trajet de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": ", on trouve à l'entrée de la ligne un maximum de tension et un minimum de courant. L'impédance d'entrée y devient donc très grande ("
+          },
+          {
+           "m": "Z_\\mathrm{in} \\rightarrow \\infty"
+          },
+          {
+           "t": "). Un court-circuit au bout de la ligne est ainsi transformé approximativement en un circuit ouvert par une ligne longue de "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le comportement d'une ligne "
+            },
+            {
+             "m": "\\frac{\\lambda}{4}"
+            },
+            {
+             "t": " peut aussi se comparer à celui de circuits oscillants. Une ligne "
+            },
+            {
+             "m": "\\frac{\\lambda}{4}"
+            },
+            {
+             "t": " ouverte présente à son entrée une impédance très faible et s'y comporte à la manière d'un "
+            },
+            {
+             "t": "circuit oscillant série à la résonance",
+             "b": true
+            },
+            {
+             "t": ". Une ligne "
+            },
+            {
+             "m": "\\frac{\\lambda}{4}"
+            },
+            {
+             "t": " court-circuitée présente en revanche à son entrée une impédance très élevée et se comporte à la manière d'un "
+            },
+            {
+             "t": "circuit oscillant parallèle à la résonance",
+             "b": true
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-024"
+        }
+       ]
+      },
+      {
+       "titre": "Les guides d'ondes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aux très hautes fréquences, les pertes des lignes deviennent importantes. On emploie alors aussi des "
+          },
+          {
+           "t": "guides d'ondes",
+           "b": true
+          },
+          {
+           "t": " : des tubes métalliques creux, dans lesquels l'onde se propage sans conducteur intérieur. La section du tube doit être comparable à la longueur d'onde. C'est pourquoi on les rencontre surtout à partir de quelques gigahertz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Tous les quarts d'onde, haute et basse impédance alternent."
+       }
+      ],
+      [
+       {
+        "t": "Quart d'onde ouvert : impédance presque nulle à l'entrée."
+       }
+      ],
+      [
+       {
+        "t": "Quart d'onde en court-circuit : impédance très élevée à l'entrée."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "impedanztransformation",
+     "titre": "Adapter avec une ligne",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Transformer une impédance avec une ligne quart d'onde."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le quart d'onde inverse",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Toutes les antennes n'ont pas à leur point d'alimentation l'impédance voulue. Si elle s'écarte par exemple des 50 Ω usuels, il faut l'adapter pour transmettre la puissance avec le moins de pertes possible. On "
+          },
+          {
+           "t": "transforme",
+           "b": true
+          },
+          {
+           "t": " alors l'impédance existante en une autre. On emploie souvent :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "des transformateurs ;"
+           }
+          ],
+          [
+           {
+            "t": "des lignes quart d'onde ;"
+           }
+          ],
+          [
+           {
+            "t": "des réseaux d'adaptation à bobines et condensateurs."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une ligne quart d'onde "
+          },
+          {
+           "t": "inverse",
+           "b": true
+          },
+          {
+           "t": " l'impédance. Une résistance plus petite que l'impédance caractéristique de la ligne devient plus grande, et une résistance plus grande devient plus petite. Un court-circuit devient une très haute impédance. Une extrémité ouverte devient presque un court-circuit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG410",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La ligne est ouverte au bout. Un quart d'onde plus loin, l'impédance est voisine de 0 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG409",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La ligne est en court-circuit au bout. Un quart d'onde plus loin, l'impédance est très élevée."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La demi-onde recopie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec une ligne demi-onde, l'effet se produit deux fois et s'annule. On retrouve à l'entrée l'impédance placée au bout, "
+          },
+          {
+           "t": "quelle que soit",
+           "b": true
+          },
+          {
+           "t": " l'impédance caractéristique de la ligne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG412",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une demi-onde recopie l'impédance : 50 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG416",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une demi-onde recopie l'impédance : 70 Ω. Les 300 Ω du câble n'interviennent pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-026"
+        }
+       ]
+      },
+      {
+       "titre": "Le dipôle et sa ligne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Rappel : un dipôle demi-onde est alimenté en courant, donc à basse impédance. Un dipôle onde entière est alimenté en tension, donc à haute impédance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG413",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dipôle demi-onde : basse impédance. La ligne demi-onde la recopie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG414",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dipôle onde entière : haute impédance. La ligne demi-onde la recopie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG415",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dipôle onde entière : haute impédance. La ligne quart d'onde l'inverse."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Obtenir une valeur précise",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour obtenir une valeur précise, on choisit l'impédance caractéristique de la ligne quart d'onde. C'est la moyenne géométrique de la résistance de charge "
+          },
+          {
+           "m": "Z_A"
+          },
+          {
+           "t": " et de la résistance voulue à l'entrée "
+          },
+          {
+           "m": "Z_E"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z = \\sqrt{Z_E \\cdot Z_A}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG417",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "√(60 × 240) = √14 400 = 120 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG418",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "√(240 × 600) = √144 000 ≈ 380 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-001"
+        },
+        {
+         "type": "question",
+         "id": "R2-016"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut aussi chercher l'impédance d'entrée, quand la ligne est connue :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_E = \\frac{Z^2}{Z_A}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-015"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Ligne quart d'onde : elle inverse l'impédance."
+       }
+      ],
+      [
+       {
+        "t": "Ligne demi-onde : elle la recopie."
+       }
+      ],
+      [
+       {
+        "t": "Impédance de la ligne quart d'onde : racine du produit des deux impédances à relier."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "boite_accord",
+     "titre": "La boîte d'accord",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir ce que fait une boîte d'accord, et ce qu'elle ne fait pas."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le filtre en pi",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des bobines et des condensateurs servent souvent à adapter une impédance. On rencontre fréquemment le "
+          },
+          {
+           "t": "filtre en pi",
+           "b": true
+          },
+          {
+           "t": ". Il transforme l'impédance et agit en même temps comme un passe-bas, qui affaiblit les harmoniques. Il peut servir de "
+          },
+          {
+           "t": "boîte d'accord",
+           "b": true
+          },
+          {
+           "t": " d'antenne."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le nom « filtre en pi » vient de la disposition des composants sur le schéma, qui rappelle la lettre grecque π. Il n'a rien à voir avec le nombre π."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG406",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une bobine en série et un condensateur variable de chaque côté : c'est un filtre en pi, donc un passe-bas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Protéger l'émetteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une boîte d'accord placée près de l'émetteur lui présente l'impédance qu'il attend, en général 50 Ω. L'émetteur peut alors fournir toute sa puissance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-019"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sans cette adaptation, un étage final à transistors est en danger. Beaucoup d'émetteurs réduisent d'eux-mêmes leur puissance quand le ROS est élevé."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-029"
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La boîte d'accord n'agit que du côté de l'émetteur. Entre elle et l'antenne, le ROS sur le câble ne change pas, et les pertes qu'il entraîne non plus. Pour les supprimer, il faut adapter l'antenne elle-même."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-020"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le filtre en pi transforme l'impédance et affaiblit les harmoniques."
+       }
+      ],
+      [
+       {
+        "t": "La boîte d'accord présente à l'émetteur l'impédance qu'il attend."
+       }
+      ],
+      [
+       {
+        "t": "Elle ne change pas le ROS entre elle et l'antenne."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mantelwellen_1",
+     "titre": "Les ondes de gaine",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Savoir d'où viennent les ondes de gaine et comment les éviter."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une ligne qui ne rayonne pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lors du raccordement d'antennes, nous voulons obtenir que seule l'antenne rayonne ou capte des signaux, mais pas la ligne d'alimentation elle-même, qui pourrait être posée dans la maison. Les lignes blindées, par exemple les câbles coaxiaux, s'y prêtent bien, car dans le cas idéal elles ne rayonnent ni ne captent elles-mêmes d'ondes électromagnétiques, mais conduisent le signal à travers le câble en l'isolant du monde extérieur (donc par exemple de l'installation électrique de la maison)."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour que le blindage d'un câble coaxial remplisse effectivement la fonction souhaitée, une "
+            },
+            {
+             "t": "condition",
+             "b": true
+            },
+            {
+             "t": " doit être remplie : le courant dans le conducteur intérieur doit être exactement opposé au courant dans le conducteur extérieur, et les deux courants doivent avoir la même valeur. Dans ce cas, un champ n'apparaît qu'entre les deux conducteurs, et l'environnement du câble n'est pas influencé. Le conducteur extérieur ne présente alors précisément aucune tension haute fréquence par rapport à la terre."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Inversement, cela signifie aussi : si le conducteur extérieur présente une tension haute fréquence par rapport à la terre, alors les courants dans les deux conducteurs ne sont pas égaux et opposés et le câble coaxial rayonne."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les courants dans le câble coaxial devraient donc être symétriques (même valeur mais signe opposé, donc sens opposé) et les tensions par rapport à la terre devraient être "
+            },
+            {
+             "t": "asymétriques",
+             "b": true
+            },
+            {
+             "t": " (seul le conducteur intérieur porte une tension par rapport à la terre)."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le courant de gaine",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on raccorde une antenne symétrique, par exemple un dipôle demi-onde, à un câble coaxial, il peut arriver que le câble coaxial rayonne malgré le blindage ! Cela tient au fait que des courants haute fréquence peuvent circuler à la surface de la face externe du conducteur extérieur métallique, accompagnés d'un champ électromagnétique autour de l'isolation extérieure. Nous appelons cet effet "
+          },
+          {
+           "t": "ondes de gaine",
+           "b": true
+          },
+          {
+           "t": ", qui peuvent aussi bien perturber d'autres appareils de la maison à l'émission que provoquer des perturbations de réception, car le câble coaxial devient en quelque sorte une partie de l'antenne et les influences perturbatrices présentes dans la maison peuvent ainsi être plus facilement captées par l'appareil radio. Les courants de gaine supplémentaires « manquent » alors sur l'un des deux brins du dipôle, ce qui provoque en outre une déformation de la caractéristique de directivité."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le câble devient une partie de l'antenne. Il rayonne dans la maison et y capte des parasites."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG406",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même avec la bonne impédance, il manque un symétriseur : l'antenne est symétrique, le câble ne l'est pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trois surfaces dans un câble",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre clairement comment une partie du courant, qui devrait en réalité s'écouler dans le brin du dipôle, revient par le blindage du câble coaxial."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-633",
+         "legende": [
+          {
+           "t": "Ondes de gaine"
+          }
+         ],
+         "description": "Coupe d'un câble coaxial relié à un dipôle. Le courant I1 circule dans le conducteur intérieur et, en sens opposé, sur la face interne du blindage. Sur la face externe descend le courant de gaine I3. Le second brin ne reçoit que I2 = I1 − I3."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les courants de gaine circulent effectivement en grande partie à la surface du conducteur extérieur. Cela tient à ce qu'on appelle l'"
+          },
+          {
+           "t": "effet de peau",
+           "b": true
+          },
+          {
+           "t": ", qui fait que les courants haute fréquence circulent en grande partie à la surface des conducteurs métalliques. On peut donc aussi se représenter un câble coaxial comme un système à trois conducteurs :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "la face externe du conducteur intérieur"
+           }
+          ],
+          [
+           {
+            "t": "la face interne du conducteur extérieur"
+           }
+          ],
+          [
+           {
+            "t": "la face externe du conducteur extérieur"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le courant sur la face externe du conducteur intérieur et le courant sur la face interne du conducteur extérieur ont toujours la même valeur et sont de sens opposés ("
+          },
+          {
+           "m": "I_1"
+          },
+          {
+           "t": "). Le courant sur la face externe du conducteur extérieur ("
+          },
+          {
+           "m": "I_3"
+          },
+          {
+           "t": ") constitue le courant de gaine."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "I3 circule sur la face extérieure du blindage : c'est le courant de gaine."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le symétriseur (balun)",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut empêcher les ondes de gaine, par exemple, en utilisant un dispositif dit "
+          },
+          {
+           "t": "symétriseur",
+           "b": true
+          },
+          {
+           "t": ", un balun, pour relier le câble coaxial et l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le mot "
+            },
+            {
+             "t": "balun",
+             "b": true
+            },
+            {
+             "t": " est composé des mots anglais « balanced » et « unbalanced », puisqu'il s'agit de relier un côté symétrique (par exemple une antenne symétrique) à un côté asymétrique (le câble coaxial, dans lequel idéalement seul le conducteur intérieur présente une tension par rapport à la terre)."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG407",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il relie un câble asymétrique à une antenne symétrique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-017"
+        }
+       ]
+      },
+      {
+       "titre": "La ferrite",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre forme de construction d'un balun consiste à enrouler un câble coaxial autour d'un noyau de ferrite. Cela constitue une "
+          },
+          {
+           "t": "self à compensation de courant",
+           "b": true
+          },
+          {
+           "t": " et on l'appelle aussi "
+          },
+          {
+           "t": "bloqueur d'ondes de gaine",
+           "b": true
+          },
+          {
+           "t": ". Pour les signaux en mode différentiel, elle a une faible impédance, car, lorsque le courant dans le conducteur intérieur est l'inverse de celui du conducteur extérieur, il n'y a pas d'interaction notable avec le matériau en ferrite. Pour les ondes de gaine, en revanche, le montage agit comme une bobine (avec pertes)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-325",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Bloqueur d'ondes de gaine"
+          }
+         ],
+         "description": "Un câble coaxial dont quelques spires sont enroulées sur un anneau de ferrite."
+        },
+        {
+         "type": "question",
+         "id": "EG408",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La ferrite s'oppose au courant de gaine et laisse passer le signal utile."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un courant sur la face extérieure du blindage fait rayonner le câble."
+       }
+      ],
+      [
+       {
+        "t": "Cela arrive quand une antenne symétrique est reliée directement au câble."
+       }
+      ],
+      [
+       {
+        "t": "Remèdes : un symétriseur (balun) ou du câble enroulé sur une ferrite."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mantelwellen_2",
+     "titre": "Bloquer les ondes de gaine",
+     "niveau": "A",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Comprendre la self à compensation de courant."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Mode commun, donc onde de gaine",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Idéalement, les courants circulant dans le conducteur intérieur et dans le conducteur extérieur d'un câble coaxial sont exactement d'égale intensité et de sens opposés. Leur somme est donc nulle et l'on parle alors d'un "
+          },
+          {
+           "t": "signal en mode différentiel",
+           "b": true
+          },
+          {
+           "t": " pur. C'est exactement dans ce cas qu'aucune onde de gaine n'apparaît."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la somme du signal est en revanche différente de zéro, on est en présence de ce que l'on appelle un "
+          },
+          {
+           "t": "signal en mode commun",
+           "b": true
+          },
+          {
+           "t": ". La composante de mode commun d'un courant dans le câble coaxial circule toujours sur la face extérieure du conducteur extérieur ; c'est donc un courant de gaine, avec l'onde de gaine associée tout autour du câble coaxial."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG425",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un courant de mode commun circule toujours sur la face extérieure du blindage."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La self à compensation de courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un câble coaxial bobiné autour d'un noyau de ferrite convient à la suppression des ondes de gaine. C'est une forme de ce que l'on appelle la "
+          },
+          {
+           "t": "self à compensation de courant",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une self de choc est une bobine destinée à bloquer les courants haute fréquence. La self à compensation de courant est une forme de construction de la self de choc, dans laquelle deux enroulements distincts sont bobinés sur le même noyau magnétique. La self à compensation de courant est câblée de telle sorte que les signaux en mode différentiel, c'est-à-dire les signaux pour lesquels le courant dans l'un des enroulements est exactement opposé à celui de l'autre enroulement, tout en présentant par ailleurs la même intensité, n'induisent aucun champ magnétique dans le noyau. La self à compensation de courant laisse donc passer sans entrave les signaux en mode différentiel. Les composantes de mode commun, en revanche, par exemple les courants qui circulent uniquement sur le conducteur extérieur et donc uniquement dans un seul enroulement, sont bloquées par l'inductance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG426",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les courants opposés s'annulent dans le noyau et passent. Les courants de mode commun rencontrent une forte inductance."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le transformateur d'isolement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un transformateur d'isolement HF constitue une alternative à la self à compensation de courant. Comme l'enroulement primaire et l'enroulement secondaire ne sont pas reliés entre eux, un courant qui entre dans le transformateur d'isolement par l'un des pôles doit (au moins approximativement) en ressortir avec la même intensité par l'autre pôle. Une composante de mode commun est ainsi exclue."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Comme une capacité apparaît entre les spires de la bobine d'un transformateur d'isolement et que la bobine forme également une capacité vis-à-vis de l'autre bobine, un transformateur d'isolement ne supprime pas non plus complètement la composante de mode commun d'un signal."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux enroulements ne se touchent pas : le courant de mode commun ne passe pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "D'où viennent les ondes de gaine",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'un câble coaxial est exempt de signaux HF de mode commun, le conducteur extérieur ne présente aucune tension haute fréquence par rapport à la terre. Cela tient à ce que, pour un signal en mode différentiel, c'est-à-dire pour des courants opposés dans le conducteur intérieur et le conducteur extérieur, un champ électrique se forme exclusivement entre le conducteur intérieur et le conducteur extérieur. Vu de l'extérieur, les effets des deux courants s'annulent, puisque leur somme est nulle. La présence d'ondes de gaine est donc directement liée à la présence de tensions HF sur le conducteur extérieur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De telles tensions apparaissent par exemple quand on raccorde une antenne symétrique au câble, car au point d'alimentation, chaque brin du dipôle présente une tension par rapport à la terre. Si nous relions chacun des brins à l'un des conducteurs du câble coaxial, le conducteur extérieur présentera lui aussi une tension par rapport à la terre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes bien mises à la terre, en revanche, par exemple une antenne ground-plane comportant de nombreux radians bien accordés ou enterrés, présentent au point d'alimentation des radians une tension quasi nulle par rapport à la terre. Les antennes ground-plane mal mises à la terre peuvent en revanche être sensibles aux ondes de gaine."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre façon dont les ondes de gaine peuvent apparaître est le couplage sans contact dans le blindage du câble coaxial. Si l'on fait par exemple cheminer un câble d'alimentation parallèlement à un brin de dipôle, il se produit un couplage par le champ proche électromagnétique de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG427",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois causes : une antenne symétrique, une mauvaise mise à la terre, ou un câble trop près de l'antenne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Onde de gaine : signal de mode commun sur le blindage."
+       }
+      ],
+      [
+       {
+        "t": "La self à compensation de courant bloque le mode commun et laisse passer le mode différentiel."
+       }
+      ],
+      [
+       {
+        "t": "Un transformateur d'isolement HF a le même effet."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "balun_de_tension",
+     "titre": "Le balun de tension",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Calculer l'impédance transformée par un balun 1:4."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un transformateur qui symétrise",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les antennes parfaitement symétriques, on peut employer un "
+          },
+          {
+           "t": "balun de tension",
+           "b": true
+          },
+          {
+           "t": ", afin de symétriser les courants dans le câble coaxial. Une forme de construction appréciée est l'autotransformateur, dans lequel le câble coaxial est raccordé au milieu et à l'extrémité d'une bobine, l'antenne étant reliée aux deux extrémités de la bobine."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec cette forme de construction, on obtient, outre la symétrisation recherchée, un doublement de la tension ("
+          },
+          {
+           "m": "m = 2"
+          },
+          {
+           "t": ") ainsi qu'une division par deux du courant, ce qui correspond à une transformation d'impédance 1:4. Il convient donc de raccorder à un câble coaxial de 50 Ω une antenne présentant, autant que possible, une résistance d'alimentation de 200 Ω."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG421",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le câble est sur 8 spires, l'antenne sur 16. Rapport de 2, donc 4 en impédance : 50 Ω × 4 = 200 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG422",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Entre a et m, il y a la moitié des spires : l'impédance est divisée par 4, soit 50 Ω."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Ses limites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette forme de construction n'est cependant apte à supprimer les ondes de gaine que si l'antenne raccordée se comporte effectivement de façon symétrique et n'est pas chargée de façon asymétrique du fait de l'environnement."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tous les composants destinés à supprimer les ondes de gaine ont ceci en commun qu'un couplage « sans contact » par les champs proches électromagnétiques des antennes peut malgré tout se produire directement sur le blindage du coaxial, c'est-à-dire en aval du bloqueur d'ondes de gaine. Un second bloqueur d'ondes de gaine supplémentaire, placé à une certaine distance de l'antenne, peut alors être utile."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG428",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "I3 est un courant de gaine. Une self de mode commun le freine."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG429",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un arbre ou un mur près d'un seul brin rompt la symétrie. Le câble peut aussi capter le champ de l'antenne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Deux fois plus de spires : tension × 2, impédance × 4."
+       }
+      ],
+      [
+       {
+        "t": "Le balun de tension suppose une antenne bien symétrique."
+       }
+      ],
+      [
+       {
+        "t": "Le câble peut encore capter le champ de l'antenne : un second bloqueur aide parfois."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "umwegleitung",
+     "titre": "La ligne de déphasage",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Comprendre le symétriseur à ligne demi-onde."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une demi-onde de détour",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre façon de supprimer les ondes de gaine est d'utiliser une ligne de déphasage "
+          },
+          {
+           "m": "\\lambda / 2"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG420",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une ligne de déphasage ou un balun rend l'alimentation symétrique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-562",
+         "legende": [
+          {
+           "t": "Ligne de déphasage"
+          }
+         ],
+         "description": "Un dipôle replié dont les deux bornes sont reliées par une boucle de câble coaxial longue d'une demi-onde électrique."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le fonctionnement d'une telle ligne de déphasage est expliqué ci-après."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne symétrique a besoin, en ses deux points de raccordement, d'une tension HF par rapport à la terre. Les tensions doivent alors être d'égale valeur absolue, mais de signe opposé, donc déphasées de 180°."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un tel déphasage peut être obtenu au moyen d'une ligne de déphasage "
+          },
+          {
+           "m": "\\lambda / 2"
+          },
+          {
+           "t": ". On peut ainsi, par exemple, raccorder "
+          },
+          {
+           "t": "les deux",
+           "b": true
+          },
+          {
+           "t": " points de raccordement d'un dipôle replié au conducteur intérieur, l'un des points de raccordement étant relié en aval d'une ligne de déphasage, qui produit un déphasage de 180°."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le blindage du câble coaxial est alors au potentiel de la terre et aucune onde de gaine n'apparaît."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG423",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un dipôle replié, avec une boucle de câble d'une demi-onde. De 240 Ω à 60 Ω : l'impédance est divisée par 4."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pourquoi un rapport de 4",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il faut toutefois prendre garde aux impédances. Bien que la ligne de déphasage ne transforme pas directement l'impédance, le raccordement d'une antenne de cette manière entraîne malgré tout une transformation de l'impédance. L'antenne doit présenter une impédance quatre fois plus élevée que le câble coaxial pour que l'adaptation soit réalisée. Cela tient à ce que chaque point de raccordement de l'antenne ne présente que la moitié de la résistance par rapport à la terre, alors que les deux points de raccordement sont reliés en parallèle, c'est-à-dire tous deux au conducteur intérieur."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le raccordement du blindage du coaxial",
+             "b": true
+            },
+            {
+             "t": " au point milieu du dipôle replié est facultatif et répond souvent à des raisons mécaniques (il permet par exemple de relier électriquement le dipôle replié à un support métallique mis à la terre)."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG424",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Chaque borne présente la moitié de 240 Ω, soit 120 Ω. Les deux sont en parallèle sur le conducteur intérieur : 60 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-018"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une ligne demi-onde déphase de 180° : les deux bornes de l'antenne reçoivent des tensions opposées."
+       }
+      ],
+      [
+       {
+        "t": "L'impédance est divisée par 4 : 240 Ω deviennent 60 Ω."
        }
       ]
      ]

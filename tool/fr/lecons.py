@@ -22,6 +22,7 @@ from lecons_antennes import LECONS as ANTENNES
 from lecons_composants import LECONS as COMPOSANTS
 from lecons_emetteurs import LECONS as EMETTEURS
 from lecons_filtres import LECONS as FILTRES
+from lecons_lignes import LECONS as LIGNES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_rayonnement import LECONS as RAYONNEMENT
@@ -209,6 +210,19 @@ CHAPITRES = [
                    'aequivalente_isotrope_strahlungsleistung_eirp_2',
                    'eirp_dipole', 'effektive_strahlungsleistung_erp_2',
                    'nahfeld'],
+    },
+    {
+        'titre': 'Lignes et ROS',
+        'icone': 'settings_ethernet',
+        'lecons': ['uebertragungsleitungen', 'koaxsteckverbinder',
+                   'uebertragungsleitungen_2', 'kabeldaempfung_1',
+                   'uebertragungsleitungen_3', 'wellenwiderstand',
+                   'vitesse_dans_le_cable', 'swr', 'swr_2', 'ros_et_tos',
+                   'swr_3', 'ros_trompeur', 'swr_meter_1', 'swr_meter_2',
+                   'leitung_phasenverschiebung', 'lecherleitung',
+                   'impedanztransformation', 'boite_accord',
+                   'mantelwellen_1', 'mantelwellen_2', 'balun_de_tension',
+                   'umwegleitung'],
     },
 ]
 
@@ -1919,3 +1933,4 @@ LECONS.update(RECEPTEURS)
 LECONS.update(EMETTEURS)
 LECONS.update(ANTENNES)
 LECONS.update(RAYONNEMENT)
+LECONS.update(LIGNES)

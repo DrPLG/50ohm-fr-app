@@ -43,6 +43,7 @@ CORR=[
  ("NG402","La puissance isotrope rayonnée équivalente EIRP (Equivalent Isotropic Radiated Power) est","La puissance isotrope rayonnée équivalente (PIRE) est"),
  ("AG502","l'ERP (Effective Radiated Power)","la PAR"),("AG501","(ERP) est …","(PAR) est…"),
  ("AK104","d'atténuation$ D$","d'atténuation $D$"),
+ ("EG405","la mesure du courant lors du SWR","mesurer le courant pendant la mesure du ROS"),
  ("AG218","entre un beam","entre une antenne directive"),("AG218","beam vers","antenne directive vers"),("AG218","pour le beam","pour l'antenne directive"),
  ("AC304","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),
 ]
@@ -73,6 +74,8 @@ def texte(k,s):
     for i,(id_,a,b) in enumerate(CORR):
         if id_==k and a in s: s=s.replace(a,b); VU.add(i)
     for a,b in MOTS: s=s.replace(a,b)
+    s=s.replace('pont de mesure SWR','pont de ROS')
+    s=re.sub(r'\bSWR\b','ROS',s)
     s=re.sub(r'\bERP\b','PAR',s)  # sigles français : PIRE et PAR
     s=re.sub(r'^Calcule ','Calculez ',s); s=re.sub(r'  +',' ',s).strip()
     s=re.sub(r' ?\.\.\.(?=$| )','…',s)

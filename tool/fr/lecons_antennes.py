@@ -476,7 +476,7 @@ LECONS = {
              "antenne Groundplane", REPLIE],
         ],
         'remplacer': [
-            ["respectivement un SWR aussi bas que possible",
+            ["respectivement un ROS aussi bas que possible",
              "c'est-à-dire pour un ROS (rapport d'ondes stationnaires) aussi "
              "bas que possible"],
             [", comme nous allons le voir", ""],

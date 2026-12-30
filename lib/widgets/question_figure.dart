@@ -10,6 +10,8 @@ bool figureNeedsTrueColours(String id) =>
     id.startsWith('T2-') || _colourFigures.contains(id);
 
 const _colourFigures = {
+  'cours-1109',
+  'cours-1110',
   'cours-886',
   'cours-935',
   'cours-936',

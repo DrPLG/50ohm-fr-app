@@ -166,7 +166,9 @@ void main() {
           final answer = find.byKey(ValueKey('$id-a'));
           await tester.ensureVisible(answer);
           await tester.pumpAndSettle();
-          await tester.tap(answer);
+          // Près du haut : une réponse longue peut dépasser l’écran.
+          await tester.tapAt(
+              tester.getTopLeft(answer) + const Offset(30, 20));
           await tester.pumpAndSettle();
         }
         expect(tester.takeException(), isNull,
