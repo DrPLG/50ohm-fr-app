@@ -5,8 +5,17 @@ import 'package:flutter_svg/flutter_svg.dart';
 
 const _pngFigures = {'NE209_q', 'NF101_q', 'NF102_q', 'NF103_q', 'NG302_q'};
 
-/// Code des couleurs des résistances : une inversion fausserait les couleurs.
-bool figureNeedsTrueColours(String id) => id.startsWith('T2-');
+/// Figures dont les couleurs ont un sens : une inversion les fausserait.
+bool figureNeedsTrueColours(String id) =>
+    id.startsWith('T2-') || _colourFigures.contains(id);
+
+const _colourFigures = {
+  'cours-665',
+  'cours-666',
+  'cours-667',
+  'cours-681',
+  'cours-1013'
+};
 
 const _invert = ColorFilter.matrix(<double>[
   -1, 0, 0, 0, 255, //

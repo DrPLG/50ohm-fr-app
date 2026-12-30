@@ -5,6 +5,2397 @@
    "icone": "power",
    "lecons": [
     {
+     "id": "spannung",
+     "titre": "La tension électrique",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Savoir ce qu'est une tension et passer des volts aux millivolts ou aux kilovolts."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Qu'est-ce qu'une tension ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on sépare volontairement des charges positives et négatives, par exemple dans une pile, ces charges cherchent à se rejoindre. Il existe alors une tension électrique, par exemple entre les pôles de la pile. La tension électrique se mesure dans l'unité volt, abrégée V."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "person",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'unité volt est nommée d'après le physicien italien "
+            },
+            {
+             "t": "Alessandro Volta",
+             "b": true
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'ampère mesure l'intensité, l'ohm la résistance et l'ampère-heure la quantité d'électricité d'une batterie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les grandes tensions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En radiotechnique, on rencontre des tensions aussi bien très grandes que très petites. Les préfixes d'unités nous aident à exprimer les grandes valeurs : 1 kV signifie 1 000 V. Les préfixes d'unités les plus importants sont présentés dans le tableau ci-dessous à partir de l'unité volt."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Écriture abrégée des grandes tensions",
+         "entete": [
+          [
+           {
+            "t": "Désignation"
+           }
+          ],
+          [
+           {
+            "t": "Abr."
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "1 kilovolt"
+            }
+           ],
+           [
+            {
+             "t": "1 kV"
+            }
+           ],
+           [
+            {
+             "t": "1 000 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 mégavolt"
+            }
+           ],
+           [
+            {
+             "t": "1 MV"
+            }
+           ],
+           [
+            {
+             "t": "1 000 000 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 gigavolt"
+            }
+           ],
+           [
+            {
+             "t": "1 GV"
+            }
+           ],
+           [
+            {
+             "t": "1 000 000 000 V"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les petites tensions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Mais il existe aussi des préfixes d'unités pour les très petites valeurs. Nous connaissons cela par exemple avec le millilitre (mL) : 1 litre équivaut à 1 000 mL. Les préfixes d'unités les plus importants sont présentés dans le tableau ci-dessous à partir de l'unité volt. 1 mV est par exemple identique à 0,001 V. Inversement, 1 000 mV correspondent exactement à 1 V."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Écritures abrégées des petites tensions",
+         "entete": [
+          [
+           {
+            "t": "Désignation"
+           }
+          ],
+          [
+           {
+            "t": "Abréviation"
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "1 microvolt"
+            }
+           ],
+           [
+            {
+             "t": "1 µV"
+            }
+           ],
+           [
+            {
+             "t": "0,000001 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 millivolt"
+            }
+           ],
+           [
+            {
+             "t": "1 mV"
+            }
+           ],
+           [
+            {
+             "t": "0,001 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 volt"
+            }
+           ],
+           [
+            {
+             "t": "1 V"
+            }
+           ],
+           [
+            {
+             "t": "1 V"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De l'antenne à la ligne électrique",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Exemples de tensions",
+         "entete": [
+          [
+           {
+            "t": "Source de tension"
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Entrée de récepteur"
+            }
+           ],
+           [
+            {
+             "t": "10 µV = 0,00001 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Microphone"
+            }
+           ],
+           [
+            {
+             "t": "200 mV = 0,2 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Pile"
+            }
+           ],
+           [
+            {
+             "t": "1,5 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Prise de courant"
+            }
+           ],
+           [
+            {
+             "t": "230 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Antenne chargée électrostatiquement"
+            }
+           ],
+           [
+            {
+             "t": "1,5 kV = 1 500 V"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Ligne à très haute tension"
+            }
+           ],
+           [
+            {
+             "t": "380 kV = 380 000 V"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Examinons quelques exemples de grandes et de petites tensions. Une tension particulièrement petite est présente à une antenne lors de la réception. Les ondes radio captées sont si faibles que les oscillations électriques ne présentent qu'une tension d'environ 10 µV. Quand nous parlons dans un microphone, des tensions déjà un peu plus élevées apparaissent, d'environ 200 mV."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un peu plus grande est la tension habituellement présente aux bornes d'une pile, par exemple 1,5 V ou 9 V. Encore un peu plus grande est la tension aux prises de courant domestiques. Elle atteint déjà 230 V. Par temps d'orage ou de pluie, une antenne peut se charger électriquement. Une tension de par exemple 1,5 kV peut alors y être présente. Des tensions particulièrement élevées se trouvent sur les lignes à haute tension du réseau électrique. On peut y rencontrer jusqu'à 380 kV."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour l'exercice suivant, nous devons nous rappeler que 1 V est identique à 1 000 mV. L'exercice devrait alors être facile à résoudre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 V = 1 000 mV, donc 4,2 V = 4 200 mV."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une tension "
+       },
+       {
+        "t": "U",
+        "i": true
+       },
+       {
+        "t": " existe entre deux points. Elle se mesure en volts (V)."
+       }
+      ],
+      [
+       {
+        "t": "1 kV = 1 000 V et 1 MV = 1 000 000 V."
+       }
+      ],
+      [
+       {
+        "t": "1 V = 1 000 mV et 1 mV = 1 000 µV."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "strom",
+     "titre": "Le courant électrique",
+     "niveau": "N",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Savoir ce qu'est l'intensité d'un courant et convertir des milliampères en ampères."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Qu'est-ce qu'un courant ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dès que l'on raccorde un consommateur électrique, comme une lampe, aux deux pôles d'une source de tension, les charges électriques séparées se mettent en mouvement. Nous appelons cela un "
+          },
+          {
+           "t": "circuit électrique fermé",
+           "b": true
+          },
+          {
+           "t": ", dans lequel circule un courant électrique. Selon la grandeur de la tension et le type de consommateur raccordé, il circule plus ou moins de courant. Nous parlons de l'"
+          },
+          {
+           "t": "intensité du courant électrique",
+           "b": true
+          },
+          {
+           "t": ", exprimée dans l'unité ampère, abrégée A."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "person",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'unité ampère est nommée d'après le physicien et mathématicien français "
+            },
+            {
+             "t": "André-Marie Ampère",
+             "b": true
+            },
+            {
+             "t": ", qui a expliqué scientifiquement la tension électrique et le courant électrique dans les années 1820."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le volt mesure la tension, l'ohm la résistance et l'ampère-heure la quantité d'électricité d'une batterie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Petits et grands courants",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Examinons à nouveau quelques exemples : dans une diode électroluminescente (LED) circule par exemple un courant de 5 mA. Pour un émetteur-récepteur en réception, on atteint déjà par exemple 900 mA, soit presque un ampère. Dans un émetteur-récepteur en émission peut circuler un courant nettement plus important, par exemple 21 A."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Exemples de courants",
+         "entete": [
+          [
+           {
+            "t": "Consommateur"
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Diode électroluminescente (LED)"
+            }
+           ],
+           [
+            {
+             "t": "5 mA = 0,005 A"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Émetteur-récepteur en réception"
+            }
+           ],
+           [
+            {
+             "t": "900 mA = 0,9 A"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Émetteur-récepteur en émission"
+            }
+           ],
+           [
+            {
+             "t": "21 A"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour résoudre l'exercice suivant, nous devons bien comprendre que 1 mA est identique à 0,001 A. Mais en le résolvant, il faut faire attention à ne pas s'embrouiller avec les zéros après la virgule : si 1 mA est identique à 0,001 A, alors 10 mA est identique à 0,010 A. Par conséquent, 40 mA vaut 0,040 A. En fin de compte, 42 mA correspond donc à 0,042 A."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On divise par 1000, donc la virgule recule de trois rangs : 42 mA = 0,042 A."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "L'intensité "
+       },
+       {
+        "t": "I",
+        "i": true
+       },
+       {
+        "t": " du courant se mesure en ampères (A)."
+       }
+      ],
+      [
+       {
+        "t": "Le courant ne circule que dans un circuit fermé."
+       }
+      ],
+      [
+       {
+        "t": "1 A = 1 000 mA, donc 1 mA = 0,001 A."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leiter_nichtleiter",
+     "titre": "Conducteurs et non-conducteurs",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Distinguer conducteurs, isolants et semi-conducteurs, et retenir les matériaux à connaître."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois groupes de matériaux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous classons les matériaux en trois groupes : "
+          },
+          {
+           "t": "conducteurs",
+           "b": true
+          },
+          {
+           "t": ", "
+          },
+          {
+           "t": "non-conducteurs",
+           "b": true
+          },
+          {
+           "t": " et "
+          },
+          {
+           "t": "semi-conducteurs",
+           "b": true
+          },
+          {
+           "t": ". Les conducteurs sont des matériaux capables de conduire le courant électrique. Les non-conducteurs sont au contraire des matériaux qui ne conduisent pas le courant électrique, mais agissent comme des "
+          },
+          {
+           "t": "isolants",
+           "b": true
+          },
+          {
+           "t": ". Les semi-conducteurs, quant à eux, sont des matériaux qui ne conduisent le courant électrique que dans certaines conditions."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les bons conducteurs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Examinons d'abord les conducteurs d'un peu plus près. Beaucoup de conducteurs sont des métaux. Par exemple, les paratonnerres sont en acier et les lignes à haute tension en acier ou en aluminium. Mais l'eau salée peut aussi conduire le courant. Certains conducteurs conduisent mieux le courant que d'autres. Le tableau ci-dessous présente les matériaux conducteurs les plus courants, classés par ordre décroissant de conductivité."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La "
+            },
+            {
+             "t": "conductivité",
+             "b": true
+            },
+            {
+             "t": " est une propriété du matériau qui dépend de sa structure atomique interne et qui est en outre déterminée par la quantité d'électrons librement mobiles."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La "
+            },
+            {
+             "t": "résistance",
+             "b": true
+            },
+            {
+             "t": " est l'inverse de la conductivité. Un matériau qui conduit bien a une résistance plus faible qu'un matériau qui conduit mal — et inversement : un matériau mauvais conducteur a une résistance plus élevée qu'un bon conducteur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Quelques matériaux conducteurs, classés des meilleurs conducteurs aux moins bons conducteurs",
+         "entete": [
+          [
+           {
+            "t": "Rang"
+           }
+          ],
+          [
+           {
+            "t": "Matériau"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "Argent",
+             "b": true
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2"
+            }
+           ],
+           [
+            {
+             "t": "Cuivre",
+             "b": true
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "Or"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "4"
+            }
+           ],
+           [
+            {
+             "t": "Aluminium"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "5"
+            }
+           ],
+           [
+            {
+             "t": "Tungstène"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "6"
+            }
+           ],
+           [
+            {
+             "t": "Zinc"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "7"
+            }
+           ],
+           [
+            {
+             "t": "Étain",
+             "b": true
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'argent, par exemple, conduit mieux le courant électrique que le cuivre. L'étain, comparé à tous les autres matériaux cités, est un mauvais conducteur. L'étain est néanmoins généralement utilisé pour le soudage, car il présente, comparé aux autres métaux, un point de fusion très bas, ce qui simplifie sa mise en œuvre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la liste, nous avons mis en évidence les matériaux à retenir en priorité. Si l'on retient l'ordre "
+          },
+          {
+           "t": "argent - cuivre - étain",
+           "b": true
+          },
+          {
+           "t": ", on peut répondre aux trois questions suivantes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans le tableau, le cuivre est au deuxième rang, juste après l'argent, qui n'est pas proposé ici."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'argent est le meilleur conducteur du tableau, devant le cuivre et l'or."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'étain est au dernier rang du tableau. On l'utilise pour souder parce qu'il fond facilement."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les isolants",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Venons-en maintenant aux isolants, c'est-à-dire aux non-conducteurs. Le tableau ci-dessous présente des isolants courants. Nous avons de nouveau mis en évidence les entrées à retenir en priorité."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Quelques matériaux non conducteurs",
+         "entete": [
+          [
+           {
+            "t": "Désignation"
+           }
+          ],
+          [
+           {
+            "t": "Abréviation"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Porcelaine",
+             "b": true
+            }
+           ],
+           []
+          ],
+          [
+           [
+            {
+             "t": "Polyéthylène",
+             "b": true
+            }
+           ],
+           [
+            {
+             "t": "PE",
+             "b": true
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Polystyrène",
+             "b": true
+            }
+           ],
+           [
+            {
+             "t": "PS",
+             "b": true
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Liège"
+            }
+           ],
+           []
+          ],
+          [
+           [
+            {
+             "t": "Polychlorure de vinyle"
+            }
+           ],
+           [
+            {
+             "t": "PVC"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Polytétrafluoroéthylène"
+            }
+           ],
+           [
+            {
+             "t": "PTFE"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On connaît plutôt la "
+            },
+            {
+             "t": "porcelaine",
+             "b": true
+            },
+            {
+             "t": " pour la vaisselle. Mais elle est aussi volontiers utilisée comme isolant, par exemple sur les lignes à haute tension."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans les autres réponses se cache un métal : tungstène, laiton ou bronze."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Retenez aussi les deux semi-conducteurs les plus connus : le "
+          },
+          {
+           "t": "silicium",
+           "b": true
+          },
+          {
+           "t": " et le "
+          },
+          {
+           "t": "germanium",
+           "b": true
+          },
+          {
+           "t": ". La leçon suivante leur est consacrée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-013"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un conducteur laisse passer le courant, un isolant ne le laisse pas passer."
+       }
+      ],
+      [
+       {
+        "t": "Du meilleur au moins bon conducteur : argent, cuivre, étain."
+       }
+      ],
+      [
+       {
+        "t": "Isolants à connaître : porcelaine, polyéthylène (PE), polystyrène (PS)."
+       }
+      ],
+      [
+       {
+        "t": "Semi-conducteurs : silicium et germanium."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "halbleiter",
+     "titre": "Les semi-conducteurs",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Reconnaître une diode et une LED, et savoir dans quel sens elles laissent passer le courant."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La diode",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Revenons maintenant aux semi-conducteurs. Comme nous l'avons déjà appris, ce sont des matériaux qui ne conduisent que dans certaines conditions. Les semi-conducteurs comme le silicium ou le germanium présentent à la fois des propriétés de conducteurs et de non-conducteurs."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le composant le plus simple constitué de semi-conducteurs est la "
+          },
+          {
+           "t": "diode",
+           "b": true
+          },
+          {
+           "t": ", montrée dans la figure ci-dessous. La diode a la propriété intéressante que le courant ne peut la traverser que "
+          },
+          {
+           "t": "dans un seul sens",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-204",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Symbole électrique et formes de diodes"
+          }
+         ],
+         "description": "Symbole de la diode, repéré D, et photo de plusieurs diodes de tailles différentes."
+        },
+        {
+         "type": "question",
+         "id": "NC401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le triangle montre le sens dans lequel le courant peut passer, la barre représente la cathode."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Anode et cathode",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les connexions d'une diode s'appellent "
+          },
+          {
+           "t": "anode",
+           "b": true
+          },
+          {
+           "t": " et "
+          },
+          {
+           "t": "cathode",
+           "b": true
+          },
+          {
+           "t": ". Si l'on remplace un fil par une diode dans un circuit, le courant peut circuler dans le sens de l'anode vers la cathode, mais pas dans l'autre sens. Une diode se comporte comme un interrupteur automatique : si l'on raccorde le pôle plus à l'anode et le pôle moins à la cathode, l'interrupteur est fermé et la diode conduit. Mais si l'on raccorde à l'inverse le pôle plus à la cathode et le pôle moins à l'anode, la diode se comporte comme un interrupteur ouvert et ne conduit pas."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-666",
+         "legende": [
+          {
+           "t": "Moyen mnémotechnique pour la diode"
+          }
+         ],
+         "description": "Le triangle de la diode prolongé en un A rouge couché, pour l'anode, et la barre prolongée en un K bleu, pour la cathode."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tout cela se retient bien à l'aide de la figure ci-dessus : le symbole de la diode pointe comme une flèche dans le sens conventionnel du courant. Les noms des connexions, anode et cathode, se retiennent facilement en complétant le symbole de la diode par les initiales A et K."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le courant entre par l'anode, du côté du triangle, et sort par la cathode, du côté de la barre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Suivez le circuit depuis le pôle plus, le trait long de la pile : le courant doit arriver sur le triangle de la diode et ressortir par la barre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB703",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut deux conditions : la LED est dans le bon sens et l'interrupteur est fermé."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La LED",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une diode particulière est la diode électroluminescente, ou en abrégé LED (de l'anglais « light-emitting diode »). C'est une diode qui s'allume dès qu'un courant la traverse. Le symbole électrique d'une LED correspond à celui de la diode avec deux flèches supplémentaires qui suggèrent l'émission de lumière (figure ci-dessous). Hormis le fait que la LED s'allume, elle se comporte exactement comme toute autre diode : elle ne laisse passer le courant que dans un seul sens."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-205",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Symbole électrique et formes de LED"
+          }
+         ],
+         "description": "Symbole de la LED, avec deux flèches vers l'extérieur, et photo de quatre LED : une CMS, une verte, une jaune et une rouge."
+        },
+        {
+         "type": "question",
+         "id": "NC402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux flèches qui sortent du symbole représentent la lumière émise."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une diode ne laisse passer le courant que dans un sens : de l'anode (A) vers la cathode (K)."
+       }
+      ],
+      [
+       {
+        "t": "Elle conduit si le pôle plus est du côté de l'anode."
+       }
+      ],
+      [
+       {
+        "t": "Une LED est une diode qui s'allume quand le courant la traverse."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "stromkreis",
+     "titre": "Le circuit électrique",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Lire un circuit simple et savoir si le courant y circule."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une image : le circuit d'eau",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les circuits électriques constituent la base de toute l'électrotechnique et jouent donc aussi un grand rôle dans le radioamateurisme. Si l'on raccorde à une source de courant, comme une pile, un consommateur — par exemple une lampe —, le circuit est alors fermé et le courant circule."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-667",
+         "legende": [
+          {
+           "t": "Circuit d'eau"
+          }
+         ],
+         "description": "Une pompe fait monter l'eau. L'eau passe par une vanne, fait tourner une roue, puis revient à la pompe."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour illustrer tout cela, examinons d'abord une situation analogue. La figure ci-dessus montre un circuit d'eau dans lequel il se passe ceci :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Une pompe produit une pression et pompe ainsi l'eau vers le haut"
+           }
+          ],
+          [
+           {
+            "t": "L'eau s'écoule à travers une vanne ouverte"
+           }
+          ],
+          [
+           {
+            "t": "Une roue à eau est entraînée par l'eau qui s'écoule"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Enfin, la pression est retombée et l'eau peut de nouveau être pompée vers le haut par la pompe. Si l'on ferme la vanne, le circuit d'eau est interrompu et la roue à eau ne tourne plus."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le circuit électrique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un circuit électrique comme celui de la figure ci-dessous fonctionne de manière semblable au circuit d'eau. Même si l'analogie du circuit d'eau n'est qu'un modèle et ne peut pas être invoquée pour tous les phénomènes de l'électrotechnique, elle peut aider à comprendre le circuit électrique."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-662",
+         "legende": [
+          {
+           "t": "Circuit électrique fermé"
+          }
+         ],
+         "description": "Une pile, un interrupteur fermé et une résistance forment une boucle. Des flèches montrent le courant I."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au lieu d'une pompe, nous utilisons une source de tension, par exemple une pile, qui produit une tension ("
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": ") au lieu d'une pression. Cette tension fait circuler le courant ("
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": "), exactement comme la pression fait circuler l'eau."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'interrupteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rôle de la vanne est assuré par un "
+          },
+          {
+           "t": "interrupteur",
+           "b": true
+          },
+          {
+           "t": ". Avec celui-ci, on peut interrompre ou fermer le circuit. Le courant ne peut circuler que lorsque le circuit est fermé. Si l'on ouvre l'interrupteur, comme le montre la figure ci-dessous, le passage du courant est interrompu. Le symbole de l'interrupteur ainsi que des réalisations pratiques sous forme d'interrupteurs à bascule et à glissière sont visibles sur la photo."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-663",
+         "legende": [
+          {
+           "t": "Circuit électrique ouvert"
+          }
+         ],
+         "description": "Le même circuit avec l'interrupteur ouvert : la boucle est coupée."
+        },
+        {
+         "type": "figure",
+         "id": "photo-202",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Symbole électrique et formes d'interrupteurs"
+          }
+         ],
+         "description": "Photo d'un interrupteur à bascule et d'un interrupteur à glissière, avec les symboles fermé et ouvert."
+        },
+        {
+         "type": "question",
+         "id": "NB701",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le trait oblique est le contact mobile. Ici il est ouvert : le courant ne passe pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La résistance et le sens du courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans notre exemple hydraulique, la roue à eau freine l'écoulement de l'eau. De manière analogue, dans l'exemple électrique, le passage du courant est freiné par une "
+          },
+          {
+           "t": "résistance",
+           "b": true
+          },
+          {
+           "t": " ("
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": "). Une résistance est un consommateur artificiel qui convertit le courant en chaleur. Elle n'a pour but que de limiter le passage du courant. Différents types de résistances sont représentés dans la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-203",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Symbole électrique et formes de résistances"
+          }
+         ],
+         "description": "Symbole de la résistance, un rectangle repéré R, et photo de plusieurs résistances."
+        },
+        {
+         "type": "question",
+         "id": "NC101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La résistance se dessine comme un simple rectangle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le circuit fermé, le courant circule toujours du pôle plus de la pile vers le pôle moins de la pile. Ce sens de circulation est désigné dans le langage technique comme le "
+          },
+          {
+           "t": "sens conventionnel du courant",
+           "b": true
+          },
+          {
+           "t": " et est indiqué par des flèches sur les schémas."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Attention au court-circuit",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour qu'il ne se produise pas de court-circuit, un circuit électrique ne doit pas être constitué uniquement de fil et d'interrupteurs fermés : le courant doit toujours traverser aussi une résistance, par exemple un consommateur. Un court-circuit peut être très dangereux, car il laisse circuler dans les conducteurs une grande quantité incontrôlée de courant, ce qui peut provoquer des dommages à la source de tension et aux appareils, des blessures graves, une surchauffe, voire éventuellement un incendie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB702",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À l'extérieur de la pile, le courant va du pôle plus, le trait long, vers le pôle moins, le trait court."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La question suivante est un peu délicate. On pourrait croire que le courant peut circuler, puisqu'un pôle plus est relié à un pôle moins. Mais cela ne suffit pas, car ce sont les charges séparées à l'intérieur d'une même source de tension qui cherchent à s'équilibrer. Pour que cela soit possible, le circuit doit aller du pôle plus d'une source de tension au pôle moins de "
+          },
+          {
+           "t": "la même",
+           "b": true
+          },
+          {
+           "t": " source de tension. À retenir : le courant ne peut circuler que dans un circuit fermé !"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux piles ne sont reliées que par un seul côté. Il n'y a pas de boucle complète, donc pas de courant."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le courant ne circule que dans un circuit fermé."
+       }
+      ],
+      [
+       {
+        "t": "Sens conventionnel : du pôle plus vers le pôle moins, à l'extérieur de la pile."
+       }
+      ],
+      [
+       {
+        "t": "Un interrupteur ouvert coupe le courant, un interrupteur fermé le laisse passer."
+       }
+      ],
+      [
+       {
+        "t": "Sans résistance ni consommateur dans la boucle, c'est le court-circuit."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "gefahren",
+     "titre": "Les dangers du courant électrique",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Connaître les tensions dangereuses, les effets du courant sur le corps et les bons réflexes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "À partir de quand est-ce dangereux ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour éviter le gros titre "
+          },
+          {
+           "t": "« Un radioamateur victime d'une dangereuse électrocution en construisant son émetteur »",
+           "b": true
+          },
+          {
+           "t": ", des règles importantes doivent être respectées. Lors de la construction d'une station radio, il faut se conformer aux règles de l'art reconnues. En France, la norme NF C 15-100 fixe celles des installations électriques des bâtiments. Ces règles servent à la protection des personnes, des animaux et des biens."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le danger principal réside dans le contact avec une tension électrique. En électrotechnique, on parle de tension dangereuse lorsqu'elle dépasse 50 V en tension alternative et 120 V en tension continue. Ces limites ont été fixées de manière qu'aucune atteinte mettant la vie en danger ne puisse survenir pour le corps humain. La tension alternative est aussi abrégée « AC » (de l'anglais « alternating current ») et la tension continue « DC » (de l'anglais « direct current »)."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La raison des "
+            },
+            {
+             "t": "valeurs limites différentes pour les tensions continue et alternative",
+             "b": true
+            },
+            {
+             "t": " tient à leurs effets différents sur le corps : la tension alternative peut influencer le rythme cardiaque, tandis que la tension continue provoque plutôt des brûlures."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En alternatif le danger commence plus tôt : 50 V, contre 120 V en continu."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les effets sur le corps",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque le courant agit sur le corps, les tissus peuvent être endommagés. La gravité des lésions dépend de l'intensité du courant et de la durée de son passage. Le trajet emprunté par le courant à travers le corps joue également un grand rôle. Une intensité de plus de 30 mA peut déjà entraîner des lésions mettant la vie en danger (voir figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-681",
+         "legende": [
+          {
+           "t": "Électrocution / passage du courant à travers le corps"
+          }
+         ],
+         "description": "Une personne touche un conducteur sous tension. Le courant traverse son corps jusqu'au sol."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les accidents électriques peuvent avoir divers effets sur le corps :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Troubles du rythme cardiaque",
+            "b": true
+           },
+           {
+            "t": ", fibrillation ventriculaire ou arrêt cardiaque, en particulier lorsque le courant traverse la région thoracique"
+           }
+          ],
+          [
+           {
+            "t": "Brûlures",
+            "b": true
+           },
+           {
+            "t": ", le plus souvent aux points d'entrée et de sortie du courant électrique"
+           }
+          ],
+          [
+           {
+            "t": "Contraction musculaire (tétanisation)",
+            "b": true
+           }
+          ],
+          [
+           {
+            "t": "Accidents secondaires",
+            "b": true
+           },
+           {
+            "t": " comme une chute, provoquée par la frayeur ressentie ou une contraction musculaire"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les "
+            },
+            {
+             "t": "5 règles de sécurité de l'électrotechnique",
+             "b": true
+            },
+            {
+             "t": " devraient être respectées pour tous les travaux sur des installations électriques. Elles devraient aussi être respectées lors de travaux sur des appareils radio ou d'autres appareils électriques :"
+            }
+           ]
+          },
+          {
+           "type": "numeros",
+           "elements": [
+            [
+             {
+              "t": "Mettre hors tension",
+              "b": true
+             },
+             {
+              "t": ", par exemple éteindre l'appareil"
+             }
+            ],
+            [
+             {
+              "t": "Condamner contre le réenclenchement",
+              "b": true
+             },
+             {
+              "t": ", par exemple débrancher la fiche"
+             }
+            ],
+            [
+             {
+              "t": "Vérifier l'absence de tension",
+              "b": true
+             },
+             {
+              "t": ", par exemple mesurer avec un multimètre"
+             }
+            ],
+            [
+             {
+              "t": "Mettre à la terre et court-circuiter",
+              "b": true
+             },
+             {
+              "t": ", par exemple mettre à la terre le boîtier et les câbles d'alimentation"
+             }
+            ],
+            [
+             {
+              "t": "Recouvrir ou délimiter les parties voisines sous tension",
+              "b": true
+             },
+             {
+              "t": " (rarement applicable pour des appareils individuels)"
+             }
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De nombreux appareils contiennent des condensateurs capables de stocker des tensions élevées. Des tensions dangereuses peuvent donc encore être présentes dans des appareils éteints ! Les appareils ne devraient donc être ouverts que si l'on sait exactement ce que l'on fait. En cas de doute, il convient de se faire aider par un radioamateur plus expérimenté ou un électricien qualifié."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'arc électrique",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un "
+            },
+            {
+             "t": "arc électrique",
+             "b": true
+            },
+            {
+             "t": " est une décharge électrique, c'est-à-dire un passage de courant à travers l'air pourtant non conducteur, accompagnée de températures élevées et d'une lumière très vive. Il peut en résulter des incendies et des lésions oculaires."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En cas de court-circuit, un arc électrique peut rapidement se produire et provoquer des incendies. On parle alors aussi d'arc de défaut."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le courant chauffe les tissus, contracte les muscles et dérègle le cœur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois dangers à retenir : le courant dans le corps, l'arc électrique et l'accident secondaire, une chute par exemple."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Après un accident",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Coupez le courant avant de toucher la victime. Appelez ensuite le 15 (SAMU) ou le 112."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les mesures de premiers secours sont déterminantes, dans les premières minutes, pour la gravité des conséquences de l'accident. Après un accident électrique, il faut dans tous les cas consulter un médecin, car des troubles du rythme cardiaque et une fibrillation ventriculaire peuvent encore survenir des heures après l'accident."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Après un accident électrique, un médecin peut par exemple vérifier avec un "
+            },
+            {
+             "t": "électrocardiogramme (ECG)",
+             "b": true
+            },
+            {
+             "t": " si le cœur bat irrégulièrement ou présente d'autres troubles."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même si la victime se sent bien, un trouble du rythme cardiaque peut apparaître plusieurs heures après."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Tension dangereuse : plus de 50 V en alternatif, plus de 120 V en continu."
+       }
+      ],
+      [
+       {
+        "t": "Un courant de plus de 30 mA dans le corps peut tuer."
+       }
+      ],
+      [
+       {
+        "t": "Un appareil éteint et débranché peut rester dangereux à cause de ses condensateurs."
+       }
+      ],
+      [
+       {
+        "t": "Après une électrocution, toujours consulter un médecin."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "spannungsmessung",
+     "titre": "La mesure de tension",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Brancher un voltmètre au bon endroit et prévoir ce qu'il affiche."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le voltmètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut déterminer les tensions avec un appareil de mesure. Il est alors très important de régler correctement l'appareil et de mesurer aux bons endroits. Les tensions se mesurent avec un voltmètre. Comme les tensions se mesurent en "
+          },
+          {
+           "t": "volts",
+           "b": true
+          },
+          {
+           "t": " (V), le symbole électrique du voltmètre est un cercle contenant un V, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-625",
+         "legende": [
+          {
+           "t": "Symbole électrique du voltmètre"
+          }
+         ],
+         "description": "Symbole du voltmètre : un cercle contenant la lettre V."
+        },
+        {
+         "type": "question",
+         "id": "NI101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "V comme volt : c'est un voltmètre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le brancher en parallèle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une tension se mesure toujours entre deux points. Si l'on veut mesurer la tension présente aux bornes d'un composant, on branche l'appareil de mesure en parallèle de ce composant. C'est-à-dire que l'un des points de mesure se trouve d'un côté du composant et l'autre point de mesure de l'autre côté du composant. Si l'on veut par exemple mesurer la tension d'une pile, l'appareil de mesure doit, comme le montre la figure ci-dessous, être raccordé directement au pôle plus et au pôle moins de la pile."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-620",
+         "legende": [
+          {
+           "t": "Mesure de tension"
+          }
+         ],
+         "description": "Un voltmètre est relié aux deux bornes de la pile. La pile alimente aussi une résistance et une LED."
+        },
+        {
+         "type": "question",
+         "id": "NI103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le voltmètre se branche en parallèle, directement sur les deux pôles de la pile."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En pratique : le multimètre",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "photo-11",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Multimètre"
+          }
+         ],
+         "description": "Photo d'un multimètre numérique avec son sélecteur rotatif et ses bornes."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On utilise le plus souvent un multimètre pour les mesures. C'est un appareil de mesure combiné, permettant de mesurer des tensions, des courants et aussi d'autres grandeurs comme des résistances. Si l'on veut mesurer quelque chose sur un circuit, il faut d'abord savoir clairement quelle grandeur on veut réellement observer, afin de pouvoir régler correctement le multimètre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avant de pouvoir commencer à mesurer, les deux cordons de mesure doivent être raccordés à l'appareil. Bien que cela semble simple, il faut faire attention. La plupart des multimètres ont trois, voire quatre bornes pour les cordons de mesure. La borne commune, dans laquelle un cordon de mesure vient dans tous les cas, est en général marquée « COM » (de l'anglais « common »). On y branche habituellement le cordon noir. Le rouge vient, pour la mesure de tension, dans la borne le plus souvent marquée « V »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour mesurer des tensions, il faut sélectionner la mesure de tension sur l'appareil. Si l'on veut mesurer une tension alternative, il faut choisir « V ~ » sur de nombreux multimètres, et « V = » pour une tension continue."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La plupart des multimètres disposent de différents calibres pour les petites et grandes tensions. Comme avant la mesure on ignore le plus souvent l'ordre de grandeur à attendre, il faut toujours choisir au début le plus grand calibre possible, pour ne pas endommager l'appareil. Selon la valeur affichée, on passe ensuite à un calibre pour des valeurs plus petites."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on confond mesure de courant et mesure de tension, ou si l'on dépasse le calibre réglé, l'appareil de mesure peut subir des dommages. Avant la mesure, il faut aussi penser aux dangers du courant électrique : les tensions alternatives supérieures à 50 V et les tensions continues supérieures à 120 V peuvent être mortelles !"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer des piles en série",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut monter plusieurs piles en série pour obtenir une tension plus élevée. Pour cela, le pôle plus d'une pile est relié au pôle moins de l'autre pile. Les deux tensions individuelles des piles s'additionnent alors. Si l'on monte en revanche deux piles en série de telle sorte que des pôles identiques soient reliés entre eux, les tensions se soustraient. Si les deux piles ont la même tension, on ne mesurera aucune tension, c'est-à-dire 0 V."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le plus d'une pile est relié au moins de l'autre : les tensions s'additionnent, 1,5 V + 1,5 V = 3 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux pôles identiques sont reliés : les tensions se soustraient, 1,5 V − 1,5 V = 0 V."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un bon voltmètre ne doit pas modifier le circuit qu'il mesure. Placé en parallèle, il ne doit donc presque pas laisser passer de courant."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-024"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le voltmètre se branche en parallèle, aux deux bornes du composant."
+       }
+      ],
+      [
+       {
+        "t": "Sa résistance interne est très élevée."
+       }
+      ],
+      [
+       {
+        "t": "Commencer par le plus grand calibre."
+       }
+      ],
+      [
+       {
+        "t": "Piles en série : les tensions s'ajoutent, ou se soustraient si une pile est à l'envers."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "strommessung",
+     "titre": "La mesure de courant",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Brancher un ampèremètre sans provoquer de court-circuit."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'ampèremètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tandis que les voltmètres mesurent la tension, les ampèremètres mesurent le courant électrique. La mesure s'effectue en "
+          },
+          {
+           "t": "ampères",
+           "b": true
+          },
+          {
+           "t": " (A). En conséquence, le symbole électrique de l'ampèremètre est le cercle contenant un A, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-624",
+         "legende": [
+          {
+           "t": "Symbole électrique de l'ampèremètre"
+          }
+         ],
+         "description": "Symbole de l'ampèremètre : un cercle contenant la lettre A."
+        },
+        {
+         "type": "question",
+         "id": "NI102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "A comme ampère : c'est un ampèremètre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le brancher en série",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-616",
+         "legende": [
+          {
+           "t": "Mesure de courant"
+          }
+         ],
+         "description": "Un ampèremètre est placé dans la boucle, en série avec la pile, la résistance et la LED."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Alors que pour la mesure de tension il faut mesurer en parallèle d'un composant pour déterminer la tension qui y est présente, pour la mesure de courant il faut mesurer "
+          },
+          {
+           "t": "en série",
+           "b": true
+          },
+          {
+           "t": " avec les composants pour déterminer l'intensité du courant qui traverse le composant. Pour cela, on coupe le conducteur à un endroit approprié et on intercale l'appareil de mesure. La figure ci-dessus montre une possibilité d'insérer un ampèremètre dans un circuit."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les ampèremètres n'ont pas eux-mêmes de résistance comme un consommateur, afin de ne pas influencer le circuit pendant la mesure. Si l'on raccordait un ampèremètre directement aux deux pôles d'une pile, il se produirait un dangereux court-circuit. Cela doit absolument être évité, car le fusible miniature de l'appareil de mesure peut alors se déclencher et devra être remplacé."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NI104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'ampèremètre doit être dans la boucle, en série : le même courant traverse la résistance, la LED et l'appareil."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En pratique : le multimètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le courant se mesure — comme la tension — le plus souvent avec un multimètre. Ici aussi, il est important de commencer par relier les cordons de mesure aux bonnes bornes de l'appareil. Le cordon noir vient dans la borne « COM » et le cordon rouge dans la borne généralement marquée A. Souvent, les appareils de mesure ont plusieurs bornes pour la mesure de courant, qu'il faut choisir en fonction du calibre réglé. Selon le calibre, elles sont alors marquées par exemple « µA », « mA » ou « A »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme pour la mesure de tension, il faut choisir le bon réglage sur l'appareil. Si l'on veut mesurer du courant continu, on choisit « A = ». Si l'on veut en revanche mesurer du courant alternatif, il faut régler « A ~ »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il en va de même pour le calibre, comme pour la mesure de tension : au début, il faut choisir le plus grand calibre, puis — selon la valeur affichée — passer si nécessaire à un calibre plus petit. Il peut alors aussi être nécessaire de rebrancher le cordon rouge dans la borne correspondant au calibre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Et ici encore, ce rappel : les tensions alternatives supérieures à 50 V et les tensions continues supérieures à 120 V peuvent être mortelles."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Retenez l'opposition : "
+          },
+          {
+           "t": "voltmètre en parallèle",
+           "b": true
+          },
+          {
+           "t": ", "
+          },
+          {
+           "t": "ampèremètre en série",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-023"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "L'ampèremètre se branche en série : on coupe le circuit pour l'intercaler."
+       }
+      ],
+      [
+       {
+        "t": "Sa résistance interne est très faible."
+       }
+      ],
+      [
+       {
+        "t": "Ne jamais brancher un ampèremètre directement sur une pile : c'est un court-circuit."
+       }
+      ]
+     ]
+    },
+    {
      "id": "ohmsches_gesetz",
      "titre": "La loi d'Ohm",
      "niveau": "N",
@@ -72,7 +2463,12 @@
          "id": "NA203",
          "corrige": [
           {
-           "t": "Le volt mesure la tension, l'ampère l'intensité et le watt la puissance."
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le volt mesure la tension, l'ampère l'intensité et le watt la puissance."
+            }
+           ]
           }
          ]
         }
@@ -92,7 +2488,11 @@
         {
          "type": "figure",
          "id": "cours-664",
-         "legende": "Circuit avec pile",
+         "legende": [
+          {
+           "t": "Circuit avec pile"
+          }
+         ],
          "description": "Une pile de 10 V alimente une résistance. Le courant dans le circuit est de 1 mA."
         },
         {
@@ -127,7 +2527,9 @@
         },
         {
          "type": "formule",
-         "tex": "\\dfrac{U}{I} = \\dfrac{\\mathrm{10\\ V}}{\\mathrm{0{,}001\\ A}} = \\dfrac{\\mathrm{20\\ V}}{\\mathrm{0{,}002\\ A}} = \\dfrac{\\mathrm{5\\ V}}{\\mathrm{0{,}0005\\ A}} = 10\\,000 \\frac{\\mathrm{V}}{\\mathrm{A}}"
+         "lignes": [
+          "\\dfrac{U}{I} = \\dfrac{\\mathrm{10\\ V}}{\\mathrm{0{,}001\\ A}} = \\dfrac{\\mathrm{20\\ V}}{\\mathrm{0{,}002\\ A}} = \\dfrac{\\mathrm{5\\ V}}{\\mathrm{0{,}0005\\ A}} = 10\\,000 \\frac{\\mathrm{V}}{\\mathrm{A}}"
+         ]
         }
        ]
       },
@@ -201,7 +2603,9 @@
         },
         {
          "type": "formule",
-         "tex": "\\mathrm{10\\,000\\ V/A\\ = 10\\,000\\ \\Omega }"
+         "lignes": [
+          "\\mathrm{10\\,000\\ V/A} = \\mathrm{10\\,000\\ \\Omega }"
+         ]
         },
         {
          "type": "texte",
@@ -240,7 +2644,9 @@
         },
         {
          "type": "formule",
-         "tex": "R = \\dfrac{U}{I}"
+         "lignes": [
+          "R = \\dfrac{U}{I}"
+         ]
         },
         {
          "type": "encart",
@@ -274,10 +2680,15 @@
          "id": "NB505",
          "corrige": [
           {
-           "m": "R = \\dfrac{U}{I} = \\dfrac{12}{0{,}3} = 40"
-          },
-          {
-           "t": ", soit 40 Ω. Les zéros après la virgule n'y changent rien : 40,000 ohms, c'est 40 ohms."
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R = \\dfrac{U}{I} = \\dfrac{12}{0{,}3} = 40"
+            },
+            {
+             "t": ", soit 40 Ω. Les zéros après la virgule n'y changent rien : 40,000 ohms, c'est 40 ohms."
+            }
+           ]
           }
          ]
         }
@@ -296,7 +2707,9 @@
         },
         {
          "type": "formule",
-         "tex": "I = \\dfrac{U}{R}"
+         "lignes": [
+          "I = \\dfrac{U}{R}"
+         ]
         },
         {
          "type": "texte",
@@ -308,20 +2721,27 @@
         },
         {
          "type": "formule",
-         "tex": "U = R\\cdot I"
+         "lignes": [
+          "U = R\\cdot I"
+         ]
         },
         {
          "type": "question",
          "id": "NB504",
          "corrige": [
           {
-           "t": "On convertit d'abord : 90 mA = 0,09 A. Puis "
-          },
-          {
-           "m": "U = R \\cdot I = 100 \\cdot 0{,}09 = 9"
-          },
-          {
-           "t": ", soit 9 V."
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On convertit d'abord : 90 mA = 0,09 A. Puis "
+            },
+            {
+             "m": "U = R \\cdot I = 100 \\cdot 0{,}09 = 9"
+            },
+            {
+             "t": ", soit 9 V."
+            }
+           ]
           }
          ]
         }
@@ -377,20 +2797,25 @@
          "id": "NB502",
          "corrige": [
           {
-           "t": "On part de "
-          },
-          {
-           "m": "U = R \\cdot I"
-          },
-          {
-           "t": " et on divise par "
-          },
-          {
-           "t": "R",
-           "i": true
-          },
-          {
-           "t": "."
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On part de "
+            },
+            {
+             "m": "U = R \\cdot I"
+            },
+            {
+             "t": " et on divise par "
+            },
+            {
+             "t": "R",
+             "i": true
+            },
+            {
+             "t": "."
+            }
+           ]
           }
          ]
         },
@@ -399,20 +2824,25 @@
          "id": "NB503",
          "corrige": [
           {
-           "t": "On part de "
-          },
-          {
-           "m": "U = R \\cdot I"
-          },
-          {
-           "t": " et on divise par "
-          },
-          {
-           "t": "I",
-           "i": true
-          },
-          {
-           "t": "."
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On part de "
+            },
+            {
+             "m": "U = R \\cdot I"
+            },
+            {
+             "t": " et on divise par "
+            },
+            {
+             "t": "I",
+             "i": true
+            },
+            {
+             "t": "."
+            }
+           ]
           }
          ]
         },
@@ -421,7 +2851,12 @@
          "id": "NB501",
          "corrige": [
           {
-           "t": "La tension est le produit de la résistance par le courant."
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension est le produit de la résistance par le courant."
+            }
+           ]
           }
          ]
         }
@@ -580,6 +3015,2270 @@
       [
        {
         "t": "Convertir les kΩ en Ω et les mA en A avant de calculer."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "widerstandsfarbcode",
+     "titre": "Le code couleur des résistances",
+     "niveau": "N",
+     "duree": 12,
+     "objectif": [
+      {
+       "t": "Lire la valeur et la tolérance d'une résistance à partir de ses anneaux de couleur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Lire les trois premiers anneaux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons maintenant fait connaissance avec la résistance et son unité Ω (ohm). En pratique, toutefois, la valeur numérique n'est le plus souvent pas imprimée sur les résistances. On utilise à la place des anneaux de couleur. Ces anneaux de couleur codent la valeur de la résistance."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-665",
+         "legende": [
+          {
+           "t": "Une résistance avec 4 anneaux de couleur"
+          }
+         ],
+         "description": "Une résistance avec quatre anneaux : jaune, violet, orange et argent."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessus montre une résistance avec quatre anneaux de couleur. Chaque couleur correspond à une valeur numérique, comme le montre le tableau ci-dessous dans la colonne "
+          },
+          {
+           "t": "Valeur",
+           "b": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Le premier anneau de couleur correspond au premier chiffre, dans ce cas "
+           },
+           {
+            "t": "jaune",
+            "b": true
+           },
+           {
+            "t": ", donc quatre."
+           }
+          ],
+          [
+           {
+            "t": "Le deuxième anneau de couleur correspond au deuxième chiffre, dans notre exemple "
+           },
+           {
+            "t": "violet",
+            "b": true
+           },
+           {
+            "t": ", donc sept."
+           }
+          ],
+          [
+           {
+            "t": "Le troisième anneau de couleur est ce qu'on appelle le multiplicateur (voir tableau ci-dessous), dans notre cas "
+           },
+           {
+            "t": "orange",
+            "b": true
+           },
+           {
+            "t": ", donc la valeur 1000."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Tableau des codes couleur des résistances",
+         "entete": [
+          [
+           {
+            "t": "Couleur"
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ],
+          [
+           {
+            "t": "Multiplicateur"
+           }
+          ],
+          [
+           {
+            "t": "Tolérance"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "c": "#BDBDBD"
+            },
+            {
+             "t": "Argent"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ],
+           [
+            {
+             "t": "0,01"
+            }
+           ],
+           [
+            {
+             "t": "± 10 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#C9A227"
+            },
+            {
+             "t": "Or"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ],
+           [
+            {
+             "t": "0,1"
+            }
+           ],
+           [
+            {
+             "t": "± 5 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#000000"
+            },
+            {
+             "t": "Noir"
+            }
+           ],
+           [
+            {
+             "t": "0"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#7B4A24"
+            },
+            {
+             "t": "Marron"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "10"
+            }
+           ],
+           [
+            {
+             "t": "± 1 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#D62828"
+            },
+            {
+             "t": "Rouge"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ],
+           [
+            {
+             "t": "100"
+            }
+           ],
+           [
+            {
+             "t": "± 2 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#F57C00"
+            },
+            {
+             "t": "Orange"
+            }
+           ],
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "1 000"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#FFEB3B"
+            },
+            {
+             "t": "Jaune"
+            }
+           ],
+           [
+            {
+             "t": "4"
+            }
+           ],
+           [
+            {
+             "t": "10 000"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#2E9E44"
+            },
+            {
+             "t": "Vert"
+            }
+           ],
+           [
+            {
+             "t": "5"
+            }
+           ],
+           [
+            {
+             "t": "100 000"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#1E5BD6"
+            },
+            {
+             "t": "Bleu"
+            }
+           ],
+           [
+            {
+             "t": "6"
+            }
+           ],
+           [
+            {
+             "t": "1 000 000"
+            }
+           ],
+           [
+            {
+             "t": "± 0,25 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#7B2FBE"
+            },
+            {
+             "t": "Violet"
+            }
+           ],
+           [
+            {
+             "t": "7"
+            }
+           ],
+           [
+            {
+             "t": "10 000 000"
+            }
+           ],
+           [
+            {
+             "t": "± 0,1 %"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#808080"
+            },
+            {
+             "t": "Gris"
+            }
+           ],
+           [
+            {
+             "t": "8"
+            }
+           ],
+           [
+            {
+             "t": "100 000 000"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "c": "#FFFFFF"
+            },
+            {
+             "t": "Blanc"
+            }
+           ],
+           [
+            {
+             "t": "9"
+            }
+           ],
+           [
+            {
+             "t": "1 000 000 000"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Aucun"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ],
+           [
+            {
+             "t": "-"
+            }
+           ],
+           [
+            {
+             "t": "± 20 %"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le premier et le deuxième anneau donnent ensemble le nombre 47. En multipliant ce nombre par le multiplicateur, on peut calculer la valeur de la résistance :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "47 \\cdot \\mathrm{1\\,000\\ \\Omega } = \\mathrm{47\\,000\\ \\Omega } = \\mathrm{47\\ k\\Omega }"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le quatrième anneau : la tolérance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il reste encore un quatrième anneau de couleur. Celui-ci représente ce qu'on appelle la tolérance, qui indique de combien la valeur réelle de la résistance peut s'écarter de la valeur indiquée."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans notre exemple, le dernier anneau est "
+            },
+            {
+             "t": "argent",
+             "b": true
+            },
+            {
+             "t": ", ce qui signifie une tolérance de ± 10 %. La valeur réelle de la résistance peut être supérieure ou inférieure de "
+            },
+            {
+             "m": "\\mathrm{10\\ \\%} \\cdot \\mathrm{47\\ k\\Omega } = \\mathrm{4{,}7\\ k\\Omega }"
+            },
+            {
+             "t": " à la valeur indiquée. Elle peut donc se situer entre 42,3 kΩ et 51,7 kΩ."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Retenir l'ordre des couleurs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour l'examen français, apprenez l'ordre des couleurs, de 0 à 9 : noir, marron, rouge, orange, jaune, vert, bleu, violet, gris, blanc."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une phrase aide à les retenir : « "
+            },
+            {
+             "t": "N",
+             "b": true
+            },
+            {
+             "t": "e "
+            },
+            {
+             "t": "M",
+             "b": true
+            },
+            {
+             "t": "angez "
+            },
+            {
+             "t": "R",
+             "b": true
+            },
+            {
+             "t": "ien "
+            },
+            {
+             "t": "O",
+             "b": true
+            },
+            {
+             "t": "u "
+            },
+            {
+             "t": "J",
+             "b": true
+            },
+            {
+             "t": "e "
+            },
+            {
+             "t": "V",
+             "b": true
+            },
+            {
+             "t": "ous "
+            },
+            {
+             "t": "B",
+             "b": true
+            },
+            {
+             "t": "attrai "
+            },
+            {
+             "t": "VIO",
+             "b": true
+            },
+            {
+             "t": "lemment, "
+            },
+            {
+             "t": "G",
+             "b": true
+            },
+            {
+             "t": "rand "
+            },
+            {
+             "t": "B",
+             "b": true
+            },
+            {
+             "t": "OA »."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le multiplicateur suit le même ordre : c'est le nombre de zéros à ajouter. Rouge vaut 2, donc deux zéros. Orange vaut 3, donc trois zéros."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il existe aussi des résistances à cinq anneaux : les trois premiers donnent alors trois chiffres, le quatrième le multiplicateur et le cinquième la tolérance. D'autres composants sont aussi souvent marqués avec des anneaux de couleur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Jaune 4, violet 7, orange trois zéros : 47 000 Ω = 47 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Jaune 4, violet 7, rouge deux zéros : 4 700 Ω = 4,7 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Rouge 2, violet 7, orange trois zéros : 27 000 Ω = 27 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Rouge 2, violet 7, rouge deux zéros : 2 700 Ω = 2,7 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1,2 kΩ = 1 200 Ω : 1 marron, 2 rouge, puis deux zéros, donc rouge."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Vert vaut 5, donc cinq zéros : 100 000."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Argent 10 %, or 5 %, marron 1 %."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Or 5 %, argent 10 %, marron 1 %."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NC110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Marron vaut 1, et sa tolérance est de 1 %."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur un dessin, placez l'anneau de tolérance (or ou argent) à droite, puis lisez de gauche à droite."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-002"
+        },
+        {
+         "type": "question",
+         "id": "T2-004"
+        },
+        {
+         "type": "question",
+         "id": "T2-012"
+        },
+        {
+         "type": "question",
+         "id": "T2-023"
+        },
+        {
+         "type": "question",
+         "id": "T2-025"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "0 noir, 1 marron, 2 rouge, 3 orange, 4 jaune, 5 vert, 6 bleu, 7 violet, 8 gris, 9 blanc."
+       }
+      ],
+      [
+       {
+        "t": "Anneaux 1 et 2 : les chiffres. Anneau 3 : le nombre de zéros. Anneau 4 : la tolérance."
+       }
+      ],
+      [
+       {
+        "t": "Tolérance : or 5 %, argent 10 %, marron 1 %."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leistung",
+     "titre": "La puissance",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer une puissance, ou le courant consommé par un appareil."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Qu'est-ce que la puissance ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur la plaque signalétique des appareils électriques figure le plus souvent la puissance absorbée. Par exemple, on pourrait trouver l'indication 7 W sur une ampoule LED, ou 425 W sur un aspirateur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De la puissance électrique est aussi dissipée dans chaque résistance. Dès qu'un courant traverse une résistance, de l'énergie électrique est convertie en énergie thermique, c'est-à-dire en chaleur. Plus le courant est grand, plus il cède de chaleur à l'environnement. C'est pourquoi de nombreux appareils électriques chauffent en fonctionnement. La puissance électrique indique quelle quantité d'énergie électrique est convertie dans un temps donné. L'unité de la puissance est le watt, abrégé W."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le joule et le kilowattheure mesurent une énergie, l'ampère-heure une quantité d'électricité."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 W = 1 000 mW, donc 0,010 W = 10 mW."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« Milli » signifie un millième : il faut mille milliwatts pour faire un watt."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance électrique dépend à la fois du courant et de la tension. On a aussi bien « plus la tension est grande, plus la puissance est grande » que « plus le courant est grand, plus la puissance est grande ». La puissance se calcule très facilement. Elle est le produit du courant par la tension :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = U \\cdot I"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Retenez cette formule : les autres s'en déduisent. Pour l'utiliser, mettez la tension en volts et le courant en ampères."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB601",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "P = U \\cdot I = 13{,}8 \\cdot 1{,}5 = 20{,}7"
+            },
+            {
+             "t": ", soit 20,7 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB602",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "50 mA = 0,05 A, puis "
+            },
+            {
+             "m": "P = 50 \\cdot 0{,}05 = 2{,}5"
+            },
+            {
+             "t": ", soit 2,5 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB603",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "20 mA = 0,02 A, puis "
+            },
+            {
+             "m": "P = 3{,}2 \\cdot 0{,}02 = 0{,}064"
+            },
+            {
+             "t": ", soit 64 mW."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trouver le courant ou la tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la puissance et le courant sont connus, on peut calculer la tension par le réarrangement suivant :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U = \\dfrac{P}{I}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on veut savoir quel courant traverse un appareil, on peut le calculer avec la formule suivante à partir de la tension et de l'indication de puissance figurant sur l'appareil :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "I = \\dfrac{P}{U}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB606",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "I = \\dfrac{P}{U} = \\dfrac{48}{12} = 4"
+            },
+            {
+             "t": ", soit 4 A."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB604",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "I = \\dfrac{P}{U} = \\dfrac{100}{12} \\approx 8{,}33"
+            },
+            {
+             "t": ", soit 8,33 A."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB605",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "I = \\dfrac{P}{U} = \\dfrac{3}{12} = 0{,}25"
+            },
+            {
+             "t": ", soit 250 mA."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T6-004"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La puissance "
+       },
+       {
+        "t": "P",
+        "i": true
+       },
+       {
+        "t": " se mesure en watts (W)."
+       }
+      ],
+      [
+       {
+        "m": "P = U \\cdot I"
+       },
+       {
+        "t": ", donc "
+       },
+       {
+        "m": "I = \\dfrac{P}{U}"
+       },
+       {
+        "t": " et "
+       },
+       {
+        "m": "U = \\dfrac{P}{I}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "1 W = 1 000 mW."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "leistung_2",
+     "titre": "Puissance dans une résistance",
+     "niveau": "E",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Relier la puissance à la résistance, avec la tension ou avec le courant."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une résistance qui chauffe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons déjà découvert la puissance comme produit de la tension et du courant ("
+          },
+          {
+           "m": "P = U \\cdot I"
+          },
+          {
+           "t": "). Approfondissons ce sujet, en apprenant à transformer les formules."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour cela, considérons le montage de la figure ci-dessous. Il montre comment, dans une résistance, la puissance électrique est transformée en chaleur. En supposant les grandeurs "
+          },
+          {
+           "t": "P",
+           "i": true
+          },
+          {
+           "t": " et "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": " connues, on peut déterminer la tension "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": " à l'aide de la formule de la puissance ("
+          },
+          {
+           "m": "P = U \\cdot I"
+          },
+          {
+           "t": ") et de la loi d'Ohm ("
+          },
+          {
+           "m": "U = R \\cdot I"
+          },
+          {
+           "t": ")."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1013",
+         "legende": [
+          {
+           "t": "La puissance est transformée en chaleur dans la résistance "
+          },
+          {
+           "t": "R",
+           "i": true
+          }
+         ],
+         "description": "Une source de tension U alimente une résistance R. La puissance P s'en échappe sous forme de chaleur."
+        }
+       ]
+      },
+      {
+       "titre": "Trouver la tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour commencer, transformons l'équation de la loi d'Ohm pour isoler le courant :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U = R \\cdot I",
+          "\\frac{U}{R} = \\frac{R \\cdot I}{R}",
+          "I = \\frac{U}{R}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En reportant cette expression de "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": " dans notre formule de la puissance, on obtient :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = U \\cdot \\frac{U}{R}",
+          "P=\\frac{U^2}{R}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous résolvons cette équation en "
+          },
+          {
+           "m": "U^2"
+          },
+          {
+           "t": " en multipliant les deux membres par R :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = \\frac{U^2}{R}",
+          "U^2 = P \\cdot R"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous voulons maintenant déterminer la tension "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": ". Pour cela, nous appliquons l'opération inverse de l'élévation au carré, à savoir l'extraction de la racine carrée. Nous obtenons ainsi :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U^2 = P \\cdot R",
+          "U = \\sqrt{P \\cdot R}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB504",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En remplaçant "
+            },
+            {
+             "t": "I",
+             "i": true
+            },
+            {
+             "t": " par "
+            },
+            {
+             "m": "\\frac{U}{R}"
+            },
+            {
+             "t": " dans "
+            },
+            {
+             "m": "P = U \\cdot I"
+            },
+            {
+             "t": ", on trouve "
+            },
+            {
+             "m": "U^2 = P \\cdot R"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trouver le courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour le courant "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": " aussi, on peut établir la relation entre le courant "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": ", la résistance "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": " et la puissance "
+          },
+          {
+           "t": "P",
+           "i": true
+          },
+          {
+           "t": " en reportant la loi d'Ohm dans la formule de la puissance."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous partons des deux équations "
+          },
+          {
+           "m": "P = U \\cdot I"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "U = R \\cdot I"
+          },
+          {
+           "t": ". En reportant la seconde équation dans la première pour "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": ", on obtient :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = R \\cdot I \\cdot I",
+          "P = I^2 \\cdot R"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous résolvons en "
+          },
+          {
+           "m": "I^2"
+          },
+          {
+           "t": " en divisant les deux membres par R :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = I^2 \\cdot R",
+          "I^2 = \\frac{P}{R}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la dernière étape, nous extrayons alors la racine :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "I^2 = \\frac{P}{R}",
+          "I = \\sqrt{\\frac{P}{R}}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB505",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux relations viennent de "
+            },
+            {
+             "m": "P = I^2 \\cdot R"
+            },
+            {
+             "t": " et de "
+            },
+            {
+             "m": "P = \\frac{U^2}{R}"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trouver la résistance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on connaît la puissance "
+          },
+          {
+           "t": "P",
+           "i": true
+          },
+          {
+           "t": " et le courant "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": " ou la tension "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": ", on peut toujours en calculer la résistance "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous connaissons déjà :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P=\\frac{U^2}{R}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous résolvons en R en multipliant les deux membres de l'équation par R, puis en divisant par P :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R = \\frac{U^2}{P}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "D'autre part, "
+          },
+          {
+           "m": "P = I^2 \\cdot R"
+          },
+          {
+           "t": ". Nous divisons les deux membres par "
+          },
+          {
+           "m": "I^2"
+          },
+          {
+           "t": " et obtenons l'expression recherchée :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R = \\frac{P}{I^2}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB506",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On part encore de "
+            },
+            {
+             "m": "P = \\frac{U^2}{R}"
+            },
+            {
+             "t": " et de "
+            },
+            {
+             "m": "P = I^2 \\cdot R"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Et en courant alternatif ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Toutes les relations présentées précédemment en technique du courant continu entre puissance, courant et tension valent aussi pour le courant alternatif. Il faut toutefois alors utiliser les valeurs efficaces du courant et de la tension. Pour une tension sinusoïdale, la valeur efficace se calcule à partir de la valeur de crête :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\text{eff} = \\frac{\\hat{U}}{\\sqrt{2}}\\text{ ou }\\hat{U} = U_\\text{eff} \\cdot \\sqrt{2}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les formules du courant continu restent valables, à condition d'utiliser les valeurs efficaces."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer une puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec les formules des étapes précédentes, nous pouvons maintenant résoudre des exercices issus du monde de la haute fréquence — c'est-à-dire de la tension alternative."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB507",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La valeur efficace est ici "
+            },
+            {
+             "m": "U_\\text{eff} = \\mathrm{100\\ V}"
+            },
+            {
+             "t": ". La résistance de charge est de 50 Ω (résistance purement active). On cherche la puissance dans la charge."
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "P = \\frac{U^2}{R} =\\frac{(\\mathrm{100\\ V})^2}{\\mathrm{50\\ \\Omega }} = \\mathrm{200\\ W}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB508",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lorsque le courant est connu lui aussi, on peut calculer avec la formule connue "
+            },
+            {
+             "m": "P = I^2 \\cdot R"
+            },
+            {
+             "t": ". Nous reportons :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "P = (\\mathrm{2\\ A})^2 \\cdot \\mathrm{50\\ \\Omega } = \\mathrm{200\\ W}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB509",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour calculer la puissance dissipée dans une résistance de 100 Ω aux bornes de laquelle chute une tension de 10 V, nous utilisons de nouveau :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "P = \\frac{U^2}{R} = \\frac{(\\mathrm{10\\ V})^2}{\\mathrm{100\\ \\Omega }} = \\mathrm{1\\ W}"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Ne pas dépasser les limites",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "EB510",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Répondre à cette question demande une certaine réflexion. On indique à la fois une tenue en tension maximale (700 V) et une puissance maximale (1 W). Reste à savoir quelle limite est atteinte en premier lorsqu'on augmente la tension."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Calculons d'abord la tension qui doit être appliquée à la résistance (10 kΩ) pour que la puissance admissible soit tout juste atteinte. Pour cela, nous calculons (formule établie à l'étape 2) :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U = \\sqrt{P \\cdot R} = \\sqrt{\\mathrm{1\\ W} \\cdot \\mathrm{10\\,000\\ \\Omega }} = \\mathrm{100\\ V}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est déjà la tension continue maximale recherchée !"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB511",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ici, la démarche de calcul est la même que dans l'exercice précédent, seules les valeurs numériques diffèrent :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U = \\sqrt{P \\cdot R} = \\sqrt{\\mathrm{6\\ W} \\cdot \\mathrm{100\\,000\\ \\Omega }} \\approx \\mathrm{774{,}6\\ V} \\approx \\mathrm{775\\ V}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB512",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lorsque la valeur de la résistance et la charge maximale admissible sont données et que l'on cherche le courant maximal, nous utilisons la relation :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "I = \\sqrt{\\frac{P}{R}} =  \\sqrt{\\frac{\\mathrm{23\\ W}}{\\mathrm{120\\ \\Omega }}} \\approx \\mathrm{0{,}4378\\ A} \\approx \\mathrm{438\\ mA}"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Deux calculs plus complets",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "EB513",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans cette question, un oscilloscope est utilisé pour mesurer la tension crête à crête dans la charge. Cette tension vaut "
+            },
+            {
+             "m": "U_\\text{cc} = \\mathrm{25\\ V}"
+            },
+            {
+             "t": ". Cela signifie que la tension de crête vaut "
+            },
+            {
+             "m": "\\hat{U} = \\mathrm{12{,}5\\ V}"
+            },
+            {
+             "t": ". Nous calculons d'abord la valeur efficace de la tension :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U_\\text{eff} = \\frac{\\hat{U}}{\\sqrt{2}} = \\frac{\\mathrm{12{,}5\\ V}}{\\sqrt{2}} \\approx \\mathrm{8{,}84\\ V}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le courant efficace vaut alors (loi d'Ohm) :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "I_\\text{eff} = \\frac{U_\\text{eff}}{R} = \\frac{\\mathrm{8{,}84\\ V}}{\\mathrm{1\\,000\\ \\Omega }} \\approx \\mathrm{8{,}8\\ mA}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On pourrait aussi en déduire la puissance efficace, mais la question ne va pas jusque-là."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB514",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La réponse à cette dernière question se calcule très bien de tête. On monte ici 11 résistances identiques en parallèle, comme le montre la figure ci-dessous. Autrement dit, le courant qui traverse chaque résistance est 1/11 du courant total. La puissance dans chaque résistance n'est donc elle aussi que 1/11 de la puissance totale."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La puissance totale admissible est donc "
+            },
+            {
+             "m": "11 \\cdot \\mathrm{5\\ W} =\\mathrm{55\\ W}"
+            },
+            {
+             "t": "."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1014",
+           "legende": [
+            {
+             "t": "Charge fictive constituée de 11 résistances de même valeur"
+            }
+           ],
+           "description": "Onze résistances identiques montées en parallèle."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tout part de deux formules : "
+          },
+          {
+           "m": "P = U \\cdot I"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "U = R \\cdot I"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-007"
+        },
+        {
+         "type": "question",
+         "id": "T6-005"
+        },
+        {
+         "type": "question",
+         "id": "T6-006"
+        },
+        {
+         "type": "question",
+         "id": "T6-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "m": "P = \\dfrac{U^2}{R}"
+       },
+       {
+        "t": " et "
+       },
+       {
+        "m": "P = I^2 \\cdot R"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "m": "U = \\sqrt{P \\cdot R}"
+       },
+       {
+        "t": " et "
+       },
+       {
+        "m": "I = \\sqrt{\\dfrac{P}{R}}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Si la tension double, la puissance est multipliée par quatre."
+       }
+      ],
+      [
+       {
+        "t": "En alternatif, on calcule avec les valeurs efficaces : "
+       },
+       {
+        "m": "U_\\text{eff} = \\dfrac{\\hat{U}}{\\sqrt{2}}"
+       },
+       {
+        "t": "."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ladung_energie",
+     "titre": "Charge et énergie",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer l'énergie consommée par un appareil ou stockée dans une batterie."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La charge électrique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La charge électrique (aussi appelée "
+          },
+          {
+           "t": "quantité d'électricité",
+           "b": true
+          },
+          {
+           "t": ") est une grandeur physique fondamentale. Elle décrit une propriété des particules et des corps et est la cause des interactions électriques et électromagnétiques. Vous avez sûrement déjà lu sur des accumulateurs ou des piles une indication comme p. ex. 3 000 mAh pour la charge électrique."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "unit",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La charge électrique a pour symbole "
+            },
+            {
+             "t": "Q",
+             "i": true
+            },
+            {
+             "t": " et pour unité le coulomb (C). Un coulomb est défini comme la quantité de charge transportée par un courant de 1 A en 1 s : "
+            },
+            {
+             "m": "\\mathrm{1\\ C} = \\mathrm{1\\ A} \\cdot \\mathrm{1\\ s}"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La charge électrique seule ne décrit cependant encore aucune énergie. Ce n'est qu'en liaison avec une tension électrique qu'apparaît la quantité d'énergie qui peut être transférée ou stockée avec une quantité de charge donnée. C'est exactement cette relation qui est utilisée par exemple dans les piles et les accumulateurs : ils stockent de l'énergie électrique en séparant des charges électriques sur des potentiels électriques différents."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un courant de 1 A pendant une seconde transporte un ampère-seconde, c'est-à-dire un coulomb."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'énergie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'énergie électrique "
+          },
+          {
+           "t": "W",
+           "i": true
+          },
+          {
+           "t": " ainsi stockée ou transférée résulte de la charge transportée "
+          },
+          {
+           "t": "Q",
+           "i": true
+          },
+          {
+           "t": " et de la tension appliquée "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "W = U \\cdot Q"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De manière générale, la puissance est définie comme l'énergie par unité de temps. L'énergie s'obtient donc comme le produit de la puissance et du temps :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "W = P \\cdot t"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "unit",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'unité de l'énergie est le joule (J). Un joule est défini comme :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\mathrm{1\\ J} = \\mathrm{1\\ W\\cdot s} = \\mathrm{1\\ V\\cdot A\\cdot s}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le watt mesure une puissance. L'énergie est une puissance multipliée par un temps."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Joules et wattheures",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En pratique, on utilise le plus souvent le joule pour les petites quantités d'énergie, tandis que pour les quantités plus grandes — par exemple pour les accumulateurs, les alimentations ou la consommation électrique — on indique souvent des wattheures (Wh) ou des kilowattheures (kWh). Reprenons l'exemple de notre accumulateur de 3 000 mAh. S'il a une tension de 3,6 V, il en résulte un contenu énergétique de "
+          },
+          {
+           "m": "\\mathrm{3\\,000\\ mAh} \\cdot \\mathrm{3{,}6\\ V} = \\mathrm{10{,}8\\ Wh}"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'énergie peut non seulement être stockée, mais aussi convertie d'une forme en une autre. Un exemple typique est la conversion d'énergie électrique en énergie thermique dans une résistance à laquelle une tension est appliquée pendant une certaine durée. Les deux questions suivantes portent sur ce calcul."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec "
+            },
+            {
+             "m": "U=\\mathrm{10\\ V}"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R=\\mathrm{100\\ \\Omega }"
+            },
+            {
+             "t": ", la puissance est de 1 W. En une heure :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "W = P \\cdot t = \\frac{U^2}{R} \\cdot t = \\mathrm{1\\ W} \\cdot \\mathrm{1\\ h}= \\mathrm{1\\ Wh}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une heure compte 3600 secondes, donc 1 Wh = 3 600 J."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "P = 230 \\cdot 0{,}63 \\approx 145"
+            },
+            {
+             "t": ", soit environ 145 W. En 7 heures : "
+            },
+            {
+             "m": "145 \\cdot 7 \\approx 1\\,015"
+            },
+            {
+             "t": ", soit environ 1,01 kWh."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour trouver des "
+          },
+          {
+           "t": "joules",
+           "b": true
+          },
+          {
+           "t": ", comptez le temps en secondes. Pour trouver des "
+          },
+          {
+           "t": "wattheures",
+           "b": true
+          },
+          {
+           "t": ", comptez-le en heures."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-008"
+        },
+        {
+         "type": "question",
+         "id": "T6-010"
+        },
+        {
+         "type": "question",
+         "id": "T6-009"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Charge : "
+       },
+       {
+        "m": "Q = I \\cdot t"
+       },
+       {
+        "t": ", en coulombs ou en ampères-heures."
+       }
+      ],
+      [
+       {
+        "t": "Énergie : "
+       },
+       {
+        "m": "W = P \\cdot t"
+       },
+       {
+        "t": " et "
+       },
+       {
+        "m": "W = U \\cdot Q"
+       },
+       {
+        "t": ", en joules ou en wattheures."
+       }
+      ],
+      [
+       {
+        "t": "1 Wh = 3 600 J."
        }
       ]
      ]

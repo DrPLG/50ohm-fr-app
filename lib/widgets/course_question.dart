@@ -19,7 +19,7 @@ class CourseQuestion extends StatefulWidget {
   final Map<String, dynamic> question;
 
   /// Correction propre à la leçon ; à défaut, celle du catalogue.
-  final List? explanation;
+  final List<Map<String, dynamic>>? explanation;
 
   /// Appelé une seule fois, avec la lettre choisie (« a » est la bonne).
   final void Function(String answerKey) onAnswered;
@@ -54,7 +54,12 @@ class _CourseQuestionState extends State<CourseQuestion>
         (question['explanation'] == null
             ? null
             : [
-                {'t': question['explanation'].toString()}
+                {
+                  'type': 'texte',
+                  'contenu': [
+                    {'t': question['explanation'].toString()}
+                  ]
+                }
               ]);
     final style = theme.textTheme.bodyLarge!;
     return Container(
@@ -95,7 +100,10 @@ class _CourseQuestionState extends State<CourseQuestion>
             ),
             if (explanation != null) ...[
               const SizedBox(height: 4),
-              CourseText(explanation, style: style),
+              CourseBlocks(
+                explanation.cast<Map<String, dynamic>>(),
+                questionBuilder: (_) => const SizedBox.shrink(),
+              ),
             ],
           ],
         ],
@@ -105,6 +113,7 @@ class _CourseQuestionState extends State<CourseQuestion>
 
   Widget _answerTile(String key, TextStyle style) {
     final theme = Theme.of(context);
+    final picture = widget.question['picture_$key']?.toString() ?? '';
     final right = _chosen != null && key == 'a';
     final wrong = _chosen == key && key != 'a';
     final color = right
@@ -125,9 +134,11 @@ class _CourseQuestionState extends State<CourseQuestion>
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
             child: Row(children: [
               Expanded(
-                child: Text.rich(TextSpan(
-                    children: parseTextWithMath(
-                        widget.question['answer_$key'].toString(), style))),
+                child: picture.isNotEmpty
+                    ? _answerPicture(picture)
+                    : Text.rich(TextSpan(
+                        children: parseTextWithMath(
+                            widget.question['answer_$key'].toString(), style))),
               ),
               if (right)
                 const Icon(Icons.check_circle,
@@ -141,4 +152,12 @@ class _CourseQuestionState extends State<CourseQuestion>
       ),
     );
   }
+
+  Widget _answerPicture(String id) => Semantics(
+        // Les lecteurs d'écran n'ont que le numéro : le schéma est la réponse.
+        label: 'Schéma ${_keys.indexWhere((k) => id.endsWith('_$k')) + 1}',
+        child: Center(
+          child: SizedBox(width: 190, child: QuestionFigure(id: id)),
+        ),
+      );
 }

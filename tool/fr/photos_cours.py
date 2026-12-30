@@ -1,0 +1,39 @@
+"""Réduit les photos du cours et traduit leurs légendes.
+
+    python3 photos_cours.py <50ohm-contents-dl> <police .otf>
+"""
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+RACINE = Path(__file__).resolve().parents[2]
+# Photo -> [(centre x, centre y, largeur effacée, texte)], sur l'original.
+LEGENDES = {
+    '11': [],
+    '202': [(950, 290, 470, 'À bascule'), (1420, 475, 560, 'À glissière'),
+            (1240, 1597, 430, 'Fermé'), (1155, 1832, 270, 'Ouvert')],
+    '203': [],
+    '204': [],
+    '205': [(787, 888, 200, 'CMS'), (975, 686, 200, 'Verte'),
+            (1188, 533, 180, 'Jaune'), (1482, 238, 160, 'Rouge')],
+}
+
+
+def main():
+    police = ImageFont.truetype(sys.argv[2], 74)
+    for numero, legendes in LEGENDES.items():
+        source = Path(sys.argv[1]) / 'contents/photos' / f'{numero}.png'
+        image = Image.open(source).convert('RGBA')
+        fond = Image.new('RGBA', image.size, 'white')
+        image = Image.alpha_composite(fond, image).convert('RGB')
+        dessin = ImageDraw.Draw(image)
+        for x, y, largeur, texte in legendes:
+            dessin.rectangle((x - largeur // 2, y - 46, x + largeur // 2, y + 46), fill='white')
+            dessin.text((x, y), texte, font=police, fill='black', anchor='mm')
+        image.thumbnail((900, 1000))
+        image.save(RACINE / f'assets/cours/photo-{numero}.jpg', quality=82, optimize=True)
+
+
+if __name__ == '__main__':
+    main()

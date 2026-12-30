@@ -66,8 +66,7 @@ class _LessonPageState extends State<LessonPage> {
             child: Padding(
               padding: const EdgeInsets.only(right: 16),
               child: Text('${_page + 1} / ${lesson.pageCount}',
-                  semanticsLabel:
-                      'Étape ${_page + 1} sur ${lesson.pageCount}'),
+                  semanticsLabel: 'Étape ${_page + 1} sur ${lesson.pageCount}'),
             ),
           ),
         ],
@@ -102,8 +101,7 @@ class _LessonPageState extends State<LessonPage> {
                 onPressed: () => _goTo(_page - 1),
                 tooltip: 'Étape précédente',
                 icon: const Icon(Icons.arrow_back),
-                constraints:
-                    const BoxConstraints(minWidth: 52, minHeight: 52),
+                constraints: const BoxConstraints(minWidth: 52, minHeight: 52),
               ),
               const SizedBox(width: 12),
             ],
@@ -168,7 +166,8 @@ class _LessonPageState extends State<LessonPage> {
             return CourseQuestion(
               key: ValueKey(id),
               question: widget.questions[id]!,
-              explanation: block['corrige'] as List?,
+              explanation:
+                  (block['corrige'] as List?)?.cast<Map<String, dynamic>>(),
               onAnswered: (key) => _record(id, key),
             );
           },

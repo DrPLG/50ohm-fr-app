@@ -25,12 +25,13 @@ des légendes des figures, corrections mineures.
 
 ## Cours
 
-Texte et figures : 50ohm.de (équipe d'auteurs 50ohm.de, DARC e. V.),
+Texte, figures et photos : 50ohm.de (équipe d'auteurs 50ohm.de, DARC e. V.),
 https://github.com/DARC-e-V/50ohm-contents-dl, CC BY 4.0. Traduction
 française : 50ohm-fr, F4JWI (https://github.com/DrPLG/50ohm-fr), CC BY 4.0.
 
 Modifications : texte découpé en étapes titrées, mentions de l'examen allemand
-remplacées, corrections, exemples, exercices et résumés ajoutés. Le détail est
+remplacées, corrections, exemples, exercices, corrigés et résumés ajoutés, photos
+réduites et légendes traduites. Le détail est
 dans `tool/fr/lecons.py`.
 
 ## Questions françaises

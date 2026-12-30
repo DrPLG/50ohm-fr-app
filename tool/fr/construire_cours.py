@@ -2,7 +2,9 @@
 
     python3 construire_cours.py <50ohm-fr> <50ohm-contents-dl>
 
-Écrit assets/cours/cours.json et les figures assets/svgs/cours-<n>.svg.
+Écrit assets/cours/cours.json et les figures assets/svgs/cours-<n>.svg. Les
+photos (assets/cours/photo-<n>.jpg) viennent de photos_cours.py. Une figure dont
+50ohm-fr traduit le dessin est prise, déjà compilée, dans figures_cours/.
 La construction échoue si une commande n'est pas reconnue, plutôt que de
 laisser passer du code dans le texte.
 """
@@ -22,18 +24,24 @@ PREFIXES = {'pico': 'p', 'nano': 'n', 'micro': 'µ', 'milli': 'm', 'centi': 'c',
 UNITES = {'volt': 'V', 'V': 'V', 'ampere': 'A', 'A': 'A', 'ohm': 'Ω',
           'watt': 'W', 'hertz': 'Hz', 'meter': 'm', 'farad': 'F', 'henry': 'H',
           'second': 's', 'hour': 'h', 'percent': '%', 'dB': 'dB', 'joule': 'J',
-          'coulomb': 'C', 'degree': '°'}
+          'coulomb': 'C', 'degree': '°', 'liter': 'L'}
+COULEURS = {'Argent': '#BDBDBD', 'Or': '#C9A227', 'Noir': '#000000', 'Marron': '#7B4A24',
+            'Rouge': '#D62828', 'Orange': '#F57C00', 'Jaune': '#FFEB3B', 'Vert': '#2E9E44',
+            'Bleu': '#1E5BD6', 'Violet': '#7B2FBE', 'Gris': '#808080', 'Blanc': '#FFFFFF'}
 
 
 def nombre(texte):
     """10000 -> 10 000 ; la virgule décimale est conservée."""
-    m = re.fullmatch(r'([-+]?)(\d+)(?:[.,](\d+))?', texte.strip())
+    texte = re.sub(r'10\^\{?(\d+)\}?', lambda m: '1' + '0' * int(m[1]), texte.strip())
+    texte = re.sub(r'\\pm\s*', '±', texte)
+    m = re.fullmatch(r'([-+±]?)(\d+)(?:[.,](\d+))?', texte)
     if not m:
         raise ValueError(f'nombre non reconnu : {texte!r}')
     signe, entier, decimales = m.groups()
     if len(entier) > 3:
         entier = re.sub(r'(?<=\d)(?=(\d{3})+$)', FINE, entier)
-    return signe.replace('-', '−') + entier + (f',{decimales}' if decimales else '')
+    signe = {'-': '−', '±': '±' + NBSP}.get(signe, signe)
+    return signe + entier + (f',{decimales}' if decimales else '')
 
 
 def unite(texte):
@@ -48,6 +56,9 @@ def unite(texte):
         elif mot in PREFIXES:
             sortie += PREFIXES[mot]
         elif mot in UNITES:
+            # « V·A·s », mais « Wh » et « mAh ».
+            if sortie and sortie[-1] in 'VAWJ' and mot != 'hour':
+                sortie += '·'
             sortie += UNITES[mot]
         else:
             raise ValueError(f'unité non reconnue : {mot!r}')
@@ -58,7 +69,8 @@ def unite(texte):
 def en_tex(texte):
     """Nombre et unité déjà mis en forme -> LaTeX compris par flutter_math."""
     return (texte.replace(',', '{,}').replace(FINE, r'\,')
-            .replace(NBSP, r'\ ').replace('Ω', r'\Omega ').replace('µ', r'\mu '))
+            .replace(NBSP, r'\ ').replace('Ω', r'\Omega ').replace('±', r'\pm ')
+            .replace('·', r'\cdot ').replace('%', r'\%').replace('µ', r'\mu '))
 
 
 def formule(source):
@@ -95,6 +107,14 @@ def formule(source):
     return 'm', tex
 
 
+def formule_tex(source):
+    genre, valeur = formule(source)
+    if genre == 'm':
+        return valeur
+    # Un « = » pris dans \\mathrm fausserait le passage à la ligne.
+    return ' = '.join(r'\mathrm{' + en_tex(v.strip()) + '}' for v in valeur.split('='))
+
+
 def espaces(texte):
     """Espaces insécables de la typographie française."""
     texte = re.sub(r' ([;!?»])', FINE + r'\1', texte)
@@ -106,7 +126,8 @@ def espaces(texte):
 def en_ligne(texte):
     """Texte DARCdown -> suite de morceaux {t|m, b?, i?}."""
     texte = re.sub(r' ?\[index:[^\]]*\]', '', texte)
-    texte = re.sub(r' ?\[ref:[^\]]*\]', ' ci-dessous', texte)
+    texte = re.sub(r' ?\[ref:([^\]]*)\]', '\x01\\1\x02', texte)
+    texte = texte.replace('$±$', '±')
     morceaux, gras = [], False
     for i, partie in enumerate(re.split(r'\$', texte)):
         if i % 2:
@@ -136,9 +157,45 @@ def en_ligne(texte):
     return fusion
 
 
+def lignes_de_calcul(source):
+    """Un calcul sur plusieurs lignes (align, split) -> une formule par ligne."""
+    m = re.fullmatch(r'\s*\\begin\{(align\*|split)\}(.*)\\end\{\1\}\s*', source, re.S)
+    if not m:
+        return None
+    lignes = []
+    for ligne in re.split(r'\\\\(?:\[[^\]]*\])?', m.group(2)):
+        ligne = re.split(r'&?(?:\\quad)+\s*&\|', ligne)[0]
+        ligne = re.sub(r'\\cancel\{([^{}]*)\}', r'\1', ligne.replace('&', ''))
+        lignes.append(ligne.strip().rstrip('.'))
+    return [x for x in lignes if x]
+
+
+def tableau(rangees, ident, legende, pastilles):
+    """Tableau DARCdown. « 10 µV | = | 0,00001 V » devient une seule colonne."""
+    rangees = [[c.strip() for c in l.strip().strip('|').split('|')] for l in rangees]
+    entete = [re.sub(r'^[lcrX]\s*:\s*', '', c) for c in rangees[0]]
+    if any(len(l) != len(entete) for l in rangees):
+        raise ValueError(f'tableau irrégulier : {ident}')
+    corps = [list(l) for l in rangees[1:]]
+    for k in range(len(entete) - 2, 0, -1):
+        if all(l[k] == '=' for l in corps):
+            for l in corps:
+                l[k - 1:k + 2] = [f'{l[k - 1]}{NBSP}={NBSP}{l[k + 1]}'
+                                  if l[k - 1] != l[k + 1] else l[k - 1]]
+            entete[k - 1:k + 2] = ['Valeur']
+    lignes = [[en_ligne(c) for c in l] for l in corps]
+    if pastilles:
+        for l, brut in zip(lignes, corps):
+            if brut[0] in COULEURS:
+                l[0].insert(0, {'c': COULEURS[brut[0]]})
+    return {'type': 'tableau', 'ref': ident, 'legende': legende.strip(),
+            'entete': [en_ligne(c) for c in entete], 'lignes': lignes}
+
+
 BOITES = {'indepth', 'tip', 'attention', 'danger', 'warning', 'unit', 'person',
           'wordorigin', 'france', 'exemple'}
-TRANSPARENTES = {'margin', 'webmargin', 'webonly'}
+# Mise en page du livre ou du site, sans effet sur un téléphone.
+TRANSPARENTES = 'margin|webmargin|webonly|webtip|webindepth'
 
 
 def blocs(source, lecon, figures):
@@ -149,10 +206,12 @@ def blocs(source, lecon, figures):
         if not texte:
             return
         seule = re.fullmatch(r'\$([^$]+)\$', texte)
-        if seule:
-            genre, valeur = formule(seule.group(1))
+        calcul = seule and lignes_de_calcul(seule.group(1))
+        if calcul:
             sortie.append({'type': 'formule',
-                           'tex': valeur if genre == 'm' else r'\mathrm{' + en_tex(valeur) + '}'})
+                           'lignes': [formule_tex(x) for x in calcul]})
+        elif seule:
+            sortie.append({'type': 'formule', 'lignes': [formule_tex(seule.group(1))]})
         else:
             sortie.append({'type': 'texte', 'contenu': en_ligne(texte)})
 
@@ -162,11 +221,12 @@ def blocs(source, lecon, figures):
         i += 1
         balise = re.fullmatch(r'<([a-z]+)>', ligne)
         question = re.fullmatch(r'\[question:([^\]]+)\]', ligne)
-        image = re.fullmatch(r'\[picture:(\d+):([^:\]]*):([^\]]*)\]', ligne)
+        image = re.fullmatch(r'\[(picture|photo):(\d+):([^:\]]*):([^\]]*)\]', ligne)
+        table = ligne.startswith('|')
         puce = re.match(r'(?:[*-]|(\d+)\.)\s+(.*)', ligne)
         if ligne.startswith('%'):
             continue
-        if not ligne or balise or question or image or puce:
+        if not ligne or balise or question or image or puce or table:
             paragraphe(tampon)
             tampon = []
         if not ligne:
@@ -177,23 +237,34 @@ def blocs(source, lecon, figures):
                        if lignes[k].strip() == f'</{nom}>')
             dedans = blocs('\n'.join(lignes[i:fin]), lecon, figures)
             i = fin + 1
-            if nom in TRANSPARENTES:
-                sortie.extend(dedans)
-            elif nom in BOITES:
+            if nom in BOITES:
                 sortie.append({'type': 'encart', 'genre': nom, 'blocs': dedans})
-            elif nom != 'latexonly':
+            else:
                 raise ValueError(f'balise non reconnue : {nom}')
         elif question:
             bloc = {'type': 'question', 'id': question.group(1)}
             if bloc['id'] in lecon.get('corriges', {}):
-                bloc['corrige'] = en_ligne(lecon['corriges'][bloc['id']])
+                bloc['corrige'] = blocs(lecon['corriges'][bloc['id']], lecon, figures)
             sortie.append(bloc)
         elif image:
-            numero = image.group(1)
-            figures.add(numero)
-            sortie.append({'type': 'figure', 'id': f'cours-{numero}',
-                           'legende': image.group(3),
+            genre, numero, ref, legende = image.groups()
+            photo = genre == 'photo'
+            figures.add((genre, numero))
+            sortie.append({'type': 'figure', 'ref': ref,
+                           'id': f'photo-{numero}' if photo else f'cours-{numero}',
+                           **({'photo': True} if photo else {}),
+                           'legende': en_ligne(legende.strip()),
                            'description': lecon['figures'][numero]})
+        elif table:
+            debut = i - 1
+            while lignes[i].strip().startswith('|'):
+                i += 1
+            fin = re.fullmatch(r'\[table:([^:]*):(.*)\]', lignes[i].strip())
+            if not fin:
+                raise ValueError(f'tableau sans légende : {ligne}')
+            sortie.append(tableau(lignes[debut:i], *fin.groups(),
+                                  lecon.get('pastilles')))
+            i += 1
         elif puce:
             genre = 'numeros' if puce.group(1) else 'puces'
             if not (sortie and sortie[-1]['type'] == genre and lignes[i - 2].strip()):
@@ -203,6 +274,45 @@ def blocs(source, lecon, figures):
             tampon.append(ligne)
     paragraphe(tampon)
     return sortie
+
+
+def corriges_du_texte(suite, lecon):
+    """Le texte qui résout une question passe dans son corrigé, montré après."""
+    sortie, question = [], None
+    for b in suite:
+        if b['type'] == 'question':
+            question = b if b['id'] in lecon.get('corriges_suivants', []) else None
+            sortie.append(b)
+        elif question:
+            question.setdefault('corrige', []).append(b)
+        else:
+            sortie.append(b)
+    return sortie
+
+
+def renvois(etape, titre):
+    """« figure [ref] » -> ci-dessus ou ci-dessous, selon la place de la figure."""
+    ordre = []
+
+    def lire(noeud, action):
+        if isinstance(noeud, list):
+            for x in noeud:
+                lire(x, action)
+        elif isinstance(noeud, dict):
+            action(noeud)
+            for x in noeud.values():
+                lire(x, action)
+    lire(etape, lambda n: ordre.append(n))
+    places = {n['ref']: k for k, n in enumerate(ordre) if n.get('ref')}
+    for k, n in enumerate(ordre):
+        if '\x01' in str(n.get('t', '')):
+            def lieu(m):
+                if m[1] not in places:
+                    raise ValueError(f'{titre} : renvoi vers une autre étape : {m[1]}')
+                return ' ci-dessous' if places[m[1]] > k else ' ci-dessus'
+            n['t'] = re.sub('\x01(.*?)\x02', lieu, n['t'])
+    for n in ordre:
+        n.pop('ref', None)
 
 
 def questions_connues():
@@ -219,7 +329,12 @@ def construire(ident, traductions, connues, figures):
     lecon = LECONS[ident]
     dossier = traductions / lecon['niveau']
     texte = (dossier / 'sections' / f'{ident}.md').read_text('utf-8')
-    titre = json.loads((dossier / 'titles.json').read_text('utf-8'))['sections'][ident]
+    texte = re.sub(r'(?ms)^<latexonly>.*?^</latexonly>\n', '', texte)
+    texte = re.sub(rf'(?m)^</?(?:{TRANSPARENTES})>\s*$', '', texte)
+    texte = re.sub(r'(?m)^%.*\n', '', texte)
+    if lecon.get('sans_separateurs'):
+        texte = re.sub(r'(?m)^---\s*$', '', texte)
+    titre = lecon.get('titre') or json.loads((dossier / 'titles.json').read_text('utf-8'))['sections'][ident]
     for avant, apres in lecon.get('remplacer', []):
         if texte.count(avant) != 1:
             raise ValueError(f'{ident} : passage à remplacer introuvable : {avant[:50]!r}')
@@ -238,9 +353,12 @@ def construire(ident, traductions, connues, figures):
         'niveau': lecon['niveau'],
         'duree': lecon['duree'],
         'objectif': en_ligne(lecon['objectif']),
-        'etapes': [{'titre': t, 'blocs': blocs(p, lecon, figures)} for t, p in etapes],
+        'etapes': [{'titre': t, 'blocs': corriges_du_texte(blocs(p, lecon, figures), lecon)}
+                   for t, p in etapes],
         'essentiel': [en_ligne(e) for e in lecon['essentiel']],
     }
+    for etape in resultat['etapes']:
+        renvois(etape, f'{ident}, {etape["titre"]}')
     # Une question écartée du programme français disparaît aussi du cours.
     for etape in resultat['etapes']:
         for b in etape['blocs']:
@@ -257,11 +375,16 @@ def main():
     connues, figures = questions_connues(), set()
     chapitres = [{**c, 'lecons': [construire(i, traductions, connues, figures)
                                   for i in c['lecons']]} for c in CHAPITRES]
-    for numero in figures:
-        # Une figure traduite dans 50ohm-fr n'a pas encore de SVG français.
+    francaises = Path(__file__).with_name('figures_cours')
+    for genre, numero in figures:
+        if genre == 'photo':
+            if not (RACINE / f'assets/cours/photo-{numero}.jpg').exists():
+                raise ValueError(f'photo {numero} : lancer photos_cours.py')
+            continue
+        source = dessins / f'{numero}.svg'
         if list(traductions.glob(f'*/dessins/{numero}.tex')):
-            raise ValueError(f'figure {numero} : compiler la version française')
-        shutil.copy(dessins / f'{numero}.svg', RACINE / f'assets/svgs/cours-{numero}.svg')
+            source = francaises / f'{numero}.svg'
+        shutil.copy(source, RACINE / f'assets/svgs/cours-{numero}.svg')
     (RACINE / 'assets/cours').mkdir(exist_ok=True)
     (RACINE / 'assets/cours/cours.json').write_text(
         json.dumps({'chapitres': chapitres}, ensure_ascii=False, indent=1) + '\n', 'utf-8')
