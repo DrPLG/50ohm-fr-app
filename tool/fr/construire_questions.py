@@ -46,13 +46,14 @@ CORR=[
  ("EH217","un radioamateur en Allemagne","un radioamateur en France"),
  ("EG405","la mesure du courant lors du SWR","mesurer le courant pendant la mesure du ROS"),
  ("AG218","entre un beam","entre une antenne directive"),("AG218","beam vers","antenne directive vers"),("AG218","pour le beam","pour l'antenne directive"),
+ ("AA116","14,200.000","14,200000"),
  ("AC304","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),
 ]
 VU=set()
 MOTS=[('\\textrm{Sender}','\\textrm{émetteur}'),('\\textrm{Verluste}','\\textrm{pertes}'),('\\textrm{Antenne}','\\textrm{antenne}'),("l'EIRP",'la PIRE'),('EIRP','PIRE'),
  ('Oszillator','Oscillator'),('Samples/s','échantillons/s'),('samples par seconde','échantillons par seconde'),
  ('Dynamic Compressor','Compresseur de dynamique'),('Noise Blanker','Suppresseur de parasites (noise blanker)'),('Notchfilter','Filtre notch'),
- ('ondes ultra-courtes (OUC)','ondes métriques'),(', Short Wave (SW) ou ondes courtes (OC)',' ou ondes courtes (décamétriques)'),('ondes moyennes (OM)','ondes moyennes (hectométriques)')]
+ ('ondes ultra-courtes (OUC)','ondes métriques'),('Un fréquencemètre à absorption','Un ondemètre à absorption'),('Fréquencemètre à absorption','Ondemètre à absorption'),(', Short Wave (SW) ou ondes courtes (OC)',' ou ondes courtes (décamétriques)'),('ondes moyennes (OM)','ondes moyennes (hectométriques)')]
 def unites(s):
     s=re.sub(r'\\\[(.*?)\\\]',r'$\1$',s,flags=re.S)
     m=s.split('$')

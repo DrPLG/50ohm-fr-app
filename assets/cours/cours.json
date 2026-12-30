@@ -9466,7 +9466,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "« Méga » vaut un million : 144 000 000 Hz = 144 MHz."
+             "t": "« Méga » vaut un million : 144 000 000 Hz = 144 MHz."
             }
            ]
           }
@@ -9737,7 +9737,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Une période par seconde donne 1 Hz : 145 000 000 périodes par seconde donnent 145 MHz."
+             "t": "Une période par seconde donne 1 Hz : 145 000 000 périodes par seconde donnent 145 MHz."
             }
            ]
           }
@@ -9812,7 +9812,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Deux repères évitent bien des erreurs : une période de 1 ms donne 1 kHz, et une période de 1 µs donne 1 MHz."
+             "t": "Deux repères évitent bien des erreurs : une période de 1 ms donne 1 kHz, et une période de 1 µs donne 1 MHz."
             }
            ]
           }
@@ -11159,7 +11159,7 @@
       ],
       [
        {
-        "t": "Vitesse dans l'espace libre : environ 300 000 km/s."
+        "t": "Vitesse dans l'espace libre : environ 300 000 km/s."
        }
       ],
       [
@@ -12336,7 +12336,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "0,15 mm = 0,00015 m. Puis 300 / 0,00015 = 2 000 000 V/m, soit 2000 kV/m."
+             "t": "0,15 mm = 0,00015 m. Puis 300 / 0,00015 = 2 000 000 V/m, soit 2000 kV/m."
             }
            ]
           }
@@ -13684,7 +13684,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Le condensateur est donc presque plein au bout de 5 s."
+             "t": "Le condensateur est donc presque plein au bout de 5 s."
             }
            ]
           }
@@ -15086,7 +15086,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "La bobine freine l'établissement du courant dans la lampe 2 : la lampe 1 s'allume en premier."
+             "t": "La bobine freine l'établissement du courant dans la lampe 2 : la lampe 1 s'allume en premier."
             }
            ]
           }
@@ -15810,7 +15810,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "1 / (2π × 100 000 000 × 0,000 000 000 01) ≈ 159 Ω."
+             "t": "1 / (2π × 100 000 000 × 0,000 000 000 01) ≈ 159 Ω."
             }
            ]
           }
@@ -15824,7 +15824,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "159 000 / (145 × 50) ≈ 22 Ω."
+             "t": "159 000 / (145 × 50) ≈ 22 Ω."
             }
            ]
           }
@@ -15838,7 +15838,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "159 000 / (100 × 100) = 15,9 Ω."
+             "t": "159 000 / (100 × 100) = 15,9 Ω."
             }
            ]
           }
@@ -15852,7 +15852,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "159 000 / (435 × 100) ≈ 3,7 Ω."
+             "t": "159 000 / (435 × 100) ≈ 3,7 Ω."
             }
            ]
           }
@@ -16486,7 +16486,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "2π × 100 000 000 × 0,000 003 ≈ 1885 Ω."
+             "t": "2π × 100 000 000 × 0,000 003 ≈ 1885 Ω."
             }
            ]
           }
@@ -16767,7 +16767,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "300² × 1250 = 112 500 000 nH, soit 112,5 mH."
+             "t": "300² × 1250 = 112 500 000 nH, soit 112,5 mH."
             }
            ]
           }
@@ -16781,7 +16781,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "2 mH = 2 000 000 nH. 2 000 000 / 250 = 8000, et la racine de 8000 vaut environ 89."
+             "t": "2 mH = 2 000 000 nH. 2 000 000 / 250 = 8000, et la racine de 8000 vaut environ 89."
             }
            ]
           }
@@ -16795,7 +16795,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "12 µH = 12 000 nH. 12 000 / 30 = 400, et la racine de 400 vaut 20."
+             "t": "12 µH = 12 000 nH. 12 000 / 30 = 400, et la racine de 400 vaut 20."
             }
            ]
           }
@@ -17236,7 +17236,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Réactance : 159 000 / (1 × 1000) = 159 Ω. Puis √(100² + 159²) ≈ 188 Ω."
+             "t": "Réactance : 159 000 / (1 × 1000) = 159 Ω. Puis √(100² + 159²) ≈ 188 Ω."
             }
            ]
           }
@@ -22916,7 +22916,7 @@
            ],
            [
             {
-             "t": "≤ 30 ms"
+             "t": "≤ 30 ms"
             }
            ]
           ],
@@ -22933,7 +22933,7 @@
            ],
            [
             {
-             "t": "≤ 90 ms"
+             "t": "≤ 90 ms"
             }
            ]
           ],
@@ -22950,7 +22950,7 @@
            ],
            [
             {
-             "t": "≤ 300 ms"
+             "t": "≤ 300 ms"
             }
            ]
           ]
@@ -24052,7 +24052,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "En hauteur, une division de 3 V. Une période occupe deux divisions de 5 ms, soit 10 ms : f = 1 / 0,01 = 100 Hz."
+             "t": "En hauteur, une division de 3 V. Une période occupe deux divisions de 5 ms, soit 10 ms : f = 1 / 0,01 = 100 Hz."
             }
            ]
           }
@@ -25255,7 +25255,7 @@
              "m": "f_g"
             },
             {
-             "t": ") d'un passe-bas est la fréquence à laquelle le signal de sortie commence tout juste à être affaibli de manière sensible. Elle marque donc la transition entre la plage de fréquences que le filtre laisse passer pratiquement sans entrave et la plage dans laquelle l'atténuation augmente nettement. Formellement, la fréquence de coupure est définie de telle sorte qu'à cette fréquence, la puissance de sortie est tombée à la moitié de la puissance d'entrée (−3 dB). Comme la puissance est proportionnelle au carré de la tension, cela correspond à une diminution de la tension de sortie à environ 70 % de sa valeur initiale ("
+             "t": ") d'un passe-bas est la fréquence à laquelle le signal de sortie commence tout juste à être affaibli de manière sensible. Elle marque donc la transition entre la plage de fréquences que le filtre laisse passer pratiquement sans entrave et la plage dans laquelle l'atténuation augmente nettement. Formellement, la fréquence de coupure est définie de telle sorte qu'à cette fréquence, la puissance de sortie est tombée à la moitié de la puissance d'entrée (−3 dB). Comme la puissance est proportionnelle au carré de la tension, cela correspond à une diminution de la tension de sortie à environ 70 % de sa valeur initiale ("
             },
             {
              "m": "\\frac{1}{\\sqrt{2}}"
@@ -25619,7 +25619,7 @@
       ],
       [
        {
-        "t": "À la fréquence de coupure, la puissance est divisée par 2 (−3 dB) et la tension vaut environ 70 %."
+        "t": "À la fréquence de coupure, la puissance est divisée par 2 (−3 dB) et la tension vaut environ 70 %."
        }
       ]
      ]
@@ -26331,7 +26331,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "f = 1 / (2π × 4 700 × 2,2·10⁻⁹) ≈ 15 400 Hz."
+             "t": "f = 1 / (2π × 4 700 × 2,2·10⁻⁹) ≈ 15 400 Hz."
             }
            ]
           }
@@ -26345,7 +26345,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "f = 1 / (2π × 10 000 × 47·10⁻⁹) ≈ 339 Hz."
+             "t": "f = 1 / (2π × 10 000 × 47·10⁻⁹) ≈ 339 Hz."
             }
            ]
           }
@@ -26355,7 +26355,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "À la fréquence de coupure, la tension de sortie vaut environ 70 % de la tension d'entrée. C'est une baisse de 3 dB."
+           "t": "À la fréquence de coupure, la tension de sortie vaut environ 70 % de la tension d'entrée. C'est une baisse de 3 dB."
           }
          ]
         },
@@ -26587,7 +26587,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Le filtre est formé de R1 et C1. C2 découple l'alimentation. f = 1 / (2π × 4 700 × 6,8·10⁻⁹) ≈ 4 980 Hz."
+             "t": "Le filtre est formé de R1 et C1. C2 découple l'alimentation. f = 1 / (2π × 4 700 × 6,8·10⁻⁹) ≈ 4 980 Hz."
             }
            ]
           }
@@ -26602,10 +26602,10 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Loin de sa fréquence de coupure, une cellule RC affaiblit le signal de façon régulière. Quand la fréquence double, le signal perd 6 dB de plus : c'est une pente de "
+           "t": "Loin de sa fréquence de coupure, une cellule RC affaiblit le signal de façon régulière. Quand la fréquence double, le signal perd 6 dB de plus : c'est une pente de "
           },
           {
-           "t": "6 dB par octave",
+           "t": "6 dB par octave",
            "b": true
           },
           {
@@ -26621,7 +26621,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Un filtre qui réunit une bobine et un condensateur a une pente deux fois plus forte, de 12 dB par octave."
+           "t": "Un filtre qui réunit une bobine et un condensateur a une pente deux fois plus forte, de 12 dB par octave."
           }
          ]
         }
@@ -26642,12 +26642,12 @@
       ],
       [
        {
-        "t": "À la fréquence de coupure : −3 dB."
+        "t": "À la fréquence de coupure : −3 dB."
        }
       ],
       [
        {
-        "t": "Au-delà : 6 dB de plus par octave."
+        "t": "Au-delà : 6 dB de plus par octave."
        }
       ]
      ]
@@ -27197,7 +27197,7 @@
            "b": true
           },
           {
-           "t": " est la largeur de la bande que le filtre laisse passer. On la mesure en général aux points à −3 dB, de chaque côté du maximum."
+           "t": " est la largeur de la bande que le filtre laisse passer. On la mesure en général aux points à −3 dB, de chaque côté du maximum."
           }
          ]
         },
@@ -27205,7 +27205,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Au point à −3 dB :"
+           "t": "Au point à −3 dB :"
           }
          ]
         },
@@ -27258,7 +27258,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Une tension de 0,7 fois le maximum correspond à la moitié de la puissance, soit −3 dB."
+             "t": "Une tension de 0,7 fois le maximum correspond à la moitié de la puissance, soit −3 dB."
             }
            ]
           }
@@ -27324,7 +27324,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Dans la question suivante, la largeur se lit à −60 dB, beaucoup plus bas sur les flancs. Comptez les carreaux."
+           "t": "Dans la question suivante, la largeur se lit à −60 dB, beaucoup plus bas sur les flancs. Comptez les carreaux."
           }
          ]
         },
@@ -27336,7 +27336,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "À −60 dB, soit 6 carreaux sous 0 dB, la courbe a une largeur d'environ 4 carreaux de 1 kHz."
+             "t": "À −60 dB, soit 6 carreaux sous 0 dB, la courbe a une largeur d'environ 4 carreaux de 1 kHz."
             }
            ]
           }
@@ -27498,7 +27498,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "f0 ≈ 159 kHz. XL = 2π × 159 000 × 10⁻⁴ ≈ 100 Ω. Q = 100 / 10 = 10."
+             "t": "f0 ≈ 159 kHz. XL = 2π × 159 000 × 10⁻⁴ ≈ 100 Ω. Q = 100 / 10 = 10."
             }
            ]
           }
@@ -27562,7 +27562,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "f0 ≈ 14,3 MHz. XL = 2π × 14,3·10⁶ × 2,2·10⁻⁶ ≈ 198 Ω. Q = 1 000 / 198 ≈ 5."
+             "t": "f0 ≈ 14,3 MHz. XL = 2π × 14,3·10⁶ × 2,2·10⁻⁶ ≈ 198 Ω. Q = 1 000 / 198 ≈ 5."
             }
            ]
           }
@@ -27588,7 +27588,7 @@
      "essentiel": [
       [
        {
-        "t": "Bande passante : écart entre les deux points à −3 dB."
+        "t": "Bande passante : écart entre les deux points à −3 dB."
        }
       ],
       [
@@ -28826,7 +28826,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Si nous travaillons cependant non pas à 10 MHz mais à 10 GHz, l'écart possible passe à ± 5 000 Hz. C'est plus que la largeur d'un filtre BLU. Lors d'une liaison radio sur une fréquence convenue à l'avance, le signal peut donc se situer en dehors de la plage de réception. Pour de telles applications, par exemple avec le satellite géostationnaire QO-100 qui émet sur 10 GHz, des références de fréquence encore plus précises sont donc nécessaires."
+           "t": "Si nous travaillons cependant non pas à 10 MHz mais à 10 GHz, l'écart possible passe à ± 5 000 Hz. C'est plus que la largeur d'un filtre BLU. Lors d'une liaison radio sur une fréquence convenue à l'avance, le signal peut donc se situer en dehors de la plage de réception. Pour de telles applications, par exemple avec le satellite géostationnaire QO-100 qui émet sur 10 GHz, des références de fréquence encore plus précises sont donc nécessaires."
           }
          ]
         }
@@ -29489,7 +29489,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "12 000 / 12,5 = 960 et 14 000 / 12,5 = 1 120."
+             "t": "12 000 / 12,5 = 960 et 14 000 / 12,5 = 1 120."
             }
            ]
           }
@@ -29839,7 +29839,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Ces rapports peuvent prendre des valeurs numériques très grandes ou très petites. Ainsi, un récepteur d'ondes courtes peut amplifier un signal d'un facteur 1 000 000 000 000 : un 1 suivi de douze zéros. Avec de tels nombres, le calcul devient vite peu lisible, et l'on se met inévitablement à compter les zéros."
+           "t": "Ces rapports peuvent prendre des valeurs numériques très grandes ou très petites. Ainsi, un récepteur d'ondes courtes peut amplifier un signal d'un facteur 1 000 000 000 000 : un 1 suivi de douze zéros. Avec de tels nombres, le calcul devient vite peu lisible, et l'on se met inévitablement à compter les zéros."
           }
          ]
         },
@@ -30053,7 +30053,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Un facteur de puissance de 2 correspond donc à 3 dB. Quelques valeurs suffisent pour calculer de tête :"
+           "t": "Un facteur de puissance de 2 correspond donc à 3 dB. Quelques valeurs suffisent pour calculer de tête :"
           }
          ]
         },
@@ -30163,7 +30163,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Les facteurs se multiplient, les décibels s'additionnent. Un facteur 4, c'est 2 fois 2, donc 3 dB + 3 dB = 6 dB."
+           "t": "Les facteurs se multiplient, les décibels s'additionnent. Un facteur 4, c'est 2 fois 2, donc 3 dB + 3 dB = 6 dB."
           }
          ]
         },
@@ -30224,12 +30224,12 @@
       ],
       [
        {
-        "t": "Puissance doublée : +3 dB. Puissance divisée par 2 : −3 dB."
+        "t": "Puissance doublée : +3 dB. Puissance divisée par 2 : −3 dB."
        }
       ],
       [
        {
-        "t": "Puissance multipliée par 10 : +10 dB. Par 100 : +20 dB."
+        "t": "Puissance multipliée par 10 : +10 dB. Par 100 : +20 dB."
        }
       ],
       [
@@ -30350,7 +30350,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Avec 13 dB : "
+           "t": "Avec 13 dB : "
           },
           {
            "m": "x = 10^{1{,}3} \\approx 20"
@@ -30368,7 +30368,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "40 = 4 × 10. En décibels : 6 + 10 = 16 dB."
+             "t": "40 = 4 × 10. En décibels : 6 + 10 = 16 dB."
             }
            ]
           }
@@ -30382,7 +30382,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "16 dB = 10 dB + 6 dB, soit un facteur 10 × 4 = 40. La sortie donne 40 W, moins que le maximum de 100 W."
+             "t": "16 dB = 10 dB + 6 dB, soit un facteur 10 × 4 = 40. La sortie donne 40 W, moins que le maximum de 100 W."
             }
            ]
           }
@@ -30396,7 +30396,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "16 dB = 10 dB + 6 dB, soit un facteur 40 : 1 W × 40 = 40 W."
+             "t": "16 dB = 10 dB + 6 dB, soit un facteur 40 : 1 W × 40 = 40 W."
             }
            ]
           }
@@ -30415,7 +30415,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Une valeur qui se termine par 0 est immédiate : 30 dB, trois zéros, facteur 1 000."
+             "t": "Une valeur qui se termine par 0 est immédiate : 30 dB, trois zéros, facteur 1 000."
             }
            ]
           },
@@ -30492,7 +30492,7 @@
       ],
       [
        {
-        "t": "Pour aller vite, décomposez : 16 dB = 10 + 6, soit 10 × 4 = 40."
+        "t": "Pour aller vite, décomposez : 16 dB = 10 + 6, soit 10 × 4 = 40."
        }
       ]
      ]
@@ -30612,7 +30612,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "1 W vaut 1 000 mW. Un niveau de 0 dBW correspond donc à 30 dBm : on ajoute 30 pour passer des dBW aux dBm."
+           "t": "1 W vaut 1 000 mW. Un niveau de 0 dBW correspond donc à 30 dBm : on ajoute 30 pour passer des dBW aux dBm."
           }
          ]
         },
@@ -30624,7 +30624,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "1 W = 1 000 mW, soit 30 dBm. On ajoute le gain : 30 + 10 = 40 dBm."
+             "t": "1 W = 1 000 mW, soit 30 dBm. On ajoute le gain : 30 + 10 = 40 dBm."
             }
            ]
           }
@@ -30638,7 +30638,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "0 dBm : facteur 1, donc 1 mW. 3 dBm : facteur 2, donc 2 mW. 20 dBm : facteur 100, donc 100 mW."
+             "t": "0 dBm : facteur 1, donc 1 mW. 3 dBm : facteur 2, donc 2 mW. 20 dBm : facteur 100, donc 100 mW."
             }
            ]
           }
@@ -30666,7 +30666,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "20 dB : facteur 100. La puissance vaut 100 × 1 W = 100 W, soit "
+             "t": "20 dB : facteur 100. La puissance vaut 100 × 1 W = 100 W, soit "
             },
             {
              "m": "10^2"
@@ -30719,7 +30719,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Un atténuateur se compte de la même façon, avec un signe moins. Ici, il affaiblit le signal de 20 dB. Le signal passe de 0 dBm à 10 dBm, puis à −10 dBm, et revient à 0 dBm, soit 1 mW."
+           "t": "Un atténuateur se compte de la même façon, avec un signe moins. Ici, il affaiblit le signal de 20 dB. Le signal passe de 0 dBm à 10 dBm, puis à −10 dBm, et revient à 0 dBm, soit 1 mW."
           }
          ]
         },
@@ -30749,7 +30749,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Le niveau passe de −5 dBm à 43 dBm. Le gain vaut 43 − (−5) = 48 dB."
+             "t": "Le niveau passe de −5 dBm à 43 dBm. Le gain vaut 43 − (−5) = 48 dB."
             }
            ]
           }
@@ -30761,7 +30761,7 @@
      "essentiel": [
       [
        {
-        "t": "0 dBm = 1 mW. 0 dBW = 1 W = 30 dBm."
+        "t": "0 dBm = 1 mW. 0 dBW = 1 W = 30 dBm."
        }
       ],
       [
@@ -30956,7 +30956,7 @@
              "m": "20 \\cdot \\log_{10}(15) \\approx 23{,}5"
             },
             {
-             "t": " dB. Avec 10 au lieu de 20, on trouverait 11,8 dB : c'est le piège."
+             "t": " dB. Avec 10 au lieu de 20, on trouverait 11,8 dB : c'est le piège."
             }
            ]
           }
@@ -30970,7 +30970,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Le rapport des tensions est 4 = 2 × 2. En décibels : 6 + 6 = 12 dB."
+             "t": "Le rapport des tensions est 4 = 2 × 2. En décibels : 6 + 6 = 12 dB."
             }
            ]
           }
@@ -31030,7 +31030,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "120 dB pour une tension ou un champ : facteur "
+             "t": "120 dB pour une tension ou un champ : facteur "
             },
             {
              "m": "10^{120/20} = 10^6"
@@ -31082,7 +31082,7 @@
       ],
       [
        {
-        "t": "Tension doublée : +6 dB. Tension multipliée par 10 : +20 dB."
+        "t": "Tension doublée : +6 dB. Tension multipliée par 10 : +20 dB."
        }
       ],
       [
@@ -34481,7 +34481,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "20 dB : la sortie reçoit 100 W / 100 = 1 W. Les 99 W restants deviennent de la chaleur."
+             "t": "20 dB : la sortie reçoit 100 W / 100 = 1 W. Les 99 W restants deviennent de la chaleur."
             }
            ]
           }
@@ -34495,7 +34495,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "20 dB correspondent à un facteur 100 en puissance."
+             "t": "20 dB correspondent à un facteur 100 en puissance."
             }
            ]
           }
@@ -34509,7 +34509,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "6 dB = 3 dB + 3 dB, soit un facteur 2 × 2 = 4."
+             "t": "6 dB = 3 dB + 3 dB, soit un facteur 2 × 2 = 4."
             }
            ]
           }
@@ -34537,7 +34537,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Les résistances se calculent. Pour un atténuateur en T de 6 dB et 50 Ω, il faut deux résistances de 16,6 Ω sur la ligne et une de 66,9 Ω vers la masse."
+             "t": "Les résistances se calculent. Pour un atténuateur en T de 6 dB et 50 Ω, il faut deux résistances de 16,6 Ω sur la ligne et une de 66,9 Ω vers la masse."
             }
            ]
           }
@@ -34554,7 +34554,7 @@
       ],
       [
        {
-        "t": "20 dB d'atténuation : il reste un centième de la puissance."
+        "t": "20 dB d'atténuation : il reste un centième de la puissance."
        }
       ],
       [
@@ -43296,7 +43296,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Exemple : de S6 à S9 plus 10 dB, il y a 3 × 6 + 10 = 28 dB."
+           "t": "Exemple : de S6 à S9 plus 10 dB, il y a 3 × 6 + 10 = 28 dB."
           }
          ]
         },
@@ -43308,7 +43308,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Trois échelons de 6 dB : 18 dB."
+             "t": "Trois échelons de 6 dB : 18 dB."
             }
            ]
           }
@@ -43327,7 +43327,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Puissance multipliée par 4 : 6 dB, soit un échelon."
+             "t": "Puissance multipliée par 4 : 6 dB, soit un échelon."
             }
            ]
           }
@@ -43341,7 +43341,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "De S7 à S9 : 12 dB. Avec 8 dB de plus : 20 dB, soit un facteur 100."
+             "t": "De S7 à S9 : 12 dB. Avec 8 dB de plus : 20 dB, soit un facteur 100."
             }
            ]
           }
@@ -43355,7 +43355,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Puissance multipliée par 10 : 10 dB. Un échelon prend 6 dB, il en reste 4."
+             "t": "Puissance multipliée par 10 : 10 dB. Un échelon prend 6 dB, il en reste 4."
             }
            ]
           }
@@ -43369,7 +43369,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Puissance multipliée par 4 : 6 dB, soit un échelon."
+             "t": "Puissance multipliée par 4 : 6 dB, soit un échelon."
             }
            ]
           }
@@ -43418,7 +43418,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "20 dB jusqu'à S9, puis 6 dB jusqu'à S8."
+             "t": "20 dB jusqu'à S9, puis 6 dB jusqu'à S8."
             }
            ]
           }
@@ -43444,7 +43444,7 @@
      "essentiel": [
       [
        {
-        "t": "Un échelon S vaut 6 dB : tension × 2, puissance × 4."
+        "t": "Un échelon S vaut 6 dB : tension × 2, puissance × 4."
        }
       ],
       [
@@ -43669,7 +43669,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Tout amplificateur ajoute du bruit : le rapport baisse, ici de 1,8 dB."
+             "t": "Tout amplificateur ajoute du bruit : le rapport baisse, ici de 1,8 dB."
             }
            ]
           }
@@ -43683,7 +43683,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Un facteur 2 vaut 3 dB."
+             "t": "Un facteur 2 vaut 3 dB."
             }
            ]
           }
@@ -43697,7 +43697,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "En français, on réserve parfois « facteur de bruit » à la valeur linéaire (2) et « figure de bruit » à la valeur en décibels (3 dB). Les questions emploient « facteur de bruit » dans les deux cas."
+             "t": "En français, on réserve parfois « facteur de bruit » à la valeur linéaire (2) et « figure de bruit » à la valeur en décibels (3 dB). Les questions emploient « facteur de bruit » dans les deux cas."
             }
            ]
           }
@@ -43719,7 +43719,7 @@
       ],
       [
        {
-        "t": "Facteur de bruit : 2 correspond à 3 dB."
+        "t": "Facteur de bruit : 2 correspond à 3 dB."
        }
       ]
      ]
@@ -44023,7 +44023,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Avec 10 dB d'atténuation, les produits d'ordre 3 baissent de 30 dB."
+             "t": "Avec 10 dB d'atténuation, les produits d'ordre 3 baissent de 30 dB."
             }
            ]
           }
@@ -47219,7 +47219,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Prenons un émetteur de 100 W, soit 20 dBW, avec la règle vue dans la leçon « Les émissions non désirées ». L'atténuation demandée vaut d'abord 43 + 20 = 63 dB."
+           "t": "Prenons un émetteur de 100 W, soit 20 dBW, avec la règle vue dans la leçon « Les émissions non désirées ». L'atténuation demandée vaut d'abord 43 + 20 = 63 dB."
           }
          ]
         },
@@ -47228,12 +47228,12 @@
          "elements": [
           [
            {
-            "t": "À 14 MHz, le plafond est de 50 dB. On retient la valeur la moins contraignante : 50 dB. Il reste au plus 1 mW."
+            "t": "À 14 MHz, le plafond est de 50 dB. On retient la valeur la moins contraignante : 50 dB. Il reste au plus 1 mW."
            }
           ],
           [
            {
-            "t": "À 145 MHz, le plafond est de 70 dB. On retient 63 dB. Il reste au plus 50 µW."
+            "t": "À 145 MHz, le plafond est de 70 dB. On retient 63 dB. Il reste au plus 50 µW."
            }
           ]
          ]
@@ -53822,7 +53822,7 @@
       ],
       [
        {
-        "t": "Largeur à mi-puissance : là où le gain baisse de 3 dB au plus."
+        "t": "Largeur à mi-puissance : là où le gain baisse de 3 dB au plus."
        }
       ],
       [
@@ -53984,7 +53984,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "L'avant est en b : 15 W / 0,6 W = 25. En décibels : 10 · log(25) ≈ 14 dB. Le piège : 25 est un facteur, pas des décibels."
+             "t": "L'avant est en b : 15 W / 0,6 W = 25. En décibels : 10 · log(25) ≈ 14 dB. Le piège : 25 est un facteur, pas des décibels."
             }
            ]
           }
@@ -53998,7 +53998,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Vers l'arrière, il reste 10 − 20 = −10 dB, soit un dixième de la puissance : 100 W / 10 = 10 W."
+             "t": "Vers l'arrière, il reste 10 − 20 = −10 dB, soit un dixième de la puissance : 100 W / 10 = 10 W."
             }
            ]
           }
@@ -54012,7 +54012,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Vers l'arrière, il reste 15 − 25 = −10 dB, soit un dixième de la puissance : 6 W / 10 = 0,6 W."
+             "t": "Vers l'arrière, il reste 15 − 25 = −10 dB, soit un dixième de la puissance : 6 W / 10 = 0,6 W."
             }
            ]
           }
@@ -54052,7 +54052,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Gain : 20 · log(300 / 128) ≈ 7,4 dBd. Rapport avant/arrière : 20 · log(300 / 20) ≈ 23,5 dB."
+             "t": "Gain : 20 · log(300 / 128) ≈ 7,4 dBd. Rapport avant/arrière : 20 · log(300 / 20) ≈ 23,5 dB."
             }
            ]
           }
@@ -54159,7 +54159,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Au lieu du facteur de gain, on indique souvent le gain en décibels. Un facteur de 2 correspond à 3 dB."
+             "t": "Au lieu du facteur de gain, on indique souvent le gain en décibels. Un facteur de 2 correspond à 3 dB."
             }
            ]
           }
@@ -54466,7 +54466,7 @@
           [
            [
             {
-             "t": "5 351,5 à 5 366,5 kHz"
+             "t": "5 351,5 à 5 366,5 kHz"
             }
            ],
            [
@@ -54630,7 +54630,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Le gain total est de 3 dB, ce qui correspond à un facteur de puissance de 2."
+           "t": "Le gain total est de 3 dB, ce qui correspond à un facteur de puissance de 2."
           }
          ]
         },
@@ -54856,7 +54856,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "26 dB = 20 dB + 6 dB, soit un facteur 100 × 4 = 400. 250 mW × 400 = 100 W."
+             "t": "26 dB = 20 dB + 6 dB, soit un facteur 100 × 4 = 400. 250 mW × 400 = 100 W."
             }
            ]
           }
@@ -54878,7 +54878,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "36 dB = 10 + 20 + 6, soit un facteur 10 × 100 × 4 = 4 000. 5 W × 4 000 = 20 000 W."
+             "t": "36 dB = 10 + 20 + 6, soit un facteur 10 × 100 × 4 = 4 000. 5 W × 4 000 = 20 000 W."
             }
            ]
           }
@@ -54888,7 +54888,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Ici, le câble retire 1 dB :"
+           "t": "Ici, le câble retire 1 dB :"
           }
          ]
         },
@@ -54900,7 +54900,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "11 dB − 1 dB = 10 dB, soit un facteur 10. 100 W × 10 = 1 000 W."
+             "t": "11 dB − 1 dB = 10 dB, soit un facteur 10. 100 W × 10 = 1 000 W."
             }
            ]
           }
@@ -54926,7 +54926,7 @@
       ],
       [
        {
-        "t": "Repères : 3 dB = × 2, 6 dB = × 4, 10 dB = × 10, 20 dB = × 100."
+        "t": "Repères : 3 dB = × 2, 6 dB = × 4, 10 dB = × 10, 20 dB = × 100."
        }
       ]
      ]
@@ -54949,7 +54949,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Le gain d'une antenne est parfois donné par rapport au dipôle demi-onde, en dBd. Pour trouver la PIRE, il faut alors ajouter les 2,15 dB du dipôle :"
+           "t": "Le gain d'une antenne est parfois donné par rapport au dipôle demi-onde, en dBd. Pour trouver la PIRE, il faut alors ajouter les 2,15 dB du dipôle :"
           }
          ]
         },
@@ -54963,7 +54963,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "En facteur, 2,15 dB correspondent à 1,64. D'où le lien entre les deux puissances rayonnées :"
+           "t": "En facteur, 2,15 dB correspondent à 1,64. D'où le lien entre les deux puissances rayonnées :"
           }
          ]
         },
@@ -55001,7 +55001,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Le gain du dipôle (2,15 dBi) compense exactement les pertes du câble (2,15 dB). La PIRE reste de 75 W."
+             "t": "Le gain du dipôle (2,15 dBi) compense exactement les pertes du câble (2,15 dB). La PIRE reste de 75 W."
             }
            ]
           }
@@ -55015,7 +55015,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Le câble retire 10 dB : il reste 10 W à l'antenne. Le dipôle multiplie par 1,64 : 16,4 W."
+             "t": "Le câble retire 10 dB : il reste 10 W à l'antenne. Le dipôle multiplie par 1,64 : 16,4 W."
             }
            ]
           }
@@ -55037,7 +55037,7 @@
            "b": true
           },
           {
-           "t": ". Additionnez les décibels, sans oublier les 2,15 dB."
+           "t": ". Additionnez les décibels, sans oublier les 2,15 dB."
           }
          ]
         },
@@ -55049,7 +55049,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "−2 + 5 + 2,15 = 3 + 2,15 dB. 5 W × 2 × 1,64 = 16,4 W."
+             "t": "−2 + 5 + 2,15 = 3 + 2,15 dB. 5 W × 2 × 1,64 = 16,4 W."
             }
            ]
           }
@@ -55063,7 +55063,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "−1 + 11 + 2,15 = 10 + 2,15 dB. 0,6 W × 10 × 1,64 ≈ 9,8 W."
+             "t": "−1 + 11 + 2,15 = 10 + 2,15 dB. 0,6 W × 10 × 1,64 ≈ 9,8 W."
             }
            ]
           }
@@ -55073,7 +55073,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Une antenne qui a 0 dB de gain par rapport au dipôle rayonne comme un dipôle."
+           "t": "Une antenne qui a 0 dB de gain par rapport au dipôle rayonne comme un dipôle."
           }
          ]
         },
@@ -55085,7 +55085,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "−1,5 + 0 + 2,15 = 0,65 dB. C'est moins que 1 dB, donc moins d'un facteur 1,26 : entre 8,5 W et 10,7 W. Seule la réponse 9,9 W convient."
+             "t": "−1,5 + 0 + 2,15 = 0,65 dB. C'est moins que 1 dB, donc moins d'un facteur 1,26 : entre 8,5 W et 10,7 W. Seule la réponse 9,9 W convient."
             }
            ]
           }
@@ -55132,7 +55132,7 @@
      "essentiel": [
       [
        {
-        "t": "Gain donné par rapport au dipôle : ajoutez 2,15 dB pour trouver la PIRE."
+        "t": "Gain donné par rapport au dipôle : ajoutez 2,15 dB pour trouver la PIRE."
        }
       ],
       [
@@ -55304,7 +55304,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "−20 dB correspondent à un facteur 0,01 : 50 W × 0,01 = 0,5 W."
+             "t": "−20 dB correspondent à un facteur 0,01 : 50 W × 0,01 = 0,5 W."
             }
            ]
           }
@@ -55330,7 +55330,7 @@
       ],
       [
        {
-        "t": "−10 dB : facteur 0,1. −20 dB : facteur 0,01."
+        "t": "−10 dB : facteur 0,1. −20 dB : facteur 0,01."
        }
       ]
      ]
@@ -56539,7 +56539,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Pour les questions suivantes, il faut d'abord déterminer le facteur de diminution de la puissance (par exemple facteur 2 pour une réduction de moitié ou facteur 10 pour une diminution de 100 % à 10 %). On convertit ensuite ce facteur en décibels : 2 donne 3 dB, 4 donne 6 dB et 10 donne 10 dB."
+           "t": "Pour les questions suivantes, il faut d'abord déterminer le facteur de diminution de la puissance (par exemple facteur 2 pour une réduction de moitié ou facteur 10 pour une diminution de 100 % à 10 %). On convertit ensuite ce facteur en décibels : 2 donne 3 dB, 4 donne 6 dB et 10 donne 10 dB."
           }
          ]
         },
@@ -56551,7 +56551,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Un quart, c'est la moitié de la moitié : 3 dB + 3 dB = 6 dB."
+             "t": "Un quart, c'est la moitié de la moitié : 3 dB + 3 dB = 6 dB."
             }
            ]
           }
@@ -56565,7 +56565,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Un dixième de la puissance : 10 dB."
+             "t": "Un dixième de la puissance : 10 dB."
             }
            ]
           }
@@ -56579,7 +56579,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "De 100 W à 50 W, la puissance est divisée par 2 : 3 dB. Une atténuation s'écrit sans signe moins."
+             "t": "De 100 W à 50 W, la puissance est divisée par 2 : 3 dB. Une atténuation s'écrit sans signe moins."
             }
            ]
           }
@@ -56606,7 +56606,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "On n'additionne que les câbles : 2 dB + 3 dB = 5 dB. L'amplificateur et l'antenne ne comptent pas."
+             "t": "On n'additionne que les câbles : 2 dB + 3 dB = 5 dB. L'amplificateur et l'antenne ne comptent pas."
             }
            ]
           }
@@ -56633,7 +56633,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "20 m, c'est un cinquième de 100 m : 20 dB / 5 = 4 dB."
+             "t": "20 m, c'est un cinquième de 100 m : 20 dB / 5 = 4 dB."
             }
            ]
           }
@@ -56696,7 +56696,7 @@
      "essentiel": [
       [
        {
-        "t": "Moitié de la puissance : 3 dB. Quart : 6 dB. Dixième : 10 dB."
+        "t": "Moitié de la puissance : 3 dB. Quart : 6 dB. Dixième : 10 dB."
        }
       ],
       [
@@ -58579,7 +58579,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "La ligne retire 3 dB à l'aller : 50 W arrivent au bout. Tout y est réfléchi, que la ligne soit ouverte ou en court-circuit."
+             "t": "La ligne retire 3 dB à l'aller : 50 W arrivent au bout. Tout y est réfléchi, que la ligne soit ouverte ou en court-circuit."
             }
            ]
           }
@@ -58593,7 +58593,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Un ROS de 3 à l'entrée : 25 % de la puissance revient. Avec 3 dB de pertes à l'aller et 3 dB au retour, cela veut dire que tout est réfléchi à l'antenne. La ligne est bonne, puisque la charge fictive donne 1."
+             "t": "Un ROS de 3 à l'entrée : 25 % de la puissance revient. Avec 3 dB de pertes à l'aller et 3 dB au retour, cela veut dire que tout est réfléchi à l'antenne. La ligne est bonne, puisque la charge fictive donne 1."
             }
            ]
           }
@@ -58608,7 +58608,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Avec une atténuation de 5 dB, l'onde perd 5 dB à l'aller et 5 dB au retour, soit 10 dB en tout. La puissance réfléchie qui revient à l'entrée n'est plus que le dixième de la puissance directe :"
+           "t": "Avec une atténuation de 5 dB, l'onde perd 5 dB à l'aller et 5 dB au retour, soit 10 dB en tout. La puissance réfléchie qui revient à l'entrée n'est plus que le dixième de la puissance directe :"
           }
          ]
         },
@@ -58634,7 +58634,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "5 dB à l'aller et 5 dB au retour : il revient un dixième de la puissance, d'où un ROS d'environ 1,92."
+             "t": "5 dB à l'aller et 5 dB au retour : il revient un dixième de la puissance, d'où un ROS d'environ 1,92."
             }
            ]
           }
@@ -60037,7 +60037,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "√(60 × 240) = √14 400 = 120 Ω."
+             "t": "√(60 × 240) = √14 400 = 120 Ω."
             }
            ]
           }
@@ -60051,7 +60051,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "√(240 × 600) = √144 000 ≈ 380 Ω."
+             "t": "√(240 × 600) = √144 000 ≈ 380 Ω."
             }
            ]
           }
@@ -62693,7 +62693,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "60 km, c'est trop loin pour l'onde de sol sur 20 m, et trop près pour l'onde d'espace. La station A, à 1 500 km, reçoit l'onde d'espace."
+             "t": "60 km, c'est trop loin pour l'onde de sol sur 20 m, et trop près pour l'onde d'espace. La station A, à 1 500 km, reçoit l'onde d'espace."
             }
            ]
           }
@@ -63532,7 +63532,7 @@
          "id": "cours-1011",
          "legende": [
           {
-           "t": "Fréquence la plus élevée absorbée d'au moins 1 dB, en MHz, le 3 octobre 2024 à 12 h 19 UTC. Source : NOAA"
+           "t": "Fréquence la plus élevée absorbée d'au moins 1 dB, en MHz, le 3 octobre 2024 à 12 h 19 UTC. Source : NOAA"
           }
          ],
          "description": "Carte du monde. Une grande tache rouge couvre l'Afrique et l'Atlantique, sur la face éclairée de la Terre. La face de nuit reste bleue."
@@ -64547,7 +64547,7 @@
      "essentiel": [
       [
        {
-        "t": "Un saut par la région E fait au plus 2 200 km environ."
+        "t": "Un saut par la région E fait au plus 2 200 km environ."
        }
       ],
       [
@@ -64624,7 +64624,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Par la région E, un saut fait au plus 2 200 km environ. Par la région F2, 4 000 km."
+             "t": "Par la région E, un saut fait au plus 2 200 km environ. Par la région F2, 4 000 km."
             }
            ]
           }
@@ -66658,7 +66658,7 @@
       ],
       [
        {
-        "t": "Le filtre du téléviseur se place avant le préamplificateur, et perd 2 dB à 3 dB au plus."
+        "t": "Le filtre du téléviseur se place avant le préamplificateur, et perd 2 dB à 3 dB au plus."
        }
       ]
      ]
@@ -68503,7 +68503,7 @@
           [
            [
             {
-             "t": "400 à 2 000 MHz"
+             "t": "400 à 2 000 MHz"
             }
            ],
            [
@@ -68586,7 +68586,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Au-dessous de 10 MHz et entre 400 MHz et 2 000 MHz, la limite se calcule. Exemple pour 3,6 MHz : la racine de 3,6 est environ 1,9, et 87 / 1,9 ≈ 46 V/m."
+           "t": "Au-dessous de 10 MHz et entre 400 MHz et 2 000 MHz, la limite se calcule. Exemple pour 3,6 MHz : la racine de 3,6 est environ 1,9, et 87 / 1,9 ≈ 46 V/m."
           }
          ]
         },
@@ -68705,7 +68705,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Exemple : la PIRE est de 200 W et la limite de 28 V/m. On calcule 30 × 200 = 6 000, dont la racine est environ 77,5. La distance de sécurité est de 77,5 / 28 ≈ 2,8 m."
+           "t": "Exemple : la PIRE est de 200 W et la limite de 28 V/m. On calcule 30 × 200 = 6 000, dont la racine est environ 77,5. La distance de sécurité est de 77,5 / 28 ≈ 2,8 m."
           }
          ]
         },
@@ -68865,7 +68865,7 @@
          "elements": [
           [
            {
-            "t": "Calculer la PIRE : la puissance, le gain, les pertes du câble, et 2,15 dB si le gain est en dBd."
+            "t": "Calculer la PIRE : la puissance, le gain, les pertes du câble, et 2,15 dB si le gain est en dBd."
            }
           ],
           [
@@ -68884,7 +68884,7 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Exemple sur la bande des 20 m : 50 W, une antenne de 5 dBd et un câble qui perd 2 dB. Le gain total est de 5 − 2 = 3 dB, soit un facteur 2. Les 2,15 dB donnent un facteur 1,64. La PIRE est de 50 × 2 × 1,64 = 164 W."
+           "t": "Exemple sur la bande des 20 m : 50 W, une antenne de 5 dBd et un câble qui perd 2 dB. Le gain total est de 5 − 2 = 3 dB, soit un facteur 2. Les 2,15 dB donnent un facteur 1,64. La PIRE est de 50 × 2 × 1,64 = 164 W."
           }
          ]
         },
@@ -68904,7 +68904,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "7,5 − 1,5 = 6 dB, soit un facteur 4. PIRE : 100 × 4 × 1,64 = 656 W. Distance : √(30 × 656) / 28 ≈ 140,3 / 28 ≈ 5,0 m. C'est plus que 10 / 6,28 ≈ 1,6 m : la formule est valable."
+             "t": "7,5 − 1,5 = 6 dB, soit un facteur 4. PIRE : 100 × 4 × 1,64 = 656 W. Distance : √(30 × 656) / 28 ≈ 140,3 / 28 ≈ 5,0 m. C'est plus que 10 / 6,28 ≈ 1,6 m : la formule est valable."
             }
            ]
           }
@@ -69070,7 +69070,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Les liaisons dans le réseau Hamnet se font entre 5 650 MHz et 5 850 MHz ("
+             "t": "Les liaisons dans le réseau Hamnet se font entre 5 650 MHz et 5 850 MHz ("
             },
             {
              "m": "\\lambda = \\mathrm{5{,}2\\ cm}"
@@ -69112,7 +69112,7 @@
      "essentiel": [
       [
        {
-        "t": "Une parabole de 30 dB transforme 1 W en 1 000 W rayonnés."
+        "t": "Une parabole de 30 dB transforme 1 W en 1 000 W rayonnés."
        }
       ],
       [
@@ -69375,7 +69375,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Un dipôle a un gain de 0 dBd. Il ne reste alors que les 2,15 dB, soit un facteur 1,64, et les pertes du câble."
+             "t": "Un dipôle a un gain de 0 dBd. Il ne reste alors que les 2,15 dB, soit un facteur 1,64, et les pertes du câble."
             }
            ]
           }
@@ -69408,7 +69408,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "2,15 − 0,5 = 1,65 dB, soit un facteur 1,46. PIRE : 300 × 1,46 ≈ 439 W. Distance : √(30 × 439) / 28 ≈ 4,10 m."
+             "t": "2,15 − 0,5 = 1,65 dB, soit un facteur 1,46. PIRE : 300 × 1,46 ≈ 439 W. Distance : √(30 × 439) / 28 ≈ 4,10 m."
             }
            ]
           }
@@ -69422,7 +69422,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Même facteur : 700 × 1,46 ≈ 1 024 W. Distance : √(30 × 1 024) / 28 ≈ 6,26 m."
+             "t": "Même facteur : 700 × 1,46 ≈ 1 024 W. Distance : √(30 × 1 024) / 28 ≈ 6,26 m."
             }
            ]
           }
@@ -69441,7 +69441,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "11,5 − 1,5 + 2,15 = 12,15 dB, soit un facteur 16,4. PIRE : 75 × 16,4 = 1 230 W. Distance : √(30 × 1 230) / 28 ≈ 6,86 m."
+             "t": "11,5 − 1,5 + 2,15 = 12,15 dB, soit un facteur 16,4. PIRE : 75 × 16,4 = 1 230 W. Distance : √(30 × 1 230) / 28 ≈ 6,86 m."
             }
            ]
           }
@@ -69455,7 +69455,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "10,5 − 1,5 + 2,15 = 11,15 dB, soit un facteur 13. PIRE : 100 × 13 ≈ 1 303 W. Distance : √(30 × 1 303) / 28 ≈ 7,1 m."
+             "t": "10,5 − 1,5 + 2,15 = 11,15 dB, soit un facteur 13. PIRE : 100 × 13 ≈ 1 303 W. Distance : √(30 × 1 303) / 28 ≈ 7,1 m."
             }
            ]
           }
@@ -69482,7 +69482,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "18 − 2 + 2,15 = 18,15 dB, soit un facteur 65,3. PIRE : 40 × 65,3 ≈ 2 613 W. Distance, avec 61 V/m : √(30 × 2 613) / 61 ≈ 4,6 m."
+             "t": "18 − 2 + 2,15 = 18,15 dB, soit un facteur 65,3. PIRE : 40 × 65,3 ≈ 2 613 W. Distance, avec 61 V/m : √(30 × 2 613) / 61 ≈ 4,6 m."
             }
            ]
           }
@@ -69508,7 +69508,7 @@
      "essentiel": [
       [
        {
-        "t": "D'abord la PIRE, avec le gain, les pertes et les 2,15 dB."
+        "t": "D'abord la PIRE, avec le gain, les pertes et les 2,15 dB."
        }
       ],
       [
@@ -69608,7 +69608,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "12,15 dBi = 10 dB + 2,15 dB, soit un facteur 16,4. PIRE : 250 × 16,4 = 4 100 W. Champ : √(30 × 4 100) / 30 ≈ 11,7 V/m."
+             "t": "12,15 dBi = 10 dB + 2,15 dB, soit un facteur 16,4. PIRE : 250 × 16,4 = 4 100 W. Champ : √(30 × 4 100) / 30 ≈ 11,7 V/m."
             }
            ]
           }
@@ -69697,7 +69697,7 @@
          "id": "cours-950",
          "legende": [
           {
-           "t": "À 40° sous l'axe du lobe principal, la puissance rayonnée est inférieure de 6 dB"
+           "t": "À 40° sous l'axe du lobe principal, la puissance rayonnée est inférieure de 6 dB"
           }
          ],
          "description": "Une antenne directive sur un mât et son lobe vers la droite. Une personne se tient au sol, à 40° sous l'axe du lobe, là où la courbe est à −6 dB."
@@ -69774,7 +69774,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "6 dB de moins : la puissance est divisée par 4, et la distance par √4 = 2. 20 / 2 = 10 m."
+             "t": "6 dB de moins : la puissance est divisée par 4, et la distance par √4 = 2. 20 / 2 = 10 m."
             }
            ]
           }
@@ -69791,7 +69791,3176 @@
       ],
       [
        {
-        "t": "6 dB de moins : puissance divisée par 4, distance de sécurité divisée par 2."
+        "t": "6 dB de moins : puissance divisée par 4, distance de sécurité divisée par 2."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Mesures",
+   "icone": "straighten",
+   "lecons": [
+    {
+     "id": "strom_spannung_messung_2",
+     "titre": "Mesurer sans perturber",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Comprendre pourquoi un ampèremètre a une faible résistance interne, et un voltmètre une forte."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une résistance dans chaque appareil",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une mesure de courant ou de tension doit perturber le moins possible le circuit, car le fonctionnement réel s'effectue normalement sans les appareils de mesure correspondants. Pour cela, les appareils de mesure du courant et de la tension possèdent des "
+          },
+          {
+           "t": "résistances internes",
+           "b": true
+          },
+          {
+           "t": " de valeurs différentes. La résistance interne indique dans quelle mesure le passage du courant est limité par l'appareil de mesure et correspond en principe à une résistance ordinaire. La résistance interne s'exprime elle aussi en ohms."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-238",
+         "legende": [
+          {
+           "t": "Mesure simultanée du courant et de la tension"
+          }
+         ],
+         "description": "Une pile alimente une résistance R. Un ampèremètre A est en série dans le circuit, un voltmètre V est en parallèle."
+        }
+       ]
+      },
+      {
+       "titre": "Faible en série, forte en parallèle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un ampèremètre se branche en série avec le composant à mesurer, par exemple une résistance. Le composant est donc parcouru par la même intensité que l'appareil de mesure. Pour que le passage du courant soit le moins possible perturbé par l'appareil, l'ampèremètre possède une "
+          },
+          {
+           "t": "faible",
+           "b": true
+          },
+          {
+           "t": " résistance interne."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À l'inverse, les voltmètres ont une "
+          },
+          {
+           "t": "forte",
+           "b": true
+          },
+          {
+           "t": " résistance interne. L'appareil se monte en parallèle dans le circuit. Il relie ainsi deux points différents du circuit. La tension affichée est alors une mesure de l'importance de la séparation des charges entre ces deux points. Or un passage de courant par cette branche parallèle viendrait justement réduire cette séparation des charges, ce qu'empêche la forte résistance interne."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Idéalement, un ampèremètre aurait une résistance nulle, et un voltmètre une résistance infinie. En pratique, ce n'est toutefois pas réalisable."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En parallèle, l'appareil dérive un peu de courant. Plus sa résistance est forte, moins il perturbe le circuit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'ampèremètre est en série avec la résistance, et le voltmètre en parallèle. On calcule ensuite R = U / I."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Ampèremètre : en série, faible résistance interne."
+       }
+      ],
+      [
+       {
+        "t": "Voltmètre : en parallèle, forte résistance interne."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "zeigerinstrumente_ablesen",
+     "titre": "Lire un appareil à aiguille",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Choisir le calibre et la bonne échelle."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'intérêt de l'aiguille",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les instruments à aiguille n'ont pas perdu de leur importance dans le radioamateurisme, même aujourd'hui. De nombreux appareils de mesure comme les multimètres ou les tosmètres fonctionnent encore avec des affichages à aiguille. Alors que sur un affichage numérique le dernier chiffre saute souvent d'une valeur à l'autre, une aiguille reste stable. Les variations de la grandeur mesurée sont immédiatement perceptibles et souvent lisibles et interprétables de façon intuitive. C'est pourquoi de nombreux appareils numériques et logiciels SDR ont encore des affichages à aiguille animés."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Choisir le calibre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre un multimètre analogique à affichage par aiguille. Comme pour les appareils numériques, il convient de commencer chaque mesure sur le calibre le plus élevé. C'est ici particulièrement important : si le calibre est réglé trop bas, par exemple sur 10 V alors que la tension réelle est de 100 V, l'aiguille dévie vers la droite, vient buter contre la butée et peut ainsi endommager l'appareil. Après une première mesure sur le calibre élevé, on peut descendre sur le plus petit calibre encore capable de représenter la valeur. La lecture est alors possible avec une grande précision."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-197",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Ici le calibre est réglé sur 300 mA. L'appareil indique environ 37 mA."
+          }
+         ],
+         "description": "Un multimètre à aiguille, avec plusieurs échelles noires et rouges, un gros commutateur de calibre et deux fils."
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sous un angle de vue oblique, l'aiguille semble indiquer une valeur erronée. Sur la figure ci-dessous, on lirait à peine plus de 6,9 V au lieu de 7 V. Cet effet s'appelle l'erreur de parallaxe."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "photo-196",
+           "photo": true,
+           "legende": [
+            {
+             "t": "Angle de vue défavorable sur une échelle"
+            }
+           ],
+           "description": "Une échelle vue de côté : l'aiguille semble juste à gauche de 70. Un afficheur vert indique 7,00."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De nombreux instruments à aiguille possèdent un miroir entre les échelles. Lorsque l'aiguille se superpose exactement à son reflet, c'est que l'on regarde bien droit. On lit alors la valeur correcte."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Choisir l'échelle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avant de lire, il faut d'abord choisir la bonne échelle, celle qui correspond au calibre réglé. Si nécessaire, l'échelle entière est multipliée ou divisée par une puissance de dix. L'affichage à aiguille des deux questions suivantes possède une échelle 100 V et une échelle 30 V. Si le calibre est réglé sur 100 V, la lecture se fait directement sur l'échelle 100 V. Pour un calibre de 10 V, on lit également sur l'échelle 100 V, mais il faut diviser la valeur par dix, c'est-à-dire décaler la virgule d'un rang vers la gauche. Si le calibre est réglé sur 30 V ou 300 V, la lecture se fait sur l'échelle 30 V."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur l'échelle de 100, l'aiguille indique 29. Le calibre est de 10 V : on divise par dix."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur l'échelle de 30, l'aiguille indique 8,8. Le calibre est de 300 V : on multiplie par dix."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "On commence toujours par le calibre le plus élevé."
+       }
+      ],
+      [
+       {
+        "t": "On lit sur l'échelle qui correspond au calibre."
+       }
+      ],
+      [
+       {
+        "t": "On regarde l'aiguille bien en face."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "galvanometre",
+     "titre": "Étendre le calibre d'un galvanomètre",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Calculer la résistance à ajouter pour mesurer un courant ou une tension plus élevés."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le galvanomètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un appareil à aiguille, c'est un "
+          },
+          {
+           "t": "galvanomètre",
+           "b": true
+          },
+          {
+           "t": " qui fait tourner l'aiguille. Un petit courant traverse une bobine placée dans un aimant, et la bobine pivote. Il est caractérisé par deux valeurs :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "le courant qui amène l'aiguille au bout de l'échelle, par exemple 1 mA ;"
+           }
+          ],
+          [
+           {
+            "t": "la résistance de sa bobine, par exemple 45 Ω."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On en déduit la tension à ses bornes quand l'aiguille est au bout de l'échelle :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U = R \\cdot I = \\mathrm{45\\ \\Omega } \\cdot \\mathrm{0{,}001\\ A} = \\mathrm{0{,}045\\ V}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Seul, ce galvanomètre ne mesure donc que des courants et des tensions très faibles."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un shunt pour le courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour mesurer un courant plus fort, on fait passer l'excédent à côté du galvanomètre. On monte pour cela une petite résistance "
+          },
+          {
+           "t": "en parallèle",
+           "b": true
+          },
+          {
+           "t": " : le "
+          },
+          {
+           "t": "shunt",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : le galvanomètre a une résistance de 45 Ω et dévie à fond pour 1 mA. On veut mesurer jusqu'à 10 mA."
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "La tension au bout de l'échelle est de 45 × 0,001 = 0,045 V."
+           }
+          ],
+          [
+           {
+            "t": "Le shunt reçoit 10 − 1 = 9 mA."
+           }
+          ],
+          [
+           {
+            "t": "Sa résistance est de 0,045 / 0,009 = 5 Ω."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-025"
+        }
+       ]
+      },
+      {
+       "titre": "Une résistance série pour la tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour mesurer une tension plus forte, on ajoute une résistance "
+          },
+          {
+           "t": "en série",
+           "b": true
+          },
+          {
+           "t": ". Elle prend l'excédent de tension."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : le galvanomètre a une résistance de 500 Ω et dévie à fond pour 100 µA. On veut mesurer jusqu'à 1 V."
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "La résistance totale doit être de 1 / 0,0001 = 10 000 Ω."
+           }
+          ],
+          [
+           {
+            "t": "On retire celle du galvanomètre : 10 000 − 500 = 9 500 Ω."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-026"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Courant plus fort : shunt en parallèle, de faible valeur."
+       }
+      ],
+      [
+       {
+        "t": "Tension plus forte : résistance en série, de forte valeur."
+       }
+      ],
+      [
+       {
+        "t": "On part toujours du courant qui amène l'aiguille au bout de l'échelle."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "strom_spannung_messung_3a",
+     "titre": "Mesurer la puissance consommée",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Placer le voltmètre et l'ampèremètre au bon endroit."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Seul compte le courant de cet appareil",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance vaut "
+          },
+          {
+           "m": "P = U \\cdot I"
+          },
+          {
+           "t": " : on la détermine en mesurant la tension et le courant, puis en multipliant les deux valeurs. Sur la figure, l'alimentation est raccordée à gauche, un amplificateur de puissance (PA) se trouve au milieu, et un autre consommateur, l'émetteur (TRX), est raccordé à droite. Si nous voulons maintenant déterminer la puissance que consomme l'amplificateur, seul le courant qui y entre doit être mesuré."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1003",
+         "legende": [
+          {
+           "t": "Mesure de la puissance d'un amplificateur (PA)"
+          }
+         ],
+         "description": "Deux fils vont de l'alimentation vers l'émetteur. Un voltmètre les relie. L'ampèremètre est en série avec l'amplificateur PA, dans sa branche."
+        },
+        {
+         "type": "question",
+         "id": "AI101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le voltmètre est en parallèle sur l'alimentation. En 2, l'ampèremètre mesurerait aussi le courant de l'émetteur. En 3, il ne mesure que celui de l'amplificateur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la question suivante, rappelons-nous les règles : les appareils de mesure de tension se branchent toujours en parallèle et les appareils de mesure de courant toujours en série. La question devient ainsi très facile à résoudre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les appareils 2, 3 et 4 sont en série dans un fil. Seul le 1 relie les deux fils : c'est le voltmètre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Puissance consommée : P = U × I."
+       }
+      ],
+      [
+       {
+        "t": "L'ampèremètre se place dans la branche de l'appareil, et non avant."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "strom_spannung_messung_3b",
+     "titre": "Résolution et précision",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Distinguer la résolution et la précision, et suivre une erreur dans un calcul."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux notions à ne pas confondre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux caractéristiques d'une mesure sont souvent confondues :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la résolution"
+           }
+          ],
+          [
+           {
+            "t": "la précision de mesure (aussi appelée tolérance ou erreur)"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "résolution",
+           "b": true
+          },
+          {
+           "t": " désigne la plus petite variation de la grandeur mesurée qu'un appareil peut encore afficher. Exemple : un multimètre avec une résolution de 0,1 V ne peut pas faire la différence entre 10,5 V et 10,45 V si l'écart est plus petit que la résolution. Un appareil avec une résolution de 0,01 V peut en revanche distinguer nettement plus finement. La résolution est en règle générale indiquée par le fabricant de l'appareil de mesure."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Considérons d'abord la "
+            },
+            {
+             "t": "résolution",
+             "b": true
+            },
+            {
+             "t": " à l'aide d'une montre. Si la montre possède un affichage des heures et des minutes, l'heure peut être indiquée à une minute près. Mais on ne peut pas lire s'il est 13 heures 3 minutes et 10 secondes ou 13 heures 3 minutes et 59 secondes. "
+            },
+            {
+             "t": "Une minute",
+             "b": true
+            },
+            {
+             "t": " est donc la "
+            },
+            {
+             "t": "plus petite résolution",
+             "b": true
+            },
+            {
+             "t": " de la montre (de même, une montre avec trotteuse a une plus petite résolution d'une seconde)."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "précision de mesure",
+           "b": true
+          },
+          {
+           "t": " d'un appareil décrit de combien la valeur affichée peut au maximum s'écarter de la valeur réelle, vers le haut comme vers le bas, par exemple "
+          },
+          {
+           "m": "\\pm\\mathrm{5\\ \\%}"
+          },
+          {
+           "t": ". Une règle empirique simple : plus la plage de mesure qu'un appareil doit couvrir est grande, plus la précision de la mesure est en général faible."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La précision de mesure dépend entre autres de la résistance interne de l'appareil de mesure, car celle-ci influence le résultat de la mesure. La valeur mesurée affichée diffère en effet en règle générale de la valeur réelle. Cela tient aux résistances internes non parfaites des appareils de mesure, qui influencent la mesure."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le voltmètre réel",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Examinons le schéma équivalent d'un voltmètre réel, sur la figure. En plus du voltmètre idéal, un voltmètre réel contient une résistance branchée en parallèle, par exemple de 10 MΩ. Si cette résistance était infiniment grande, nous aurions un appareil de mesure idéal. Cela signifie cependant que, lors d'une mesure de tension réelle, un petit courant circule toujours à travers cette résistance et influence notre résultat de mesure. Imaginons par exemple que nous voulions mesurer la tension aux bornes d'un diviseur de tension : la résistance interne de l'appareil de mesure charge légèrement le diviseur de tension, de sorte que nous ne mesurons pas exactement la tension qu'un appareil de mesure idéal afficherait."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1004",
+         "legende": [
+          {
+           "t": "Schéma équivalent d'un voltmètre réel"
+          }
+         ],
+         "description": "Dans un cadre « Voltmètre réel », une résistance Ri en parallèle sur le voltmètre. Un courant I la traverse."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La loi d'Ohm donne ce courant. Pour 2 V et 10 MΩ, il vaut 2 / 10 000 000 = 0,0000002 A, soit 200 nA."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "I = U / R = 0,5 / 10 000 000 = 0,00000005 A, soit 50 nA. La résolution ne sert pas ici."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'ampèremètre réel",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il en va de même pour l'ampèremètre que pour le voltmètre. Un ampèremètre réel se compose de l'ampèremètre proprement dit et d'une petite résistance branchée en série, aux bornes de laquelle chute toujours une petite tension. Si cette résistance était nulle, nous aurions de nouveau l'appareil de mesure idéal."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1007",
+         "legende": [
+          {
+           "t": "Schéma équivalent d'un ampèremètre réel"
+          }
+         ],
+         "description": "Dans un cadre « Ampèremètre réel », une résistance Ri en série avec l'ampèremètre. La tension Ui est à ses bornes."
+        }
+       ]
+      },
+      {
+       "titre": "Les erreurs dans un calcul",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Qu'en est-il maintenant des grandeurs caractéristiques calculées à partir de valeurs mesurées, comme la puissance "
+          },
+          {
+           "m": "P = U \\cdot I"
+          },
+          {
+           "t": " ? Les grandeurs mesurées individuelles comme le courant et la tension s'écartent chacune de la valeur réelle en raison des erreurs de mesure, et ces écarts se répercutent en conséquence dans le calcul."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Regardons un exemple concret : supposons que nous voulions déterminer la puissance et que nous mesurions pour cela une tension continue et un courant continu. Les deux appareils de mesure affichent des valeurs qui sont chacune trop basses de cinq pour cent. Il ne faut pas commettre l'erreur d'additionner simplement les écarts des grandeurs mesurées individuelles. La formule de la puissance fait apparaître que les erreurs se multiplient dans ce cas. Regardons cela en détail :"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "U_\\text{mes}=0{,}95 \\cdot U_\\text{vrai}"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "I_\\text{mes}=0{,}95 \\cdot I_\\text{vrai}"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous calculons la puissance avec notre formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_\\text{mes}=U_\\text{mes} \\cdot I_\\text{mes}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Insérons maintenant les valeurs vraies :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_\\text{mes} = 0{,}95 \\cdot U_\\text{vrai} \\cdot 0{,}95 \\cdot I_\\text{vrai} = 0{,}9025 \\cdot U_\\text{vrai} \\cdot I_\\text{vrai}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cela signifie que la puissance mesurée est environ 9,75 % plus basse que la puissance réelle, car 1 − 0,9025 = 0,0975. Les valeurs exactes de courant et de tension ne sont pas utiles pour répondre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,95 × 0,95 = 0,9025 : il manque 9,75 %. Les 10 V et les 10 A ne servent pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Résolution : la plus petite variation affichée."
+       }
+      ],
+      [
+       {
+        "t": "Précision : l'écart possible avec la valeur réelle."
+       }
+      ],
+      [
+       {
+        "t": "Dans un produit, deux erreurs de −5 % donnent −9,75 %."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszilloskop_1",
+     "titre": "L'oscilloscope",
+     "niveau": "E",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Lire une période, une amplitude et une fréquence sur un écran d'oscilloscope."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La tension au cours du temps",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un oscilloscope est un appareil de mesure de tension capable de visualiser l'évolution des tensions au cours du temps. Comme les autres voltmètres, les oscilloscopes possèdent une forte résistance interne. La plupart du temps, deux tensions ou plus peuvent être mesurées simultanément. L'appareil de la figure ci-dessous est par exemple réglé de manière à ce que deux signaux se partagent l'écran."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-212",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Oscilloscope doté de nombreuses fonctions supplémentaires"
+          }
+         ],
+         "description": "Un oscilloscope numérique. L'écran montre une sinusoïde jaune en haut et un signal en triangle bleu en bas."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Examinons maintenant d'un peu plus près l'affichage de l'oscilloscope de la figure ci-dessous. Un oscilloscope permet par exemple de déterminer les grandeurs caractéristiques d'une tension alternative sinusoïdale ("
+          },
+          {
+           "t": "T",
+           "i": true
+          },
+          {
+           "t": ", "
+          },
+          {
+           "m": "\\hat{U}"
+          },
+          {
+           "t": ", "
+          },
+          {
+           "m": "U_\\text{CC}"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "U_\\text{eff}"
+          },
+          {
+           "t": "). À côté du tracé du signal sont affichées une indication de temps et une indication de tension : ici 50,0 ns et 500 mV. Cela signifie qu'un carreau correspond, horizontalement, à 50 nanosecondes et, verticalement, à 500 millivolts. Ces carreaux sont souvent appelés divisions ou graduations, d'où la notation « 500 mV/div »."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-214",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Une tension sinusoïdale représentée sur un oscilloscope numérique"
+          }
+         ],
+         "description": "Une sinusoïde sur un quadrillage. En haut : 50,0 ns. En bas : 500 mV. Une période occupe 5 carreaux, la crête est à 3 carreaux du milieu."
+        }
+       ]
+      },
+      {
+       "titre": "Compter les carreaux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous pouvons nous représenter cela comme un système de coordonnées et y lire la période ("
+          },
+          {
+           "t": "T",
+           "i": true
+          },
+          {
+           "t": ") et l'amplitude ("
+          },
+          {
+           "m": "\\hat{U}"
+          },
+          {
+           "t": "). Dans l'exemple de l'étape 1, une période fait 5 carreaux ou divisions de long. Multiplié par 50,0 ns par division, cela donne une période de 250,0 ns. L'amplitude, c'est-à-dire l'écart maximal par rapport à la position de repos, vaut 1 500 mV ou 1,5 V, car elle mesure 3 divisions de haut et chaque division correspond à 500 mV."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une période occupe 8 divisions : 8 × 0,5 ms = 4 ms."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour les mesures simples, beaucoup d'oscilloscopes numériques disposent d'une touche AUTO. Lorsqu'on l'actionne, certains réglages sont effectués automatiquement et une image stable des signaux appliqués apparaît le plus souvent. L'affichage peut être déplacé horizontalement. Un bouton rotatif remplissant cette fonction porte souvent l'inscription X-Position. Pour lire la période, on amène un point remarquable comme un passage par zéro sur une ligne verticale du quadrillage et l'on compte combien de divisions correspondent à une période."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De la période à la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dès que la période d'une oscillation est connue, on peut aussi en déduire la fréquence. La fréquence indique le nombre d'oscillations par seconde. Si la période vaut une seconde, il en résulte une fréquence de 1 Hz. Si nous divisons la période par deux, à une demi-seconde, deux oscillations tiennent dans une seconde : la fréquence est alors de 2 Hz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette relation s'écrit :"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "f=\\frac{1}{T}"
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "m": "T=\\frac{1}{f}"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence en hertz est l'inverse de la période en secondes."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signal de l'étape 1 a donc la fréquence"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f = \\frac{1}{\\mathrm{250\\ ns}} = \\mathrm{4\\ MHz}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB408",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 / 0,00005 s = 20 000 Hz, soit 20 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB409",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une période occupe 4 divisions de 3 µs, soit 12 µs. 1 / 12 µs ≈ 83,3 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB411",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une période occupe 4 divisions de 0,03 µs, soit 0,12 µs. 1 / 0,12 µs ≈ 8,33 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB410",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une période occupe 4 divisions de 5 ms, soit 20 ms. 1 / 0,02 s = 50 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une période occupe 8 divisions de 0,5 ms, soit 4 ms. 1 / 0,004 s = 250 Hz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Voir une distorsion",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il arrive que des signaux soient déformés involontairement. Cela se produit par exemple lorsqu'on injecte une tension d'entrée trop élevée dans un amplificateur. On dit alors que l'amplificateur est saturé et que son signal de sortie est distordu. Les distorsions fortes, comme sur la figure ci-dessous, se repèrent à l'oscilloscope. Pour l'appréciation des signaux audio en radioamateurisme, cela suffit le plus souvent."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-215",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Signal d'entrée sinusoïdal (en haut) et signal de sortie distordu d'un amplificateur saturé"
+          }
+         ],
+         "description": "En haut, une sinusoïde. En bas, le même signal amplifié : ses crêtes sont coupées à plat."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Savoir si un signal haute fréquence est exempt de distorsions susceptibles d'affecter d'autres plages de fréquences ne peut pas s'apprécier suffisamment bien avec un oscilloscope. Pour cela, l'appareil de mesure approprié est l'analyseur de spectre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'oscilloscope montre la forme du signal, donc aussi ses déformations."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Horizontalement le temps, verticalement la tension."
+       }
+      ],
+      [
+       {
+        "t": "Période = nombre de divisions × temps par division."
+       }
+      ],
+      [
+       {
+        "t": "f = 1 / T."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszilloskop_2",
+     "titre": "Oscilloscope : impulsions et sondes",
+     "niveau": "A",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Mesurer une impulsion, obtenir une image stable et choisir une sonde."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Vérifier une forme de signal",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'oscilloscope montre l'évolution d'une tension au cours du temps. Nous pouvons donc vérifier des formes de signaux avec un oscilloscope."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'oscilloscope est le seul à dessiner la tension au cours du temps."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La largeur d'une impulsion",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À côté des tensions alternatives sinusoïdales, la technique numérique fait aussi apparaître des tensions rectangulaires. Une évolution de tension exactement rectangulaire ne peut cependant pas exister. Les flancs sont toujours un peu obliques ou déformés. Le temps entre la montée et la descente d'un rectangle, que l'on appelle largeur d'impulsion ou durée d'impulsion, se mesure donc toujours à mi-hauteur, c'est-à-dire à 50 % de la tension. On garantit ainsi que, pour un même signal, tout le monde arrive au même résultat de mesure."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1005",
+         "legende": [
+          {
+           "t": "Détermination de la largeur d'impulsion d'un signal rectangulaire non idéal"
+          }
+         ],
+         "description": "Une impulsion aux flancs obliques. Une flèche mesure sa durée à 50 % de la hauteur : 4 divisions de 50 microsecondes."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La raison de ces déformations tient aux capacités et inductances inévitables dans les lignes et les composants, qui agissent comme des filtres et atténuent les composantes de haute fréquence d'un signal rectangulaire."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les flancs ne sont jamais verticaux. À mi-hauteur, tout le monde mesure la même durée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À mi-hauteur, l'impulsion occupe 4 divisions : 4 × 50 µs = 200 µs."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le déclenchement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les oscilloscopes peuvent représenter des signaux aux fréquences et aux formes les plus diverses. Pour que ces signaux apparaissent stables à l'écran, les oscilloscopes possèdent un dispositif de "
+          },
+          {
+           "t": "déclenchement",
+           "b": true
+          },
+          {
+           "t": ", en anglais « trigger ». L'appareil surveille alors continuellement le signal d'entrée et démarre l'acquisition exactement lorsqu'une condition définie au préalable est remplie, par exemple lorsque le signal dépasse une certaine tension, appelée tension de déclenchement. À partir de cet instant commencent l'échantillonnage et l'enregistrement des valeurs mesurées, qui sont ensuite représentées sous forme de courbe à l'écran."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Grâce à ce procédé, chaque représentation démarre toujours au même état du signal, de sorte que les signaux périodiques comme les oscillations sinusoïdales ou les impulsions rectangulaires apparaissent comme figés et clairement reconnaissables. Les oscilloscopes numériques peuvent en outre afficher des images uniques, c'est-à-dire « geler » l'écran. Cela facilite l'analyse des signaux non périodiques. La touche prévue à cet effet porte le plus souvent l'inscription SINGLE. On peut par ailleurs superposer plusieurs mesures, par exemple pour rendre visibles les fluctuations temporelles d'un signal (en anglais jitter)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le déclenchement fait commencer chaque image au même point du signal."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les sondes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Toute ligne ne convient pas aux signaux haute fréquence. Cela vaut aussi pour la liaison entre l'objet mesuré et l'oscilloscope. On utilise pour cela en règle générale ce qu'on appelle des "
+          },
+          {
+           "t": "sondes de mesure",
+           "b": true
+          },
+          {
+           "t": ". Elles établissent la liaison et veillent à ce que le signal soit transmis avec le moins de déformation possible, sans charger fortement le circuit. À cette fin, elles réduisent la tension du signal (par exemple dans un rapport 10:1), adaptent la résistance et la capacité et contiennent souvent une compensation pour les fréquences élevées."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une sonde de mesure se compose d'un boîtier en forme de poignée, comparable à un stylo à bille. À sa pointe peuvent être fixés différents crochets ou aiguilles pour contacter le point de mesure. La liaison de masse s'effectue par une pince crocodile (première figure). La deuxième figure montre trois exemples de telles sondes. Les modèles de qualité sont chers en conséquence, car ils doivent offrir de larges bandes passantes, une déformation minimale du signal et une mécanique précise."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-224",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Mesure avec une sonde. Entre les diodes D1 et D2 se voit la pointe de touche et, plus à gauche, la pince crocodile pour la liaison de masse."
+          }
+         ],
+         "description": "Une pointe de sonde touche un petit circuit imprimé vert, entre deux diodes. Une pince noire est accrochée à la masse."
+        },
+        {
+         "type": "figure",
+         "id": "photo-223",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Sondes de mesure avec différentes pointes de touche. Les pinces crocodiles ont été retirées pour cette prise de vue."
+          }
+         ],
+         "description": "Trois sondes noires posées côte à côte, avec des pointes différentes."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les sondes les plus simples relient la pointe de touche directement à l'entrée de mesure. On parle de sondes 1:1, parce que la tension présente à la pointe parvient inchangée à l'oscilloscope. Les sondes pour fréquences élevées sont de construction plus élaborée. Elles divisent la tension d'entrée vers une valeur plus petite, souvent un dixième. Si l'on mesure avec une telle sonde 10:1 une tension de 10 volts, l'écran affiche 1 volt."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur certains oscilloscopes, on peut régler le rapport de division de la sonde. La tension réelle est alors affichée à l'écran. Les sondes passives 10:1 contiennent entre autres une résistance de 9 MΩ placée sur le trajet du signal. Les oscilloscopes ont en règle générale une résistance interne de 1 MΩ. Il en résulte un diviseur de tension 10:1. En outre, un petit condensateur variable se trouve dans la sonde ou dans le connecteur. Il sert à adapter la capacité de la sonde et du câble à l'entrée de mesure et se règle de façon qu'un signal rectangulaire apparaisse à l'écran avec le moins de déformation possible. À côté des sondes passives décrites ici, il existe plusieurs autres variantes. Il y a par exemple des sondes avec câble coaxial adapté de 50 Ω. Elles conviennent particulièrement bien aux très hautes fréquences, mais n'ont qu'une résistance interne relativement faible. Les versions actives résolvent ce problème en amplifiant le signal directement dans la sonde."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Largeur d'impulsion : à 50 % de la hauteur."
+       }
+      ],
+      [
+       {
+        "t": "Image stable : déclenchement."
+       }
+      ],
+      [
+       {
+        "t": "Sonde 10:1 : l'écran affiche un dixième de la tension, si l'on n'a pas réglé le rapport."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "frequenzmessung_1",
+     "titre": "Le fréquencemètre",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Lire un fréquencemètre et tenir compte d'un diviseur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Compter une fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les postes radio doivent parfois être réalignés, par exemple après une réparation ou lorsque des composants ont dérivé avec le vieillissement. Pour les récepteurs, l'alignement comprend le contrôle des fréquences des oscillateurs. On utilise habituellement pour cela un fréquencemètre (compteur de fréquence)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Compter les périodes pendant un temps connu donne directement la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre l'afficheur d'un fréquencemètre. Le trois détaché tout à droite représente, comme sur certaines calculatrices, dix puissance trois, soit 1 000. Le compteur mesure donc 455 000 Hz, soit 455 kHz. Les appareils de mesure plus récents affichent directement le préfixe d'unité au lieu de la puissance de dix."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-187",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Afficheur d'un fréquencemètre indiquant 455 kHz"
+          }
+         ],
+         "description": "Un afficheur rouge à sept segments : 455.000, puis un 3 tout à droite."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La fréquence 455 kHz est très courante comme fréquence intermédiaire des récepteurs superhétérodynes et peut être mesurée lorsque le récepteur est accordé sur un signal fort."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le poids de chaque chiffre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les instructions d'alignement, il est souvent exigé de régler une fréquence avec une précision donnée, par exemple "
+          },
+          {
+           "m": "\\pm\\mathrm{10\\ Hz}"
+          },
+          {
+           "t": ". Dans de tels cas, il est utile de se représenter le poids de chacun des chiffres. La puissance de dix affichée par l'appareil de mesure, ici mille, s'applique toujours au chiffre situé juste avant la virgule. Le chiffre à sa gauche vaut alors 10 kHz, et le chiffre encore un cran plus à gauche, le quatre dans l'exemple, 100 kHz. Vers la droite, on va dans l'autre sens."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre un exemple avec une fréquence plus élevée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-793",
+         "legende": [
+          {
+           "t": "Cet affichage représente une fréquence en mégahertz. C'est aussi le poids du chiffre situé avant la virgule."
+          }
+         ],
+         "description": "Un afficheur : 433.175000 MHz. Au-dessus de chaque chiffre, son poids : 100 M, 10 M, 1 M, 100 k, 10 k, 1 k, 100, 10 et 1."
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les entrées des fréquencemètres peuvent avoir une résistance interne élevée. Nous connaissons cela des voltmètres et des oscilloscopes. Mais il existe aussi des entrées en 50 Ω. Elles sont le plus souvent particulièrement sensibles, et la valeur maximale de tension ou de puissance indiquée dans le manuel d'utilisation du compteur ne doit en aucun cas être dépassée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'affichage est en mégahertz. Après la virgule viennent 100 kHz, 10 kHz, puis 1 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Après la virgule viennent 100 kHz, 10 kHz, 1 kHz, 100 Hz, puis 10 Hz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Diviser pour mesurer plus haut",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les fréquencemètres sont construits pour une plage de valeurs déterminée, par exemple de 100 kHz à 2 GHz. En dehors de cette plage, ils mesurent de façon imprécise, ou pas du tout. Pour mesurer des fréquences plus élevées, il existe des diviseurs de fréquence. Ils divisent la fréquence d'un signal appliqué à leur entrée par une valeur fixe et restituent le résultat en sortie sous forme d'oscillation électrique. On les appelle aussi prédiviseurs, parce qu'ils s'intercalent entre l'objet mesuré et le compteur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Souvent, les prédiviseurs divisent la fréquence par dix. Si l'on applique 2,4 GHz à l'entrée d'un tel diviseur 10:1, le fréquencemètre placé derrière affiche 240 MHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EI504",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le diviseur a divisé par dix : on multiplie l'affichage par dix."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le fréquencemètre mesure un signal non modulé."
+       }
+      ],
+      [
+       {
+        "t": "Affichage en MHz : la troisième décimale vaut 1 kHz."
+       }
+      ],
+      [
+       {
+        "t": "Avec un diviseur 10:1, on multiplie l'affichage par dix."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "frequenzgenauigkeit",
+     "titre": "L'erreur sur une fréquence",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Passer d'une précision en ppm ou en pour cent à une erreur en hertz."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des millionièmes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "précision de fréquence",
+           "b": true
+          },
+          {
+           "t": " indique de combien une fréquence générée, réglée ou mesurée peut s'écarter de sa valeur réelle. On l'exprime en pour cent ou en "
+          },
+          {
+           "t": "parties par million",
+           "b": true
+          },
+          {
+           "t": ", notées "
+          },
+          {
+           "t": "ppm",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "1 % est un centième."
+           }
+          ],
+          [
+           {
+            "t": "1 ppm est un millionième."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un fréquencemètre, la précision dépend surtout de sa "
+          },
+          {
+           "t": "base de temps",
+           "b": true
+          },
+          {
+           "t": ", c'est-à-dire de son oscillateur de référence interne. Si cette référence s'écarte de sa valeur, le résultat de la mesure s'écarte d'autant."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On utilise donc des oscillateurs très stables, par exemple un TCXO ou un OCXO. On peut aussi raccorder une référence externe, comme un oscillateur synchronisé par GPS."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer l'écart",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour calculer l'écart maximal, on multiplie la fréquence par la précision :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\Delta f = f \\cdot a"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec des ppm, le calcul se fait de tête : 1 ppm vaut 1 Hz par mégahertz. Pour 50 MHz et 3 ppm, l'écart est de 50 × 3 = 150 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 ppm vaut 1 Hz par mégahertz : 435 × 1 = 435 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-028"
+        },
+        {
+         "type": "question",
+         "id": "AI508",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au bout de la plage, la fréquence est de 100 MHz : 100 × 1 = 100 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA116",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "14,2 × 10 = 142 Hz. On retire puis on ajoute 142 Hz, soit 0,000142 MHz, à 14,2 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI509",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "145 × 10 = 1 450 Hz, soit 0,00145 MHz de part et d'autre de 145 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec des pour cent, on passe par la fréquence en hertz. Exemple : 0,001 % de 7 MHz, c'est 7 000 000 × 0,00001 = 70 Hz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI506",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,01 % est un dix-millième : 29 000 000 / 10 000 = 2 900 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI507",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,00001 % est un dix-millionième : 14 100 000 / 10 000 000 = 1,41 Hz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Rester dans la bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cet écart compte aussi au bord d'une bande. Une émission en SSB occupe une certaine largeur à côté de la porteuse supprimée : en bande latérale supérieure (USB), elle se trouve au-dessus de la fréquence affichée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour ne pas dépasser une limite, on s'en éloigne donc de deux valeurs ajoutées : la fréquence audio la plus haute, et l'erreur possible de l'affichage."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : en USB, la voix monte jusqu'à 3 kHz et l'affichage peut se tromper de 100 Hz. Il faut rester à 3,1 kHz au moins au-dessous de la limite."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI510",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La voix occupe 2,7 kHz au-dessus de la porteuse. L'erreur possible est de 144,4 × 1 ≈ 144 Hz. Au total : 2,7 + 0,144 = 2,844 kHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "1 ppm = 1 Hz par mégahertz."
+       }
+      ],
+      [
+       {
+        "t": "Écart maximal = fréquence × précision."
+       }
+      ],
+      [
+       {
+        "t": "Au bord d'une bande : largeur du signal + erreur d'affichage."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "frequenzmessung_2",
+     "titre": "Vérifier un récepteur, un émetteur",
+     "niveau": "A",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Choisir la bonne méthode et le bon temps de porte."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'affichage d'un récepteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'affichage de fréquence d'un récepteur peut lui aussi être vérifié. À la différence d'un émetteur, la fréquence de réception affichée ne se laisse cependant normalement pas mesurer simplement au fréquencemètre sur une sortie de l'appareil. Le signal HF reçu est traité très tôt dans le récepteur et transposé, par exemple, sur une fréquence intermédiaire."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour vérifier l'affichage de fréquence, on utilise donc un signal de référence aussi précis que possible. Un générateur de fréquence ou un oscillateur de référence précis, de fréquence connue, est raccordé à l'entrée d'antenne du récepteur. Le récepteur est ensuite accordé sur ce signal et son affichage de fréquence est comparé à la fréquence connue du signal de référence."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus la référence utilisée est précise, plus l'affichage de fréquence du récepteur peut être vérifié, voire étalonné, avec précision. Les oscillateurs disciplinés par GPS ou les oscillateurs à quartz thermostatés de qualité (OCXO) conviennent par exemple particulièrement bien."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un générateur de fréquence raccordé directement peut facilement endommager une entrée de récepteur. Dans le doute, la mesure devrait être commencée avec la tension la plus basse du générateur et un atténuateur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI511",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut une référence connue avec précision. Un quartz gardé à température constante ou le GPS la donnent."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI504",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La base de temps du compteur est un oscillateur. S'il ne dérive pas avec la température, la mesure est plus exacte."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La fréquence d'un émetteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur les émetteurs, la mesure de fréquence est plus simple. Un fréquencemètre est raccordé à la prise d'antenne par l'intermédiaire d'un atténuateur. Cette mesure n'a naturellement de sens que sur une porteuse non modulée, c'est-à-dire sur une sinusoïde aussi pure que possible."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les émetteurs SSB ne produisent aucun signal en l'absence de modulation. Pour mesurer leur fréquence d'émission, on peut injecter dans la prise micro un signal audio de fréquence connue. En USB, la fréquence audio est retranchée de la valeur mesurée par le fréquencemètre à la sortie de l'émetteur, afin d'obtenir la fréquence de la porteuse non émise. En LSB, elle est ajoutée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En télégraphie, touche appuyée, l'émetteur fournit une porteuse pure. L'atténuateur protège le fréquencemètre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une modulation change sans cesse le signal : le comptage ne donnerait plus la fréquence de la porteuse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une fréquence peut aussi être déterminée à l'oscilloscope. Pour des mesures de fréquence précises, un oscilloscope est cependant le plus souvent moins adapté qu'un fréquencemètre dédié, car la base de temps et le procédé de mesure de ce dernier sont spécialement conçus pour une exactitude et une résolution de fréquence élevées."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le fréquencemètre est plus exact que l'oscilloscope, et sans modulation la porteuse FM ne bouge pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le temps de porte",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les fréquencemètres simples travaillent fréquemment avec ce qu'on appelle un "
+          },
+          {
+           "t": "temps de porte",
+           "b": true
+          },
+          {
+           "t": ". Pendant ce temps, l'appareil compte les périodes, ou encore les fronts ou les passages par zéro du signal d'entrée. La fréquence est ensuite calculée à partir du nombre d'oscillations comptées et du temps de porte connu. Avec un temps de porte d'une seconde, le calcul est particulièrement simple : si l'on compte par exemple 1 000 périodes, la fréquence mesurée vaut 1 000 Hz."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1126",
+         "legende": [
+          {
+           "t": "Comptage d'un signal de 1,1 kHz pendant des temps de porte très courts"
+          }
+         ],
+         "description": "Le même signal compté pendant 1 milliseconde : une période, donc 1 kilohertz. Puis pendant 10 millisecondes : onze périodes, donc 1,1 kilohertz."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "résolution en fréquence",
+           "b": true
+          },
+          {
+           "t": " "
+          },
+          {
+           "m": "\\Delta f"
+          },
+          {
+           "t": " indique quel est le plus petit écart de fréquence entre deux valeurs mesurées que le fréquencemètre peut encore distinguer, ou afficher. Sur un fréquencemètre simple à comptage direct, la résolution en fréquence est déterminée par le temps de porte "
+          },
+          {
+           "m": "T_\\mathrm{G}"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\Delta f = \\frac{1}{T_\\mathrm{G}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'effet du temps de porte, et donc de la résolution en fréquence, sur le résultat de mesure est montré par la figure ci-dessus. Dans les deux cas, c'est le même signal, de fréquence réelle 1,1 kHz, qui est mesuré."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec un temps de porte de 1 ms seulement, une seule période est comptée. Le fréquencemètre en déduit une valeur mesurée de 1 kHz. Le temps de porte court ne permet donc ici qu'une résolution en fréquence de 1 kHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si le temps de porte est porté à 10 ms, ce sont déjà 11 périodes qui peuvent être comptées. Il en résulte une valeur mesurée de 1,1 kHz. La résolution en fréquence vaut maintenant 100 Hz, de sorte que le chiffre supplémentaire de la fréquence peut lui aussi être affiché."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus le temps de porte est long, plus il est compté de périodes et plus la résolution en fréquence devient fine. Un temps de porte court a en revanche l'avantage de permettre une actualisation plus fréquente de l'affichage. Le choix du temps de porte constitue ainsi un compromis entre rapidité d'actualisation et finesse de résolution en fréquence. L'exactitude de la mesure de fréquence est à distinguer de la résolution : elle dépend en particulier de l'exactitude de la base de temps du fréquencemètre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI505",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On compte dix fois plus de périodes : la résolution passe de 1 Hz à 0,1 Hz. L'exactitude, elle, dépend de la base de temps."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Récepteur : on lui envoie une référence de fréquence connue."
+       }
+      ],
+      [
+       {
+        "t": "Émetteur : fréquencemètre, atténuateur et porteuse non modulée."
+       }
+      ],
+      [
+       {
+        "t": "Temps de porte plus long : meilleure résolution."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "analyseur_spectre",
+     "titre": "L'analyseur de spectre",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir quel appareil montre un signal selon la fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Temps ou fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'oscilloscope montre une tension selon le "
+          },
+          {
+           "t": "temps",
+           "b": true
+          },
+          {
+           "t": ". L'"
+          },
+          {
+           "t": "analyseur de spectre",
+           "b": true
+          },
+          {
+           "t": " montre l'amplitude du même signal selon la "
+          },
+          {
+           "t": "fréquence",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur son écran, une porteuse pure donne une seule raie. Un émetteur qui produit des harmoniques donne plusieurs raies : une sur 7 MHz, une sur 14 MHz, une sur 21 MHz, et ainsi de suite. On voit d'un coup d'œil les émissions non désirées, ce que l'oscilloscope montre mal."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-027"
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'entrée d'un analyseur de spectre est fragile. On ne lui raccorde jamais un émetteur directement : il faut un atténuateur suffisant."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un ancêtre : l'ondemètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avant l'analyseur de spectre, on utilisait l'"
+          },
+          {
+           "t": "ondemètre à absorption",
+           "b": true
+          },
+          {
+           "t": ". C'est un simple circuit oscillant, dont on règle la fréquence de résonance avec un condensateur variable gradué."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On l'approche d'un circuit où circule de la haute fréquence. Quand les deux fréquences sont égales, l'ondemètre absorbe un peu d'énergie. Son indicateur dévie, et l'on lit la fréquence sur la graduation. La mesure est peu précise, mais elle permet de distinguer la fréquence voulue d'une harmonique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-029"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Oscilloscope : amplitude selon le temps."
+       }
+      ],
+      [
+       {
+        "t": "Analyseur de spectre : amplitude selon la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Ondemètre à absorption : estimation de la fréquence d'un signal HF."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "dummy_load_2",
+     "titre": "Construire une charge fictive",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Calculer une charge fictive faite de plusieurs résistances."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Répartir la chaleur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une charge fictive est une résistance de charge qui transforme en chaleur la puissance HF délivrée par l'émetteur. Elle permet par exemple de tester un émetteur ou de déterminer sa puissance de sortie sans qu'un signal soit rayonné par une antenne."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une charge fictive pour le domaine HF est souvent composée de plusieurs résistances élémentaires. La puissance dissipée qui en résulte peut ainsi être répartie sur plusieurs composants, ce qui permet d'atteindre une puissance admissible totale plus élevée. Les résistances peuvent être montées en parallèle, en série, ou selon une combinaison des deux. Si l'on utilise des résistances identiques, de même puissance admissible, et que le montage est réalisé de façon symétrique, la puissance dissipée se répartit uniformément sur chacune des résistances. Le nombre nécessaire de résistances et leur montage peuvent être déterminés à l'aide des règles connues pour les montages en série et en parallèle. Pour une charge fictive HF, il importe en outre que le montage se comporte, même aux fréquences élevées, le plus possible comme une résistance purement ohmique de 50 Ω. C'est pourquoi on utilise des résistances adaptées, aussi peu inductives que possible, et des connexions aussi courtes que possible."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-341",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Montage de la charge fictive 50ohm.de"
+          }
+         ],
+         "description": "Une charge fictive pendant le montage : les résistances sont debout sur la première plaque, à côté de la prise BNC."
+        },
+        {
+         "type": "figure",
+         "id": "photo-340",
+         "photo": true,
+         "legende": [
+          {
+           "t": "La charge fictive 50ohm.de terminée"
+          }
+         ],
+         "description": "La charge fictive terminée : deux plaques bleues reliées par une vingtaine de résistances, et une prise BNC."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les photos montrent une charge fictive de 50ohm.de, pendant le montage et terminée. On y trouve 20 résistances de 1 kΩ chacune, montées en parallèle. Pour "
+          },
+          {
+           "t": "n",
+           "i": true
+          },
+          {
+           "t": " résistances identiques montées en parallèle, on a :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_\\mathrm{tot} = \\frac{R}{n}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On obtient ainsi :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_\\mathrm{tot} = \\frac{\\mathrm{1\\ k\\Omega }}{20} = \\mathrm{50\\ \\Omega }"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "warning",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La puissance dissipée maximale admissible de l'ensemble de la charge fictive résulte approximativement de la somme des puissances admissibles de toutes les résistances, à condition que la puissance se répartisse uniformément entre elles. La charge fictive 50ohm.de ne disposant ni de refroidissement ni de blindage, elle ne doit être utilisée que pour des émetteurs QRP de faible puissance de sortie. Pour des puissances plus élevées, une charge fictive dotée d'un refroidissement et d'un blindage, adaptée également au fonctionnement continu, est nécessaire !"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une sortie de mesure",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La charge fictive 50ohm.de comporte en outre un redresseur de valeur de crête, constitué d'une diode et d'un condensateur. Celui-ci permet de produire, à partir de la tension HF présente, une tension continue qui peut par exemple être mesurée avec un multimètre. En tenant compte du diviseur de tension et de la tension de seuil de la diode, on peut en déduire la puissance HF de sortie de l'émetteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI602",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension redressée est proportionnelle à la tension de crête HF. On en déduit la puissance."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Mélanger série et parallèle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une charge fictive peut aussi être faite d'une combinaison de montages en série et en parallèle. Si l'on monte dans chaque branche "
+          },
+          {
+           "m": "N_\\mathrm{S}"
+          },
+          {
+           "t": " résistances identiques en série, puis que l'on monte "
+          },
+          {
+           "m": "N_\\mathrm{P}"
+          },
+          {
+           "t": " branches de ce type en parallèle, la résistance totale vaut :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_\\mathrm{tot} = \\frac{N_\\mathrm{S}}{N_\\mathrm{P}} \\cdot R"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le nombre total de résistances utilisées vaut alors :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "n = N_\\mathrm{S} \\cdot N_\\mathrm{P}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si toutes les résistances sont chargées de façon identique, leurs puissances admissibles s'ajoutent."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : on dispose de résistances de 100 Ω et 2 W. On en met 2 en série dans chaque branche, soit 200 Ω. Il faut 4 branches en parallèle pour obtenir 50 Ω. Il y a donc 2 × 4 = 8 résistances, et la charge supporte 8 × 2 = 16 W."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI601",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Chaque branche compte 4 résistances : 600 Ω. Il faut 600 / 50 = 12 branches, donc 48 résistances, de 1 W chacune."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une prise de mesure",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre possibilité pour déterminer la puissance HF de sortie consiste à équiper la charge fictive d'une prise sur son réseau de résistances. Si cette prise se trouve par exemple près de la connexion de masse, seule une partie de la tension HF totale y est présente."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les résistances forment alors un diviseur de tension. Si son rapport de division est connu, on peut, à partir de la tension HF mesurée à la prise, en déduire par calcul la tension totale présente aux bornes de la charge fictive. Cette tension partielle peut par exemple être mesurée avec une sonde HF et un multimètre numérique. La puissance HF peut ensuite être calculée à partir de la tension totale ainsi déterminée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI603",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sonde HF redresse la petite tension de la prise, et le multimètre la mesure en continu."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Résistances identiques : les puissances admissibles s'ajoutent."
+       }
+      ],
+      [
+       {
+        "t": "Plusieurs branches : résistance d'une branche divisée par le nombre de branches."
+       }
+      ],
+      [
+       {
+        "t": "Une sortie de mesure sert à calculer la puissance HF."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sender_messungen_a",
+     "titre": "La sonde HF",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Reconnaître une sonde HF et savoir l'employer correctement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Redresser pour mesurer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les mesures importantes pour le radioamateur sur les émetteurs sont les mesures de puissance de sortie des émetteurs ou la mesure des tensions HF dans les parties HF d'un montage. Lors de la mesure des puissances de sortie d'un émetteur, celui-ci doit être fermé sur une impédance définie, correspondant à l'impédance de sortie de l'émetteur. En radioamateurisme, l'impédance usuelle (terminaison de l'émetteur) est de 50 Ω. La terminaison peut aussi se faire directement dans le montage de mesure, ce qui n'a toutefois de sens que pour de faibles puissances."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La mesure des tensions HF s'effectue au moyen d'une sonde HF, par redressement à diode puis lissage de la tension continue obtenue à l'aide d'un condensateur placé en aval. La figure en montre le principe. La tension HF est fermée, avec l'impédance correcte, par une résistance (ou une combinaison de résistances) placée à l'entrée. Le redressement s'effectue ensuite par une diode, dont la tension de sortie se calcule comme la valeur de crête diminuée de la tension directe de la diode, et est mémorisée dans le condensateur placé en aval."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-576",
+         "legende": [
+          {
+           "t": "Principe d'une sonde HF à redressement simple et lissage de la tension continue"
+          }
+         ],
+         "description": "Schéma : l'entrée E aboutit à deux résistances de 110 ohms en parallèle, puis à un diviseur de deux fois 330 ohms. Une diode part du milieu du diviseur vers la sortie A. Un condensateur de 4,7 nanofarads relie la sortie à la masse."
+        },
+        {
+         "type": "figure",
+         "id": "photo-338",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Sonde HF construite par DL3JOP"
+          }
+         ],
+         "description": "Un petit circuit imprimé vert dans un boîtier étroit, avec une prise BNC d'un côté et un long câble gris de l'autre."
+        },
+        {
+         "type": "question",
+         "id": "AI608",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des résistances de terminaison, une diode et un condensateur : c'est une sonde pour mesurer une puissance HF."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Protéger la sonde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les puissances HF plus élevées, il faut placer en amont un atténuateur de puissance admissible suffisante, qui absorbe une grande partie de la puissance de sortie de l'émetteur à mesurer. L'atténuateur est à prendre en compte dans le calcul de la puissance."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : un émetteur de 50 W et un atténuateur de 20 dB. La puissance est divisée par 100 : la sonde ne reçoit que 0,5 W. L'atténuateur, lui, doit supporter 50 W."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI609",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les résistances ne supportent qu'environ 1,2 W. 20 dB divisent 15 W par 100. L'atténuateur doit supporter les 15 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Étalonner",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour mesurer les tensions et puissances HF avec la meilleure précision possible, le montage de mesure utilisé doit d'abord être étalonné. Pour cela, on injecte des signaux de référence connus et l'on détermine les écarts entre la valeur réelle et la valeur mesurée. Ces écarts permettent de déterminer des valeurs de correction dépendant de la fréquence et du niveau, qui peuvent par exemple être conservées dans un tableau."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lors d'une mesure ultérieure, la valeur affichée est corrigée à l'aide de la valeur de correction correspondante. Si les valeurs mesurées sont exprimées en dBm, l'écart déterminé lors de l'étalonnage pour la fréquence correspondante peut par exemple être ajouté à la valeur mesurée comme valeur de correction en dB."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Sonde HF de DL3JOP, pour un signal réel de −40 dBm",
+         "entete": [
+          [
+           {
+            "t": "Fréquence"
+           }
+          ],
+          [
+           {
+            "t": "Valeur affichée"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "10 MHz"
+            }
+           ],
+           [
+            {
+             "t": "−40,24 dBm"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "100 MHz"
+            }
+           ],
+           [
+            {
+             "t": "−40,26 dBm"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "500 MHz"
+            }
+           ],
+           [
+            {
+             "t": "−40,84 dBm"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 000 MHz"
+            }
+           ],
+           [
+            {
+             "t": "−40,33 dBm"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 500 MHz"
+            }
+           ],
+           [
+            {
+             "t": "−40,13 dBm"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 900 MHz"
+            }
+           ],
+           [
+            {
+             "t": "−43,1 dBm"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : à 500 MHz, la sonde affiche −40,84 dBm pour un signal de −40 dBm. La valeur de correction est de + 0,84 dB. Si elle affiche plus tard −35 dBm à cette fréquence, le niveau réel est de −35 + 0,84 = −34,16 dBm."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI612",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les composants ne sont pas parfaits. L'étalonnage donne les corrections à appliquer."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sonde HF : résistance de terminaison, diode, condensateur."
+       }
+      ],
+      [
+       {
+        "t": "Puissance trop forte : atténuateur devant la sonde."
+       }
+      ],
+      [
+       {
+        "t": "Mesure précise : corrections issues d'un étalonnage."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sender_messungen_b",
+     "titre": "Calculer avec une sonde HF",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Passer de la puissance à la tension mesurée, et inversement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "De la puissance à la tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La sonde de la figure se calcule en quatre temps. Sa résistance d'entrée est d'environ 50 Ω."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-576",
+         "legende": [
+          {
+           "t": "Une sonde HF à une diode, avec un diviseur par deux"
+          }
+         ],
+         "description": "Schéma : l'entrée E aboutit à deux résistances de 110 ohms en parallèle, puis à un diviseur de deux fois 330 ohms. Une diode part du milieu du diviseur vers la sortie A. Un condensateur de 4,7 nanofarads relie la sortie à la masse."
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "La tension de crête à l'entrée est la racine de 2 × P × R."
+           }
+          ],
+          [
+           {
+            "t": "Le diviseur de deux résistances égales la divise par 2."
+           }
+          ],
+          [
+           {
+            "t": "La diode retire sa tension directe."
+           }
+          ],
+          [
+           {
+            "t": "Le condensateur garde cette valeur : c'est la tension de sortie."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : 0,25 W à l'entrée et une diode de 0,3 V. La tension de crête est √(2 × 0,25 × 50) = 5 V. Après le diviseur, il reste 2,5 V. La sortie donne 2,5 − 0,3 = 2,2 V."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI610",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Crête : √(2 × 1 × 50) = 10 V. Après le diviseur : 5 V. Après la diode : 5 − 0,23 ≈ 4,8 V."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De la tension à la puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans l'autre sens, on remonte les mêmes étapes, de la sortie vers l'entrée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : on mesure 4,3 V avec une diode de 0,7 V. Avant la diode, la crête était de 5 V. Avant le diviseur, elle était de 10 V. La puissance est de :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = \\frac{\\hat{U}^2}{2 \\cdot R} = \\frac{10^2}{2 \\cdot 50} = 1\\ \\mathrm{W}"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La diode donne la valeur de crête, et non la valeur efficace. C'est pourquoi la formule contient un 2."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI611",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avant la diode : 14,9 + 0,7 = 15,6 V. Avant le diviseur : 31,2 V. Avec le diviseur, la résistance d'entrée est de 50 Ω. P = 31,2² / 100 ≈ 9,7 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Crête à l'entrée : Û = √(2 × P × R)."
+       }
+      ],
+      [
+       {
+        "t": "Une diode retire environ 0,2 V (Schottky) ou 0,7 V (silicium)."
+       }
+      ],
+      [
+       {
+        "t": "Puissance : P = Û² / (2 × R)."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sender_messungen_c",
+     "titre": "Deux diodes, deux crêtes",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Calculer avec une sonde à deux diodes et reconnaître un indicateur de champ."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une tension deux fois plus grande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Outre les sondes HF à une seule diode, il existe des montages à deux diodes. Leur avantage est de saisir à la fois la crête positive et la crête négative du signal HF. On dispose ainsi, à la sortie, d'une tension de mesure environ deux fois plus grande qu'avec un simple redressement de valeur de crête. Cela est particulièrement utile lorsque de faibles tensions HF doivent être mesurées avec un voltmètre à courant continu placé en aval."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI605",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pas de résistance de terminaison ni d'appareil à aiguille : deux diodes et des condensateurs forment une sonde HF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI604",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Elle transforme une tension HF en tension continue, que l'on surveille pendant le réglage."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La crête positive et la crête négative du signal HF sont ici saisies séparément et mémorisées dans des condensateurs. Les deux tensions s'additionnent à la sortie. Dans l'idéal, la tension de sortie correspond donc à la tension crête à crête du signal HF :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\mathrm{A} \\approx U_\\mathrm{CC} = 2\\hat U"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le montage réel, il faut en outre tenir compte des tensions directes des deux diodes. On a donc approximativement :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\mathrm{A} \\approx 2\\hat U - 2U_\\mathrm{F}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on souhaite déduire la tension HF à partir de la tension de sortie mesurée, on obtient :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\hat{U} \\approx \\frac{U_\\mathrm{A}+2U_\\mathrm{F}}{2}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : on mesure 9,6 V avec deux diodes de 0,2 V. On ajoute 0,4 V, soit 10 V, et l'on divise par 2 : la crête est de 5 V. Sur 50 Ω, la puissance est de 5² / (2 × 50) = 0,25 W."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI607",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Crête : (15,3 + 0,46) / 2 = 7,88 V. La résistance d'entrée, 56 Ω et 470 Ω en parallèle, est de 50 Ω. P = 7,88² / 100 ≈ 0,62 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La sonde peut aussi être reliée à une prise de la charge fictive, où la tension est plus faible. Une prise à 5 Ω sur une charge de 50 Ω donne un dixième de la tension. On multiplie donc la crête trouvée par dix avant de calculer la puissance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI606",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Crête à la prise : (15,3 + 0,46) / 2 = 7,88 V. Sur toute la charge : dix fois plus, 78,8 V. P = 78,8² / 100 ≈ 62 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'indicateur de champ",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour indiquer qu'un émetteur rayonne de la puissance par son antenne, on peut utiliser un indicateur de champ. La HF reçue par une antenne de mesure y est appliquée à une diode et redressée par celle-ci. La tension redressée est ensuite appliquée, à travers des selfs de choc HF, à un condensateur qui la mémorise. L'affichage se fait par un ampèremètre sensible. Plus la déviation de l'aiguille de l'instrument de mesure est grande, plus l'intensité du champ HF mesurée à l'antenne est élevée. Pour pouvoir effectuer des mesures exactes, tant l'antenne de mesure que le mesureur de champ doivent être étalonnés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI613",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une antenne, une diode et un microampèremètre : l'aiguille indique la force du champ."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Deux diodes : la tension crête à crête, moins deux tensions de diode."
+       }
+      ],
+      [
+       {
+        "t": "Prise à 5 Ω sur 50 Ω : tension divisée par dix, puissance divisée par cent."
+       }
+      ],
+      [
+       {
+        "t": "Antenne, diode et microampèremètre : indicateur de champ."
        }
       ]
      ]

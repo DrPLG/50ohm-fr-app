@@ -23,6 +23,7 @@ from lecons_composants import LECONS as COMPOSANTS
 from lecons_emetteurs import LECONS as EMETTEURS
 from lecons_filtres import LECONS as FILTRES
 from lecons_lignes import LECONS as LIGNES
+from lecons_mesures import LECONS as MESURES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_perturbations import LECONS as PERTURBATIONS
@@ -261,6 +262,17 @@ CHAPITRES = [
                    'naeherungsformel_2', 'personenschutzabstand_3',
                    'personenschutzabstand_3b',
                    'personenschutzabstand_richtantennen'],
+    },
+    {
+        'titre': 'Mesures',
+        'icone': 'straighten',
+        'lecons': ['strom_spannung_messung_2', 'zeigerinstrumente_ablesen',
+                   'galvanometre', 'strom_spannung_messung_3a',
+                   'strom_spannung_messung_3b', 'oszilloskop_1',
+                   'oszilloskop_2', 'frequenzmessung_1',
+                   'frequenzgenauigkeit', 'frequenzmessung_2',
+                   'analyseur_spectre', 'dummy_load_2', 'sender_messungen_a',
+                   'sender_messungen_b', 'sender_messungen_c'],
     },
 ]
 
@@ -1975,3 +1987,4 @@ LECONS.update(LIGNES)
 LECONS.update(PROPAGATION)
 LECONS.update(PERTURBATIONS)
 LECONS.update(SECURITE)
+LECONS.update(MESURES)

@@ -129,8 +129,9 @@ def espaces(texte):
     texte = re.sub(r' ([;!?»])', FINE + r'\1', texte)
     texte = re.sub(r' :', NBSP + ':', texte)
     texte = re.sub(r'(?<![\w,.])\d{5,}(?!\w|[,.]\d)', lambda m: nombre(m.group()), texte)
-    # Un nombre et son unité restent sur la même ligne.
-    texte = re.sub(r'(?<=\d) (?=(?:[pnµmkMG]?(?:V|A|W|Ω|Hz|F|H|Ah|Wh)|mm|cm|m|km|%|°C)(?!\w))',
+    # « 10 000 » et un nombre avec son unité restent sur la même ligne.
+    texte = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', FINE, texte)
+    texte = re.sub(r'(?<=\d) (?=(?:[pnµmkMG]?(?:V|A|W|Ω|Hz|F|H|Ah|Wh)|mm|cm|m|km|dBm|dB|ms|µs|ns|s|%|°C)(?!\w))',
                    NBSP, texte)
     return texte.replace('« ', '«' + NBSP)
 
