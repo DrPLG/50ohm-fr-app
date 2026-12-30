@@ -3722,7 +3722,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Argent 10 %, or 5 %, marron 1 %."
+             "t": "Argent 10 %, or 5 %, marron 1 %."
             }
            ]
           }
@@ -3736,7 +3736,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Or 5 %, argent 10 %, marron 1 %."
+             "t": "Or 5 %, argent 10 %, marron 1 %."
             }
            ]
           }
@@ -3750,7 +3750,7 @@
            "type": "texte",
            "contenu": [
             {
-             "t": "Marron vaut 1, et sa tolérance est de 1 %."
+             "t": "Marron vaut 1, et sa tolérance est de 1 %."
             }
            ]
           }
@@ -3805,7 +3805,7 @@
       ],
       [
        {
-        "t": "Tolérance : or 5 %, argent 10 %, marron 1 %."
+        "t": "Tolérance : or 5 %, argent 10 %, marron 1 %."
        }
       ]
      ]
@@ -4098,6 +4098,712 @@
       [
        {
         "t": "1 W = 1 000 mW."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "zehnerpotenzen",
+     "titre": "Puissances de dix",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Passer des préfixes (pico, milli, méga…) aux puissances de dix, et inversement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les préfixes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En radioamateurisme, nous avons souvent affaire aussi bien à de très grands nombres qu'à de très petits nombres. L'unité de la fréquence — le hertz (Hz) — ainsi que les préfixes typiques pour les grands nombres comme "
+          },
+          {
+           "t": "kilo",
+           "b": true
+          },
+          {
+           "t": " (k), "
+          },
+          {
+           "t": "méga",
+           "b": true
+          },
+          {
+           "t": " (M) et "
+          },
+          {
+           "t": "giga",
+           "b": true
+          },
+          {
+           "t": " (G) nous sont déjà familiers."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe aussi de tels préfixes d'unités pour les petits nombres. On connaît par exemple "
+          },
+          {
+           "t": "milli",
+           "b": true
+          },
+          {
+           "t": ", abrégé m. Un millimètre correspond à un millième de mètre, soit 0,001 m. Les préfixes les plus utilisés pour les grands et les petits nombres figurent dans le tableau ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Préfixes d'unités et puissances de dix",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Abréviation"
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Pico"
+            }
+           ],
+           [
+            {
+             "t": "p"
+            }
+           ],
+           [
+            {
+             "m": "10^{-12} = 0{,}000000000001"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Nano"
+            }
+           ],
+           [
+            {
+             "t": "n"
+            }
+           ],
+           [
+            {
+             "m": "10^{-9} = 0{,}000000001"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Micro"
+            }
+           ],
+           [
+            {
+             "t": "µ"
+            }
+           ],
+           [
+            {
+             "m": "10^{-6} = 0{,}000001"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Milli"
+            }
+           ],
+           [
+            {
+             "t": "m"
+            }
+           ],
+           [
+            {
+             "m": "10^{-3} = 0{,}001"
+            }
+           ]
+          ],
+          [
+           [],
+           [],
+           [
+            {
+             "m": "10^{0} = 1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Kilo"
+            }
+           ],
+           [
+            {
+             "t": "k"
+            }
+           ],
+           [
+            {
+             "m": "10^{3} = 1\\,000"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Méga"
+            }
+           ],
+           [
+            {
+             "t": "M"
+            }
+           ],
+           [
+            {
+             "m": "10^{6} = 1\\,000\\,000"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Giga"
+            }
+           ],
+           [
+            {
+             "t": "G"
+            }
+           ],
+           [
+            {
+             "m": "10^{9} = 1\\,000\\,000\\,000"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces préfixes s'emploient avec toutes les unités : volt, ampère, ohm, watt, hertz…"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Malheureusement, on ne peut pas saisir directement ces préfixes d'unités dans n'importe quelle calculatrice. On utilise pour cela ce qu'on appelle les puissances de dix."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Écrire avec des puissances de dix",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Regardons d'abord cela avec l'exemple du préfixe kilo, qui représente 1 000 : au lieu de 1 000, on peut aussi écrire "
+          },
+          {
+           "m": "10 \\cdot 10 \\cdot 10"
+          },
+          {
+           "t": ". Il existe pour cela l'abréviation "
+          },
+          {
+           "m": "10^3"
+          },
+          {
+           "t": " (qui se lit « 10 puissance 3 » ou « 10 exposant 3 »). Les écritures 1 500 Hz, 1,5 kHz et "
+          },
+          {
+           "m": "\\mathrm{1{,}5\\cdot 10^{3}\\ Hz}"
+          },
+          {
+           "t": " représentent la même valeur."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On peut aussi le retenir autrement : on multiplie le nombre par 10 autant de fois que l'indique l'exposant. Pour les nombres sans virgule, il suffit d'ajouter à la fin autant de zéros que l'indique l'exposant."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un million, il faut multiplier entre eux non pas trois, mais six exemplaires du nombre 10. Le préfixe méga correspond donc à la valeur "
+          },
+          {
+           "m": "10^6"
+          },
+          {
+           "t": ". L'écriture "
+          },
+          {
+           "m": "\\mathrm{28\\cdot 10^{6}\\ Hz}"
+          },
+          {
+           "t": " signifie par conséquent la même chose que 28 MHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les petits nombres, cela fonctionne de manière analogue. Un millième, c'est "
+          },
+          {
+           "m": "\\frac{1}{10} \\cdot \\frac{1}{10} \\cdot \\frac{1}{10}"
+          },
+          {
+           "t": ". Cela s'écrit "
+          },
+          {
+           "m": "10^{-3}"
+          },
+          {
+           "t": " (« dix puissance moins trois »). La valeur "
+          },
+          {
+           "m": "\\mathrm{3{,}5\\cdot 10^{-3}\\ V}"
+          },
+          {
+           "t": " n'est donc rien d'autre que 3,5 mV, et "
+          },
+          {
+           "m": "\\mathrm{22\\cdot 10^{-6}\\ V}"
+          },
+          {
+           "t": " représente 22 µV. Les puissances de dix les plus importantes figurent dans le tableau de l'étape précédente."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À la calculatrice",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les calculatrices technico-scientifiques disposent en général d'une touche pour les puissances, le plus souvent notée "
+          },
+          {
+           "m": "x^y"
+          },
+          {
+           "t": ". Certains modèles offrent en plus une saisie simplifiée des puissances de dix : une touche portant l'inscription "
+          },
+          {
+           "t": "Exp",
+           "b": true
+          },
+          {
+           "t": ", "
+          },
+          {
+           "t": "E",
+           "b": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "m": "\\cdot 10^x"
+          },
+          {
+           "t": ". Elle signifie « fois dix puissance … » et facilite beaucoup la saisie de très grands ou de très petits nombres."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : pour saisir la valeur "
+          },
+          {
+           "m": "3{,}5\\cdot 10^{6}"
+          },
+          {
+           "t": ", on tape : "
+          },
+          {
+           "t": "3.5",
+           "b": true
+          },
+          {
+           "t": ", puis "
+          },
+          {
+           "t": "Exp",
+           "b": true
+          },
+          {
+           "t": ", puis "
+          },
+          {
+           "t": "6",
+           "b": true
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le mieux est de consulter le mode d'emploi de votre calculatrice pour trouver la combinaison de touches exacte."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'affichage des valeurs particulièrement grandes ou petites dépend de l'appareil. Certains les écrivent comme des puissances de dix ordinaires, d'autres avec "
+          },
+          {
+           "t": "Exp",
+           "b": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "E",
+           "b": true
+          },
+          {
+           "t": " pour « fois 10 puissance ». Souvent, la touche "
+          },
+          {
+           "t": "S/D",
+           "b": true
+          },
+          {
+           "t": " bascule entre différents modes d'affichage. En notation par puissances de dix, la touche "
+          },
+          {
+           "t": "ENG",
+           "b": true
+          },
+          {
+           "t": " décale la virgule en adaptant l'exposant de manière que la valeur ne change pas. Là aussi, le mieux est de consulter le mode d'emploi de votre calculatrice."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À vous",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre trois représentations du même nombre dans une application de calculatrice. Les trois boutons servant à manipuler les puissances de dix sont en rouge."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-172",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Différentes représentations du nombre 0,007 dans une application de calculatrice"
+          }
+         ],
+         "description": "Une application de calculatrice affiche 0,007, puis 7/1000, puis 7 fois 10 puissance moins 3. Les touches ENG, S/D et Exp sont en rouge."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Entraînez-vous d'abord de tête, puis vérifiez à la calculatrice. La touche ENG fait la conversion automatiquement. Les unités peuvent être négligées dans ces exemples, car ce qui compte ici, c'est avant tout la représentation correcte en notation exponentielle ou le choix du bon préfixe d'unité. Dans les calculs à venir, il deviendra de plus en plus important de savoir exprimer un résultat avec un préfixe d'unité donné ou de le convertir en conséquence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La virgule recule de six rangs : "
+            },
+            {
+             "m": "4\\,200\\,000 = 4{,}2 \\cdot 10^6"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,042 A = 42 mA, et « milli » vaut "
+            },
+            {
+             "m": "10^{-3}"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,00042 A = 420 µA, et « micro » vaut "
+            },
+            {
+             "m": "10^{-6}"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA116",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut 1000 kHz pour faire 1 MHz : on divise par 1000."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "5 \\cdot 10^{-1} = 0{,}5"
+            },
+            {
+             "t": ", et 0,5 W = 500 mW. Un exposant négatif donne un petit nombre, pas un nombre négatif."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,01 mV = 10 µV, et « micro » vaut "
+            },
+            {
+             "m": "10^{-6}"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,002 MΩ = 2 kΩ, et « kilo » vaut "
+            },
+            {
+             "m": "10^3"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "1 µF = 1 000 nF : on multiplie par 1000."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "2 \\cdot 10^{-7} = 0{,}2 \\cdot 10^{-6}"
+            },
+            {
+             "t": ", et « micro » vaut "
+            },
+            {
+             "m": "10^{-6}"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Grands nombres : kilo "
+       },
+       {
+        "m": "10^3"
+       },
+       {
+        "t": ", méga "
+       },
+       {
+        "m": "10^6"
+       },
+       {
+        "t": ", giga "
+       },
+       {
+        "m": "10^9"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Petits nombres : milli "
+       },
+       {
+        "m": "10^{-3}"
+       },
+       {
+        "t": ", micro "
+       },
+       {
+        "m": "10^{-6}"
+       },
+       {
+        "t": ", nano "
+       },
+       {
+        "m": "10^{-9}"
+       },
+       {
+        "t": ", pico "
+       },
+       {
+        "m": "10^{-12}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "D'un préfixe au suivant, on multiplie ou on divise par 1000."
        }
       ]
      ]
@@ -5279,6 +5985,3139 @@
       [
        {
         "t": "1 Wh = 3 600 J."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Groupements de résistances",
+   "icone": "device_hub",
+   "lecons": [
+    {
+     "id": "reihe_parallel_widerstand",
+     "titre": "Résistances en série et en parallèle",
+     "niveau": "E",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Calculer la résistance équivalente de plusieurs résistances en série ou en parallèle."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "En série",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous sommes souvent confrontés au problème qu'une valeur de résistance souhaitée ne figure pas dans la « série normalisée de résistances ». Il se peut aussi qu'une résistance doive dissiper une grande puissance, impossible à atteindre avec des résistances individuelles du commerce — pour ne citer que deux exemples. Nous allons maintenant voir comment obtenir d'autres valeurs de résistance par montage en série ou en parallèle de résistances."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À partir de la loi d'Ohm, nous pouvons établir les règles des montages en série et en parallèle de résistances :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U=R \\cdot I"
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-819",
+         "legende": [
+          {
+           "t": "Diviseur de tension"
+          }
+         ],
+         "description": "Deux résistances R1 et R2 en série, parcourues par le courant I. La tension totale Ug se partage entre U1 et U2."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessus montre deux résistances "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " montées l'une derrière l'autre. Elles sont parcourues par le même courant "
+          },
+          {
+           "t": "I",
+           "b": true
+          },
+          {
+           "t": ". Aux bornes des résistances chutent alors les tensions"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "U_1 = R_1 \\cdot I"
+          },
+          {
+           "t": " et  "
+          },
+          {
+           "m": "U_2 = R_2 \\cdot I"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La tension totale "
+          },
+          {
+           "m": "U_g"
+          },
+          {
+           "t": " est simplement la somme de ces deux tensions :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_g = U_1 + U_2 = R_{\\mathrm{tot}} \\cdot {I} = R_1 \\cdot I + R_2 \\cdot I"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous pouvons maintenant calculer la résistance vue entre les bornes extérieures : "
+          },
+          {
+           "m": "R_{\\mathrm{tot}} = \\frac{U_g}{I} = R_1 + R_2"
+          },
+          {
+           "t": ", car le courant "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": " se simplifie des deux côtés de l'équation."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le tout fonctionne aussi avec plus de deux résistances :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_{\\mathrm{tot}} = R_1 + R_2 + R_3 + R_4 + \\dots"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En parallèle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Mais qu'en est-il si nous montons deux résistances "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " en parallèle, comme le montre la figure ci-dessous ?"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À présent, la même tension "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": " est appliquée aux deux résistances, ce qui fait circuler dans les résistances les courants"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "I_1 = \\frac{U}{R_1}"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "I_2 = \\frac{U}{R_2}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-945",
+         "legende": [
+          {
+           "t": "Dans ce montage, on voit toutes les tensions et tous les courants."
+          }
+         ],
+         "description": "Deux résistances R1 et R2 en parallèle, soumises à la même tension U et parcourues par les courants I1 et I2."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le courant qui circule dans le circuit extérieur est la somme de ces deux courants :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "I = I_1 + I_2 = \\frac{U}{R_1} + \\frac{U}{R_2}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous cherchons de nouveau une résistance totale "
+          },
+          {
+           "m": "R_{\\mathrm{tot}}"
+          },
+          {
+           "t": ", pour laquelle on doit alors avoir : "
+          },
+          {
+           "m": "I=\\frac{U}{R_{\\mathrm{tot}}}"
+          },
+          {
+           "t": " et par conséquent :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\dfrac{1}{R_{\\mathrm{tot}}} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2}"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les formules à retenir",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'inverse de la résistance totale est donc la somme des inverses des résistances individuelles. Une conséquence est que, pour un montage en parallèle d'une série de résistances identiques, il suffit de diviser la valeur d'une résistance individuelle par le nombre de résistances."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici aussi, nous pouvons effectuer le calcul pour un nombre quelconque de résistances en parallèle :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\dfrac{1}{R_{\\mathrm{tot}}} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2} + \\dfrac{1}{R_3} + \\dfrac{1}{R_4} + \\dots"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'expression pour deux résistances en parallèle peut aussi, selon les règles du calcul fractionnaire, s'écrire :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_{\\mathrm{tot}} = \\dfrac{R_1 \\cdot R_2}{R_1 + R_2}"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans un montage en série, la valeur de la résistance totale est toujours supérieure à la plus grande des résistances individuelles. Dans un montage en parallèle, la résistance totale est toujours inférieure à la plus petite des résistances individuelles."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Premiers calculs",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "ED104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "\\dfrac{100 \\cdot 400}{100 + 400} = \\dfrac{40\\,000}{500} = 80"
+            },
+            {
+             "t": ", soit 80 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "\\dfrac{50 \\cdot 200}{50 + 200} = \\dfrac{10\\,000}{250} = 40"
+            },
+            {
+             "t": ", soit 40 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois résistances égales en parallèle donnent le tiers de chacune. Chacune vaut donc "
+            },
+            {
+             "m": "3 \\cdot \\mathrm{1{,}7\\ k\\Omega } = \\mathrm{5{,}1\\ k\\Omega }"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Veiller précisément à ce que les résistances utilisées dans le calcul aient toujours les mêmes unités. Nous recommandons toujours de se ramener autant que possible à l'unité de base (Ω). Si nous montons par exemple une résistance de 1 kΩ et une de 10 Ω en série, nous calculons 1 000 Ω + 10 Ω = 1 010 Ω."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Série et parallèle ensemble",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Certains exercices comportent des réseaux de résistances où figurent à la fois un montage en série et un montage en parallèle. Nous procédons alors ainsi : nous convertissons d'abord par exemple le montage en parallèle en une résistance équivalente, que nous regroupons ensuite avec la troisième résistance montée en série. Ou l'inverse, selon ce qui se prête le mieux au schéma."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "figure",
+           "id": "cours-305",
+           "legende": [
+            {
+             "t": "Montage exemple"
+            }
+           ],
+           "description": "La résistance R1 en série avec R2 et R3 montées en parallèle."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une méthode de résolution importante est la « méthode du coup d'œil avisé »… il y a par exemple un montage comportant une résistance "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " en série avec deux résistances "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": " montées en parallèle. Les valeurs sont "
+            },
+            {
+             "m": "R_1 = \\mathrm{1\\ k\\Omega }"
+            },
+            {
+             "t": ", "
+            },
+            {
+             "m": "R_2 = \\mathrm{2\\,000\\ \\Omega }"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3 = \\mathrm{2\\ k\\Omega }"
+            },
+            {
+             "t": ". Or 2 kΩ = 2 000 Ω. Le montage en parallèle de "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": " donne une résistance deux fois plus petite : 1 000 Ω = 1 kΩ. Nous la montons en série avec "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " et obtenons le résultat : "
+            },
+            {
+             "m": "R_{\\mathrm{tot}} = \\mathrm{2\\ k\\Omega }"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": " sont égales : en parallèle, elles donnent 1 kΩ. Avec "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " en série : 2 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": " sont égales : en parallèle, elles donnent 500 Ω. Avec "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " en série : 1 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En kilo-ohms, "
+            },
+            {
+             "m": "\\dfrac{3 \\cdot 1{,}5}{3 + 1{,}5} = 1"
+            },
+            {
+             "t": ". Avec "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " en série : 2 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En kilo-ohms, "
+            },
+            {
+             "m": "\\dfrac{1}{10} + \\dfrac{1}{2{,}5} + \\dfrac{1}{0{,}5} = 2{,}5"
+            },
+            {
+             "t": ". Le groupe vaut donc "
+            },
+            {
+             "m": "\\dfrac{1}{2{,}5} = 0{,}4"
+            },
+            {
+             "t": ", soit 400 Ω. Avec "
+            },
+            {
+             "m": "R_4"
+            },
+            {
+             "t": " en série : 1 kΩ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " en série donnent 1 kΩ, en parallèle avec 1 kΩ : la moitié, 500 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " en série donnent 2 kΩ, en parallèle avec 2 kΩ : la moitié, 1 kΩ."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Et la puissance ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les considérations de puissance, le mieux est de partir de l'expression connue de la puissance :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = U \\cdot I"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un montage en série de trois résistances identiques par exemple, toutes les résistances sont parcourues par le même courant, mais aux bornes de chaque résistance ne chute qu'un tiers de la tension extérieure. Pour un montage en parallèle, la même tension est appliquée à toutes les résistances, mais le courant se répartit sur trois chemins. Dans les deux cas, le montage supporte donc le triple de la puissance d'une résistance individuelle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les trois résistances sont identiques et se partagent la puissance à égalité dans les deux montages : trois fois 1 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T7-002"
+        },
+        {
+         "type": "question",
+         "id": "T7-003"
+        },
+        {
+         "type": "question",
+         "id": "T7-004"
+        },
+        {
+         "type": "question",
+         "id": "T7-005"
+        },
+        {
+         "type": "question",
+         "id": "T7-006"
+        },
+        {
+         "type": "question",
+         "id": "T7-009"
+        },
+        {
+         "type": "question",
+         "id": "T7-024"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En série : même courant, et les résistances s'ajoutent, "
+       },
+       {
+        "m": "R = R_1 + R_2"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "En parallèle : même tension, et "
+       },
+       {
+        "m": "R = \\dfrac{R_1 \\cdot R_2}{R_1 + R_2}"
+       },
+       {
+        "t": " pour deux résistances."
+       }
+      ],
+      [
+       {
+        "t": "Des résistances identiques en parallèle : la valeur de l'une divisée par leur nombre."
+       }
+      ],
+      [
+       {
+        "t": "En parallèle, le résultat est toujours plus petit que la plus petite résistance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reihe_parallel_widerstandsnetz_1",
+     "titre": "Simplifier un montage",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Réduire pas à pas un montage à une seule résistance."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Simplifier pas à pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Forts de nos connaissances sur les montages en série et en parallèle, nous pouvons maintenant analyser des réseaux de résistances plus complexes. Les exercices suivants servent exclusivement à s'entraîner à l'analyse et au calcul de tels montages de résistances et n'ont, du moins sous la forme présentée ici, guère d'importance pratique."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces exercices se résolvent néanmoins très simplement de façon systématique, en regroupant pas à pas en une résistance totale les montages en série ou en parallèle clairement identifiables. Les valeurs des résistances sont volontairement choisies de manière à ce que la solution puisse se déterminer entièrement de tête, sans calculatrice. Il suffit de savoir que, pour deux résistances de même valeur montées en parallèle, la résistance totale est divisée par deux."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Reprenons le montage de départ, à l'étape 0. À l'étape 1, nous regroupons les montages en série des résistances de 100 Ω. Ceux-ci donnent chacun des résistances de 200 Ω, comme le montre la figure ci-dessous."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À l'étape 2, nous regroupons maintenant les montages en parallèle. Comme deux résistances de 200 Ω sont ici montées en parallèle, la valeur de résistance est divisée par deux, à 100 Ω, comme le montre la figure ci-dessous."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À la dernière étape 3, nous additionnons toutes les valeurs de résistance restantes du montage en série. Il en résulte une résistance totale de 550 Ω."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1141",
+           "legende": [
+            {
+             "t": "Étape 0 - Montage de départ"
+            }
+           ],
+           "description": "Le montage de départ, avec ses huit résistances de 100, 150 et 200 ohms."
+          },
+          {
+           "type": "figure",
+           "id": "cours-816",
+           "legende": [
+            {
+             "t": "Étape 1 - Montages en série regroupés"
+            }
+           ],
+           "description": "Les branches de deux résistances de 100 ohms en série sont devenues des résistances de 200 ohms."
+          },
+          {
+           "type": "figure",
+           "id": "cours-817",
+           "legende": [
+            {
+             "t": "Étape 2 - Montages en parallèle regroupés"
+            }
+           ],
+           "description": "Les deux groupes en parallèle sont devenus deux résistances de 100 ohms, en série avec 200 et 150 ohms."
+          },
+          {
+           "type": "figure",
+           "id": "cours-818",
+           "legende": [
+            {
+             "t": "Étape 3 - Montage en série regroupé"
+            }
+           ],
+           "description": "Une seule résistance de 550 ohms."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À vous",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "ED116",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même méthode : chaque groupe en parallèle vaut 200 Ω. Total : 400 + 200 + 200 + 150 = 950, soit 950 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même méthode : chaque groupe en parallèle vaut 50 Ω. Total : 100 + 50 + 50 + 50 = 250, soit 250 Ω."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T7-010"
+        },
+        {
+         "type": "question",
+         "id": "T7-011"
+        },
+        {
+         "type": "question",
+         "id": "T7-012"
+        },
+        {
+         "type": "question",
+         "id": "T7-013"
+        },
+        {
+         "type": "question",
+         "id": "T7-029"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Repérer un groupe simple, en série ou en parallèle, et le remplacer par une seule résistance."
+       }
+      ],
+      [
+       {
+        "t": "Redessiner le montage après chaque étape."
+       }
+      ],
+      [
+       {
+        "t": "Recommencer jusqu'à ce qu'il reste une seule résistance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reihe_parallel_widerstandsnetz_2",
+     "titre": "Courants et tensions dans un montage",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Trouver une tension, un courant ou une puissance dans un montage de plusieurs résistances."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Calculer par étapes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons déjà analysé des réseaux de résistances. La plupart des exercices se résolvaient encore de tête. Les exercices suivants exigent plusieurs étapes de calcul jusqu'à la solution. Pour cela, on décompose l'exercice en sous-parties, d'abord calculées puis rassemblées. De cette manière, on n'a pas besoin de formules compliquées et on parvient de façon fiable au bon résultat."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Aux bornes de "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": " : "
+            },
+            {
+             "m": "U_3 = \\mathrm{10\\ k\\Omega } \\cdot \\mathrm{1\\ mA} = \\mathrm{10\\ V}"
+            },
+            {
+             "t": ". "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": ", en parallèle et de même valeur, prend aussi 1 mA. "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " est donc traversée par 2 mA et porte 20 V. Total : 30 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": " en parallèle valent 5 kΩ, le total 15 kΩ. Le courant total est de 1 mA et se partage en deux."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Comme dans la question précédente, "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " est traversée par 0,5 mA. La tension y est de 5 V, donc "
+            },
+            {
+             "m": "P = 5 \\cdot 0{,}0005 = 0{,}0025"
+            },
+            {
+             "t": ", soit 2,5 mW."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec une résistance variable",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le circuit de résistances suivant est montée une résistance variable (potentiomètre). La valeur de la résistance peut être modifiée de 0 kΩ jusqu'à un maximum de 1 kΩ. Pour déterminer la plage de la résistance d'entrée, nous devons donc considérer deux cas limites : d'une part quand le curseur du potentiomètre est sur 0 Ω, d'autre part quand il est sur 1 kΩ. Donc pour ainsi dire deux exercices en un."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le montage en parallèle de 100 Ω avec 200 Ω (potentiomètre sur 0 Ω) ou de 100 Ω avec 1,2 kΩ (potentiomètre sur 1 kΩ) donne toujours une valeur inférieure à 100 Ω. Si l'on ajoute encore 200 Ω, la résistance totale ne sera pas supérieure à 300 Ω. Il n'y a qu'une seule solution pour laquelle cela est satisfait."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Quatre résistances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous examinons maintenant un circuit de résistances à 4 résistances, souvent utilisé. Deux diviseurs de tension montés en parallèle donnent ce qu'on appelle un montage en pont. Les montages en pont sont employés p. ex. dans les appareils de mesure de résistance selon le principe du pont de mesure dit de Wheatstone."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cet exercice se calcule aussi facilement de tête. Le fil du milieu relie les deux branches : "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": ", égales, sont en parallèle, de même que "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_4"
+            },
+            {
+             "t": ". Ces deux groupes sont en série. Pour des résistances de même valeur, les valeurs de résistance se divisent par deux dans le montage en parallèle : pour "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": ", 1 100 Ω ainsi que pour "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_4"
+            },
+            {
+             "t": ", 110 Ω. Le résultat est alors simplement la somme des deux valeurs : "
+            },
+            {
+             "m": "R_\\mathrm{tot} = \\mathrm{1\\,100\\ \\Omega } + \\mathrm{110\\ \\Omega } = \\mathrm{1\\,210\\ \\Omega }"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La méthode est toujours la même : résistance totale, puis courant total, puis tension de chaque groupe."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-014"
+        },
+        {
+         "type": "question",
+         "id": "T7-015"
+        },
+        {
+         "type": "question",
+         "id": "T7-016"
+        },
+        {
+         "type": "question",
+         "id": "T7-001"
+        },
+        {
+         "type": "question",
+         "id": "T7-017"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "D'abord la résistance totale, puis le courant total avec la loi d'Ohm."
+       }
+      ],
+      [
+       {
+        "t": "Ensuite la tension de chaque groupe, et enfin le courant de chaque branche."
+       }
+      ],
+      [
+       {
+        "t": "Avec une résistance variable, calculer les deux cas extrêmes."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "spannungsteiler_1",
+     "titre": "Le diviseur de tension",
+     "niveau": "E",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Calculer comment une tension se partage entre deux résistances en série."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Partager une tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un montage en série de deux résistances est fréquemment utilisé comme diviseur de tension. Nous considérons d'abord le "
+          },
+          {
+           "t": "diviseur de tension à vide",
+           "b": true
+          },
+          {
+           "t": " (non chargé), tel qu'il apparaît aussi dans les exercices suivants. Dans un diviseur de tension à vide, les tensions sont proportionnelles aux résistances. Cela signifie par exemple qu'une tension plus grande chute aux bornes d'une résistance de forte valeur, tandis qu'une tension d'autant plus petite est mesurable aux bornes d'une résistance de faible valeur."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-819",
+         "legende": [
+          {
+           "t": "Diviseur de tension"
+          }
+         ],
+         "description": "Deux résistances R1 et R2 en série. La tension totale Ug se partage entre U1 et U2."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On trouve un diviseur de tension important, par exemple, à la base d'un transistor dans un montage amplificateur. On parle alors du diviseur de tension de base."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette relation peut être représentée par différentes formules :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\frac{U_{1}}{U_{2}} = \\frac{R_{1}}{R_{2}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "ou"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\frac{U_{2}}{U_g} = \\frac{R_{2}}{R_{1} + R_{2}}"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour un diviseur de tension chargé, ces formules ne s'appliquent pas. C'est le sujet de la leçon suivante."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Des exemples résolus",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les questions suivantes, le terme « diviseur de tension » n'est pas mentionné directement, mais le choix des mots — « Comment la tension se répartit-elle sur deux résistances montées en série… » — doit permettre de reconnaître qu'il s'agit d'un diviseur de tension."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Aucune valeur concrète de résistance n'est indiquée ; le résultat doit donc être présenté sous forme de formule générale. D'après l'énoncé, "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " est 5 fois plus grande que "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " ; on doit donc aussi pouvoir mesurer à ses bornes une tension 5 fois plus grande, soit "
+            },
+            {
+             "m": "R_1 = 5 \\cdot R_2"
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cette relation peut s'exprimer par une formule."
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{U_{1}}{U_{2}} = \\frac{5 \\cdot R_2}{R_2}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " se simplifient et il en résulte :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{U_{1}}{U_{2}} = \\frac{5}{1}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Après quelques transformations, nous obtenons le résultat :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U_{1} = U_{2} \\cdot \\frac{5}{1}"
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U_{1} = 5 \\cdot U_{2}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La relation est l'inverse de celle de la question précédente. D'après l'énoncé, "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " est 6 fois plus petite que "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " ; on doit donc aussi pouvoir mesurer à ses bornes une tension 6 fois plus petite."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cette relation, exprimée par une formule, s'écrit alors :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{U_{1}}{U_{2}} = \\frac{1}{6}"
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U_{1} = U_{2} \\cdot {\\frac{1}{6}}"
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U_1 = \\frac{U_2}{6}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour cette question, des valeurs concrètes de résistance sont indiquées, qui servent à déterminer le rapport du diviseur de tension. "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": " est à "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " comme 10 kΩ est à 20 kΩ, soit 1 à 2. "
+            },
+            {
+             "m": "U_2"
+            },
+            {
+             "t": " doit donc être deux fois plus grande que "
+            },
+            {
+             "m": "U_1"
+            },
+            {
+             "t": ". Mais c'est la tension totale "
+            },
+            {
+             "m": "U_g"
+            },
+            {
+             "t": " qui est indiquée. Celle-ci est appliquée à une résistance totale de 30 kΩ et se répartit donc dans le rapport 30 à 20 (ou 3 à 2) par rapport à "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": ". Aux bornes de "
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": ", on doit donc pouvoir mesurer la tension 2/3 de "
+            },
+            {
+             "m": "U_g"
+            },
+            {
+             "t": "."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Bien entendu, ce résultat peut aussi se calculer avec la formule :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{U_{2}}{U_g} = \\frac{R_{2}}{R_{1} + R_{2}}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "puis en la transformant pour isoler "
+            },
+            {
+             "m": "U_2"
+            },
+            {
+             "t": " :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "U_{2} = \\frac{R_{2}}{R_{1} + R_{2}} \\cdot U_g"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T7-018"
+        },
+        {
+         "type": "question",
+         "id": "T7-019"
+        },
+        {
+         "type": "question",
+         "id": "T7-022"
+        },
+        {
+         "type": "question",
+         "id": "T7-026"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En série, la plus grande résistance reçoit la plus grande tension."
+       }
+      ],
+      [
+       {
+        "m": "U_2 = U_g \\cdot \\dfrac{R_2}{R_1 + R_2}"
+       }
+      ],
+      [
+       {
+        "t": "Cette formule ne vaut que si rien d'autre n'est branché sur "
+       },
+       {
+        "m": "R_2"
+       },
+       {
+        "t": "."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "spannungsteiler_2",
+     "titre": "Le diviseur de tension en charge",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Prévoir ce qui change quand on branche un appareil sur un diviseur de tension."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Brancher une charge",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous connaissons déjà le diviseur de tension "
+          },
+          {
+           "t": "non chargé",
+           "b": true
+          },
+          {
+           "t": ". Voyons maintenant le diviseur de tension "
+          },
+          {
+           "t": "chargé",
+           "b": true
+          },
+          {
+           "t": ", dans lequel la tension de sortie "
+          },
+          {
+           "m": "U_2"
+          },
+          {
+           "t": " est chargée par une résistance de charge "
+          },
+          {
+           "m": "R_\\mathrm{L}"
+          },
+          {
+           "t": ". Cela signifie que la résistance de charge se trouve en parallèle de la résistance "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": ", comme on le voit sur le schéma de la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-199",
+         "legende": [
+          {
+           "t": "Diviseur de tension chargé"
+          }
+         ],
+         "description": "Deux résistances R1 et R2 en série sous la tension UB. La résistance de charge RL est branchée en parallèle avec R2."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un diviseur de tension chargé, il faut tenir compte du fait que le courant total augmente quand la charge est accrue, c'est-à-dire quand la résistance de charge "
+          },
+          {
+           "m": "R_\\mathrm{L}"
+          },
+          {
+           "t": " diminue. Le mieux est d'expliquer les effets de la charge sur un exemple concret. Supposons que les résistances "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " aient chacune une valeur de 1 kΩ et que la tension totale "
+          },
+          {
+           "m": "U_\\mathrm{B}"
+          },
+          {
+           "t": " soit de 12 V."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Sans la charge",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le cas non chargé, la résistance vaut "
+          },
+          {
+           "m": "R_\\mathrm{L}=\\infty"
+          },
+          {
+           "t": " ; la résistance n'existe donc pas et aucun courant ne peut la traverser. La tension se répartit uniformément sur les deux résistances "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": ", c'est-à-dire qu'on peut mesurer 6 V aux bornes de chaque résistance. La résistance totale vaut "
+          },
+          {
+           "m": "R_{\\mathrm{tot}}=\\mathrm{2\\ k\\Omega }"
+          },
+          {
+           "t": ". Le courant total vaut "
+          },
+          {
+           "m": "I_1 = \\frac{U_\\mathrm{B}}{R_{\\mathrm{tot}}}=\\mathrm{6\\ mA}"
+          },
+          {
+           "t": ". Ce courant traverse aussi "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": ". La puissance dissipée est de même valeur aux bornes des deux résistances : "
+          },
+          {
+           "m": "P_1 = P_2 = \\mathrm{6\\ V} \\cdot \\mathrm{6\\ mA} = \\mathrm{36\\ mW}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec la charge",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le cas chargé, la résistance de charge doit maintenant valoir elle aussi "
+          },
+          {
+           "m": "R_\\mathrm{L} = \\mathrm{1\\ k\\Omega }"
+          },
+          {
+           "t": ". Le montage en parallèle de "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_\\mathrm{L}"
+          },
+          {
+           "t": " donne une résistance équivalente de "
+          },
+          {
+           "m": "R_\\mathrm{par}=\\mathrm{500\\ \\Omega }"
+          },
+          {
+           "t": ". La résistance totale du diviseur de tension ne vaut alors plus que "
+          },
+          {
+           "m": "R_{\\mathrm{tot}}=\\mathrm{1{,}5\\ k\\Omega }"
+          },
+          {
+           "t": ". Un diviseur de tension de 1 kΩ à 500 Ω agit maintenant, et la tension totale se répartit en conséquence. "
+          },
+          {
+           "m": "\\frac{2}{3}"
+          },
+          {
+           "t": " de la tension totale (8 V) peuvent être mesurés aux bornes de "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "\\frac{1}{3}"
+          },
+          {
+           "t": " de la tension totale (4 V) aux bornes de "
+          },
+          {
+           "m": "R_\\mathrm{par}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le courant "
+          },
+          {
+           "m": "I_1"
+          },
+          {
+           "t": " vaut maintenant "
+          },
+          {
+           "m": "I_1 = \\frac{\\mathrm{8\\ V}}{\\mathrm{1\\ k\\Omega }}= \\frac{\\mathrm{12\\ V}}{\\mathrm{1{,}5\\ k\\Omega }} = \\mathrm{8\\ mA}"
+          },
+          {
+           "t": ". Ce courant augmente donc."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance aux bornes de "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " vaut maintenant "
+          },
+          {
+           "m": "P_1 = U_1 \\cdot I_1 = \\mathrm{8\\ V} \\cdot \\mathrm{8\\ mA} = \\mathrm{64\\ mW}"
+          },
+          {
+           "t": " contre 36 mW dans le cas non chargé. Aux bornes de "
+          },
+          {
+           "m": "R_\\mathrm{par}"
+          },
+          {
+           "t": ", la puissance vaut "
+          },
+          {
+           "m": "P_\\mathrm{par} = U_\\mathrm{par} \\cdot I_\\mathrm{par} = \\mathrm{4\\ V} \\cdot \\mathrm{8\\ mA} = \\mathrm{32\\ mW}"
+          },
+          {
+           "t": " contre 36 mW dans le cas non chargé. Comme les 32 mW se répartissent entre "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_\\mathrm{L}"
+          },
+          {
+           "t": ", la puissance aux bornes de "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " se réduit dans le cas chargé à "
+          },
+          {
+           "m": "P_2 = \\mathrm{4\\ V} \\cdot \\mathrm{4\\ mA} = \\mathrm{16\\ mW}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Ce qu'il faut en retenir",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En résumé : quand on charge un diviseur de tension avec une résistance, le courant "
+          },
+          {
+           "m": "I_1"
+          },
+          {
+           "t": " augmente. "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": " devient ainsi plus chaud et "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " moins chaud. Avec ces connaissances, nous pouvons facilement résoudre la question suivante."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec la charge, la résistance totale diminue. Le courant "
+            },
+            {
+             "m": "I_1"
+            },
+            {
+             "t": " augmente, et "
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": ", qu'il traverse, chauffe davantage."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, nous devons combiner nos connaissances sur le diviseur de tension et sur le montage en parallèle de résistances. Pour cela, nous décomposons l'exercice en étapes : on détermine d'abord la résistance équivalente du montage en parallèle de "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "R_\\mathrm{L}"
+          },
+          {
+           "t": ". Le circuit peut ensuite être considéré comme un simple diviseur de tension et la tension de sortie "
+          },
+          {
+           "m": "U_2"
+          },
+          {
+           "t": " en être calculée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "R_\\mathrm{L}"
+            },
+            {
+             "t": " en parallèle donnent environ 1,73 kΩ. Puis "
+            },
+            {
+             "m": "U_2 = 12 \\cdot \\dfrac{1{,}73}{10 + 1{,}73} \\approx 1{,}8"
+            },
+            {
+             "t": ", soit 1,8 V."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T7-020"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La charge se met en parallèle avec "
+       },
+       {
+        "m": "R_2"
+       },
+       {
+        "t": " : la résistance du bas diminue."
+       }
+      ],
+      [
+       {
+        "t": "La tension de sortie "
+       },
+       {
+        "m": "U_2"
+       },
+       {
+        "t": " baisse et le courant "
+       },
+       {
+        "m": "I_1"
+       },
+       {
+        "t": " augmente."
+       }
+      ],
+      [
+       {
+        "t": "Calculer d'abord "
+       },
+       {
+        "m": "R_2"
+       },
+       {
+        "t": " et la charge en parallèle, puis appliquer la formule du diviseur."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "brueckenschaltung",
+     "titre": "Le montage en pont",
+     "niveau": "A",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Reconnaître un pont équilibré et calculer la tension d'un pont qui ne l'est pas."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux diviseurs côte à côte",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le montage en pont est un agencement de quatre résistances, employé entre autres pour la mesure précise de résistances. Un exemple pratique connu est le pont de mesure de Wheatstone. Le circuit se compose de deux diviseurs de tension montés en parallèle. Entre les points milieux des deux diviseurs de tension se trouve ce qu'on appelle la branche du pont, aux bornes de laquelle la tension de pont "
+          },
+          {
+           "m": "U_\\mathrm{AB}"
+          },
+          {
+           "t": " peut être mesurée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-343",
+         "legende": [
+          {
+           "t": "Montage en pont typique à 4 résistances"
+          }
+         ],
+         "description": "Un générateur alimente deux branches : R1 et R2 à gauche, R3 et R4 à droite. Un appareil de mesure relie leurs milieux A et B."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le cas du pont équilibré est particulièrement intéressant. Il se présente lorsque les rapports des diviseurs de tension des deux côtés sont de même valeur. Les deux points milieux possèdent alors le même potentiel électrique et aucun courant ne circule dans la branche du pont ni dans l'instrument de mesure raccordé."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les résistances individuelles n'ont pas besoin pour cela d'avoir la même valeur. Ce qui est décisif, c'est seulement que le rapport des résistances concorde des deux côtés."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour l'état équilibré, on a donc :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\mathrm{AB} = \\mathrm{0\\ V}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "et ainsi :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\frac{R_1}{R_2} = \\frac{R_3}{R_4}"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer une résistance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le pont de Wheatstone convient donc particulièrement bien à la détermination de résistances inconnues ou de petites variations de résistance. Comment cela fonctionne exactement est décrit ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le cas particulier où les rapports des diviseurs de tension du montage en pont sont de même valeur à gauche et à droite est appliqué à la mesure de résistances inconnues. Charles Wheatstone (physicien britannique) reconnut dès 1833 l'importance du montage en pont pour la mesure de résistances inconnues."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lors de la mesure, une résistance de précision réglable est modifiée jusqu'à ce que l'instrument de mesure sensible dans la branche du pont n'indique plus aucun passage de courant. Le pont est alors équilibré, et l'on peut déterminer la valeur de la résistance inconnue à l'aide de l'échelle et du multiplicateur de gamme de mesure."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On en voit un exemple sur la figure ci-dessous. Il y a ici un multiplicateur, de 0,1 à 1000. Pour le réglage fin, il y a le grand bouton rotatif."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "photo-286",
+           "photo": true,
+           "legende": [
+            {
+             "t": "Pont de mesure de résistance selon Wheatstone (Pontavi)"
+            }
+           ],
+           "description": "Photo d'un ancien pont de mesure Pontavi, avec son cadran et son grand bouton gradué."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La résistance inconnue est raccordée aux bornes de l'appareil. On règle d'abord avec le multiplicateur l'ordre de grandeur estimé de la résistance inconnue. Puis, avec le grand bouton rotatif, la résistance de précision est modifiée jusqu'à ce que le pont soit équilibré. L'instrument de mesure indique alors qu'aucun courant ne circule plus dans la branche du pont."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À vous",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "AD111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux diviseurs doivent partager la tension de la même façon : le rapport haut sur bas est le même des deux côtés."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme, dans l'exercice suivant, toutes les résistances sont de même valeur, les rapports des diviseurs de tension doivent eux aussi être égaux. Cela correspond au cas particulier décrit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les quatre résistances sont égales : A et B sont tous deux à 5 V. La différence est nulle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, le cas particulier ne s'applique pas, puisque les rapports des diviseurs de tension sont inégaux. Il y a certes des résistances semblables, mais, considérées de haut en bas, elles sont interverties. L'exercice peut être résolu avec les connaissances sur le diviseur de tension non chargé."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Du côté gauche, nous trouvons le rapport 1 kΩ à 10 kΩ = 1/10. À condition que l'instrument de mesure soit à très haute impédance ou débranché, nous mesurons, pour une tension d'alimentation de 11 V, du côté gauche exactement 1 V aux bornes de la résistance du haut ("
+            },
+            {
+             "m": "R_1"
+            },
+            {
+             "t": ") et 10 V aux bornes de la résistance du bas ("
+            },
+            {
+             "m": "R_2"
+            },
+            {
+             "t": "). Le potentiel au point de mesure A vaut donc 10 V mesuré par rapport à la masse."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Du côté droit, nous trouvons le rapport 10 kΩ à 1 kΩ = 10/1 et mesurons donc 10 V aux bornes de la résistance du haut ("
+            },
+            {
+             "m": "R_3"
+            },
+            {
+             "t": ") et 1 V aux bornes de la résistance du bas ("
+            },
+            {
+             "m": "R_4"
+            },
+            {
+             "t": "). Le potentiel au point de mesure B vaut donc 1 V mesuré par rapport à la masse."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La différence de potentiel entre A et B vaut ainsi 9 V, le point de mesure A étant plus positif de 9 V que le point de mesure B."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un pont est fait de deux diviseurs de tension en parallèle."
+       }
+      ],
+      [
+       {
+        "t": "Pont équilibré : "
+       },
+       {
+        "m": "\\dfrac{R_1}{R_2} = \\dfrac{R_3}{R_4}"
+       },
+       {
+        "t": ", et la tension entre A et B est nulle."
+       }
+      ],
+      [
+       {
+        "t": "Pont non équilibré : calculer la tension en A, puis en B, et faire la différence."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "spannungsquelle",
+     "titre": "Les sources de tension",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir ce qu'est une bonne source de tension et reconnaître les fils du secteur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une tension qui ne bouge pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les sources de tension continue sont nécessaires pour alimenter en tension et en courant nos équipements radio et leurs accessoires. Jusqu'ici, nous avons surtout considéré pour cela les piles. Le symbole général d'une source de tension idéale est représenté sur la première figure. En réalité, une source de tension n'est toutefois pas idéale, car elle possède toujours une résistance interne "
+          },
+          {
+           "m": "R_i"
+          },
+          {
+           "t": ", comme le montre la seconde figure."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il est important d'obtenir une tension constante, même en charge. Cette propriété est obtenue lorsque la résistance interne est très petite. Il n'y a alors à ses bornes, même pour de grands courants de charge, aucune chute de tension importante qui ferait baisser la tension aux bornes "
+          },
+          {
+           "m": "U_k"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-824",
+         "legende": [
+          {
+           "t": "Symbole d'une source de tension"
+          }
+         ],
+         "description": "Symbole d'une source de tension : un cercle traversé par le fil."
+        },
+        {
+         "type": "figure",
+         "id": "cours-1018",
+         "legende": [
+          {
+           "t": "Schéma équivalent d'une source de tension à "
+          },
+          {
+           "m": "R_i"
+          },
+          {
+           "t": " faible"
+          }
+         ],
+         "description": "Source de tension réelle : une source idéale Uq en série avec la résistance interne Ri, reliée à la charge RL."
+        },
+        {
+         "type": "question",
+         "id": "ED301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension doit rester la même, que l'appareil branché consomme peu ou beaucoup."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les fils du secteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les sources de tension continue (alimentations) sont raccordées au réseau existant de tension alternative 230 V. On y trouve le conducteur de phase L, le conducteur neutre N et le conducteur de protection PE."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un câble à 3 conducteurs avec conducteur de protection, les couleurs des conducteurs sont fixées comme sur la figure ci-dessous :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Conducteur de protection (PE) = vert/jaune"
+           }
+          ],
+          [
+           {
+            "t": "Conducteur neutre (N) = bleu"
+           }
+          ],
+          [
+           {
+            "t": "Conducteur de phase (L) = marron"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le vert/jaune est réservé à la protection et le bleu au neutre. La phase peut avoir une autre couleur que le marron, souvent le rouge ou le noir."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-791",
+         "legende": [
+          {
+           "t": "Couleurs des conducteurs d'un câble à 3 conducteurs"
+          }
+         ],
+         "description": "Un câble à trois conducteurs : marron pour la phase L, bleu pour le neutre N, vert et jaune pour la protection PE."
+        },
+        {
+         "type": "question",
+         "id": "EK205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Attention à l'ordre demandé : protection (vert/jaune), phase (marron), neutre (bleu)."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une bonne source garde une tension constante : sa résistance interne est très petite."
+       }
+      ],
+      [
+       {
+        "t": "Protection : vert/jaune. Neutre : bleu. Phase : marron, rouge ou noir."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "innenwiderstand",
+     "titre": "La résistance interne",
+     "niveau": "A",
+     "duree": 17,
+     "objectif": [
+      {
+       "t": "Calculer la résistance interne d'une source et choisir la bonne adaptation."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La source de courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous connaissons déjà la source de tension. Voyons d'abord la source de courant, avant d'examiner plus précisément la résistance interne des sources de tension et de courant."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De façon analogue à la source de tension, une source de courant fait en sorte de fournir autant que possible un courant constant. La figure ci-dessous montre son schéma équivalent."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1058",
+         "legende": [
+          {
+           "t": "Schéma équivalent d'une source de courant, "
+          },
+          {
+           "m": "R_i"
+          },
+          {
+           "t": " à haute impédance"
+          }
+         ],
+         "description": "Source de courant réelle : une source idéale Iq en parallèle avec la résistance interne Ri, reliée à la charge RL."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Examen d'une source de courant constant à l'exemple d'une alimentation de laboratoire :"
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une limitation de courant est intégrée aux alimentations de laboratoire, c'est-à-dire que si le courant de charge dépasse une intensité maximale, la tension aux bornes est abaissée de telle sorte que le courant de charge reste constant. Cela correspond à la fonction d'une source de courant constant : en cas de court-circuit aux bornes de sortie, le courant maximal réglé circule."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une source de courant constant idéale fournit un courant permanent constant indépendamment de la charge raccordée. En théorie, cela est possible avec une résistance interne infinie. En pratique, les sources de courant ont une résistance interne très élevée."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La source de tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre un schéma équivalent d'une source de tension. La résistance interne "
+          },
+          {
+           "m": "R_i"
+          },
+          {
+           "t": " est en série avec la source de tension idéale et devrait dans le cas idéal être de 0 Ω. En pratique, les sources de tension ont une petite résistance interne."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1018",
+         "legende": [
+          {
+           "t": "Schéma équivalent d'une source de tension"
+          }
+         ],
+         "description": "Source de tension réelle : une source idéale Uq en série avec la résistance interne Ri, reliée à la charge RL."
+        },
+        {
+         "type": "question",
+         "id": "AB201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Courant constant : résistance interne très grande. Tension constante : résistance interne très petite."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'une source de tension réelle est chargée par "
+          },
+          {
+           "m": "R_L"
+          },
+          {
+           "t": ", la tension aux bornes "
+          },
+          {
+           "m": "U_k"
+          },
+          {
+           "t": " diminue. La raison en est la résistance interne "
+          },
+          {
+           "m": "R_i"
+          },
+          {
+           "t": " présente dans cette source de tension. Elle crée pour ainsi dire un diviseur de tension. Comme la tension de source "
+          },
+          {
+           "m": "U_q"
+          },
+          {
+           "t": " vaut à vide, c'est-à-dire sans charge, "
+          },
+          {
+           "m": "U_q=U_L"
+          },
+          {
+           "t": ", on l'appelle aussi tension à vide."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la résistance interne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La résistance interne n'est pas mesurable avec un multimètre, mais on peut la déterminer par le calcul au moyen de la loi d'Ohm :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_i = \\frac{\\Delta U}{\\Delta I}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux cas de charge sont nécessaires au calcul :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "À vide, sans charge : "
+           },
+           {
+            "m": "I = \\mathrm{0\\ A}"
+           },
+           {
+            "t": " et "
+           },
+           {
+            "m": "U_L = U_q"
+           }
+          ],
+          [
+           {
+            "t": "Chargée par "
+           },
+           {
+            "m": "R_L"
+           },
+           {
+            "t": " : nous mesurons "
+           },
+           {
+            "m": "I_L"
+           },
+           {
+            "t": " et "
+           },
+           {
+            "m": "U_L"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À partir de la variation de tension ("
+          },
+          {
+           "m": "\\Delta U = U_q - U_L"
+          },
+          {
+           "t": ") aux bornes et de la variation du courant de charge ("
+          },
+          {
+           "m": "\\Delta I = I_L - \\mathrm{0\\ A}"
+          },
+          {
+           "t": "), la résistance interne peut être calculée d'après la formule ci-dessus."
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_i = \\frac{\\Delta U}{\\Delta I} = \\frac{U_q - U_L}{I_L-\\mathrm{0\\ A}} = \\frac{U_q - U_L}{I_L}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous pouvons maintenant répondre aux questions suivantes :"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Courant : "
+            },
+            {
+             "m": "\\dfrac{4{,}8}{1{,}2} = 4"
+            },
+            {
+             "t": ", soit 4 A. La tension baisse de 0,2 V : "
+            },
+            {
+             "m": "R_i = \\dfrac{0{,}2}{4} = 0{,}05"
+            },
+            {
+             "t": ", soit 0,05 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_i = \\dfrac{13{,}5 - 12{,}4}{0{,}9} = \\dfrac{1{,}1}{0{,}9} \\approx 1{,}22"
+            },
+            {
+             "t": ", soit 1,22 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_i = \\dfrac{13{,}5 - 13}{2} = 0{,}25"
+            },
+            {
+             "t": ", soit 0,25 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "R_i = \\dfrac{13{,}8 - 13{,}6}{20} = 0{,}01"
+            },
+            {
+             "t": ", soit 10 mΩ."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Tension ou courant ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Récapitulons :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Les sources de tension doivent présenter une résistance interne très faible "
+           },
+           {
+            "m": "R_i \\ll R_L"
+           },
+           {
+            "t": ", dans le cas idéal : 0 Ω ; la tension de sortie reste alors inchangée en charge. Si la tension aux bornes reste constante en charge, on parle d'adaptation en tension."
+           }
+          ],
+          [
+           {
+            "t": "Les sources de courant doivent présenter une résistance interne très élevée "
+           },
+           {
+            "m": "R_i \\gg R_L"
+           },
+           {
+            "t": ". Cas idéal : une résistance infinie ; le courant de charge reste alors constant lors d'une variation de la résistance de charge, c'est pourquoi on parle aussi d'adaptation en courant."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour garder la tension, la résistance interne doit être négligeable devant la charge."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour garder le courant, la charge doit être négligeable devant la résistance interne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'adaptation en puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'une source de tension doit délivrer la puissance maximale à une charge, on parle d'adaptation en puissance. C'est également important par exemple pour un émetteur, qui doit transmettre le plus de puissance possible à une antenne."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le transfert de puissance maximal est atteint lorsque"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R_i = R_L"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "est vérifié, c'est-à-dire lorsque la résistance interne et la résistance de charge sont égales."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans ce cas, la tension de source se répartit uniformément entre la résistance interne et la charge. Il en résulte à la charge le produit maximal de la tension et du courant, et donc la plus grande puissance possible."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre la puissance normalisée à la charge en fonction du rapport "
+          },
+          {
+           "m": "R_L/R_i"
+          },
+          {
+           "t": ". Le maximum est atteint exactement pour "
+          },
+          {
+           "m": "R_L/R_i = 1"
+          },
+          {
+           "t": ", c'est-à-dire lorsque la résistance interne et la résistance de charge sont égales. Le rendement n'est cependant que de 50 % lors de l'adaptation en puissance, car la même puissance est dissipée aussi bien dans la charge que dans la résistance interne."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1077",
+         "legende": [
+          {
+           "t": "Adaptation en puissance optimale pour "
+          },
+          {
+           "m": "R_i = R_L"
+          },
+          {
+           "t": ", ici le quotient "
+          },
+          {
+           "m": "\\frac{R_L}{R_i}=1"
+          },
+          {
+           "t": " et la puissance maximale est donc délivrée à la charge. Le tracé est logarithmique."
+          }
+         ],
+         "description": "Courbe en cloche : la puissance dans la charge est maximale quand le rapport RL sur Ri vaut 1."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les sources de tension alternative, par ex. les générateurs sinusoïdaux, possèdent également une résistance interne, indiquée sur la prise de sortie."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "photo-292",
+           "photo": true,
+           "legende": [
+            {
+             "t": "Générateur sinusoïdal avec une résistance interne de 50 ohms"
+            }
+           ],
+           "description": "Photo de la face avant d'un générateur de signaux. La sortie porte l'indication 50 ohms."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pourquoi 50 ohms ?",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La valeur de 50 Ω, fréquemment utilisée en technique haute fréquence, est un compromis technique entre le transfert de puissance maximal et des pertes aussi faibles que possible dans les lignes."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les câbles coaxiaux d'une impédance caractéristique d'environ 30 Ω peuvent transmettre des puissances particulièrement élevées, car le courant est réparti de façon moins concentrée dans le câble. Les câbles d'environ 77 Ω possèdent en revanche les pertes par atténuation les plus faibles et conviennent particulièrement bien à une transmission de signal à faibles pertes."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La valeur de 50 Ω, très répandue aujourd'hui, se situe entre les deux optima et constitue un bon compromis entre un transfert de puissance élevé, des pertes modérées et une construction de câble praticable. C'est pourquoi les 50 Ω se sont imposés comme standard en technique radio."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si un émetteur, un câble et une antenne sont chacun adaptés à 50 Ω, la puissance est transmise de façon optimale et les réflexions sur la ligne sont minimisées."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1078",
+           "legende": [
+            {
+             "t": "50 ohms comme compromis entre le transfert de puissance maximal et des pertes minimales en technique haute fréquence"
+            }
+           ],
+           "description": "Deux courbes selon l'impédance du câble : la puissance est maximale vers 30 ohms, l'atténuation minimale vers 77 ohms."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La puissance est maximale quand la charge est égale à l'impédance de la source."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Adaptation en puissance : les deux résistances sont égales."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "m": "R_i = \\dfrac{\\Delta U}{\\Delta I}"
+       },
+       {
+        "t": " : la baisse de tension divisée par le courant."
+       }
+      ],
+      [
+       {
+        "t": "Source de tension : résistance interne très petite. Source de courant : très grande."
+       }
+      ],
+      [
+       {
+        "t": "Puissance maximale dans la charge : "
+       },
+       {
+        "m": "R_L = R_i"
+       },
+       {
+        "t": ", avec un rendement de 50 %."
        }
       ]
      ]

@@ -3,6 +3,7 @@
 Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 - « remplacer » : [passage d'origine, nouveau texte]. Le passage doit être
   présent, sinon la construction échoue ;
+- « partout » : [mot, remplacement] sur tout le texte, avant le reste ;
 - « couper » : débuts de paragraphe où commence une nouvelle étape, en plus des
   séparations « --- » d'origine ;
 - « corriges » : corrections écrites pour l'application ; « corriges_suivants » :
@@ -30,7 +31,17 @@ CHAPITRES = [
         'lecons': ['spannung', 'strom', 'leiter_nichtleiter', 'halbleiter',
                    'stromkreis', 'gefahren', 'spannungsmessung',
                    'strommessung', 'ohmsches_gesetz', 'widerstandsfarbcode',
-                   'leistung', 'leistung_2', 'ladung_energie'],
+                   'leistung', 'zehnerpotenzen', 'leistung_2',
+                   'ladung_energie'],
+    },
+    {
+        'titre': 'Groupements de résistances',
+        'icone': 'device_hub',
+        'lecons': ['reihe_parallel_widerstand',
+                   'reihe_parallel_widerstandsnetz_1',
+                   'reihe_parallel_widerstandsnetz_2', 'spannungsteiler_1',
+                   'spannungsteiler_2', 'brueckenschaltung', 'spannungsquelle',
+                   'innenwiderstand'],
     },
 ]
 
@@ -693,6 +704,524 @@ Pour trouver des *joules*, comptez le temps en secondes. Pour trouver des *watth
             r'Énergie : $W = P \cdot t$ et $W = U \cdot Q$, en joules ou en '
             r'wattheures.',
             r'$\qty{1}{\watt\hour} = \qty{3600}{\joule}$.',
+        ],
+    },
+    'zehnerpotenzen': {
+        'niveau': 'E', 'duree': 10,
+        'objectif': 'Passer des préfixes (pico, milli, méga…) aux puissances '
+                    'de dix, et inversement.',
+        'etapes': ['Les préfixes', 'Écrire avec des puissances de dix',
+                   'À la calculatrice', 'À vous'],
+        'partout': [["ta calculatrice", "votre calculatrice"]],
+        'remplacer': [
+            ["3.5 → Exp → 6", "*3.5*, puis *Exp*, puis *6*"],
+            ["Outre les unités hertz et mètre, que nous connaissons déjà, il "
+             "existe encore beaucoup d'autres unités physiques que nous "
+             "aborderons dans la suite du cours. En font partie, par exemple, "
+             "la tension électrique, mesurée en volts ($\\unit{\\volt}$), le "
+             "courant électrique en ampères ($\\unit{\\ampere}$), la puissance "
+             "en watts ($\\unit{\\watt}$), la résistance électrique en ohms "
+             "($\\unit{\\ohm}$), et d'autres encore.", ""],
+            ["Pour comprendre ce qui suit, il n'est pas encore nécessaire de "
+             "connaître ces unités en détail. L'important, pour l'instant, est "
+             "seulement de comprendre la signification et l'emploi des "
+             "préfixes d'unités.",
+             "Ces préfixes s'emploient avec toutes les unités : volt, ampère, "
+             "ohm, watt, hertz…"],
+            ["figurent, là encore, dans le tableau "
+             "[ref:e_einheitenvorzeichen].",
+             "figurent dans le tableau de l'étape précédente."],
+            ["ont été entourés en rouge", "sont en rouge"],
+            ["des touches comme *ENG*, *<ENG* ou *ENG>* décalent la virgule ou "
+             "ajoutent des zéros à la fin, tout en adaptant",
+             "la touche *ENG* décale la virgule en adaptant"],
+            ["Tu trouveras ci-dessous plusieurs questions d'examen que tu peux "
+             "résoudre à l'aide de votre calculatrice. Saisis pour cela le "
+             "nombre indiqué dans l'énoncé — fais attention le cas échéant aux "
+             "préfixes d'unités et utilise le mode exponentiel. Avec la touche "
+             "ENG, tu peux faire effectuer la conversion automatiquement.\n\n"
+             "Avec un peu d'entraînement, ces exercices se résolvent bien sûr "
+             "aussi de tête.",
+             "Entraînez-vous d'abord de tête, puis vérifiez à la "
+             "calculatrice. La touche ENG fait la conversion "
+             "automatiquement."],
+        ],
+        'figures': {
+            '172': "Une application de calculatrice affiche 0,007, puis "
+                   "7/1000, puis 7 fois 10 puissance moins 3. Les touches ENG, "
+                   "S/D et Exp sont en rouge.",
+        },
+        'corriges': {
+            'EA110': r"La virgule recule de six rangs : $4200000 = 4,2 \cdot "
+                     r"10^6$.",
+            'EA109': r"$\qty{0,042}{\ampere} = \qty{42}{\milli\ampere}$, et "
+                     r"« milli » vaut $10^{-3}$.",
+            'EA108': r"$\qty{0,00042}{\ampere} = \qty{420}{\micro\ampere}$, et "
+                     r"« micro » vaut $10^{-6}$.",
+            'EA116': "Il faut 1000 kHz pour faire 1 MHz : on divise par 1000.",
+            'EA114': r"$5 \cdot 10^{-1} = 0,5$, et $\qty{0,5}{\watt} = "
+                     r"\qty{500}{\milli\watt}$. Un exposant négatif donne un "
+                     r"petit nombre, pas un nombre négatif.",
+            'EA111': r"$\qty{0,01}{\milli\volt} = \qty{10}{\micro\volt}$, et "
+                     r"« micro » vaut $10^{-6}$.",
+            'EA112': r"$\qty{0,002}{\mega\ohm} = \qty{2}{\kilo\ohm}$, et "
+                     r"« kilo » vaut $10^3$.",
+            'EA115': r"$\qty{1}{\micro\farad} = \qty{1000}{\nano\farad}$ : on "
+                     r"multiplie par 1000.",
+            'EA113': r"$2 \cdot 10^{-7} = 0,2 \cdot 10^{-6}$, et « micro » "
+                     r"vaut $10^{-6}$.",
+        },
+        'essentiel': [
+            r'Grands nombres : kilo $10^3$, méga $10^6$, giga $10^9$.',
+            r'Petits nombres : milli $10^{-3}$, micro $10^{-6}$, nano '
+            r'$10^{-9}$, pico $10^{-12}$.',
+            'D\'un préfixe au suivant, on multiplie ou on divise par 1000.',
+        ],
+    },
+    'reihe_parallel_widerstand': {
+        'niveau': 'E', 'duree': 16,
+        'titre': 'Résistances en série et en parallèle',
+        'objectif': 'Calculer la résistance équivalente de plusieurs '
+                    'résistances en série ou en parallèle.',
+        'etapes': ['En série', 'En parallèle', 'Les formules à retenir',
+                   'Premiers calculs', 'Série et parallèle ensemble',
+                   'Et la puissance ?'],
+        'couper': ['Pour les considérations de puissance'],
+        'partout': [[r'R_{\mathrm{ges}}', r'R_{\mathrm{tot}}']],
+        'remplacer': [
+            ["Le tout fonctionne aussi avec plus de deux résistances, comme "
+             "indiqué dans le formulaire :",
+             "Le tout fonctionne aussi avec plus de deux résistances :"],
+            ["\n$U_1 = R_1 \\cdot I$ et  $U_2 = R_2 \\cdot I$. \nLa tension",
+             "\n$U_1 = R_1 \\cdot I$ et  $U_2 = R_2 \\cdot I$.\n\nLa tension"],
+            ["$I_2 = \\frac{U}{R_2}$\n\n.\n", "$I_2 = \\frac{U}{R_2}$.\n"],
+            [" (cf. formulaire)", ""],
+        ],
+        'figures': {
+            '819': "Deux résistances R1 et R2 en série, parcourues par le "
+                   "courant I. La tension totale Ug se partage entre U1 et U2.",
+            '945': "Deux résistances R1 et R2 en parallèle, soumises à la même "
+                   "tension U et parcourues par les courants I1 et I2.",
+            '305': "La résistance R1 en série avec R2 et R3 montées en "
+                   "parallèle.",
+        },
+        'corriges': {
+            'ED104': r"$\dfrac{100 \cdot 400}{100 + 400} = "
+                     r"\dfrac{40000}{500} = 80$, soit $\qty{80}{\ohm}$.",
+            'ED105': r"$\dfrac{50 \cdot 200}{50 + 200} = "
+                     r"\dfrac{10000}{250} = 40$, soit $\qty{40}{\ohm}$.",
+            'ED106': r"Trois résistances égales en parallèle donnent le tiers "
+                     r"de chacune. Chacune vaut donc $3 \cdot "
+                     r"\qty{1,7}{\kilo\ohm} = \qty{5,1}{\kilo\ohm}$.",
+            'ED111': r"$R_2$ et $R_3$ sont égales : en parallèle, elles "
+                     r"donnent $\qty{1}{\kilo\ohm}$. Avec $R_1$ en série : "
+                     r"$\qty{2}{\kilo\ohm}$.",
+            'ED110': r"$R_2$ et $R_3$ sont égales : en parallèle, elles "
+                     r"donnent $\qty{500}{\ohm}$. Avec $R_1$ en série : "
+                     r"$\qty{1}{\kilo\ohm}$.",
+            'ED112': r"En kilo-ohms, $\dfrac{3 \cdot 1,5}{3 + 1,5} = 1$. Avec "
+                     r"$R_1$ en série : $\qty{2}{\kilo\ohm}$.",
+            'ED113': r"En kilo-ohms, $\dfrac{1}{10} + \dfrac{1}{2,5} + "
+                     r"\dfrac{1}{0,5} = 2,5$. Le groupe vaut donc "
+                     r"$\dfrac{1}{2,5} = 0,4$, soit $\qty{400}{\ohm}$. Avec "
+                     r"$R_4$ en série : $\qty{1}{\kilo\ohm}$.",
+            'ED108': r"$R_1$ et $R_2$ en série donnent $\qty{1}{\kilo\ohm}$, "
+                     r"en parallèle avec $\qty{1}{\kilo\ohm}$ : la moitié, "
+                     r"$\qty{500}{\ohm}$.",
+            'ED109': r"$R_1$ et $R_2$ en série donnent $\qty{2}{\kilo\ohm}$, "
+                     r"en parallèle avec $\qty{2}{\kilo\ohm}$ : la moitié, "
+                     r"$\qty{1}{\kilo\ohm}$.",
+            'ED107': "Les trois résistances sont identiques et se partagent la "
+                     "puissance à égalité dans les deux montages : trois fois "
+                     "1 W.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français", '''
+[question:T7-002]
+[question:T7-003]
+[question:T7-004]
+[question:T7-005]
+[question:T7-006]
+[question:T7-009]
+[question:T7-024]
+''')],
+        'essentiel': [
+            "En série : même courant, et les résistances s'ajoutent, "
+            '$R = R_1 + R_2$.',
+            r'En parallèle : même tension, et '
+            r'$R = \dfrac{R_1 \cdot R_2}{R_1 + R_2}$ pour deux résistances.',
+            'Des résistances identiques en parallèle : la valeur de l\'une '
+            'divisée par leur nombre.',
+            'En parallèle, le résultat est toujours plus petit que la plus '
+            'petite résistance.',
+        ],
+    },
+    'reihe_parallel_widerstandsnetz_1': {
+        'niveau': 'E', 'duree': 10,
+        'titre': 'Simplifier un montage',
+        'objectif': 'Réduire pas à pas un montage à une seule résistance.',
+        'etapes': ['Simplifier pas à pas', 'À vous'],
+        'couper': ['[question:ED116]'],
+        'corriges_suivants': ['ED115'],
+        'remplacer': [
+            ["Résolvons à titre d'exemple le premier exercice d'examen de la "
+             "figure [ref:e_widerstandsnetzwerk_schritt0].",
+             "Reprenons le montage de départ, à l'étape 0."],
+            [", comme le montrent les figures "
+             "[ref:e_widerstandsnetzwerk_schritt2] et "
+             "[ref:e_widerstandsnetzwerk_schritt3].", "."],
+        ],
+        'figures': {
+            '1141': "Le montage de départ, avec ses huit résistances de 100, "
+                    "150 et 200 ohms.",
+            '816': "Les branches de deux résistances de 100 ohms en série sont "
+                   "devenues des résistances de 200 ohms.",
+            '817': "Les deux groupes en parallèle sont devenus deux "
+                   "résistances de 100 ohms, en série avec 200 et 150 ohms.",
+            '818': "Une seule résistance de 550 ohms.",
+        },
+        'corriges': {
+            'ED116': r"Même méthode : chaque groupe en parallèle vaut "
+                     r"$\qty{200}{\ohm}$. Total : "
+                     r"$400 + 200 + 200 + 150 = 950$, soit $\qty{950}{\ohm}$.",
+            'ED114': r"Même méthode : chaque groupe en parallèle vaut "
+                     r"$\qty{50}{\ohm}$. Total : "
+                     r"$100 + 50 + 50 + 50 = 250$, soit $\qty{250}{\ohm}$.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français", '''
+[question:T7-010]
+[question:T7-011]
+[question:T7-012]
+[question:T7-013]
+[question:T7-029]
+''')],
+        'essentiel': [
+            'Repérer un groupe simple, en série ou en parallèle, et le '
+            'remplacer par une seule résistance.',
+            'Redessiner le montage après chaque étape.',
+            'Recommencer jusqu\'à ce qu\'il reste une seule résistance.',
+        ],
+    },
+    'reihe_parallel_widerstandsnetz_2': {
+        'niveau': 'A', 'duree': 14,
+        'titre': 'Courants et tensions dans un montage',
+        'objectif': 'Trouver une tension, un courant ou une puissance dans un '
+                    'montage de plusieurs résistances.',
+        'etapes': ['Calculer par étapes', 'Avec une résistance variable',
+                   'Quatre résistances'],
+        'sans_separateurs': True,
+        'couper': ['Dans le circuit de résistances suivant',
+                   'Nous examinons maintenant un circuit'],
+        'corriges_suivants': ['AD109', 'AD110'],
+        'partout': [["<tip>\n", ""], ["</tip>", ""]],
+        'remplacer': [
+            ["Dans la classe E, nous avons déjà analysé des réseaux de "
+             "résistances. La plupart des exercices se laissaient encore "
+             "résoudre assez facilement de tête. Dans la classe A, ce sujet est "
+             "maintenant approfondi. Les exercices suivants",
+             "Nous avons déjà analysé des réseaux de résistances. La plupart "
+             "des exercices se résolvaient encore de tête. Les exercices "
+             "suivants"],
+            ["$R_1 || R_2 = ", "pour $R_1$ et $R_3$, $"],
+            ["$R_3 || R_4 = ", "pour $R_2$ et $R_4$, $"],
+            ["Nous avons deux montages en parallèle avec des résistances "
+             "égales, qui ont été montés en série.",
+             "Le fil du milieu relie les deux branches : $R_1$ et $R_3$, "
+             "égales, sont en parallèle, de même que $R_2$ et $R_4$. Ces deux "
+             "groupes sont en série."],
+        ],
+        'corriges': {
+            'AD106': r"Aux bornes de $R_3$ : $U_3 = \qty{10}{\kilo\ohm} \cdot "
+                     r"\qty{1}{\milli\ampere} = \qty{10}{\volt}$. $R_2$, en "
+                     r"parallèle et de même valeur, prend aussi "
+                     r"$\qty{1}{\milli\ampere}$. $R_1$ est donc traversée par "
+                     r"$\qty{2}{\milli\ampere}$ et porte $\qty{20}{\volt}$. "
+                     r"Total : $\qty{30}{\volt}$.",
+            'AD107': r"$R_2$ et $R_3$ en parallèle valent "
+                     r"$\qty{5}{\kilo\ohm}$, le total $\qty{15}{\kilo\ohm}$. "
+                     r"Le courant total est de $\qty{1}{\milli\ampere}$ et se "
+                     r"partage en deux.",
+            'AD108': r"Comme dans la question précédente, $R_2$ est traversée "
+                     r"par $\qty{0,5}{\milli\ampere}$. La tension y est de "
+                     r"$\qty{5}{\volt}$, donc "
+                     r"$P = 5 \cdot 0,0005 = 0,0025$, soit "
+                     r"$\qty{2,5}{\milli\watt}$.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français", '''
+La méthode est toujours la même : résistance totale, puis courant total, puis tension de chaque groupe.
+
+[question:T7-014]
+[question:T7-015]
+[question:T7-016]
+[question:T7-001]
+[question:T7-017]
+''')],
+        'essentiel': [
+            'D\'abord la résistance totale, puis le courant total avec la loi '
+            'd\'Ohm.',
+            'Ensuite la tension de chaque groupe, et enfin le courant de '
+            'chaque branche.',
+            'Avec une résistance variable, calculer les deux cas extrêmes.',
+        ],
+    },
+    'spannungsteiler_1': {
+        'niveau': 'E', 'duree': 11,
+        'titre': 'Le diviseur de tension',
+        'objectif': 'Calculer comment une tension se partage entre deux '
+                    'résistances en série.',
+        'etapes': ['Partager une tension', 'Des exemples résolus'],
+        'couper': ['Dans les questions suivantes, le terme'],
+        'corriges_suivants': ['ED101', 'ED102', 'ED103'],
+        'remplacer': [
+            ["En classe E, nous considérons d'abord", "Nous considérons d'abord"],
+            [" Nous examinerons cela de plus près dans le chapitre sur les "
+             "amplificateurs.", ""],
+            [", que nous trouvons dans le formulaire :", " :"],
+            ["Des questions à ce sujet suivront en classe A.",
+             "C'est le sujet de la leçon suivante."],
+            ["Pour cette question, la relation est inverse de celle de la "
+             "question ED 101.",
+             "La relation est l'inverse de celle de la question précédente."],
+            ["avec la formule du formulaire :", "avec la formule :"],
+        ],
+        'figures': {
+            '819': "Deux résistances R1 et R2 en série. La tension totale Ug "
+                   "se partage entre U1 et U2.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français", '''
+[question:T7-018]
+[question:T7-019]
+[question:T7-022]
+[question:T7-026]
+''')],
+        'essentiel': [
+            'En série, la plus grande résistance reçoit la plus grande '
+            'tension.',
+            r'$U_2 = U_g \cdot \dfrac{R_2}{R_1 + R_2}$',
+            'Cette formule ne vaut que si rien d\'autre n\'est branché sur '
+            '$R_2$.',
+        ],
+    },
+    'spannungsteiler_2': {
+        'niveau': 'A', 'duree': 11,
+        'titre': 'Le diviseur de tension en charge',
+        'objectif': 'Prévoir ce qui change quand on branche un appareil sur un '
+                    'diviseur de tension.',
+        'etapes': ['Brancher une charge', 'Sans la charge', 'Avec la charge',
+                   'Ce qu\'il faut en retenir', 'Calculer la tension'],
+        'couper': ['Dans le cas non chargé, la résistance vaut',
+                   'Dans le cas chargé, la résistance',
+                   'En résumé : quand on charge',
+                   'Dans la question suivante, nous devons combiner'],
+        'partout': [[r'U_\mathrm{tot}', r'U_\mathrm{B}']],
+        'remplacer': [
+            ["Dans la classe E, nous avons déjà fait connaissance avec le "
+             "diviseur de tension *non chargé*. Dans la classe A, nous nous "
+             "occupons du diviseur",
+             "Nous connaissons déjà le diviseur de tension *non chargé*. "
+             "Voyons maintenant le diviseur"],
+            ["quand la résistance de charge $R_\\mathrm{L}$ devient de plus "
+             "basse impédance",
+             "quand la résistance de charge $R_\\mathrm{L}$ diminue"],
+            ["Comme les ${32}{\\milli\\watt}$",
+             "Comme les $\\qty{32}{\\milli\\watt}$"],
+        ],
+        'figures': {
+            '199': "Deux résistances R1 et R2 en série sous la tension UB. La "
+                   "résistance de charge RL est branchée en parallèle avec R2.",
+        },
+        'corriges': {
+            'AD115': r"Avec la charge, la résistance totale diminue. Le "
+                     r"courant $I_1$ augmente, et $R_1$, qu'il traverse, "
+                     r"chauffe davantage.",
+            'AD114': r"$R_2$ et $R_\mathrm{L}$ en parallèle donnent environ "
+                     r"$\qty{1,73}{\kilo\ohm}$. Puis "
+                     r"$U_2 = 12 \cdot \dfrac{1,73}{10 + 1,73} \approx 1,8$, "
+                     r"soit $\qty{1,8}{\volt}$.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français",
+                     '\n[question:T7-020]\n')],
+        'essentiel': [
+            'La charge se met en parallèle avec $R_2$ : la résistance du bas '
+            'diminue.',
+            'La tension de sortie $U_2$ baisse et le courant $I_1$ augmente.',
+            'Calculer d\'abord $R_2$ et la charge en parallèle, puis appliquer '
+            'la formule du diviseur.',
+        ],
+    },
+    'brueckenschaltung': {
+        'niveau': 'A', 'duree': 10,
+        'titre': 'Le montage en pont',
+        'objectif': "Reconnaître un pont équilibré et calculer la tension d'un "
+                    'pont qui ne l\'est pas.',
+        'etapes': ['Deux diviseurs côte à côte', 'Mesurer une résistance',
+                   'À vous'],
+        'couper': ['Le pont de Wheatstone convient', '[question:AD111]'],
+        'corriges_suivants': ['AD113'],
+        'remplacer': [
+            ["dans l'approfondissement ci-contre", "ci-dessous"],
+            ["Il y a ici un multiplicateur pouvant prendre les valeurs "
+             "0,1/1/10/100.", "Il y a ici un multiplicateur, de 0,1 à 1000."],
+            ["\nLa figure [ref:a_pontavi_schaltung] montre le schéma simplifié "
+             "de cet appareil de mesure. La résistance",
+             "\nLa résistance"],
+            ["à l'emplacement $X$", "aux bornes de l'appareil"],
+            ["\n[picture:1076:a_pontavi_schaltung:Schéma du pont de mesure de "
+             "résistance (Pontavi)]\n", "\n"],
+        ],
+        'figures': {
+            '343': "Un générateur alimente deux branches : R1 et R2 à gauche, "
+                   "R3 et R4 à droite. Un appareil de mesure relie leurs "
+                   "milieux A et B.",
+            '286': "Photo d'un ancien pont de mesure Pontavi, avec son cadran "
+                   "et son grand bouton gradué.",
+        },
+        'corriges': {
+            'AD111': r"Les deux diviseurs doivent partager la tension de la "
+                     r"même façon : le rapport haut sur bas est le même des "
+                     r"deux côtés.",
+            'AD112': r"Les quatre résistances sont égales : A et B sont tous "
+                     r"deux à $\qty{5}{\volt}$. La différence est nulle.",
+        },
+        'essentiel': [
+            'Un pont est fait de deux diviseurs de tension en parallèle.',
+            r'Pont équilibré : $\dfrac{R_1}{R_2} = \dfrac{R_3}{R_4}$, et la '
+            r'tension entre A et B est nulle.',
+            'Pont non équilibré : calculer la tension en A, puis en B, et '
+            'faire la différence.',
+        ],
+    },
+    'spannungsquelle': {
+        'niveau': 'E', 'duree': 6,
+        'titre': 'Les sources de tension',
+        'objectif': "Savoir ce qu'est une bonne source de tension et "
+                    'reconnaître les fils du secteur.',
+        'etapes': ['Une tension qui ne bouge pas', 'Les fils du secteur'],
+        'remplacer': [
+            ["est représenté sur la figure [ref:e_vsource]",
+             "est représenté sur la première figure"],
+            ["comme le montre la figure [ref:e_vsource_schematic]",
+             "comme le montre la seconde figure"],
+            ["Comme nous l'avons déjà vu en classe N avec l'exemple de la fiche "
+             "à contact de protection, nous avons en tension alternative le "
+             "conducteur", "On y trouve le conducteur"],
+            [", par exemple NYM-J $3 \\times "
+             "\\qty{1,5}{\\milli\\meter\\squared}$,", ","],
+            ["<indepth>\nLe Verband der Elektrotechnik Elektronik und "
+             "Informationstechnik e. V. (VDE) est notamment l'éditeur de "
+             "normes en électrotechnique. La norme DIN VDE 0293-308 fixe le "
+             "repérage des conducteurs. \n</indepth>",
+             "<france>\nLe vert/jaune est réservé à la protection et le bleu "
+             "au neutre. La phase peut avoir une autre couleur que le marron, "
+             "souvent le rouge ou le noir.\n</france>"],
+            ["Dans les chapitres suivants, nous découvrirons encore quelques "
+             "autres éléments de l'alimentation en tension.", ""],
+        ],
+        'figures': {
+            '824': "Symbole d'une source de tension : un cercle traversé par "
+                   "le fil.",
+            '1018': "Source de tension réelle : une source idéale Uq en série "
+                    "avec la résistance interne Ri, reliée à la charge RL.",
+            '791': "Un câble à trois conducteurs : marron pour la phase L, bleu "
+                   "pour le neutre N, vert et jaune pour la protection PE.",
+        },
+        'corriges': {
+            'ED301': "La tension doit rester la même, que l'appareil branché "
+                     "consomme peu ou beaucoup.",
+            'EK205': "Attention à l'ordre demandé : protection (vert/jaune), "
+                     "phase (marron), neutre (bleu).",
+        },
+        'essentiel': [
+            'Une bonne source garde une tension constante : sa résistance '
+            'interne est très petite.',
+            'Protection : vert/jaune. Neutre : bleu. Phase : marron, rouge ou '
+            'noir.',
+        ],
+    },
+    'innenwiderstand': {
+        'niveau': 'A', 'duree': 17,
+        'titre': 'La résistance interne',
+        'objectif': 'Calculer la résistance interne d\'une source et choisir '
+                    'la bonne adaptation.',
+        'etapes': ['La source de courant', 'La source de tension',
+                   'Calculer la résistance interne', 'Tension ou courant ?',
+                   "L'adaptation en puissance", 'Pourquoi 50 ohms ?'],
+        'couper': ["La résistance interne n'est pas mesurable",
+                   'Récapitulons :', '<indepth>\nLa valeur de $\\qty{50}'],
+        'remplacer': [
+            ["En classe E, nous avons déjà fait connaissance avec les sources "
+             "de tension. Nous allons d'abord nous occuper de la source de "
+             "courant, avant d'examiner",
+             "Nous connaissons déjà la source de tension. Voyons d'abord la "
+             "source de courant, avant d'examiner"],
+            ["\n[photo:298:a_Strombegrenzung:Alimentation de laboratoire avec "
+             "limitation de courant réglée sur $\\qty{500}{\\milli\\ampere}$]\n",
+             "\n"],
+            ["constant -- en cas", "constant : en cas"],
+            ["\n[picture:1018:a_vsource_schematic:Schéma équivalent d'une "
+             "source de tension]\n", "\n"],
+            ["\n[question:AB201]",
+             "\n[picture:1018:a_vsource_schematic:Schéma équivalent d'une "
+             "source de tension]\n\n[question:AB201]"],
+            [" (cf. recueil de formules)", ""],
+            ["U_q~-~U_L", "U_q - U_L"],
+            ["I_L~-~\\qty", "I_L - \\qty"],
+            ["Fort de ces connaissances, nous pouvons répondre aux questions "
+             "d'examen suivantes :",
+             "Nous pouvons maintenant répondre aux questions suivantes :"],
+            ["Cas idéal : $\\qty{\\infty}{\\ohm}$ ;",
+             "Cas idéal : une résistance infinie ;"],
+            ["\n[picture:937:a_Leistungsanpassung:Puissance de sortie optimale "
+             "pour une résistance de charge de $\\qty{50}{\\ohm}$ avec une "
+             "résistance interne de $\\qty{50}{\\ohm}$. Le tracé n'est pas "
+             "logarithmique.]", ""],
+            ["Tu sais maintenant aussi pourquoi notre plateforme s'appelle "
+             "50ohm.de : nous voulons t'aider à maîtriser les questions "
+             "d'examen et donc à atteindre la puissance optimale à l'examen 🤓",
+             ""],
+        ],
+        'figures': {
+            '1058': "Source de courant réelle : une source idéale Iq en "
+                    "parallèle avec la résistance interne Ri, reliée à la "
+                    "charge RL.",
+            '1018': "Source de tension réelle : une source idéale Uq en série "
+                    "avec la résistance interne Ri, reliée à la charge RL.",
+            '1077': "Courbe en cloche : la puissance dans la charge est "
+                    "maximale quand le rapport RL sur Ri vaut 1.",
+            '292': "Photo de la face avant d'un générateur de signaux. La "
+                   "sortie porte l'indication 50 ohms.",
+            '1078': "Deux courbes selon l'impédance du câble : la puissance "
+                    "est maximale vers 30 ohms, l'atténuation minimale vers "
+                    "77 ohms.",
+        },
+        'corriges': {
+            'AB201': "Courant constant : résistance interne très grande. "
+                     "Tension constante : résistance interne très petite.",
+            'AB205': r"Courant : $\dfrac{4,8}{1,2} = 4$, soit "
+                     r"$\qty{4}{\ampere}$. La tension baisse de "
+                     r"$\qty{0,2}{\volt}$ : $R_i = \dfrac{0,2}{4} = 0,05$, "
+                     r"soit $\qty{0,05}{\ohm}$.",
+            'AB206': r"$R_i = \dfrac{13,5 - 12,4}{0,9} = \dfrac{1,1}{0,9} "
+                     r"\approx 1,22$, soit $\qty{1,22}{\ohm}$.",
+            'AB207': r"$R_i = \dfrac{13,5 - 13}{2} = 0,25$, soit "
+                     r"$\qty{0,25}{\ohm}$.",
+            'AB208': r"$R_i = \dfrac{13,8 - 13,6}{20} = 0,01$, soit "
+                     r"$\qty{10}{\milli\ohm}$.",
+            'AB203': r"Pour garder la tension, la résistance interne doit être "
+                     r"négligeable devant la charge.",
+            'AB204': r"Pour garder le courant, la charge doit être négligeable "
+                     r"devant la résistance interne.",
+            'AG401': r"La puissance est maximale quand la charge est égale à "
+                     r"l'impédance de la source.",
+            'AB202': r"Adaptation en puissance : les deux résistances sont "
+                     r"égales.",
+        },
+        'essentiel': [
+            r'$R_i = \dfrac{\Delta U}{\Delta I}$ : la baisse de tension '
+            r'divisée par le courant.',
+            'Source de tension : résistance interne très petite. Source de '
+            'courant : très grande.',
+            r'Puissance maximale dans la charge : $R_L = R_i$, avec un '
+            r'rendement de 50 %.',
         ],
     },
 }

@@ -14,6 +14,10 @@ const _colourFigures = {
   'cours-666',
   'cours-667',
   'cours-681',
+  'cours-791',
+  'cours-1018',
+  'cours-1058',
+  'cours-1078',
   'cours-1013'
 };
 
@@ -66,7 +70,7 @@ class _QuestionFigureState extends State<QuestionFigure> {
       final available =
           constraints.hasBoundedWidth ? constraints.maxWidth : screen * 0.8;
       final natural = widget.naturalWidth;
-      final scrolls = natural != null && available / natural < 0.72;
+      final scrolls = natural != null && available / natural < 0.6;
       final width = scrolls ? natural * 0.8 : min(available, 500.0);
       Widget image = _pngFigures.contains(id)
           ? Image.asset('assets/svgs/$id.png', width: width)

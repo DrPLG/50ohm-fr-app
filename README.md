@@ -18,8 +18,8 @@ Application non officielle : elle n'est éditée ni par l'ANFR ni par le DARC.
 - Examen blanc au format ANFR : 20 questions par épreuve, 2 par famille,
   15 et 30 minutes, 10/20 à chaque épreuve.
 - Explication et source après chaque réponse, recherche dans le texte.
-- Cours intégré, à lire étape par étape, avec les questions dans le texte (treize
-  leçons d'électricité de base pour l'instant).
+- Cours intégré, à lire étape par étape, avec les questions dans le texte (vingt-deux
+  leçons pour l'instant : électricité de base et groupements de résistances).
 - Écrans en français. Vidéos, aides PDF et liens d'adhésion allemands retirés.
 
 ## Signaler une erreur

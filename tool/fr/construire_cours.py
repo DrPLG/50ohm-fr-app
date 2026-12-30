@@ -33,6 +33,9 @@ COULEURS = {'Argent': '#BDBDBD', 'Or': '#C9A227', 'Noir': '#000000', 'Marron': '
 def nombre(texte):
     """10000 -> 10 000 ; la virgule décimale est conservée."""
     texte = re.sub(r'10\^\{?(\d+)\}?', lambda m: '1' + '0' * int(m[1]), texte.strip())
+    puissance = re.fullmatch(r'(.+)e(-?\d+)', texte)
+    if puissance:
+        return f'{nombre(puissance[1])}·10^{{{puissance[2]}}}'
     texte = re.sub(r'\\pm\s*', '±', texte)
     m = re.fullmatch(r'([-+±]?)(\d+)(?:[.,](\d+))?', texte)
     if not m:
@@ -93,7 +96,7 @@ def formule(source):
     simple = re.sub(r'(?<![\w,.])\d{4,}(?![\w,.])', lambda m: nombre(m.group()), simple)
     if re.fullmatch(r'[A-Za-z]', source):
         return 'i', source
-    if not re.search(r'[A-Za-z\\{}^_]', motif.sub('', source)):
+    if '^' not in simple and not re.search(r'[A-Za-z\\{}^_]', motif.sub('', source)):
         return 't', simple.replace(' = ', f'{NBSP}= ')
     tex = motif.sub(lambda m: r'\mathrm{' + en_tex(valeurs(m)) + '}'
                     if m.group(1) or m.group(4) == 'unit'
@@ -120,6 +123,9 @@ def espaces(texte):
     texte = re.sub(r' ([;!?»])', FINE + r'\1', texte)
     texte = re.sub(r' :', NBSP + ':', texte)
     texte = re.sub(r'(?<![\w,.])\d{5,}(?!\w|[,.]\d)', lambda m: nombre(m.group()), texte)
+    # Un nombre et son unité restent sur la même ligne.
+    texte = re.sub(r'(?<=\d) (?=(?:[pnµmkMG]?(?:V|A|W|Ω|Hz|F|H|Ah|Wh)|mm|cm|m|km|%|°C)(?!\w))',
+                   NBSP, texte)
     return texte.replace('« ', '«' + NBSP)
 
 
@@ -335,6 +341,10 @@ def construire(ident, traductions, connues, figures):
     if lecon.get('sans_separateurs'):
         texte = re.sub(r'(?m)^---\s*$', '', texte)
     titre = lecon.get('titre') or json.loads((dossier / 'titles.json').read_text('utf-8'))['sections'][ident]
+    for avant, apres in lecon.get('partout', []):
+        if avant not in texte:
+            raise ValueError(f'{ident} : introuvable : {avant!r}')
+        texte = texte.replace(avant, apres)
     for avant, apres in lecon.get('remplacer', []):
         if texte.count(avant) != 1:
             raise ValueError(f'{ident} : passage à remplacer introuvable : {avant[:50]!r}')

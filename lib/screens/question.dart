@@ -811,7 +811,11 @@ List<InlineSpan> parseTextWithMath(String input, TextStyle Textstyle) {
   for (int i = 0; i < parts.length; i++) {
     if (i % 2 == 0) {
       if (parts[i].isNotEmpty) {
-        widgets.addAll(parseHtml(parts[i], Textstyle));
+        // Pas de « ? » ni de « : » seul en début de ligne.
+        widgets.addAll(parseHtml(
+            parts[i].replaceAllMapped(
+                RegExp(r' ([;:!?»])'), (m) => '\u00a0${m[1]}'),
+            Textstyle));
       }
     } else {
       widgets.add(WidgetSpan(
