@@ -5,8 +5,8 @@ adaptation de [50ohm-pocket](https://github.com/DARC-e-V/50ohm-pocket),
 l'application du DARC e. V., sous licence GNU GPL version 3 (`COPYING`).
 Les sources et licences des questions sont dans `NOTICE.md`.
 
-**Version d'essai.** L'APK est dans les
-[versions publiées](https://github.com/DrPLG/50ohm-fr-app/releases/latest).
+**Version d'essai.** L'APK est sur la
+[page de téléchargement](https://github.com/DrPLG/50ohm-fr-app/tree/telechargement).
 Le nom est provisoire et toutes les questions n'ont pas encore été relues.
 Application non officielle : elle n'est éditée ni par l'ANFR ni par le DARC.
 
