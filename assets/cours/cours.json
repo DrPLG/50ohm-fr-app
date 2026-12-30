@@ -9123,6 +9123,2956 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Courant alternatif et ondes",
+   "icone": "graphic_eq",
+   "lecons": [
+    {
+     "id": "sinusschwingung",
+     "titre": "La tension alternative",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Distinguer tension continue et tension alternative, et reconnaître les formes de signaux."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une tension qui change de sens",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une pile garde toujours le même pôle plus et le même pôle moins : elle fournit une "
+          },
+          {
+           "t": "tension continue",
+           "b": true
+          },
+          {
+           "t": ". Il existe aussi des sources de tension dont les pôles oscillent en permanence entre tension positive et négative, par exemple les centrales du réseau électrique public. La prise domestique fournit donc une "
+          },
+          {
+           "t": "tension alternative",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les oscillations électriques sont des tensions alternatives qui prennent tour à tour une polarité positive et négative. Mais la tension ne bascule généralement pas brutalement du positif au négatif et inversement. Comme on le voit sur la figure ci-dessous, la tension du réseau électrique, par exemple, oscille en douceur, tel un pendule, de plus vers moins en passant par 0, puis de nouveau vers plus en repassant par 0."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-725",
+         "legende": [
+          {
+           "t": "La tension du réseau électrique au cours du temps. Comme la tension n'atteint pas en permanence sa valeur maximale de 325 V, sa valeur efficace n'est que de 230 V."
+          }
+         ],
+         "description": "Tension du secteur au cours du temps : une sinusoïde entre plus et moins 325 volts, qui se répète toutes les 0,02 seconde. La valeur efficace de 230 volts est en pointillés."
+        }
+       ]
+      },
+      {
+       "titre": "Les formes de signaux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette forme s'appelle l'oscillation sinusoïdale. On la reconnaît bien à son tracé en forme de vague. À côté des tensions alternatives sinusoïdales, il existe une multitude d'autres oscillations. Les plus connues sont les suivantes :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "l'oscillation rectangulaire (figure ci-dessous)"
+           }
+          ],
+          [
+           {
+            "t": "l'oscillation triangulaire (figure ci-dessous)"
+           }
+          ],
+          [
+           {
+            "t": "l'oscillation en dents de scie (figure ci-dessous)"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-505",
+         "legende": [
+          {
+           "t": "Oscillation rectangulaire"
+          }
+         ],
+         "description": "Signal rectangulaire : la tension saute d'une valeur positive à une valeur négative."
+        },
+        {
+         "type": "figure",
+         "id": "cours-504",
+         "legende": [
+          {
+           "t": "Oscillation triangulaire"
+          }
+         ],
+         "description": "Signal triangulaire : la tension monte puis descend en ligne droite."
+        },
+        {
+         "type": "figure",
+         "id": "cours-506",
+         "legende": [
+          {
+           "t": "Oscillation en dents de scie"
+          }
+         ],
+         "description": "Signal en dents de scie : la tension monte en ligne droite puis retombe d'un coup."
+        },
+        {
+         "type": "question",
+         "id": "NB401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sinusoïde se reconnaît à son tracé arrondi en forme de vague, qui passe en douceur du positif au négatif."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Tension continue : les pôles plus et moins ne changent pas."
+       }
+      ],
+      [
+       {
+        "t": "Tension alternative : la polarité s'inverse sans arrêt."
+       }
+      ],
+      [
+       {
+        "t": "Formes courantes : sinusoïdale, rectangulaire (ou carrée), triangulaire, en dents de scie."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "frequenz",
+     "titre": "La fréquence",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Comprendre le hertz et passer du hertz au mégahertz."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Compter les oscillations",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La tension alternative de notre réseau électrique "
+          },
+          {
+           "t": "oscille",
+           "b": true
+          },
+          {
+           "t": " 50 fois par seconde dans un sens puis dans l'autre. Le nombre d'oscillations par seconde s'appelle la fréquence. La fréquence s'exprime en hertz (Hz). Un Hz correspond exactement à une oscillation par seconde. Le réseau électrique a donc une fréquence de 50 Hz."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "unit",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'"
+            },
+            {
+             "t": "unité hertz",
+             "b": true
+            },
+            {
+             "t": " sert à mesurer la fréquence. Un hertz égale une oscillation par seconde. L'unité a été nommée d'après le physicien allemand Heinrich Rudolf Hertz qui, en 1886, fut le premier être humain à produire et à mettre en évidence des ondes électromagnétiques."
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\mathrm{1\\ Hz} = \\frac{1}{\\mathrm{s}}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un hertz correspond à une oscillation par seconde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Compter des oscillations par seconde revient à diviser par un temps."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les grandes fréquences",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En radio, nous utilisons aussi des oscillations électriques, mais à des fréquences beaucoup plus élevées que le réseau électrique, p. ex. 144 000 000 Hz. Avec autant de chiffres, on perd vite le fil. C'est pourquoi nous utilisons l'expression mégahertz (MHz) pour un million de hertz et disons « 144 mégahertz ». Nous avons utilisé le "
+          },
+          {
+           "t": "préfixe d'unité",
+           "b": true
+          },
+          {
+           "t": " « M » en le plaçant devant l'unité proprement dite « Hz ». Nous exprimons ainsi que la valeur indiquée est multipliée par un million. D'autres exemples de fréquences avec préfixes d'unité sont rassemblés dans le tableau ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Écriture abrégée des grandes fréquences",
+         "entete": [
+          [
+           {
+            "t": "Désignation"
+           }
+          ],
+          [
+           {
+            "t": "Abréviation"
+           }
+          ],
+          [
+           {
+            "t": "Valeur"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "1 kilohertz"
+            }
+           ],
+           [
+            {
+             "t": "1 kHz"
+            }
+           ],
+           [
+            {
+             "t": "1 000 Hz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 mégahertz"
+            }
+           ],
+           [
+            {
+             "t": "1 MHz"
+            }
+           ],
+           [
+            {
+             "t": "1 000 000 Hz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1 gigahertz"
+            }
+           ],
+           [
+            {
+             "t": "1 GHz"
+            }
+           ],
+           [
+            {
+             "t": "1 000 000 000 Hz"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« Méga » vaut un million : 144 000 000 Hz = 144 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'oscillateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les postes radio, les oscillations électriques sont produites par ce qu'on appelle un oscillateur. Lorsqu'on appuie sur la touche d'émission du poste, les oscillations sont acheminées vers l'antenne, où elles sont rayonnées sous forme d'ondes radio."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "wordorigin",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le terme "
+            },
+            {
+             "t": "oscillateur",
+             "b": true
+            },
+            {
+             "t": " dérive du mot latin oscillare, qui signifie se balancer."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ND201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le mot vient du latin « oscillare », se balancer : l'oscillateur produit une oscillation électrique."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer une fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En trafic radio, nous devons savoir précisément sur quelle fréquence nous émettons. Pour mesurer la fréquence d'émission, on utilise donc un fréquencemètre, comme celui de la figure ci-dessous. Lors de la construction et du réglage de postes radio, on utilise un fréquencemètre pour vérifier que la fréquence d'émission correspond à l'affichage de l'appareil."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-150",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Fréquencemètre en train de mesurer et d'afficher 29,6 MHz"
+          }
+         ],
+         "description": "Fréquencemètre de table dont l'afficheur vert indique 029.6000, soit 29,6 mégahertz."
+        },
+        {
+         "type": "question",
+         "id": "NI301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il compte les oscillations pendant un temps connu et affiche le résultat en hertz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La fréquence est le nombre d'oscillations par seconde. Elle se mesure en hertz (Hz)."
+       }
+      ],
+      [
+       {
+        "t": "1 kHz = 1000 Hz, 1 MHz = 1000 kHz, 1 GHz = 1000 MHz."
+       }
+      ],
+      [
+       {
+        "t": "L'oscillateur produit les oscillations, le fréquencemètre mesure leur fréquence."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "amplitude_periode",
+     "titre": "Amplitude et période",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Lire l'amplitude et la période d'un signal, et passer de la période à la fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'amplitude",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'écart maximal entre la ligne du zéro et le point le plus haut ou le plus bas de la tension alternative s'appelle l'"
+          },
+          {
+           "t": "amplitude",
+           "b": true
+          },
+          {
+           "t": " (figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-726",
+         "legende": [
+          {
+           "t": "Amplitude d'une oscillation sinusoïdale"
+          }
+         ],
+         "description": "Sinusoïde. L'amplitude est la distance entre la ligne du zéro et le sommet de la courbe."
+        },
+        {
+         "type": "question",
+         "id": "NB404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le repère va de la ligne du zéro au point le plus haut : c'est l'amplitude."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les évolutions temporelles des oscillations se visualisent bien avec un "
+            },
+            {
+             "t": "oscilloscope",
+             "b": true
+            },
+            {
+             "t": ". Sur l'écran, le temps est représenté horizontalement et la tension des oscillations verticalement. Cette représentation graphique s'appelle un "
+            },
+            {
+             "t": "oscillogramme",
+             "b": true
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La période",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une oscillation sinusoïdale se compose d'une alternance positive et d'une alternance négative (figure ci-dessous). L'oscillation sinusoïdale a besoin pour cela d'un certain temps ("
+          },
+          {
+           "t": "t",
+           "i": true
+          },
+          {
+           "t": "). L'intervalle de temps entre le début d'une alternance positive et la fin de l'alternance négative qui la suit s'appelle la "
+          },
+          {
+           "t": "période",
+           "b": true
+          },
+          {
+           "t": ", ou durée de période (figure ci-dessous). Une fois la période écoulée, le processus recommence."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-727",
+         "legende": [
+          {
+           "t": "Alternances positives et négatives d'une oscillation sinusoïdale"
+          }
+         ],
+         "description": "Sinusoïde. Les alternances positives, au-dessus de zéro, sont en rouge. Les négatives, en dessous, sont en bleu."
+        },
+        {
+         "type": "figure",
+         "id": "cours-728",
+         "legende": [
+          {
+           "t": "Périodes d'une oscillation sinusoïdale"
+          }
+         ],
+         "description": "Sinusoïde. Une période couvre une alternance positive et l'alternance négative qui la suit."
+        },
+        {
+         "type": "question",
+         "id": "NB405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le repère couvre une oscillation complète sur l'axe du temps : c'est la période."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme nous venons de l'apprendre, une période correspond exactement à une oscillation. Et souvenons-nous : une oscillation par seconde correspond exactement à 1 Hz. En combinant ces connaissances, la question suivante devrait être à votre portée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une période par seconde donne 1 Hz : 145 000 000 périodes par seconde donnent 145 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De la période à la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus une période est courte, plus il y en a dans une seconde. La fréquence "
+          },
+          {
+           "t": "f",
+           "i": true
+          },
+          {
+           "t": " est donc l'inverse de la période "
+          },
+          {
+           "t": "T",
+           "i": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f = \\dfrac{1}{T}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De la même façon, la période est l'inverse de la fréquence :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "T = \\dfrac{1}{f}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur le réseau électrique, la fréquence est de 50 Hz. La période vaut donc :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "T = \\dfrac{1}{50} = \\mathrm{0{,}02\\ s} = \\mathrm{20\\ ms}"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux repères évitent bien des erreurs : une période de 1 ms donne 1 kHz, et une période de 1 µs donne 1 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T4-007"
+        },
+        {
+         "type": "question",
+         "id": "T4-008"
+        },
+        {
+         "type": "question",
+         "id": "T4-009"
+        },
+        {
+         "type": "question",
+         "id": "T4-001"
+        },
+        {
+         "type": "question",
+         "id": "T4-013"
+        },
+        {
+         "type": "question",
+         "id": "T4-014"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "L'amplitude va de la ligne du zéro au sommet."
+       }
+      ],
+      [
+       {
+        "t": "La période est la durée d'une oscillation complète."
+       }
+      ],
+      [
+       {
+        "m": "f = \\dfrac{1}{T}"
+       },
+       {
+        "t": " et "
+       },
+       {
+        "m": "T = \\dfrac{1}{f}"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "spitze_effektiv_wert",
+     "titre": "Valeur de crête et valeur efficace",
+     "niveau": "E",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Passer de la valeur de crête à la valeur efficace, et inversement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois valeurs à connaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les tensions alternatives sinusoïdales changent continuellement de valeur. Pour mieux les décrire, nous allons examiner ci-dessous trois grandeurs caractéristiques importantes :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "m": "\\hat{U}"
+           },
+           {
+            "t": " : la valeur de crête d'une tension alternative"
+           }
+          ],
+          [
+           {
+            "m": "U_\\text{SS}"
+           },
+           {
+            "t": " : la valeur crête à crête"
+           }
+          ],
+          [
+           {
+            "m": "U_\\text{eff}"
+           },
+           {
+            "t": " : la valeur efficace"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-834",
+         "legende": [
+          {
+           "t": "Les trois grandeurs caractéristiques d'une tension alternative"
+          }
+         ],
+         "description": "Une période de sinusoïde. La valeur de crête va de zéro au sommet, la valeur efficace est un peu plus petite, la valeur crête à crête va du creux au sommet."
+        }
+       ]
+      },
+      {
+       "titre": "La valeur de crête",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "valeur de crête",
+           "b": true
+          },
+          {
+           "t": " d'une tension alternative "
+          },
+          {
+           "m": "\\hat{U}"
+          },
+          {
+           "t": " correspond à l'amplitude, que nous avons déjà découverte. Elle est notamment importante pour la tenue en tension des condensateurs. La figure ci-dessous montre deux condensateurs électrolytiques à fils sur lesquels est imprimée la tenue en tension admissible. La valeur de crête de la tension appliquée ne doit pas dépasser cette limite, sous peine de destruction du condensateur. On choisit souvent des composants dont la tenue en tension est plus élevée que nécessaire — soit pour des raisons de sécurité, soit pour prolonger leur durée de vie."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-198",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Condensateurs électrolytiques de tenue en tension 16 volts et 25 volts"
+          }
+         ],
+         "description": "Deux condensateurs électrolytiques à fils, marqués 16 volts et 25 volts."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre grandeur caractéristique est la "
+          },
+          {
+           "t": "valeur crête à crête",
+           "b": true
+          },
+          {
+           "t": ". C'est l'écart entre l'amplitude la plus haute et la plus basse. Pour les tensions alternatives sinusoïdales, on a :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\text{SS} = 2\\cdot \\hat{U}"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La valeur crête à crête se note souvent "
+            },
+            {
+             "m": "U_\\text{CC}"
+            },
+            {
+             "t": " en français. La notation "
+            },
+            {
+             "m": "U_\\text{SS}"
+            },
+            {
+             "t": " des figures vient de l'allemand."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB406",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On compte les carreaux entre le point le plus bas et le point le plus haut, puis on multiplie par la valeur d'un carreau."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB407",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On mesure du point le plus bas au point le plus haut. C'est le double de la valeur de crête."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque ce n'est pas la tension qui importe, mais la puissance des appareils ou la charge thermique des composants et des lignes, la valeur de crête n'est pas d'un grand secours. Pour ce cas, on a défini la "
+          },
+          {
+           "t": "valeur efficace",
+           "b": true
+          },
+          {
+           "t": ". La valeur efficace d'une tension alternative correspond à la valeur d'une tension continue qui échaufferait une résistance ohmique de la même manière."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La valeur efficace",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les tensions sinusoïdales, la valeur de crête (ou valeur maximale) est environ 1,4 fois plus grande que la valeur efficace. Le calcul exact conduit à une formule simple :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\text{eff} = \\frac{\\hat{U}}{\\sqrt{2}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "ou"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\hat{U} = U_\\text{eff} \\cdot \\sqrt{2}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'une tension alternative est indiquée par la seule lettre "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": " sans complément, il s'agit en règle générale de la valeur efficace. L'exemple le plus connu est notre tension secteur de 230 V — il s'agit là aussi de la valeur efficace. La tension de crête est nettement plus élevée, à savoir"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\hat{U} = \\mathrm{230\\ V} \\cdot \\sqrt{2} \\approx \\mathrm{325\\ V}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "230 \\cdot \\sqrt{2} \\approx 325"
+            },
+            {
+             "t": ", soit 325 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La valeur de "
+          },
+          {
+           "m": "U_\\text{SS}"
+          },
+          {
+           "t": " pour la tension secteur donne alors le double de la valeur de crête :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\text{SS} = 2 \\cdot \\mathrm{230\\ V} \\cdot \\sqrt{2} \\approx \\mathrm{651\\ V}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est le double de la valeur de crête : environ 651 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les deux questions suivantes fonctionnent selon le même principe :"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Valeur de crête : "
+            },
+            {
+             "m": "12 \\cdot \\sqrt{2} \\approx 17"
+            },
+            {
+             "t": ", soit 17 V. Crête à crête : le double, 34 V."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "\\dfrac{12}{\\sqrt{2}} \\approx 8{,}5"
+            },
+            {
+             "t": ", soit 8,5 V."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Retour sur la puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La question suivante interroge indirectement sur la valeur efficace de la tension. Si l'on sait que "
+          },
+          {
+           "m": "\\frac{1}{\\sqrt{2}} \\approx 0{,}7"
+          },
+          {
+           "t": ", on peut lire directement les deux résultats."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il est important que la tension continue 0,7 V aussi bien que la tension continue −0,7 V conduisent au même résultat. Cela tient au fait qu'avec une tension négative, le signe du courant change également, ce qui conduit néanmoins à la même puissance — car on a "
+            },
+            {
+             "m": "P = U \\cdot I"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La valeur efficace vaut environ 0,7 fois la valeur de crête. Le signe ne change rien à la puissance dissipée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "D'ailleurs : tout ce qui est écrit ici à propos des tensions alternatives vaut de manière analogue pour les courants alternatifs."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T4-002"
+        },
+        {
+         "type": "question",
+         "id": "T4-004"
+        },
+        {
+         "type": "question",
+         "id": "T4-005"
+        },
+        {
+         "type": "question",
+         "id": "T4-012"
+        },
+        {
+         "type": "question",
+         "id": "T4-026"
+        },
+        {
+         "type": "question",
+         "id": "T4-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Valeur de crête : de zéro au sommet. Crête à crête : le double."
+       }
+      ],
+      [
+       {
+        "m": "U_\\text{eff} = \\dfrac{\\hat{U}}{\\sqrt{2}} \\approx 0{,}7 \\cdot \\hat{U}"
+       },
+       {
+        "t": ", pour une sinusoïde seulement."
+       }
+      ],
+      [
+       {
+        "t": "La valeur efficace échauffe une résistance comme une tension continue de même valeur."
+       }
+      ],
+      [
+       {
+        "t": "Le secteur : 230 V efficaces, 325 V de crête."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "wechselstrom_leistung",
+     "titre": "La puissance en alternatif",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer une puissance à partir de valeurs efficaces ou de valeurs de crête."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Partir des valeurs efficaces",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les signaux sinusoïdaux en courant alternatif, la puissance se calcule à partir des valeurs efficaces du courant et de la tension. On ne doit donc pas y substituer simplement la tension crête à crête "
+          },
+          {
+           "m": "U_\\text{SS}"
+          },
+          {
+           "t": " ou la tension de crête "
+          },
+          {
+           "m": "\\hat{U}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-834",
+         "legende": [
+          {
+           "t": "Valeurs efficaces pour le calcul de la puissance"
+          }
+         ],
+         "description": "Une période de sinusoïde avec la valeur de crête, la valeur efficace et la valeur crête à crête."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il en résulte pour le calcul de la puissance :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = U_\\text{eff} \\cdot I_\\text{eff} = \\dfrac{U_\\text{eff}^2}{R} = I_\\text{eff}^2 \\cdot R"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec les valeurs de crête",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les signaux sinusoïdaux, on a cependant aussi :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "U_\\text{eff} = \\dfrac {\\hat{U}} {\\sqrt{2}} = \\dfrac {U_\\text{SS}} {2 \\cdot \\sqrt{2}}"
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "I_\\text{eff} = \\dfrac {\\hat{I}} {\\sqrt{2}} = \\dfrac {I_\\text{SS}} {2 \\cdot \\sqrt{2}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il en découle, pour les signaux sinusoïdaux, les relations suivantes, qui permettent de calculer aussi avec les valeurs de crête et les valeurs crête à crête :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P =  U_\\text{eff} \\cdot I_\\text{eff}",
+          "= \\frac{\\hat{U}\\cdot\\hat{I}}{\\sqrt{2}\\cdot\\sqrt{2}} = \\frac{\\hat{U} \\cdot \\hat{I}}{2}",
+          "= \\frac{U_\\text{eff}^2}{R} = \\left(\\frac{\\hat{U}}{\\sqrt{2}}\\right)^2 \\cdot \\frac{1}{R} = \\frac{\\hat{U}^2}{2 \\cdot R}",
+          "= I_\\text{eff}^2 \\cdot R = \\left(\\frac{\\hat{I}}{\\sqrt{2}}\\right)^2 \\cdot R = \\frac{\\hat{I}^2\\cdot R}{2}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La question suivante se résout très facilement avec ces considérations ("
+          },
+          {
+           "m": "I_\\mathrm{max}"
+          },
+          {
+           "t": " n'est là qu'une autre désignation de "
+          },
+          {
+           "m": "\\hat{I}"
+          },
+          {
+           "t": ") :"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "P = \\dfrac{0{,}5^2 \\cdot 20}{2} = \\dfrac{5}{2} = 2{,}5"
+            },
+            {
+             "t": ", soit 2,5 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer une valeur efficace",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le domaine du radioamateurisme, nous avons affaire à des tensions de fréquences (p. ex. kilo- ou gigahertz) et de formes d'onde (tension rectangulaire, tension sinusoïdale, tension continue) différentes. Celles-ci peuvent aussi être déformées et ne pas se présenter, p. ex., comme une tension sinusoïdale pure. Ces différentes tensions produisent dans un circuit des courants électriques différents. En principe, il faudrait alors divers appareils pour pouvoir mesurer cette étendue de courants électriques avec une précision de mesure raisonnable."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est pourquoi on utilise souvent ce qu'on appelle un "
+          },
+          {
+           "t": "thermoconvertisseur",
+           "b": true
+          },
+          {
+           "t": ". On exploite ici le fait que le passage du courant échauffe le fil conducteur (cf. résistance des fils). Plus il circule de courant, plus le fil s'échauffe. L'échauffement renseigne donc sur l'intensité du courant. Le thermoconvertisseur mesure cet échauffement et l'affiche comme intensité de courant. Il faut noter qu'avec cette méthode de mesure, nous obtenons la "
+          },
+          {
+           "t": "valeur efficace",
+           "b": true
+          },
+          {
+           "t": " de l'intensité. L'avantage est alors que l'intensité peut se déterminer de manière quasi "
+          },
+          {
+           "t": "indépendante",
+           "b": true
+          },
+          {
+           "t": " de la forme d'onde ou de la fréquence. Le thermoconvertisseur peut ainsi couvrir une grande étendue de signaux."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il mesure l'échauffement, donc la valeur efficace, quelle que soit la forme du signal."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "T4-024"
+        },
+        {
+         "type": "question",
+         "id": "T4-025"
+        },
+        {
+         "type": "question",
+         "id": "T8-025"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Les formules de puissance s'emploient avec les valeurs efficaces."
+       }
+      ],
+      [
+       {
+        "t": "Avec les valeurs de crête : "
+       },
+       {
+        "m": "P = \\dfrac{\\hat{U} \\cdot \\hat{I}}{2} = \\dfrac{\\hat{U}^2}{2 \\cdot R}"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nicht_sinus_signale",
+     "titre": "Les harmoniques",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Calculer la fréquence d'une harmonique et savoir comment les mettre en évidence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Fondamentale et harmoniques",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un signal idéal, purement sinusoïdal, ne se compose que de son "
+          },
+          {
+           "t": "onde fondamentale",
+           "b": true
+          },
+          {
+           "t": ", également appelée "
+          },
+          {
+           "t": "1re harmonique",
+           "b": true
+          },
+          {
+           "t": ". Dès qu'un signal ne correspond plus à la forme sinusoïdale et ne s'en écarte serait-ce que légèrement, il contient des "
+          },
+          {
+           "t": "multiples entiers",
+           "b": true
+          },
+          {
+           "t": " de son oscillation fondamentale, que l'on appelle aussi "
+          },
+          {
+           "t": "harmoniques supérieures ou oscillations supérieures",
+           "b": true
+          },
+          {
+           "t": ". Il importe ici de bien différencier les deux notions d'harmonique supérieure et d'harmonique. La figure ci-dessous et le tableau ci-dessous montrent la relation entre harmoniques supérieures et harmoniques, qu'il suffit de mémoriser une fois pour toutes. La 1re harmonique supérieure correspond ici à la 2e harmonique de l'oscillation fondamentale et se situe au double de la fréquence de l'oscillation fondamentale. La 2e harmonique supérieure correspond à la 3e harmonique de l'oscillation fondamentale et se situe au triple de la fréquence de l'oscillation fondamentale. Selon ce principe, toutes les harmoniques et harmoniques supérieures sont rapportées à l'onde fondamentale et numérotées par un rang "
+          },
+          {
+           "t": "N",
+           "i": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-869",
+         "legende": [
+          {
+           "t": "Relation entre harmoniques supérieures et harmoniques"
+          }
+         ],
+         "description": "Spectre : une raie à la fréquence fondamentale f0, puis des raies de plus en plus petites à 2, 3 et 4 fois f0."
+        },
+        {
+         "type": "tableau",
+         "legende": "Harmoniques et harmoniques supérieures",
+         "entete": [
+          [
+           {
+            "t": "Fréquence"
+           }
+          ],
+          [
+           {
+            "t": "Harmonique"
+           }
+          ],
+          [
+           {
+            "t": "Harm. sup."
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "m": "f_0"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "aucune"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "2 \\cdot f_0"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "3 \\cdot f_0"
+            }
+           ],
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "4 \\cdot f_0"
+            }
+           ],
+           [
+            {
+             "t": "4"
+            }
+           ],
+           [
+            {
+             "t": "3"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Selon la nature de la distorsion d'un signal, il apparaît proportionnellement plus d'harmoniques supérieures de rang pair ou de rang impair dans son spectre de fréquences. Les signaux de forme rectangulaire, qui naissent par exemple de la saturation d'étages amplificateurs (les crêtes des amplitudes y sont limitées et aplaties), contiennent principalement des harmoniques de rang impair, c'est-à-dire des harmoniques supérieures de rang pair."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les signaux en dents de scie contiennent toutes les harmoniques, de rang pair comme de rang impair."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Vérifier le vocabulaire",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "AB403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Tout signal périodique qui n'est pas une sinusoïde contient une fondamentale et des multiples entiers de sa fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La 1re harmonique est la fondamentale elle-même, la 2e est au double de sa fréquence, et ainsi de suite."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AB402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le rang d'une harmonique supérieure est décalé de un : la 3e harmonique supérieure est à 4 fois la fréquence fondamentale."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer une harmonique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la fréquence fondamentale d'un signal est connue, la fréquence de la "
+          },
+          {
+           "t": "N",
+           "i": true
+          },
+          {
+           "t": "-ième harmonique s'obtient en multipliant la fréquence fondamentale par le rang "
+          },
+          {
+           "t": "N",
+           "i": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_N = N \\cdot f_0"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la "
+          },
+          {
+           "t": "N",
+           "i": true
+          },
+          {
+           "t": "-ième harmonique supérieure, on a en revanche :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\mathrm{HS,N} = (N+1)\\cdot f_0"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "2 \\cdot 3{,}730 = 7{,}460"
+            },
+            {
+             "t": ", soit 7,460 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La première harmonique impaire est la fondamentale. La deuxième est donc la 3e harmonique : "
+            },
+            {
+             "m": "3 \\cdot 144{,}690 = 434{,}070"
+            },
+            {
+             "t": ", soit 434,070 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "3 \\cdot 7{,}050 = 21{,}150"
+            },
+            {
+             "t": ", soit 21,150 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Seuls des multiples entiers conviennent : "
+            },
+            {
+             "m": "3 \\cdot 144{,}3 = 432{,}9"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "9 \\cdot 144{,}3 = 1298{,}7"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Voir les harmoniques",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Même lorsqu'un signal apparaît d'abord sinusoïdal à l'oscilloscope, il peut néanmoins contenir des composantes notables d'harmoniques supérieures. Pour pouvoir apprécier quantitativement et qualitativement la teneur en harmoniques supérieures d'un signal, on a besoin d'un "
+          },
+          {
+           "t": "analyseur de spectre",
+           "b": true
+          },
+          {
+           "t": ", capable de représenter le signal dans le domaine fréquentiel et d'y représenter logarithmiquement les valeurs d'amplitude des différentes harmoniques supérieures, de sorte que leurs parts dans le signal total soient mesurables."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI615",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il affiche chaque fréquence présente dans le signal, avec son niveau."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI614",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il affiche une raie par harmonique : sa hauteur donne l'amplitude."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans les questions françaises, l'harmonique de rang 3 est à trois fois la fréquence fondamentale. On n'y compte pas en « harmoniques supérieures »."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-020"
+        },
+        {
+         "type": "question",
+         "id": "T4-021"
+        },
+        {
+         "type": "question",
+         "id": "T4-022"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un signal périodique non sinusoïdal contient une fondamentale et des harmoniques."
+       }
+      ],
+      [
+       {
+        "t": "Harmonique de rang "
+       },
+       {
+        "t": "N",
+        "i": true
+       },
+       {
+        "t": " : "
+       },
+       {
+        "m": "f_N = N \\cdot f_0"
+       }
+      ],
+      [
+       {
+        "t": "Un signal carré symétrique ne contient que des harmoniques impaires."
+       }
+      ],
+      [
+       {
+        "t": "L'analyseur de spectre montre et mesure les harmoniques."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "funkwellen",
+     "titre": "Les ondes radio",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Connaître la vitesse des ondes radio et lire une onde sur un dessin."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "De l'antenne à l'onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on achemine une oscillation électrique vers une antenne, celle-ci rayonne une onde radio. Les ondes radio appartiennent, tout comme la lumière, aux ondes électromagnétiques et se propagent donc à la vitesse de la lumière. Celle-ci vaut — dans ce qu'on appelle l'espace libre, où il n'y a pas d'obstacles — environ 300 000 kilomètres par seconde."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est la vitesse de la lumière, car les ondes radio sont aussi des ondes électromagnétiques."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Représenter une onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les ondes radio se composent de crêtes et de creux. Plus les crêtes sont hautes et les creux profonds, plus le signal radio est fort. On parle dans ce contexte d'intensité de champ. La hauteur d'une crête ou la profondeur d'un creux s'appelle ici aussi, comme pour l'oscillation électrique, l'amplitude."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On représente volontiers les ondes électromagnétiques sous forme d'"
+            },
+            {
+             "t": "instantané",
+             "b": true
+            },
+            {
+             "t": ". Un instantané ressemble à première vue exactement aux oscillogrammes dont nous avons déjà parlé, mais il représente autre chose ! Alors qu'un oscillogramme montre la variation de la tension au cours du temps, un instantané ne montre qu'un seul point dans le temps, un moment précis. On peut y lire la variation de l'intensité de champ en fonction de la distance. Il faut prêter attention au libellé de l'axe horizontal X : sur un oscillogramme, on y trouve "
+            },
+            {
+             "t": "t",
+             "i": true
+            },
+            {
+             "t": " pour le temps, tandis que sur un instantané, on y trouve une distance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La représentation en "
+            },
+            {
+             "t": "instantané",
+             "b": true
+            },
+            {
+             "t": " ne doit pas laisser croire que l'onde électromagnétique danse de haut en bas dans l'espace. L'axe vertical Y ne représente pas un déplacement spatial vers le haut ou le bas, mais l'intensité de champ. Plus la courbe s'éloigne de la ligne du zéro, plus l'intensité de champ est grande."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le repère va de la ligne du zéro à une crête : c'est l'amplitude."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Les ondes radio et la lumière sont des ondes électromagnétiques."
+       }
+      ],
+      [
+       {
+        "t": "Vitesse dans l'espace libre : environ 300 000 km/s."
+       }
+      ],
+      [
+       {
+        "t": "Oscillogramme : la tension selon le temps. Instantané : le champ selon la distance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "wellenlaenge",
+     "titre": "La longueur d'onde",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Passer de la fréquence à la longueur d'onde, et inversement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "D'une crête à la suivante",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La distance entre deux crêtes (ou deux creux) s'appelle la longueur d'onde. La longueur d'onde dépend de la fréquence : plus la fréquence est grande, plus la longueur d'onde est petite. La longueur d'onde est désignée par la lettre grecque "
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": " (lambda) et s'exprime habituellement en mètres (m)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le repère va d'une crête à la suivante : c'est la longueur d'onde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est une distance. Elle s'exprime donc en mètres."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le lien avec la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La relation entre la fréquence et la longueur d'onde découle de la vitesse de la lumière, 300 000 km/s. Une onde d'une fréquence de 1 Hz se propage sur 300 000 km avant qu'une crête ne soit suivie d'une autre crête. Une onde d'une fréquence de 1 000 Hz ne se propage que sur 300 km avant qu'une crête ne soit suivie d'une autre. À 1 000 000 Hz, soit 1 MHz, il ne reste plus que 300 m."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il en résulte les formules suivantes, qui permettent de convertir facilement entre la fréquence "
+          },
+          {
+           "t": "f",
+           "i": true
+          },
+          {
+           "t": " (en MHz) et la longueur d'onde "
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": " (en mètres) :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f[\\mathrm{MHz}] = \\dfrac{300}{\\lambda[\\mathrm{m}]}"
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\lambda[\\mathrm{m}] = \\dfrac{300}{f[\\mathrm{MHz}]}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on divise donc 300 par la longueur d'onde en mètres, on obtient la fréquence en MHz. Et inversement : si l'on divise 300 par la fréquence en MHz, on obtient la longueur d'onde en mètres."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un exemple de calcul",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si nous voulons par exemple calculer la longueur d'onde de la fréquence 145,3 MHz, nous l'insérons dans la deuxième formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\lambda[\\mathrm{m}] = \\dfrac{300}{f[\\mathrm{MHz}]} = \\dfrac{300}{145{,}3} \\approx \\mathrm{2{,}06\\ m}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cela fonctionne de la même façon dans l'autre sens. Si nous insérons la longueur d'onde de 2,06 m dans la première formule, nous retrouvons à peu près la fréquence de départ. L'écart vient de l'arrondi :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f[\\mathrm{MHz}] = \\dfrac{300}{\\lambda[\\mathrm{m}]} = \\dfrac{300}{2{,}06} \\approx \\mathrm{145{,}6\\ MHz}"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les bandes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La longueur d'onde arrondie est d'ailleurs fréquemment utilisée pour parler des plages de fréquences. On parle alors d'une bande de fréquences, ou simplement d'une bande, p. ex. la bande des 2 m. Le tableau ci-dessous présente par exemple trois bandes très utilisées par les radioamateurs."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Trois bandes radioamateur",
+         "entete": [
+          [
+           {
+            "t": "Fréquence"
+           }
+          ],
+          [
+           {
+            "t": "Longueur d'onde"
+           }
+          ],
+          [
+           {
+            "t": "Bande"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "28 à 29,7 MHz"
+            }
+           ],
+           [
+            {
+             "t": "10,7 à 10,1 m"
+            }
+           ],
+           [
+            {
+             "t": "10 m"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "144 à 146 MHz"
+            }
+           ],
+           [
+            {
+             "t": "2,08 à 2,05 m"
+            }
+           ],
+           [
+            {
+             "t": "2 m"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "430 à 440 MHz"
+            }
+           ],
+           [
+            {
+             "t": "70 à 68 cm"
+            }
+           ],
+           [
+            {
+             "t": "70 cm"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les deux questions suivantes se résolvent facilement avec les formules que nous venons de présenter."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "\\dfrac{300}{2{,}08} \\approx 144"
+            },
+            {
+             "t": ", soit 144 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "\\dfrac{300}{433{,}5} \\approx 0{,}69"
+            },
+            {
+             "t": ", soit 0,69 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La longueur d'onde est la distance entre deux crêtes."
+       }
+      ],
+      [
+       {
+        "m": "\\lambda = \\dfrac{300}{f}"
+       },
+       {
+        "t": " et "
+       },
+       {
+        "m": "f = \\dfrac{300}{\\lambda}"
+       },
+       {
+        "t": ", avec "
+       },
+       {
+        "t": "f",
+        "i": true
+       },
+       {
+        "t": " en MHz et "
+       },
+       {
+        "m": "\\lambda"
+       },
+       {
+        "t": " en mètres."
+       }
+      ],
+      [
+       {
+        "t": "Plus la fréquence est grande, plus la longueur d'onde est petite."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "wellenlaenge_2",
+     "titre": "Calculs de longueur d'onde",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer vite une fréquence ou une longueur d'onde."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La formule",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La relation entre la fréquence "
+          },
+          {
+           "t": "f",
+           "i": true
+          },
+          {
+           "t": ", la longueur d'onde "
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": " et la vitesse de la lumière en espace libre "
+          },
+          {
+           "m": "c_0"
+          },
+          {
+           "t": " s'écrit :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f = \\frac{c_0}{\\lambda}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "ou, avec la fréquence en mégahertz et la longueur d'onde en mètres :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f[\\mathrm{MHz}] = \\frac{300}{\\lambda[\\mathrm{m}]}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Elle permet de trouver aussi bien la fréquence que la longueur d'onde."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans cette section, nous examinons des applications pratiques. Essayez toujours d'abord de trouver la solution par vous-même."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB314",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La longueur d'onde indiquée est 80 m. La bande radioamateur des 80 m s'étend de 3,5 à 3,8 MHz. Les réponses proposées se situent toutes dans cette plage, si bien qu'il faut faire le calcul :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "f[\\mathrm{MHz}] = \\frac{300}{80} = 3{,}75"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trouver la fréquence",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "EB315",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans cette question, la longueur d'onde vaut 30 mm = 3 cm = 0,03 m. Le résultat se calcule même de tête."
+            }
+           ]
+          },
+          {
+           "type": "encart",
+           "genre": "attention",
+           "blocs": [
+            {
+             "type": "texte",
+             "contenu": [
+              {
+               "t": "Lorsque vous insérez des valeurs dans une formule, veillez toujours à utiliser les unités de base. Cela signifie que les valeurs doivent au besoin être converties — par exemple de millimètres en mètres."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "f[\\mathrm{MHz}] = \\frac{300}{0{,}03} = \\frac{300 \\cdot 100}{3} = 10\\,000"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bonne réponse est donc "
+            },
+            {
+             "m": "f=\\mathrm{10\\ GHz}"
+            },
+            {
+             "t": ", puisque 1 GHz = 1 000 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB316",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il est encore plus simple de trouver la fréquence qui correspond à une longueur d'onde de 10 cm. 10 cm = 0,1 m. Donc :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "f[\\mathrm{MHz}]=\\frac{300}{0{,}1}=3\\,000"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Comme 1 GHz = 1 000 MHz, la réponse est : 3 GHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trouver la longueur d'onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les questions suivantes, nous réarrangeons l'équation pour isoler "
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\lambda[\\mathrm{m}] = \\frac{300}{f[\\mathrm{MHz}]}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cette question se résout à nouveau sans aucun calcul, à condition de bien connaître les bandes radioamateur. La bande des 160 m va en effet de 1,8 à 2 MHz, et 1,84 MHz s'y trouve — la réponse ne peut donc être que 163 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB312",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On cherche maintenant la longueur d'onde correspondant à une fréquence de 21 MHz. La bande des 15 m s'étend de 21 à 21,45 MHz — la réponse « 14,29 m » s'impose donc comme la bonne, et nous constatons au passage que la bande des 15 m est en réalité mal nommée. « Bande des 14 m » serait plus juste..."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Par sécurité, nous pouvons tout de même faire le calcul :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\lambda[\\mathrm{m}] = \\frac{300}{21}=14{,}29"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB313",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La dernière question redevient toute simple. Quelle longueur d'onde correspond à une fréquence de 28,5 MHz ? Eh bien, la bande des 10 m s'étend de 28 à 29,7 MHz, la réponse « 10,5 m » est donc la bonne. La (fausse) réponse 9,49 m en est proche, mais la fréquence correspondante devrait alors se situer au-dessus de 30 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Mettre d'abord la fréquence en MHz et la longueur d'onde en mètres."
+       }
+      ],
+      [
+       {
+        "t": "Diviser 300 par la valeur connue."
+       }
+      ],
+      [
+       {
+        "t": "Le nom de la bande donne un ordre de grandeur pour vérifier."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "frequenzspektrum",
+     "titre": "Les domaines de fréquences",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Associer HF, VHF et UHF à leurs fréquences et à leurs bandes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le spectre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les ondes radio sont de la même famille que la lumière ou les rayons X. Seule leur fréquence change."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-847",
+         "legende": [
+          {
+           "t": "Spectre des ondes électromagnétiques"
+          }
+         ],
+         "description": "Échelle des ondes, des plus longues aux plus courtes : courants alternatifs, ondes radio, micro-ondes, térahertz, infrarouge, lumière, ultraviolet, rayons X, rayons gamma, rayonnement cosmique."
+        }
+       ]
+      },
+      {
+       "titre": "Les domaines radio",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La plage de fréquences des ondes électromagnétiques est très vaste. Seule une partie de ce spectre est utilisée pour les ondes radio, habituellement la plage comprise entre 30 kHz et 300 GHz. Le tableau ci-dessous montre quelles fréquences correspondent à quels domaines. Des abréviations sont attribuées aux domaines de fréquences. Il faut surtout savoir associer les domaines de 3 MHz à 3 000 MHz aux termes correspondants."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les domaines de fréquences et leurs désignations usuelles",
+         "entete": [
+          [
+           {
+            "t": "Domaine"
+           }
+          ],
+          [
+           {
+            "t": "Fréquences"
+           }
+          ],
+          [
+           {
+            "t": "Longueurs d'onde"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "LF"
+            }
+           ],
+           [
+            {
+             "t": "30 à 300 kHz"
+            }
+           ],
+           [
+            {
+             "t": "kilométriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "MF"
+            }
+           ],
+           [
+            {
+             "t": "300 à 3000 kHz"
+            }
+           ],
+           [
+            {
+             "t": "hectométriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "HF",
+             "b": true
+            }
+           ],
+           [
+            {
+             "t": "3 à 30 MHz"
+            }
+           ],
+           [
+            {
+             "t": "décamétriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "VHF",
+             "b": true
+            }
+           ],
+           [
+            {
+             "t": "30 à 300 MHz"
+            }
+           ],
+           [
+            {
+             "t": "métriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "UHF",
+             "b": true
+            }
+           ],
+           [
+            {
+             "t": "300 à 3000 MHz"
+            }
+           ],
+           [
+            {
+             "t": "décimétriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "SHF"
+            }
+           ],
+           [
+            {
+             "t": "3 à 30 GHz"
+            }
+           ],
+           [
+            {
+             "t": "centimétriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "EHF"
+            }
+           ],
+           [
+            {
+             "t": "30 à 300 GHz"
+            }
+           ],
+           [
+            {
+             "t": "millimétriques"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BC104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De 3 à 30 MHz, les longueurs d'onde vont de 100 m à 10 m : des ondes décamétriques."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BC105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De 30 à 300 MHz, les longueurs d'onde vont de 10 m à 1 m : des ondes métriques."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BC106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De 300 à 3000 MHz, les longueurs d'onde vont de 1 m à 10 cm : des ondes décimétriques."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Où sont les bandes ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les questions suivantes, il faut savoir associer trois bandes radioamateur aux domaines correspondants. La bande des 10 m appartient tout juste encore aux ondes courtes, celle des 2 m se situe dans le domaine VHF et celle des 70 cm dans le domaine UHF."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BC101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bande des 10 m commence à 28 MHz, donc juste en dessous de 30 MHz : HF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BC102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bande des 2 m va de 144 à 146 MHz : VHF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BC103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bande des 70 cm va de 430 à 440 MHz : UHF."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "HF : de 3 à 30 MHz. VHF : de 30 à 300 MHz. UHF : de 300 à 3000 MHz."
+       }
+      ],
+      [
+       {
+        "t": "Chaque domaine finit à dix fois la fréquence où il commence."
+       }
+      ],
+      [
+       {
+        "t": "10 m est en HF, 2 m en VHF et 70 cm en UHF."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

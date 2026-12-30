@@ -18,6 +18,23 @@ class CoursePage extends StatefulWidget {
 class _CoursePageState extends State<CoursePage> {
   final _course = Course.load();
 
+  /// Chapitres dépliés ; au départ, celui où en est le candidat.
+  Set<String>? _open;
+
+  String _currentChapter(Course course) {
+    final progress =
+        CourseProgress(DatabaseWidget.of(context).settings_database);
+    for (final chapter in course.chapters) {
+      if (chapter.lessons.any((l) => progress.page(l.id) > 0)) {
+        return chapter.title;
+      }
+    }
+    return course.chapters
+        .firstWhere((c) => c.lessons.any((l) => !progress.isDone(l.id)),
+            orElse: () => course.chapters.first)
+        .title;
+  }
+
   @override
   Widget build(BuildContext context) => Scaffold(
         appBar: AppBar(title: const Text('Cours')),
@@ -32,6 +49,7 @@ class _CoursePageState extends State<CoursePage> {
             if (course == null) {
               return const Center(child: CircularProgressIndicator());
             }
+            _open ??= {_currentChapter(course)};
             return Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 800),
@@ -72,19 +90,48 @@ class _CoursePageState extends State<CoursePage> {
     final theme = Theme.of(context);
     final progress =
         CourseProgress(DatabaseWidget.of(context).settings_database);
-    yield Padding(
-      padding: const EdgeInsets.fromLTRB(4, 8, 4, 8),
-      child: Row(children: [
-        Icon(getMaterialIcon(name: chapter.icon),
-            color: theme.colorScheme.primary),
-        const SizedBox(width: 10),
-        Expanded(
-          child: Text(chapter.title,
-              style: theme.textTheme.titleLarge
-                  ?.copyWith(fontWeight: FontWeight.w700)),
+    final open = _open!.contains(chapter.title);
+    final count = chapter.lessons.length;
+    final finished = chapter.lessons.where((l) => progress.isDone(l.id)).length;
+    yield Semantics(
+      button: true,
+      expanded: open,
+      child: InkWell(
+        key: ValueKey('chapitre-${chapter.title}'),
+        borderRadius: BorderRadius.circular(12),
+        onTap: () => setState(() => open
+            ? _open!.remove(chapter.title)
+            : _open!.add(chapter.title)),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(4, 12, 12, 12),
+          child: Row(children: [
+            Icon(getMaterialIcon(name: chapter.icon),
+                color: theme.colorScheme.primary),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(chapter.title,
+                      style: theme.textTheme.titleLarge
+                          ?.copyWith(fontWeight: FontWeight.w700)),
+                  Text(
+                    finished == 0
+                        ? '$count leçons'
+                        : finished == count
+                            ? 'Chapitre terminé'
+                            : '$finished sur $count leçons terminées',
+                    style: theme.textTheme.bodySmall,
+                  ),
+                ],
+              ),
+            ),
+            Icon(open ? Icons.expand_less : Icons.expand_more),
+          ]),
         ),
-      ]),
+      ),
     );
+    if (!open) return;
     for (final lesson in chapter.lessons) {
       final page = progress.page(lesson.id);
       final done = progress.isDone(lesson.id);

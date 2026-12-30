@@ -392,7 +392,8 @@ def main():
                 raise ValueError(f'photo {numero} : lancer photos_cours.py')
             continue
         source = dessins / f'{numero}.svg'
-        if list(traductions.glob(f'*/dessins/{numero}.tex')):
+        if ((francaises / f'{numero}.svg').exists()
+                or list(traductions.glob(f'*/dessins/{numero}.tex'))):
             source = francaises / f'{numero}.svg'
         shutil.copy(source, RACINE / f'assets/svgs/cours-{numero}.svg')
     (RACINE / 'assets/cours').mkdir(exist_ok=True)

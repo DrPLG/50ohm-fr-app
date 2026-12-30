@@ -1,0 +1,15 @@
+% Spectre des ondes électromagnétiques, dessiné pour un écran de téléphone.
+% D'après le dessin 847 de Matthias Jung, DL9MJ (50ohm.de, CC BY 4.0).
+\begin{tikzpicture}[yscale=0.5]
+    \pgfspectraplotshade{myPlotShadeA}
+    \draw[-Triangle](0,-0.8) -- (0,22) node[above](){$\lambda$};
+    \draw[Triangle-](4,-0.8) node[below](){$f$} -- (4,22);
+    \foreach \y/\t in {0/{\qty{1}{\femto\metre}},3/{\qty{1}{\pico\metre}},6/{\qty{1}{\nano\metre}},9/{\qty{1}{\micro\metre}},12/{\qty{1}{\milli\metre}},13/{\qty{1}{\centi\metre}},15/{\qty{1}{\metre}},18/{\qty{1}{\kilo\metre}},21/{\qty{1000}{\kilo\metre}}}
+        \draw(0.12,\y) -- (-0.12,\y) node[left](){\t};
+    \foreach \y/\t in {2/\zetta,5/\exa,8/\peta,11/\tera,14/\giga,17/\mega,20/\kilo}
+        \draw(3.88,\y+0.52318) -- (4.12,\y+0.52318) node[right](){\qty{1}{\t\hertz}};
+    \shade[shading=myPlotShadeA, shading angle=180] (0,8.38) rectangle (4,8.78);
+    \foreach \y/\t in {1.0/Rayonnement cosmique,2.9/Rayons gamma,5.2/Rayons X,7.4/Ultraviolet,9.75/Infrarouge,11.1/Rayonnement térahertz,12.6/Micro-ondes et radar,16.5/Ondes radio,20.3/Courants alternatifs}
+        \node at (2,\y) {\small \t};
+    \node[fill=white, inner sep=1.5pt] at (2,8.58) {\small Lumière};
+\end{tikzpicture}

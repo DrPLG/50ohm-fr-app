@@ -24,6 +24,32 @@ ENCART_VDE = '''<indepth>
 Le VDE, c'est-à-dire le Verband der Elektrotechnik Elektronik und Informationstechnik e. V., est une organisation active dans le monde entier, regroupant des personnes et des entreprises travaillant dans les domaines de l'électrotechnique, de l'électronique ou des technologies de l'information. L'organisation poursuit l'objectif d'améliorer la prévention des accidents et de promouvoir le sens des responsabilités de ses membres. À cette fin, elle publie les normes VDE. Elle réalise aussi, par exemple, des certifications payantes.
 </indepth>'''
 
+TABLEAU_SPECTRE = r'''| r: | c: | r: | X: | l: |
+| de | | à | Désignation | Abr. |
+| $\qty{30}{\kilo\hertz}$ | - | $\qty{300}{\kilo\hertz}$ | Low Frequency | LF |
+| | | | (ondes longues) | (LW) |
+| $\qty{300}{\kilo\hertz}$ | - | $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF |
+| | | | (ondes moyennes) | (MW) |
+| $\qty{3}{\mega\hertz}$ | - | $\qty{30}{\mega\hertz}$ | *High Frequency* | *HF* |
+| | | | Short Wave | SW |
+| | | | (ondes courtes) | (KW) |
+| $\qty{30}{\mega\hertz}$ | - | $\qty{300}{\mega\hertz}$ | *Very High Frequency* | *VHF* |
+| | | | (ondes ultra-courtes) | (UKW) |
+| $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
+| | | | (ondes décimétriques) | |
+| $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |
+| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF |
+'''
+TABLEAU_SPECTRE_FR = '''| l: Domaine | l: Fréquences | l: Longueurs d'onde |
+| LF | 30 à 300 kHz | kilométriques |
+| MF | 300 à 3000 kHz | hectométriques |
+| *HF* | 3 à 30 MHz | décamétriques |
+| *VHF* | 30 à 300 MHz | métriques |
+| *UHF* | 300 à 3000 MHz | décimétriques |
+| SHF | 3 à 30 GHz | centimétriques |
+| EHF | 30 à 300 GHz | millimétriques |
+'''
+
 CHAPITRES = [
     {
         'titre': 'Électricité de base',
@@ -42,6 +68,14 @@ CHAPITRES = [
                    'reihe_parallel_widerstandsnetz_2', 'spannungsteiler_1',
                    'spannungsteiler_2', 'brueckenschaltung', 'spannungsquelle',
                    'innenwiderstand'],
+    },
+    {
+        'titre': 'Courant alternatif et ondes',
+        'icone': 'graphic_eq',
+        'lecons': ['sinusschwingung', 'frequenz', 'amplitude_periode',
+                   'spitze_effektiv_wert', 'wechselstrom_leistung',
+                   'nicht_sinus_signale', 'funkwellen', 'wellenlaenge',
+                   'wellenlaenge_2', 'frequenzspektrum'],
     },
 ]
 
@@ -1222,6 +1256,521 @@ La méthode est toujours la même : résistance totale, puis courant total, puis
             'courant : très grande.',
             r'Puissance maximale dans la charge : $R_L = R_i$, avec un '
             r'rendement de 50 %.',
+        ],
+    },
+    'sinusschwingung': {
+        'niveau': 'N', 'duree': 6,
+        'titre': 'La tension alternative',
+        'objectif': 'Distinguer tension continue et tension alternative, et '
+                    'reconnaître les formes de signaux.',
+        'etapes': ['Une tension qui change de sens', 'Les formes de signaux'],
+        'remplacer': [
+            ["Nous l'avons appris : les oscillations électriques sont des "
+             "tensions alternatives qui prennent tour à tour une polarité "
+             "positive et négative.",
+             "Une pile garde toujours le même pôle plus et le même pôle moins : "
+             "elle fournit une *tension continue*. Il existe aussi des sources "
+             "de tension dont les pôles oscillent en permanence entre tension "
+             "positive et négative, par exemple les centrales du réseau "
+             "électrique public. La prise domestique fournit donc une *tension "
+             "alternative*.\n\n"
+             "Les oscillations électriques sont des tensions alternatives qui "
+             "prennent tour à tour une polarité positive et négative."],
+        ],
+        'figures': {
+            '725': "Tension du secteur au cours du temps : une sinusoïde entre "
+                   "plus et moins 325 volts, qui se répète toutes les 0,02 "
+                   "seconde. La valeur efficace de 230 volts est en pointillés.",
+            '505': "Signal rectangulaire : la tension saute d'une valeur "
+                   "positive à une valeur négative.",
+            '504': "Signal triangulaire : la tension monte puis descend en "
+                   "ligne droite.",
+            '506': "Signal en dents de scie : la tension monte en ligne droite "
+                   "puis retombe d'un coup.",
+        },
+        'corriges': {
+            'NB401': 'La sinusoïde se reconnaît à son tracé arrondi en forme de '
+                     'vague, qui passe en douceur du positif au négatif.',
+        },
+        'essentiel': [
+            'Tension continue : les pôles plus et moins ne changent pas.',
+            'Tension alternative : la polarité s\'inverse sans arrêt.',
+            'Formes courantes : sinusoïdale, rectangulaire (ou carrée), '
+            'triangulaire, en dents de scie.',
+        ],
+    },
+    'frequenz': {
+        'niveau': 'N', 'duree': 8,
+        'titre': 'La fréquence',
+        'objectif': 'Comprendre le hertz et passer du hertz au mégahertz.',
+        'etapes': ['Compter les oscillations', 'Les grandes fréquences',
+                   "L'oscillateur", 'Mesurer une fréquence'],
+        'remplacer': [
+            [r'$$\qty{1}{\hertz} = \frac{1}{\unit{\second}}$$',
+             r'$\qty{1}{\hertz} = \frac{1}{\unit{\second}}$'],
+            [r'« $\unit{\mega\,}$ »', '« M »'],
+            [r"Dans la classe d'entrée N du radioamateurisme, on peut par "
+             r"exemple utiliser les fréquences de $\num{28}$ à "
+             r"$\qty{29,7}{\mega\hertz}$, de $\num{144}$ à "
+             r"$\qty{146}{\mega\hertz}$ ainsi que de $\qty{430}{\mega\hertz}$ à "
+             r"$\qty{440}{\mega\hertz}$. Les classes E et A ajoutent d'autres "
+             r"bandes de fréquences.", ''],
+            ['[question:VD723]\n', ''],
+        ],
+        'figures': {
+            '150': "Fréquencemètre de table dont l'afficheur vert indique "
+                   "029.6000, soit 29,6 mégahertz.",
+        },
+        'corriges': {
+            'NA206': 'Un hertz correspond à une oscillation par seconde.',
+            'NA207': 'Compter des oscillations par seconde revient à diviser '
+                     'par un temps.',
+            'NA212': '« Méga » vaut un million : 144 000 000 Hz = 144 MHz.',
+            'ND201': "Le mot vient du latin « oscillare », se balancer : "
+                     "l'oscillateur produit une oscillation électrique.",
+            'NI301': 'Il compte les oscillations pendant un temps connu et '
+                     'affiche le résultat en hertz.',
+        },
+        'essentiel': [
+            'La fréquence est le nombre d\'oscillations par seconde. Elle se '
+            'mesure en hertz (Hz).',
+            '1 kHz = 1000 Hz, 1 MHz = 1000 kHz, 1 GHz = 1000 MHz.',
+            'L\'oscillateur produit les oscillations, le fréquencemètre mesure '
+            'leur fréquence.',
+        ],
+    },
+    'amplitude_periode': {
+        'niveau': 'N', 'duree': 9,
+        'titre': 'Amplitude et période',
+        'objectif': 'Lire l\'amplitude et la période d\'un signal, et passer de '
+                    'la période à la fréquence.',
+        'etapes': ["L'amplitude", 'La période'],
+        'remplacer': [
+            ['[include:applet_sinus_amplitude_und_periode]\n', ''],
+        ],
+        'figures': {
+            '726': "Sinusoïde. L'amplitude est la distance entre la ligne du "
+                   "zéro et le sommet de la courbe.",
+            '727': "Sinusoïde. Les alternances positives, au-dessus de zéro, "
+                   "sont en rouge. Les négatives, en dessous, sont en bleu.",
+            '728': "Sinusoïde. Une période couvre une alternance positive et "
+                   "l'alternance négative qui la suit.",
+        },
+        'corriges': {
+            'NB404': "Le repère va de la ligne du zéro au point le plus haut : "
+                     "c'est l'amplitude.",
+            'NB405': "Le repère couvre une oscillation complète sur l'axe du "
+                     "temps : c'est la période.",
+            'NA213': 'Une période par seconde donne 1 Hz : 145 000 000 périodes '
+                     'par seconde donnent 145 MHz.',
+        },
+        'ajouter': [('De la période à la fréquence', r"""
+Plus une période est courte, plus il y en a dans une seconde. La fréquence $f$ est donc l'inverse de la période $T$ :
+
+$f = \dfrac{1}{T}$
+
+De la même façon, la période est l'inverse de la fréquence :
+
+$T = \dfrac{1}{f}$
+
+Sur le réseau électrique, la fréquence est de $\qty{50}{\hertz}$. La période vaut donc :
+
+$T = \dfrac{1}{50} = \qty{0,02}{\second} = \qty{20}{\milli\second}$
+
+<tip>
+Deux repères évitent bien des erreurs : une période de 1 ms donne 1 kHz, et une période de 1 µs donne 1 MHz.
+</tip>
+"""), ("S'entraîner pour l'examen français", """
+[question:T4-007]
+[question:T4-008]
+[question:T4-009]
+[question:T4-001]
+[question:T4-013]
+[question:T4-014]
+""")],
+        'essentiel': [
+            'L\'amplitude va de la ligne du zéro au sommet.',
+            'La période est la durée d\'une oscillation complète.',
+            r'$f = \dfrac{1}{T}$ et $T = \dfrac{1}{f}$',
+        ],
+    },
+    'spitze_effektiv_wert': {
+        'niveau': 'E', 'duree': 14,
+        'titre': 'Valeur de crête et valeur efficace',
+        'objectif': 'Passer de la valeur de crête à la valeur efficace, et '
+                    'inversement.',
+        'etapes': ['Trois valeurs à connaître', 'La valeur de crête',
+                   'La valeur efficace', 'Retour sur la puissance'],
+        'remplacer': [
+            ["correspond à l'amplitude, que nous avons déjà découverte en "
+             "classe N (cf. figure [ref:e_wechselspannung_kenngroessen])",
+             "correspond à l'amplitude, que nous avons déjà découverte"],
+            [" (voir figure [ref:e_wechselspannung_kenngroessen])", ""],
+            [r"$U_{eff} = \frac{\hat{U}}{\sqrt{2}}$ ou $\hat{U} = U_{eff} "
+             r"\cdot \sqrt{2}$",
+             r"$U_\text{eff} = \frac{\hat{U}}{\sqrt{2}}$" "\n\nou\n\n"
+             r"$\hat{U} = U_\text{eff} \cdot \sqrt{2}$"],
+            [r"$U_\text{SS} = 2\cdot \hat{U}$.",
+             r"$U_\text{SS} = 2\cdot \hat{U}$" "\n\n<france>\nLa valeur crête à "
+             "crête se note souvent $U_\\text{CC}$ en français. La notation "
+             "$U_\\text{SS}$ des figures vient de l'allemand.\n</france>"],
+            [r"$\hat{U} = \qty{230}{\volt} \cdot \sqrt{2} \approx "
+             r"\qty{325}{\volt}$.",
+             r"$\hat{U} = \qty{230}{\volt} \cdot \sqrt{2} \approx "
+             r"\qty{325}{\volt}$"],
+            ["""<indepth>
+La démonstration exacte de cette formule fait appel au calcul intégral et dépasse les connaissances requises pour l'examen radioamateur. Qui est familier du calcul intégral et que cela intéresse pourra en lire la démonstration ici : [Wikipedia](https://50ohm.de/ew)
+</indepth>
+""", ""],
+        ],
+        'figures': {
+            '834': "Une période de sinusoïde. La valeur de crête va de zéro au "
+                   "sommet, la valeur efficace est un peu plus petite, la "
+                   "valeur crête à crête va du creux au sommet.",
+            '198': "Deux condensateurs électrolytiques à fils, marqués 16 volts "
+                   "et 25 volts.",
+        },
+        'corriges': {
+            'EB406': "On compte les carreaux entre le point le plus bas et le "
+                     "point le plus haut, puis on multiplie par la valeur d'un "
+                     "carreau.",
+            'EB407': "On mesure du point le plus bas au point le plus haut. "
+                     "C'est le double de la valeur de crête.",
+            'EB401': r"$230 \cdot \sqrt{2} \approx 325$, soit "
+                     r"$\qty{325}{\volt}$.",
+            'EB402': r"C'est le double de la valeur de crête : environ "
+                     r"$\qty{651}{\volt}$.",
+            'EB403': r"Valeur de crête : $12 \cdot \sqrt{2} \approx 17$, soit "
+                     r"$\qty{17}{\volt}$. Crête à crête : le double, "
+                     r"$\qty{34}{\volt}$.",
+            'EB404': r"$\dfrac{12}{\sqrt{2}} \approx 8,5$, soit "
+                     r"$\qty{8,5}{\volt}$.",
+            'EB405': r"La valeur efficace vaut environ 0,7 fois la valeur de "
+                     r"crête. Le signe ne change rien à la puissance dissipée.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français", """
+[question:T4-002]
+[question:T4-004]
+[question:T4-005]
+[question:T4-012]
+[question:T4-026]
+[question:T4-030]
+""")],
+        'essentiel': [
+            'Valeur de crête : de zéro au sommet. Crête à crête : le double.',
+            r'$U_\text{eff} = \dfrac{\hat{U}}{\sqrt{2}} \approx 0,7 \cdot '
+            r'\hat{U}$, pour une sinusoïde seulement.',
+            'La valeur efficace échauffe une résistance comme une tension '
+            'continue de même valeur.',
+            'Le secteur : 230 V efficaces, 325 V de crête.',
+        ],
+    },
+    'wechselstrom_leistung': {
+        'niveau': 'A', 'duree': 9,
+        'titre': 'La puissance en alternatif',
+        'objectif': 'Calculer une puissance à partir de valeurs efficaces ou de '
+                    'valeurs de crête.',
+        'etapes': ['Partir des valeurs efficaces', 'Avec les valeurs de crête',
+                   'Mesurer une valeur efficace'],
+        'couper': ['Pour les signaux sinusoïdaux, on a cependant',
+                   'Dans le domaine du radioamateurisme, nous'],
+        'remplacer': [
+            ["Il en résulte pour le calcul de la puissance\n"
+             r"$P_\text{alt} = U_\text{eff} \cdot I_\text{eff} = "
+             r"\dfrac{{U_\text{eff}}^2}{R} = I_\text{eff}^2 \cdot R$",
+             "Il en résulte pour le calcul de la puissance :\n\n"
+             r"$P = U_\text{eff} \cdot I_\text{eff} = "
+             r"\dfrac{U_\text{eff}^2}{R} = I_\text{eff}^2 \cdot R$"],
+            ["\n" r"$I_\text{eff} = \dfrac {\hat{I}}",
+             "\n\n" r"$I_\text{eff} = \dfrac {\hat{I}}"],
+            [r"P_\text{alt} &=", "P &="],
+            ["C'est pourquoi, dans le domaine du radioamateurisme, on utilise "
+             "souvent ce qu'on appelle un *thermoconvertisseur* "
+             "(Thermoumformer).",
+             "C'est pourquoi on utilise souvent ce qu'on appelle un "
+             "*thermoconvertisseur*."],
+            ["L'échauffement est donc proportionnel à l'intensité du courant. "
+             "Le", "L'échauffement renseigne donc sur l'intensité du courant. "
+             "Le"],
+        ],
+        'figures': {
+            '834': "Une période de sinusoïde avec la valeur de crête, la valeur "
+                   "efficace et la valeur crête à crête.",
+        },
+        'corriges': {
+            'AB301': r"$P = \dfrac{0,5^2 \cdot 20}{2} = \dfrac{5}{2} = 2,5$, "
+                     r"soit $\qty{2,5}{\watt}$.",
+            'AI105': "Il mesure l'échauffement, donc la valeur efficace, quelle "
+                     "que soit la forme du signal.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français", """
+[question:T4-024]
+[question:T4-025]
+[question:T8-025]
+""")],
+        'essentiel': [
+            'Les formules de puissance s\'emploient avec les valeurs efficaces.',
+            r'Avec les valeurs de crête : $P = \dfrac{\hat{U} \cdot \hat{I}}{2} '
+            r'= \dfrac{\hat{U}^2}{2 \cdot R}$',
+        ],
+    },
+    'nicht_sinus_signale': {
+        'niveau': 'A', 'duree': 14,
+        'titre': 'Les harmoniques',
+        'objectif': 'Calculer la fréquence d\'une harmonique et savoir comment '
+                    'les mettre en évidence.',
+        'etapes': ['Fondamentale et harmoniques', 'Vérifier le vocabulaire',
+                   'Calculer une harmonique', 'Voir les harmoniques'],
+        'couper': ["[question:AB403]", "Si la fréquence fondamentale d'un",
+                   "Même lorsqu'un signal apparaît"],
+        'remplacer': [
+            ["| l: Multiple de la fréquence fondamentale | l: Harmonique | "
+             "l: Harmonique supérieure |",
+             "| l: Fréquence | l: Harmonique | l: Harm. sup. |"],
+            ["| $f_0$ | 1 | ~ |", "| $f_0$ | 1 | aucune |"],
+            ["onde fondamentale, également appelée 1re harmonique",
+             "onde fondamentale*, également appelée *1re harmonique"],
+            ["""[include:applet_rectangle]
+
+Aux points de discontinuité, l'approximation de Fourier présente ce qu'on appelle le *phénomène de Gibbs* : même avec un très grand nombre d'harmoniques, il subsiste un léger dépassement au-dessus et en dessous du signal.
+""", ""],
+            # Une dent de scie contient tous les rangs, pas seulement les pairs.
+            ["Les signaux en dents de scie contiennent principalement des "
+             "harmoniques de rang pair, c'est-à-dire des harmoniques "
+             "supérieures de rang impair.",
+             "Les signaux en dents de scie contiennent toutes les harmoniques, "
+             "de rang pair comme de rang impair."],
+            [" (c'est-à-dire d'harmoniques de l'onde fondamentale)", ""],
+            [" (frequency domain)", ""],
+        ],
+        'figures': {
+            '869': "Spectre : une raie à la fréquence fondamentale f0, puis des "
+                   "raies de plus en plus petites à 2, 3 et 4 fois f0.",
+        },
+        'corriges': {
+            'AB403': "Tout signal périodique qui n'est pas une sinusoïde "
+                     "contient une fondamentale et des multiples entiers de sa "
+                     "fréquence.",
+            'AB401': "La 1re harmonique est la fondamentale elle-même, la 2e "
+                     "est au double de sa fréquence, et ainsi de suite.",
+            'AB402': "Le rang d'une harmonique supérieure est décalé de un : "
+                     "la 3e harmonique supérieure est à 4 fois la fréquence "
+                     "fondamentale.",
+            'AJ201': r"$2 \cdot 3,730 = 7,460$, soit "
+                     r"$\qty{7,460}{\mega\hertz}$.",
+            'AJ205': r"La première harmonique impaire est la fondamentale. La "
+                     r"deuxième est donc la 3e harmonique : "
+                     r"$3 \cdot 144,690 = 434,070$, soit "
+                     r"$\qty{434,070}{\mega\hertz}$.",
+            'AJ202': r"$3 \cdot 7,050 = 21,150$, soit "
+                     r"$\qty{21,150}{\mega\hertz}$.",
+            'AJ206': r"Seuls des multiples entiers conviennent : "
+                     r"$3 \cdot 144,3 = 432,9$ et $9 \cdot 144,3 = 1298,7$.",
+            'AI615': "Il affiche chaque fréquence présente dans le signal, avec "
+                     "son niveau.",
+            'AI614': "Il affiche une raie par harmonique : sa hauteur donne "
+                     "l'amplitude.",
+        },
+        'ajouter': [("S'entraîner pour l'examen français", """
+<france>
+Dans les questions françaises, l'harmonique de rang 3 est à trois fois la fréquence fondamentale. On n'y compte pas en « harmoniques supérieures ».
+</france>
+
+[question:T4-020]
+[question:T4-021]
+[question:T4-022]
+""")],
+        'essentiel': [
+            'Un signal périodique non sinusoïdal contient une fondamentale et '
+            'des harmoniques.',
+            r'Harmonique de rang $N$ : $f_N = N \cdot f_0$',
+            'Un signal carré symétrique ne contient que des harmoniques '
+            'impaires.',
+            'L\'analyseur de spectre montre et mesure les harmoniques.',
+        ],
+    },
+    'funkwellen': {
+        'niveau': 'N', 'duree': 6,
+        'titre': 'Les ondes radio',
+        'objectif': 'Connaître la vitesse des ondes radio et lire une onde sur '
+                    'un dessin.',
+        'etapes': ["De l'antenne à l'onde", 'Représenter une onde'],
+        'remplacer': [
+            ["on y trouve $t$ pour le temps (latin tempus), tandis que sur un "
+             "instantané, on y trouve « lieu » (Ort).",
+             "on y trouve $t$ pour le temps, tandis que sur un instantané, on y "
+             "trouve une distance."],
+        ],
+        'figures': {},
+        'corriges': {
+            'NB301': "C'est la vitesse de la lumière, car les ondes radio sont "
+                     "aussi des ondes électromagnétiques.",
+            'NB402': "Le repère va de la ligne du zéro à une crête : c'est "
+                     "l'amplitude.",
+        },
+        'essentiel': [
+            'Les ondes radio et la lumière sont des ondes électromagnétiques.',
+            'Vitesse dans l\'espace libre : environ 300 000 km/s.',
+            'Oscillogramme : la tension selon le temps. Instantané : le champ '
+            'selon la distance.',
+        ],
+    },
+    'wellenlaenge': {
+        'niveau': 'N', 'duree': 10,
+        'titre': "La longueur d'onde",
+        'objectif': "Passer de la fréquence à la longueur d'onde, et "
+                    "inversement.",
+        'etapes': ["D'une crête à la suivante", 'Le lien avec la fréquence',
+                   'Un exemple de calcul', 'Les bandes'],
+        'couper': ["La relation entre la fréquence et la longueur d'onde",
+                   'Si nous voulons par exemple calculer'],
+        'remplacer': [
+            [r"\quad\quad\quad \lambda[", "$\n\n" r"$\lambda["],
+            ["Ces deux formules figurent aussi dans le formulaire mis à "
+             "disposition comme aide lors de l'examen.\n", ""],
+            [r"\dfrac{300}{\qty{145,3}{\mega\hertz}}", r"\dfrac{300}{145,3}"],
+            [r"\dfrac{300}{\qty{2,06}{\meter}} \approx \qty{145,3}",
+             r"\dfrac{300}{2,06} \approx \qty{145,6}"],
+            ["nous l'insérons dans la deuxième formule et résolvons",
+             "nous l'insérons dans la deuxième formule"],
+            ["nous retrouvons la fréquence de départ :",
+             "nous retrouvons à peu près la fréquence de départ. L'écart vient "
+             "de l'arrondi :"],
+            ['[include:applet_lambda_und_f]\n', ''],
+            ["les trois bandes radioamateur utilisables par les radioamateurs "
+             "de toutes les classes",
+             "trois bandes très utilisées par les radioamateurs"],
+            ["Les trois bandes radioamateur ouvertes à toutes les classes",
+             "Trois bandes radioamateur"],
+            [r"$\qtyrange{28}{29,7}{\mega\hertz}$", "28 à 29,7 MHz"],
+            [r"$\qtyrange{10,7}{10,1}{\meter}$", "10,7 à 10,1 m"],
+            [r"$\qtyrange{144}{146}{\mega\hertz}$", "144 à 146 MHz"],
+            [r"$\qtyrange{2,08}{2,05}{\meter}$", "2,08 à 2,05 m"],
+            [r"$\qtyrange{430}{440}{\mega\hertz}$", "430 à 440 MHz"],
+            [r"$\qtyrange{70}{68}{\centi\meter}$", "70 à 68 cm"],
+            [r"| bande des $\qty{10}{\meter}$ |", "| 10 m |"],
+            [r"| bande des $\qty{2}{\meter}$ |", "| 2 m |"],
+            [r"| bande des $\qty{70}{\centi\meter}$ |", "| 70 cm |"],
+        ],
+        'figures': {},
+        'corriges': {
+            'NB403': "Le repère va d'une crête à la suivante : c'est la longueur "
+                     "d'onde.",
+            'NA205': "C'est une distance. Elle s'exprime donc en mètres.",
+            'NB302': r"$\dfrac{300}{2,08} \approx 144$, soit "
+                     r"$\qty{144}{\mega\hertz}$.",
+            'NB303': r"$\dfrac{300}{433,5} \approx 0,69$, soit "
+                     r"$\qty{0,69}{\meter}$.",
+        },
+        'essentiel': [
+            'La longueur d\'onde est la distance entre deux crêtes.',
+            r'$\lambda = \dfrac{300}{f}$ et $f = \dfrac{300}{\lambda}$, avec '
+            r'$f$ en MHz et $\lambda$ en mètres.',
+            'Plus la fréquence est grande, plus la longueur d\'onde est petite.',
+        ],
+    },
+    'wellenlaenge_2': {
+        'niveau': 'E', 'duree': 9,
+        'titre': "Calculs de longueur d'onde",
+        'objectif': "Calculer vite une fréquence ou une longueur d'onde.",
+        'etapes': ['La formule', 'Trouver la fréquence',
+                   "Trouver la longueur d'onde"],
+        'couper': ['Pour les questions suivantes, nous réarrangeons'],
+        'corriges_suivants': ['EB314', 'EB315', 'EB316', 'EB311', 'EB312',
+                              'EB313'],
+        'partout': [["d'avoir bien en tête les attributions de fréquences du "
+                     "service radioamateur", "de bien connaître les bandes "
+                     "radioamateur"]],
+        'remplacer': [
+            ["Dans la section sur la « transformation des formules », nous "
+             "avons déjà vu comment la relation", "La relation"],
+            [r"$c_0$" "\n", "$c_0$ s'écrit :\n"],
+            ["ou, sous forme d'équation aux grandeurs adaptée,",
+             "ou, avec la fréquence en mégahertz et la longueur d'onde en "
+             "mètres :"],
+            ["peut être réarrangée au choix pour isoler la fréquence ou la "
+             "longueur d'onde.",
+             "Elle permet de trouver aussi bien la fréquence que la longueur "
+             "d'onde."],
+            ["Essaie toujours d'abord de trouver la solution par toi-même.",
+             "Essayez toujours d'abord de trouver la solution par vous-même."],
+            ["Les premières questions consistent à déterminer la fréquence pour "
+             "une longueur d'onde donnée. Dans la première question, la "
+             "longueur d'onde indiquée est", "La longueur d'onde indiquée est"],
+            [r"s'étend de $\qtyrange{3,5}{3,8}{\mega\hertz}$. Les réponses "
+             r"proposées se situent toutes dans cette plage, si bien que nous "
+             r"devons recourir à la calculatrice :",
+             "s'étend de 3,5 à 3,8 MHz. Les réponses proposées se situent toutes "
+             "dans cette plage, si bien qu'il faut faire le calcul :"],
+            ["Le résultat se calcule avec la calculatrice — ou même de tête.",
+             "Le résultat se calcule même de tête."],
+            ["Lorsque tu insères", "Lorsque vous insérez"],
+            ["veille toujours", "veillez toujours"],
+            [r"puisque $\qty{1}{\giga\hertz} = 1000 {\mega\hertz}$",
+             r"puisque $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$"],
+            [r"va en effet de $\qtyrange{1,8}{2}{\mega\hertz}$",
+             "va en effet de 1,8 à 2 MHz"],
+            [r"s'étend de $\qtyrange{21}{21,45}{\mega\hertz}$",
+             "s'étend de 21 à 21,45 MHz"],
+            [" (avec l'équation aux grandeurs adaptée)", ""],
+            [r"s'étend de $\qtyrange{28}{29,5}{\mega\hertz}$",
+             "s'étend de 28 à 29,7 MHz"],
+        ],
+        'figures': {},
+        'essentiel': [
+            'Mettre d\'abord la fréquence en MHz et la longueur d\'onde en '
+            'mètres.',
+            'Diviser 300 par la valeur connue.',
+            'Le nom de la bande donne un ordre de grandeur pour vérifier.',
+        ],
+    },
+    'frequenzspektrum': {
+        'niveau': 'N', 'duree': 8,
+        'titre': 'Les domaines de fréquences',
+        'objectif': 'Associer HF, VHF et UHF à leurs fréquences et à leurs '
+                    'bandes.',
+        'etapes': ['Le spectre', 'Les domaines radio', 'Où sont les bandes ?'],
+        'couper': ['Pour les questions suivantes, il faut savoir associer'],
+        'remplacer': [
+            [r"La plage de fréquences des ondes électromagnétiques est très "
+             r"vaste (figure [ref:n_frequenzspektrum]). Seule",
+             "La plage de fréquences des ondes électromagnétiques est très "
+             "vaste. Seule"],
+            ["[picture:847:n_frequenzspektrum:Spectre des ondes "
+             "électromagnétiques]",
+             "Les ondes radio sont de la même famille que la lumière ou les "
+             "rayons X. Seule leur fréquence change.\n\n"
+             "[picture:847:n_frequenzspektrum:Spectre des ondes "
+             "électromagnétiques]"],
+            [TABLEAU_SPECTRE, TABLEAU_SPECTRE_FR],
+            ["Pour l'examen, il faut savoir associer",
+             "Il faut surtout savoir associer"],
+            ["les trois bandes sur lesquelles la classe N peut émettre",
+             "trois bandes radioamateur"],
+        ],
+        'figures': {
+            '847': "Échelle des ondes, des plus longues aux plus courtes : "
+                   "courants alternatifs, ondes radio, micro-ondes, térahertz, "
+                   "infrarouge, lumière, ultraviolet, rayons X, rayons gamma, "
+                   "rayonnement cosmique.",
+        },
+        'corriges': {
+            'BC104': 'De 3 à 30 MHz, les longueurs d\'onde vont de 100 m à 10 m : '
+                     'des ondes décamétriques.',
+            'BC105': 'De 30 à 300 MHz, les longueurs d\'onde vont de 10 m à 1 m : '
+                     'des ondes métriques.',
+            'BC106': 'De 300 à 3000 MHz, les longueurs d\'onde vont de 1 m à '
+                     '10 cm : des ondes décimétriques.',
+            'BC101': 'La bande des 10 m commence à 28 MHz, donc juste en dessous '
+                     'de 30 MHz : HF.',
+            'BC102': 'La bande des 2 m va de 144 à 146 MHz : VHF.',
+            'BC103': 'La bande des 70 cm va de 430 à 440 MHz : UHF.',
+        },
+        'essentiel': [
+            'HF : de 3 à 30 MHz. VHF : de 30 à 300 MHz. UHF : de 300 à '
+            '3000 MHz.',
+            'Chaque domaine finit à dix fois la fréquence où il commence.',
+            '10 m est en HF, 2 m en VHF et 70 cm en UHF.',
         ],
     },
 }

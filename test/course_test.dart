@@ -7,6 +7,7 @@ import 'package:hive_ce/hive.dart';
 import 'package:fuenfzigohm/course/course.dart';
 import 'package:fuenfzigohm/custom_libs/database.dart';
 import 'package:fuenfzigohm/learning_state/learning_state_repository.dart';
+import 'package:fuenfzigohm/screens/course.dart';
 import 'package:fuenfzigohm/screens/lesson.dart';
 import 'package:fuenfzigohm/widgets/course_blocks.dart';
 import 'package:fuenfzigohm/widgets/course_question.dart';
@@ -109,6 +110,27 @@ void main() {
     expect(find.textContaining('1 bonne réponse sur 1'), findsOneWidget);
     await tester.tap(find.byType(FilledButton));
     expect(CourseProgress(settings).isDone(lesson.id), isTrue);
+  });
+
+  testWidgets('les chapitres du sommaire se déplient et se replient',
+      (tester) async {
+    await tester.binding.setSurfaceSize(const Size(320, 6000));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    await tester.runAsync(() async {
+      await tester.pumpWidget(app(const CoursePage()));
+      await Future<void>.delayed(const Duration(milliseconds: 500));
+    });
+    await tester.pumpAndSettle();
+    final chapter = course.chapters.last;
+    final header = find.byKey(ValueKey('chapitre-${chapter.title}'));
+    final lesson = find.text(chapter.lessons.first.title);
+    expect(lesson, findsNothing);
+    await tester.tap(header);
+    await tester.pumpAndSettle();
+    expect(lesson, findsOneWidget);
+    await tester.tap(header);
+    await tester.pumpAndSettle();
+    expect(lesson, findsNothing);
   });
 
   testWidgets('chaque leçon s’affiche et se corrige sans débordement',
