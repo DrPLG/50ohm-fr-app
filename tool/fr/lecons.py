@@ -27,6 +27,7 @@ from lecons_lignes import LECONS as LIGNES
 from lecons_mesures import LECONS as MESURES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_numerique import LECONS as NUMERIQUE
+from lecons_reglementation import LECONS as REGLEMENTATION
 from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_perturbations import LECONS as PERTURBATIONS
 from lecons_propagation import LECONS as PROPAGATION
@@ -103,7 +104,8 @@ CHAPITRES = [
                    'spitze_effektiv_wert', 'signaux_entrainement',
                    'wechselstrom_leistung',
                    'nicht_sinus_signale', 'funkwellen', 'wellenlaenge',
-                   'wellenlaenge_2', 'frequenzspektrum'],
+                   'wellenlaenge_2', 'frequenzspektrum',
+                   'gammes_entrainement'],
     },
     {
         'titre': 'Condensateurs, bobines et transformateurs',
@@ -156,7 +158,8 @@ CHAPITRES = [
                    'verstaerker_klasse', 'verstaerker_klasse_2',
                    'leistungsvertaerker', 'leistungsvertaerker_2',
                    'leistungsvertaerker_3', 'verstaerker_eigenschwingung',
-                   'daempfungsglieder', 'operationsverstaerker'],
+                   'daempfungsglieder', 'operationsverstaerker',
+                   'db_entrainement'],
     },
     {
         'titre': 'Modulations',
@@ -209,7 +212,8 @@ CHAPITRES = [
                    'elektrische_verlaengerung_verkuerzung', 'traps',
                    'yagi_uda_2', 'yagi_uda_3', 'parabolspiegel_1',
                    'parbolspiegel_2', 'antennenformen_choix', 'standortwahl',
-                   'nvis'],
+                   'nvis', 'antennes_entrainement_1',
+                   'antennes_entrainement_2'],
     },
     {
         'titre': 'Rayonnement et puissance',
@@ -291,6 +295,25 @@ CHAPITRES = [
                    'anti_alias_rekonstruktionsfilter', 'dac_adc',
                    'portes_logiques', 'fourier_transformation', 'psk', 'afsk',
                    'symbolumschaltung_bandbreite', 'digital_voice'],
+    },
+    {
+        'titre': 'Réglementation',
+        'icone': 'gavel',
+        'lecons': ['reg_textes', 'reg_service', 'reg_contenu', 'reg_examen',
+                   'reg_droit_emettre', 'reg_exploiter', 'reg_sanctions',
+                   'reg_etranger'],
+    },
+    {
+        'titre': 'Indicatifs',
+        'icone': 'assignment_ind',
+        'lecons': ['ind_lire', 'ind_territoires', 'ind_ajouts',
+                   'ind_speciaux', 'ind_europe', 'ind_monde'],
+    },
+    {
+        'titre': 'Bandes et puissances',
+        'icone': 'tune',
+        'lecons': ['bandes_regions', 'bandes_statuts', 'bandes_hf',
+                   'bandes_vhf', 'bandes_puissances', 'bandes_largeur'],
     },
 ]
 
@@ -2008,5 +2031,6 @@ LECONS.update(SECURITE)
 LECONS.update(MESURES)
 LECONS.update(NUMERIQUE)
 LECONS.update(COMPLEMENTS)
+LECONS.update(REGLEMENTATION)
 for _lecon, _etapes in AJOUTS.items():
     LECONS[_lecon]['ajouter'] = LECONS[_lecon].get('ajouter', []) + _etapes

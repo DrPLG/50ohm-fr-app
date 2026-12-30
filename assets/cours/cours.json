@@ -14514,6 +14514,199 @@
        }
       ]
      ]
+    },
+    {
+     "id": "gammes_entrainement",
+     "titre": "S'entraîner : les gammes d'ondes",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Retrouver une gamme à partir de sa fréquence, de sa longueur d'onde ou de son nom."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un seul tableau à retenir",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Chaque gamme va de 3 à 30, ou de 30 à 300. La longueur d'onde lui donne son nom français."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les gammes utiles",
+         "entete": [
+          [
+           {
+            "t": "Gamme"
+           }
+          ],
+          [
+           {
+            "t": "Fréquences"
+           }
+          ],
+          [
+           {
+            "t": "Ondes"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "MF"
+            }
+           ],
+           [
+            {
+             "t": "300 kHz à 3 MHz"
+            }
+           ],
+           [
+            {
+             "t": "hectométriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "HF"
+            }
+           ],
+           [
+            {
+             "t": "3 à 30 MHz"
+            }
+           ],
+           [
+            {
+             "t": "décamétriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "VHF"
+            }
+           ],
+           [
+            {
+             "t": "30 à 300 MHz"
+            }
+           ],
+           [
+            {
+             "t": "métriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "UHF"
+            }
+           ],
+           [
+            {
+             "t": "300 MHz à 3 GHz"
+            }
+           ],
+           [
+            {
+             "t": "décimétriques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "SHF"
+            }
+           ],
+           [
+            {
+             "t": "3 à 30 GHz"
+            }
+           ],
+           [
+            {
+             "t": "centimétriques"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un seul repère suffit : la gamme HF va de 3 à 30 MHz. On passe à la suivante en multipliant par 10."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "R5-002"
+        },
+        {
+         "type": "question",
+         "id": "R5-003"
+        },
+        {
+         "type": "question",
+         "id": "R5-007"
+        },
+        {
+         "type": "question",
+         "id": "R5-004"
+        },
+        {
+         "type": "question",
+         "id": "R5-005"
+        },
+        {
+         "type": "question",
+         "id": "R5-006"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "HF : 3 à 30 MHz, de 100 à 10 m."
+       }
+      ],
+      [
+       {
+        "t": "VHF : 30 à 300 MHz, de 10 à 1 m."
+       }
+      ],
+      [
+       {
+        "t": "UHF : 300 MHz à 3 GHz, de 1 m à 10 cm."
+       }
+      ],
+      [
+       {
+        "t": "MF : ondes hectométriques. SHF : ondes centimétriques."
+       }
+      ]
+     ]
     }
    ]
   },
@@ -37386,6 +37579,219 @@
        }
       ]
      ]
+    },
+    {
+     "id": "db_entrainement",
+     "titre": "S'entraîner : dB et rendement",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Passer des décibels aux watts, et calculer un rendement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les valeurs à connaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le programme de l'examen demande de connaître ces rapports de puissance :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Décibels et rapports de puissance",
+         "entete": [
+          [
+           {
+            "t": "dB"
+           }
+          ],
+          [
+           {
+            "t": "Gain"
+           }
+          ],
+          [
+           {
+            "t": "Perte"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "0"
+            }
+           ],
+           [
+            {
+             "t": "× 1"
+            }
+           ],
+           [
+            {
+             "t": "÷ 1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "× 2"
+            }
+           ],
+           [
+            {
+             "t": "÷ 2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "6"
+            }
+           ],
+           [
+            {
+             "t": "× 4"
+            }
+           ],
+           [
+            {
+             "t": "÷ 4"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "10"
+            }
+           ],
+           [
+            {
+             "t": "× 10"
+            }
+           ],
+           [
+            {
+             "t": "÷ 10"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "20"
+            }
+           ],
+           [
+            {
+             "t": "× 100"
+            }
+           ],
+           [
+            {
+             "t": "÷ 100"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-012"
+        },
+        {
+         "type": "question",
+         "id": "R5-008"
+        },
+        {
+         "type": "question",
+         "id": "R5-009"
+        }
+       ]
+      },
+      {
+       "titre": "Des décibels aux watts",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avancez étape par étape, et calculez la puissance après chaque appareil."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-010"
+        },
+        {
+         "type": "question",
+         "id": "R5-011"
+        }
+       ]
+      },
+      {
+       "titre": "Rendement et adaptation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rendement est la puissance de sortie divisée par la puissance consommée. Il se donne en pour cent."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'adaptation, elle, compare deux résistances : celle du générateur et celle de la charge."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-013"
+        },
+        {
+         "type": "question",
+         "id": "R5-014"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "3 dB : × 2. 6 dB : × 4. 10 dB : × 10. 20 dB : × 100."
+       }
+      ],
+      [
+       {
+        "t": "Rendement : puissance de sortie divisée par puissance consommée."
+       }
+      ],
+      [
+       {
+        "t": "Puissance maximale transmise quand la charge est égale à la résistance interne."
+       }
+      ]
+     ]
     }
    ]
   },
@@ -55714,6 +56120,364 @@
       [
        {
         "t": "Un fil horizontal, à un quart d'onde de hauteur au plus."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennes_entrainement_1",
+     "titre": "S'entraîner : longueurs d'antennes",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Calculer la longueur d'un doublet ou d'une antenne quart d'onde."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Fréquence et longueur d'onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tout part de la même formule : la longueur d'onde en mètres est égale à 300 divisé par la fréquence en mégahertz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-002"
+        },
+        {
+         "type": "question",
+         "id": "R3-003"
+        }
+       ]
+      },
+      {
+       "titre": "Le doublet demi-onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "doublet",
+           "b": true
+          },
+          {
+           "t": " est l'autre nom du dipôle. Il mesure une demi-longueur d'onde. On peut donc diviser directement 150 par la fréquence en mégahertz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la question donne un coefficient de raccourcissement, multipliez le résultat par ce nombre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-004"
+        },
+        {
+         "type": "question",
+         "id": "R3-005"
+        },
+        {
+         "type": "question",
+         "id": "R3-007"
+        }
+       ]
+      },
+      {
+       "titre": "Le quart d'onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne quart d'onde est deux fois plus courte qu'un doublet : 75 divisé par la fréquence en mégahertz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-006"
+        },
+        {
+         "type": "question",
+         "id": "R3-001"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Longueur d'onde : 300 / f, avec f en MHz."
+       }
+      ],
+      [
+       {
+        "t": "Doublet demi-onde : 150 / f."
+       }
+      ],
+      [
+       {
+        "t": "Quart d'onde : 75 / f."
+       }
+      ],
+      [
+       {
+        "t": "Coefficient de raccourcissement : à multiplier à la fin."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennes_entrainement_2",
+     "titre": "S'entraîner : connaître les antennes",
+     "niveau": "N",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Réviser les impédances, les diagrammes et les types d'antennes de l'examen."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les impédances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Trois impédances sont à connaître par cœur :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les impédances théoriques",
+         "entete": [
+          [
+           {
+            "t": "Antenne"
+           }
+          ],
+          [
+           {
+            "t": "Impédance"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "doublet demi-onde"
+            }
+           ],
+           [
+            {
+             "t": "73 Ω"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "quart d'onde verticale"
+            }
+           ],
+           [
+            {
+             "t": "36 Ω"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "doublet replié"
+            }
+           ],
+           [
+            {
+             "t": "300 Ω"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-008"
+        },
+        {
+         "type": "question",
+         "id": "R3-009"
+        },
+        {
+         "type": "question",
+         "id": "R3-010"
+        },
+        {
+         "type": "question",
+         "id": "R3-011"
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne verticale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'antenne GPA, de l'anglais "
+          },
+          {
+           "t": "ground plane antenna",
+           "b": true
+          },
+          {
+           "t": ", est une verticale quart d'onde. Ses radians forment un plan de sol artificiel."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-012"
+        },
+        {
+         "type": "question",
+         "id": "R3-013"
+        }
+       ]
+      },
+      {
+       "titre": "Rayonnement et polarisation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La polarisation est la direction du champ électrique. Sur une antenne filaire, elle est parallèle au fil."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-016"
+        },
+        {
+         "type": "question",
+         "id": "R3-017"
+        },
+        {
+         "type": "question",
+         "id": "R3-018"
+        },
+        {
+         "type": "question",
+         "id": "R3-019"
+        }
+       ]
+      },
+      {
+       "titre": "Les antennes directives",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne directive concentre la puissance dans une direction."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-014"
+        },
+        {
+         "type": "question",
+         "id": "R3-024"
+        },
+        {
+         "type": "question",
+         "id": "R3-029"
+        },
+        {
+         "type": "question",
+         "id": "R3-025"
+        },
+        {
+         "type": "question",
+         "id": "R3-026"
+        }
+       ]
+      },
+      {
+       "titre": "Les trappes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une trappe, ou "
+          },
+          {
+           "t": "trap",
+           "b": true
+          },
+          {
+           "t": " en anglais, est un circuit bouchon placé dans le fil de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-027"
+        },
+        {
+         "type": "question",
+         "id": "R3-028"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "73 Ω au centre du doublet, 36 Ω pour le quart d'onde, 300 Ω pour le doublet replié."
+       }
+      ],
+      [
+       {
+        "t": "Polarisation : direction du champ électrique."
+       }
+      ],
+      [
+       {
+        "t": "Yagi : réflecteur plus long, à l'arrière ; directeurs plus courts, à l'avant."
+       }
+      ],
+      [
+       {
+        "t": "Angle d'ouverture : mesuré à −3 dB."
+       }
+      ],
+      [
+       {
+        "t": "Trappe : bobine et condensateur en parallèle, pour plusieurs bandes."
        }
       ]
      ]
@@ -78510,6 +79274,5484 @@
       [
        {
         "t": "TDMA : plusieurs liaisons se partagent une fréquence, chacune son tour."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Réglementation",
+   "icone": "gavel",
+   "lecons": [
+    {
+     "id": "reg_textes",
+     "titre": "Qui fixe les règles ?",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir quels textes et quels organismes encadrent le service d'amateur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Du monde à la France",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les ondes ne s'arrêtent pas aux frontières. Les règles sont donc fixées à trois niveaux."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Le monde.",
+            "b": true
+           },
+           {
+            "t": " L'UIT, l'Union internationale des télécommunications, publie le "
+           },
+           {
+            "t": "Règlement des radiocommunications",
+            "b": true
+           },
+           {
+            "t": ", ou RR. Il répartit les fréquences entre les services et définit le service d'amateur."
+           }
+          ],
+          [
+           {
+            "t": "L'Europe.",
+            "b": true
+           },
+           {
+            "t": " La CEPT réunit les administrations européennes des postes et télécommunications. Ses recommandations facilitent les voyages des radioamateurs et la reconnaissance des certificats."
+           }
+          ],
+          [
+           {
+            "t": "La France.",
+            "b": true
+           },
+           {
+            "t": " Des lois, des arrêtés et des décisions appliquent ces règles sur le territoire français."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les dispositions générales du Règlement des radiocommunications s'appliquent aussi aux radioamateurs. Ils doivent par exemple s'identifier et éviter les brouillages, comme les autres services."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le service d'amateur est un service de radiocommunication parmi d'autres. Les règles générales du RR, comme l'identification des stations, le concernent donc aussi."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'ARCEP et l'ANFR",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, deux organismes sont à distinguer :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "l'"
+           },
+           {
+            "t": "ARCEP",
+            "b": true
+           },
+           {
+            "t": " fixe les conditions d'utilisation des fréquences : bandes, puissances, règles de trafic ;"
+           }
+          ],
+          [
+           {
+            "t": "l'"
+           },
+           {
+            "t": "ANFR",
+            "b": true
+           },
+           {
+            "t": " organise l'examen, délivre les certificats et les indicatifs, et contrôle les stations."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ARCEP est l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse. Ses décisions sont homologuées par le ministre avant d'être appliquées."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ANFR est l'Agence nationale des fréquences. C'est à elle que vous aurez affaire : pour l'examen, pour l'indicatif, pour un déménagement ou pour un brouillage."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour ne pas les confondre : l'ARCEP écrit les règles d'utilisation, l'ANFR gère les fréquences et les personnes au quotidien."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les textes à connaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Trois textes français reviennent souvent :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "le "
+           },
+           {
+            "t": "code des postes et des communications électroniques",
+            "b": true
+           },
+           {
+            "t": ", qui contient les principes et les sanctions pénales ;"
+           }
+          ],
+          [
+           {
+            "t": "l'"
+           },
+           {
+            "t": "arrêté du 21 septembre 2000 modifié",
+            "b": true
+           },
+           {
+            "t": ", sur l'examen, le certificat et les indicatifs ;"
+           }
+          ],
+          [
+           {
+            "t": "la "
+           },
+           {
+            "t": "décision ARCEP n° 2012-1241 modifiée",
+            "b": true
+           },
+           {
+            "t": ", sur les bandes, les puissances, l'identification et le journal de bord."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'utilisation des fréquences du service d'amateur n'est pas soumise à une autorisation individuelle. Personne ne vous attribue une fréquence à votre nom. Il faut en revanche un certificat d'opérateur et un indicatif, et il faut respecter les règles communes."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les leçons de ce chapitre décrivent les textes en vigueur fin décembre 2026. En cas de doute, le site de l'ANFR et Légifrance font foi."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "UIT : règles mondiales, dans le Règlement des radiocommunications."
+       }
+      ],
+      [
+       {
+        "t": "CEPT : recommandations européennes."
+       }
+      ],
+      [
+       {
+        "t": "ARCEP : conditions d'utilisation des fréquences."
+       }
+      ],
+      [
+       {
+        "t": "ANFR : examen, certificats, indicatifs et contrôle."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reg_service",
+     "titre": "Le service d'amateur",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Connaître la définition officielle du service d'amateur et de la station d'amateur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une définition mondiale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le Règlement des radiocommunications de l'UIT définit le "
+          },
+          {
+           "t": "service d'amateur",
+           "b": true
+          },
+          {
+           "t": ". C'est un service de radiocommunication qui a trois objectifs :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "l'instruction individuelle, c'est-à-dire apprendre par soi-même ;"
+           }
+          ],
+          [
+           {
+            "t": "l'intercommunication, c'est-à-dire communiquer entre radioamateurs ;"
+           }
+          ],
+          [
+           {
+            "t": "les études techniques."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La France ne réécrit pas cette définition : elle renvoie au Règlement des radiocommunications."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La définition se trouve dans le Règlement des radiocommunications de l'UIT. L'IARU est une union d'associations de radioamateurs, sans pouvoir réglementaire."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-005"
+        },
+        {
+         "type": "question",
+         "id": "VA102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois objectifs : s'instruire, communiquer entre radioamateurs et mener des études techniques."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Personnel et sans argent",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Selon la même définition, les radioamateurs sont des personnes "
+          },
+          {
+           "t": "dûment autorisées",
+           "b": true
+          },
+          {
+           "t": ", qui s'intéressent à la technique de la radio "
+          },
+          {
+           "t": "à titre uniquement personnel et sans intérêt pécuniaire",
+           "b": true
+          },
+          {
+           "t": ". "
+          },
+          {
+           "t": "Pécuniaire",
+           "b": true
+          },
+          {
+           "t": " veut dire « qui concerne l'argent »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vous ne pouvez donc pas être payé pour transmettre un message, ni utiliser votre station pour votre commerce."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut retenir trois idées : autorisés, à titre personnel, sans intérêt pécuniaire."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-004"
+        }
+       ]
+      },
+      {
+       "titre": "Et par satellite ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le Règlement définit aussi le "
+          },
+          {
+           "t": "service d'amateur par satellite",
+           "b": true
+          },
+          {
+           "t": ". Il a les mêmes objectifs que le service d'amateur. La seule différence est qu'il utilise des stations placées sur des satellites de la Terre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les objectifs sont les mêmes. Seul le moyen change : un satellite relaie les signaux."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La station",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une "
+          },
+          {
+           "t": "station",
+           "b": true
+          },
+          {
+           "t": " se compose d'un ou plusieurs émetteurs ou récepteurs, avec les appareils accessoires nécessaires pour assurer le service en un endroit donné. L'alimentation et l'antenne en font donc partie. L'opérateur, lui, n'en fait pas partie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une "
+          },
+          {
+           "t": "station d'amateur",
+           "b": true
+          },
+          {
+           "t": " est tout simplement une station du service d'amateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les équipements auxiliaires, par exemple l'alimentation, font partie de la station. L'opérateur n'en fait pas partie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est le service qui compte. Ni l'opérateur, ni la fréquence, ni l'indicatif ne suffisent à définir une station d'amateur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Définition dans le Règlement des radiocommunications de l'UIT."
+       }
+      ],
+      [
+       {
+        "t": "Trois objectifs : instruction individuelle, intercommunication et études techniques."
+       }
+      ],
+      [
+       {
+        "t": "À titre personnel et sans intérêt pécuniaire."
+       }
+      ],
+      [
+       {
+        "t": "Service d'amateur par satellite : mêmes objectifs."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reg_contenu",
+     "titre": "Ce que l'on peut transmettre",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Savoir de quoi on peut parler, avec qui, et pourquoi le codage secret est interdit."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "De quoi parler ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les échanges entre stations d'amateur se limitent à deux sortes de sujets :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "ce qui est en rapport avec l'objet du service d'amateur : la technique, l'antenne, la propagation, les essais ;"
+           }
+          ],
+          [
+           {
+            "t": "des remarques d'un caractère purement personnel : la santé, le temps qu'il fait, les vacances."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La publicité, le commerce et la diffusion de programmes pour le public sont donc exclus."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le Règlement autorise les sujets liés à l'objet du service d'amateur et les remarques personnelles. Le contenu n'est donc pas limité à la technique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-002"
+        }
+       ]
+      },
+      {
+       "titre": "Les messages pour les autres",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une station d'amateur ne transmet pas de messages pour des "
+          },
+          {
+           "t": "tiers",
+           "b": true
+          },
+          {
+           "t": ", c'est-à-dire pour des personnes qui ne sont pas radioamateurs."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe une exception : les situations d'urgence et les secours en cas de catastrophe."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-003"
+        }
+       ]
+      },
+      {
+       "titre": "Pas de code secret",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il est interdit de coder une transmission "
+          },
+          {
+           "t": "pour en obscurcir le sens",
+           "b": true
+          },
+          {
+           "t": ". Tout le monde doit pouvoir comprendre ce qui est transmis."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le Morse, le code Q et les modes numériques restent autorisés : leurs règles sont publiques, et chacun peut les décoder. Un chiffrement avec une clé secrète est interdit."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il n'y a qu'une exception : les signaux de commande échangés entre une station terrienne de commande et une station spatiale du service d'amateur. Ils peuvent être codés, pour que personne d'autre ne prenne la main sur le satellite."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-001"
+        },
+        {
+         "type": "question",
+         "id": "VA303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Seuls les signaux de commande des satellites d'amateur peuvent être rendus incompréhensibles aux autres."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Ce que vous entendez par hasard",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, l'écoute des bandes d'amateur est libre. Mais en cherchant une station, vous pouvez tomber sur une communication privée d'un autre service."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans ce cas, le "
+          },
+          {
+           "t": "secret des correspondances",
+           "b": true
+          },
+          {
+           "t": " s'applique. Vous ne devez ni l'enregistrer, ni l'utiliser, ni en révéler le contenu, ni même révéler qu'elle existe."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-006"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sujets autorisés : l'activité d'amateur et les remarques personnelles."
+       }
+      ],
+      [
+       {
+        "t": "Messages pour des tiers : seulement en cas d'urgence ou de catastrophe."
+       }
+      ],
+      [
+       {
+        "t": "Codage secret interdit, sauf pour commander un satellite d'amateur."
+       }
+      ],
+      [
+       {
+        "t": "Communication privée entendue par hasard : ne pas l'utiliser, ne pas la révéler."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reg_examen",
+     "titre": "L'examen de l'ANFR",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Connaître le déroulement de l'examen et la façon dont il est noté."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux épreuves",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'examen comporte deux épreuves indépendantes, sous forme de questionnaires à choix multiple :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les deux épreuves",
+         "entete": [
+          [
+           {
+            "t": "Épreuve"
+           }
+          ],
+          [
+           {
+            "t": "Questions"
+           }
+          ],
+          [
+           {
+            "t": "Durée"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Réglementation"
+            }
+           ],
+           [
+            {
+             "t": "20"
+            }
+           ],
+           [
+            {
+             "t": "15 minutes"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Technique"
+            }
+           ],
+           [
+            {
+             "t": "20"
+            }
+           ],
+           [
+            {
+             "t": "30 minutes"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un candidat dont le taux d'incapacité permanente est d'au moins 70 % dispose du triple du temps. L'épreuve est alors passée sous une forme adaptée à son handicap."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-002"
+        },
+        {
+         "type": "question",
+         "id": "R8-003"
+        },
+        {
+         "type": "question",
+         "id": "R8-004"
+        },
+        {
+         "type": "question",
+         "id": "R8-010"
+        }
+       ]
+      },
+      {
+       "titre": "La note",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le barème est simple :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "une bonne réponse rapporte un point ;"
+           }
+          ],
+          [
+           {
+            "t": "une mauvaise réponse vaut zéro ;"
+           }
+          ],
+          [
+           {
+            "t": "une absence de réponse vaut zéro aussi."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une erreur ne coûte donc rien de plus qu'un oubli. Répondez à toutes les questions, même quand vous hésitez."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour être reçu, il faut au moins 10 sur 20 "
+          },
+          {
+           "t": "à chacune",
+           "b": true
+          },
+          {
+           "t": " des deux épreuves. On ne fait pas la moyenne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-009"
+        },
+        {
+         "type": "question",
+         "id": "R8-007"
+        },
+        {
+         "type": "question",
+         "id": "R8-005"
+        }
+       ]
+      },
+      {
+       "titre": "En cas d'échec",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si vous réussissez une seule des deux épreuves, vous en gardez le bénéfice pendant "
+          },
+          {
+           "t": "un an",
+           "b": true
+          },
+          {
+           "t": ". Vous n'avez alors que l'autre à repasser."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il faut attendre "
+          },
+          {
+           "t": "deux mois",
+           "b": true
+          },
+          {
+           "t": " avant de se présenter de nouveau."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-006"
+        },
+        {
+         "type": "question",
+         "id": "R8-008"
+        }
+       ]
+      },
+      {
+       "titre": "Un certificat reconnu en Europe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Depuis 2012, la France n'a plus qu'une seule classe de certificat. Elle est équivalente à la classe "
+          },
+          {
+           "t": "HAREC",
+           "b": true
+          },
+          {
+           "t": " de la recommandation CEPT T/R 61-02. HAREC est l'abréviation anglaise de « certificat d'examen harmonisé de radioamateur ». Les autres pays participants reconnaissent donc votre certificat."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'examen français ne comporte plus d'épreuve de Morse. Le Règlement des radiocommunications laisse chaque pays décider s'il en veut une."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-011"
+        },
+        {
+         "type": "question",
+         "id": "R10-025"
+        },
+        {
+         "type": "question",
+         "id": "VA304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le Règlement n'impose plus le Morse. Chaque administration nationale décide. La France a supprimé cette épreuve."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Réglementation : 20 questions en 15 minutes."
+       }
+      ],
+      [
+       {
+        "t": "Technique : 20 questions en 30 minutes."
+       }
+      ],
+      [
+       {
+        "t": "Il faut 10 sur 20 à chaque épreuve ; aucun point en moins pour une erreur."
+       }
+      ],
+      [
+       {
+        "t": "Épreuve réussie gardée un an ; nouvelle tentative après deux mois."
+       }
+      ],
+      [
+       {
+        "t": "Certificat équivalent à la classe HAREC (T/R 61-02)."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reg_droit_emettre",
+     "titre": "Avoir le droit d'émettre",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir ce qu'il faut posséder et déclarer avant d'émettre."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Certificat et indicatif",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour émettre avec votre station, il vous faut deux choses :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "un "
+           },
+           {
+            "t": "certificat d'opérateur",
+            "b": true
+           },
+           {
+            "t": ", qui prouve vos connaissances. Vous ne repassez pas l'examen ensuite ;"
+           }
+          ],
+          [
+           {
+            "t": "un "
+           },
+           {
+            "t": "indicatif d'appel personnel",
+            "b": true
+           },
+           {
+            "t": ", qui vous identifie sur l'air. L'ANFR vous l'attribue après l'examen."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'adhésion à une association ou à un radio-club est facultative."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'indicatif est attribué pour l'année civile, puis reconduit automatiquement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-013"
+        }
+       ]
+      },
+      {
+       "titre": "Déclarer et signaler",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une station dont la puissance apparente rayonnée (PAR) dépasse "
+          },
+          {
+           "t": "5 W",
+           "b": true
+          },
+          {
+           "t": " doit être déclarée à l'ANFR, dans les deux mois qui suivent son installation."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'indicatif dépend de l'adresse de la station. Vous devez donc signaler toute modification, par exemple un déménagement, dans un délai de "
+          },
+          {
+           "t": "deux mois",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-020"
+        }
+       ]
+      },
+      {
+       "titre": "L'annuaire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ANFR publie sur son site l'annuaire officiel des radioamateurs : indicatif, nom, prénom et adresse."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vous pouvez vous opposer à la publication de vos données personnelles, à tout moment. Vous figurez alors sur la liste dite "
+          },
+          {
+           "t": "orange",
+           "b": true
+          },
+          {
+           "t": ". Seul votre indicatif reste publié."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-014"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Pour émettre : un certificat d'opérateur et un indicatif personnel."
+       }
+      ],
+      [
+       {
+        "t": "Station de plus de 5 W de PAR : à déclarer à l'ANFR."
+       }
+      ],
+      [
+       {
+        "t": "Changement à signaler dans les deux mois."
+       }
+      ],
+      [
+       {
+        "t": "Liste orange : seul l'indicatif est publié."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reg_exploiter",
+     "titre": "Exploiter sa station",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Connaître les obligations de chaque jour : écouter, s'identifier et tenir son journal de bord."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Écouter d'abord",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avant d'émettre, vérifiez que vous ne brouillerez pas une émission déjà en cours. Il suffit d'écouter un moment, puis de demander si la fréquence est libre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Personne ne possède une fréquence. Vous ne devez pas non plus utiliser la même en permanence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-022"
+        }
+       ]
+      },
+      {
+       "titre": "S'identifier",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une station doit pouvoir être reconnue. Vous transmettez donc votre indicatif :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "au début et à la fin de toute période d'émission ;"
+           }
+          ],
+          [
+           {
+            "t": "toutes les "
+           },
+           {
+            "t": "15 minutes",
+            "b": true
+           },
+           {
+            "t": " si l'émission dure plus longtemps sur une même fréquence ;"
+           }
+          ],
+          [
+           {
+            "t": "au début de l'émission, chaque fois que vous changez de fréquence."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-030"
+        },
+        {
+         "type": "question",
+         "id": "R10-011"
+        }
+       ]
+      },
+      {
+       "titre": "Le journal de bord",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, le "
+          },
+          {
+           "t": "journal de bord",
+           "b": true
+          },
+          {
+           "t": " est obligatoire. Dans certains pays, comme l'Allemagne, il ne l'est pas. Pour chaque liaison, vous notez :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la date et l'heure ;"
+           }
+          ],
+          [
+           {
+            "t": "les indicatifs des opérateurs et des correspondants ;"
+           }
+          ],
+          [
+           {
+            "t": "la fréquence ;"
+           }
+          ],
+          [
+           {
+            "t": "la classe d'émission ;"
+           }
+          ],
+          [
+           {
+            "t": "le lieu d'émission."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un cahier convient, un logiciel aussi. Les autorités chargées du contrôle peuvent demander à voir le journal. Il faut le conserver au moins "
+          },
+          {
+           "t": "un an",
+           "b": true
+          },
+          {
+           "t": " après la dernière inscription."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-008"
+        },
+        {
+         "type": "question",
+         "id": "R10-007"
+        },
+        {
+         "type": "question",
+         "id": "R10-009"
+        }
+       ]
+      },
+      {
+       "titre": "Contrôler et arrêter",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Votre station doit disposer d'un "
+          },
+          {
+           "t": "indicateur de puissance",
+           "b": true
+          },
+          {
+           "t": ". Il permet de vérifier que vous restez en dessous de la limite autorisée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les relais et les balises fonctionnent sans opérateur. Leur responsable doit pouvoir "
+          },
+          {
+           "t": "arrêter immédiatement leurs émissions par télécommande",
+           "b": true
+          },
+          {
+           "t": ", pour faire cesser un brouillage."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-010"
+        },
+        {
+         "type": "question",
+         "id": "R10-012"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Écouter avant d'émettre."
+       }
+      ],
+      [
+       {
+        "t": "Indicatif au début, à la fin, toutes les 15 minutes et à chaque changement de fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Journal de bord obligatoire, conservé au moins un an."
+       }
+      ],
+      [
+       {
+        "t": "Un indicateur de puissance dans la station."
+       }
+      ],
+      [
+       {
+        "t": "Station automatique : arrêt immédiat par télécommande."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reg_sanctions",
+     "titre": "Les sanctions",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Distinguer la peine pénale, la sanction administrative et la suspension volontaire."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Devant le juge",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Émettre sans le certificat ou l'autorisation nécessaire est une "
+          },
+          {
+           "t": "infraction pénale",
+           "b": true
+          },
+          {
+           "t": ". La puissance et l'heure n'y changent rien : même avec 1 W, même la nuit."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La loi prévoit jusqu'à "
+          },
+          {
+           "t": "six mois d'emprisonnement et 30 000 € d'amende",
+           "b": true
+          },
+          {
+           "t": ". La même peine vise la personne qui perturbe un service autorisé en utilisant une fréquence sans autorisation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-013"
+        },
+        {
+         "type": "question",
+         "id": "R8-012"
+        }
+       ]
+      },
+      {
+       "titre": "Suspendre ou révoquer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'administration peut aussi agir sur l'indicatif d'un radioamateur qui ne respecte pas la réglementation :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la "
+           },
+           {
+            "t": "suspension",
+            "b": true
+           },
+           {
+            "t": " dure trois ans au maximum ;"
+           }
+          ],
+          [
+           {
+            "t": "la "
+           },
+           {
+            "t": "révocation",
+            "b": true
+           },
+           {
+            "t": " est définitive. La personne ne pourra plus jamais recevoir d'indicatif personnel."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-001"
+        },
+        {
+         "type": "question",
+         "id": "R8-014"
+        },
+        {
+         "type": "question",
+         "id": "R8-015"
+        }
+       ]
+      },
+      {
+       "titre": "Une décision encadrée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La décision est prise par l'autorité qui a délivré l'indicatif. Elle peut agir d'elle-même, ou sur proposition de l'ANFR, de l'ARCEP ou de certains ministères."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La décision doit être "
+          },
+          {
+           "t": "motivée",
+           "b": true
+          },
+          {
+           "t": ", c'est-à-dire expliquée, et proportionnée à la gravité du manquement. La procédure est "
+          },
+          {
+           "t": "contradictoire",
+           "b": true
+          },
+          {
+           "t": " : l'intéressé peut présenter sa défense."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-017"
+        },
+        {
+         "type": "question",
+         "id": "R8-016"
+        }
+       ]
+      },
+      {
+       "titre": "La suspension volontaire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tout autre chose : un radioamateur peut demander lui-même la suspension de son indicatif, par exemple s'il arrête la radio pour un temps. Il s'adresse à l'"
+          },
+          {
+           "t": "ANFR",
+           "b": true
+          },
+          {
+           "t": ". Cette suspension dure "
+          },
+          {
+           "t": "dix ans",
+           "b": true
+          },
+          {
+           "t": " au plus. Ensuite, l'indicatif peut être supprimé ou donné à quelqu'un d'autre."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois ans : sanction. Dix ans : suspension volontaire. Les deux durées se confondent facilement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-018"
+        },
+        {
+         "type": "question",
+         "id": "R8-019"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Émettre sans certificat ou sans autorisation : jusqu'à six mois de prison et 30 000 € d'amende."
+       }
+      ],
+      [
+       {
+        "t": "Sanction : suspension de trois ans au plus, ou révocation définitive."
+       }
+      ],
+      [
+       {
+        "t": "Décision motivée, après une procédure contradictoire."
+       }
+      ],
+      [
+       {
+        "t": "Suspension volontaire : dix ans au plus, demandée à l'ANFR."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "reg_etranger",
+     "titre": "Voyager avec sa radio",
+     "niveau": "N",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Savoir émettre à l'étranger, et comment un visiteur émet en France."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Moins de trois mois",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La recommandation CEPT "
+          },
+          {
+           "t": "T/R 61-01",
+           "b": true
+          },
+          {
+           "t": " permet d'émettre pendant de courts séjours dans les pays qui l'appliquent, sans demander de licence sur place. Un séjour peut durer jusqu'à "
+          },
+          {
+           "t": "trois mois",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vous emportez votre certificat HAREC et votre indicatif. Vous respectez les règles du pays visité : ses bandes, ses puissances, ses modes. En cas de contrôle, vous présentez vos documents."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ne confondez pas les deux recommandations. T/R 61-"
+            },
+            {
+             "t": "01",
+             "b": true
+            },
+            {
+             "t": " : les voyages. T/R 61-"
+            },
+            {
+             "t": "02",
+             "b": true
+            },
+            {
+             "t": " : l'examen HAREC."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-024"
+        },
+        {
+         "type": "question",
+         "id": "VB109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La recommandation T/R 61-01 couvre les séjours de trois mois au plus."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Construire l'indicatif",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À l'étranger, on place le préfixe du pays visité "
+          },
+          {
+           "t": "devant",
+           "b": true
+          },
+          {
+           "t": " son indicatif, avec une barre de fraction. On ajoute au besoin /P ou /M à la fin."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Exemples d'indicatifs à l'étranger",
+         "entete": [
+          [
+           {
+            "t": "Situation"
+           }
+          ],
+          [
+           {
+            "t": "Indicatif"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "F4ABC en Belgique"
+            }
+           ],
+           [
+            {
+             "t": "ON/F4ABC"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F4ABC en voiture en Belgique"
+            }
+           ],
+           [
+            {
+             "t": "ON/F4ABC/M"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F4ABC en Suisse"
+            }
+           ],
+           [
+            {
+             "t": "HB9/F4ABC"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-026"
+        },
+        {
+         "type": "question",
+         "id": "BD214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On place devant l'indicatif le préfixe du pays visité. Celui de la Suisse est HB9. HB3 est réservé à une licence suisse de niveau inférieur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "G est un préfixe anglais et DL celui de l'Allemagne. G3MM émet donc temporairement depuis l'Allemagne, grâce à la recommandation CEPT."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Des visiteurs en France",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La règle fonctionne aussi dans l'autre sens. Un radioamateur étranger en séjour de moins de trois mois en France place "
+          },
+          {
+           "t": "F/",
+           "b": true
+          },
+          {
+           "t": " devant son indicatif."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au-delà de trois mois, il doit demander à l'ANFR un indicatif français temporaire."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-028"
+        },
+        {
+         "type": "question",
+         "id": "R10-027"
+        }
+       ]
+      },
+      {
+       "titre": "Dans les autres pays",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Certains pays n'appliquent pas la recommandation T/R 61-01. Renseignez-vous avant de partir. S'il n'existe pas non plus d'accord avec la France, il faut demander une autorisation à l'administration de ce pays. Le délai peut être long."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VB113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans la recommandation CEPT, c'est l'administration du pays visité qui décide. L'ANFR ne peut pas donner d'autorisation pour un autre pays."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "T/R 61-01 : courts séjours, trois mois au plus, sans licence locale."
+       }
+      ],
+      [
+       {
+        "t": "Préfixe du pays visité devant l'indicatif : ON/F4ABC."
+       }
+      ],
+      [
+       {
+        "t": "On respecte les règles du pays visité."
+       }
+      ],
+      [
+       {
+        "t": "Étranger en France : F/ jusqu'à trois mois, puis un indicatif français temporaire."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Indicatifs",
+   "icone": "assignment_ind",
+   "lecons": [
+    {
+     "id": "ind_lire",
+     "titre": "Lire un indicatif français",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Découper un indicatif français et comprendre chaque partie."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois morceaux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Prenons l'indicatif "
+          },
+          {
+           "t": "F4ABC",
+           "b": true
+          },
+          {
+           "t": ". Il se lit en trois morceaux :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les trois parties de F4ABC",
+         "entete": [
+          [
+           {
+            "t": "Partie"
+           }
+          ],
+          [
+           {
+            "t": "Exemple"
+           }
+          ],
+          [
+           {
+            "t": "Signification"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "Préfixe"
+            }
+           ],
+           [
+            {
+             "t": "F"
+            }
+           ],
+           [
+            {
+             "t": "la France"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Chiffre"
+            }
+           ],
+           [
+            {
+             "t": "4"
+            }
+           ],
+           [
+            {
+             "t": "la classe du certificat"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Suffixe"
+            }
+           ],
+           [
+            {
+             "t": "ABC"
+            }
+           ],
+           [
+            {
+             "t": "la station"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Outre-mer, une lettre s'ajoute après le F. En Corse, le préfixe est TK. C'est l'objet de la leçon suivante."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vous ne choisissez pas votre indicatif. Il est attribué par informatique, à partir de l'adresse de la station. Il reste la "
+          },
+          {
+           "t": "propriété de l'État",
+           "b": true
+          },
+          {
+           "t": " : vous ne pouvez ni le vendre, ni le donner."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-018"
+        }
+       ]
+      },
+      {
+       "titre": "Le chiffre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un indicatif personnel, le chiffre indique la classe du certificat."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Le chiffre d'un indicatif personnel",
+         "entete": [
+          [
+           {
+            "t": "Chiffre"
+           }
+          ],
+          [
+           {
+            "t": "Certificat"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "0"
+            }
+           ],
+           [
+            {
+             "t": "ancienne classe 3"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "ancienne classe 2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "4"
+            }
+           ],
+           [
+            {
+             "t": "HAREC, ou ancienne classe 2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2, 3, 5, 6, 8, 9"
+            }
+           ],
+           [
+            {
+             "t": "ancienne classe 1"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aujourd'hui, un nouveau radioamateur de France continentale reçoit un indicatif en F4 suivi de trois lettres."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-014"
+        },
+        {
+         "type": "question",
+         "id": "R6-015"
+        }
+       ]
+      },
+      {
+       "titre": "Le suffixe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La première lettre du suffixe indique le type de station. En France continentale :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "La première lettre du suffixe",
+         "entete": [
+          [
+           {
+            "t": "Suffixe"
+           }
+          ],
+          [
+           {
+            "t": "Station"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "AAA à UZZ"
+            }
+           ],
+           [
+            {
+             "t": "station individuelle"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "KAA à KZZ"
+            }
+           ],
+           [
+            {
+             "t": "radio-club"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "VAA à VZZ"
+            }
+           ],
+           [
+            {
+             "t": "étranger, Union européenne"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "WAA à WZZ"
+            }
+           ],
+           [
+            {
+             "t": "étranger, autre pays"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "ZAA à ZZZ"
+            }
+           ],
+           [
+            {
+             "t": "relais ou balise"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les suffixes personnels peuvent aussi comporter quatre lettres si besoin. Les suffixes de deux lettres ne sont plus attribués en France continentale."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les suffixes en V et W sont attribués aux radioamateurs étrangers installés en France pour plus de trois mois. Moyen de les retenir : V pour les voisins de l'Union européenne, W pour le reste du monde."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-011"
+        },
+        {
+         "type": "question",
+         "id": "R6-012"
+        },
+        {
+         "type": "question",
+         "id": "R6-013"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Préfixe, chiffre, suffixe."
+       }
+      ],
+      [
+       {
+        "t": "Chiffre 4 : HAREC ou ancienne classe 2. Chiffre 0 : ancienne classe 3."
+       }
+      ],
+      [
+       {
+        "t": "Suffixe en K : radio-club. En Z : relais ou balise."
+       }
+      ],
+      [
+       {
+        "t": "Suffixe en V : Union européenne. En W : autre pays."
+       }
+      ],
+      [
+       {
+        "t": "L'indicatif appartient à l'État."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ind_territoires",
+     "titre": "Les préfixes de l'outre-mer",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Reconnaître le territoire français d'une station à son préfixe."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une lettre par territoire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La lettre placée après le F désigne le territoire de la station. Sans cette lettre, la station se trouve en France continentale."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette lettre est parfois la première du nom du territoire, comme M pour la Martinique. Souvent, elle ne l'est pas. Il faut donc apprendre la liste."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'Amérique et l'océan Indien",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Amérique et océan Indien",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Territoire"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "FG"
+            }
+           ],
+           [
+            {
+             "t": "Guadeloupe"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FY"
+            }
+           ],
+           [
+            {
+             "t": "Guyane"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FM"
+            }
+           ],
+           [
+            {
+             "t": "Martinique"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FJ"
+            }
+           ],
+           [
+            {
+             "t": "Saint-Barthélemy"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FS"
+            }
+           ],
+           [
+            {
+             "t": "Saint-Martin"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FP"
+            }
+           ],
+           [
+            {
+             "t": "Saint-Pierre-et-Miquelon"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FH"
+            }
+           ],
+           [
+            {
+             "t": "Mayotte"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FR"
+            }
+           ],
+           [
+            {
+             "t": "La Réunion et les îles Éparses"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "G est la lettre de la Guadeloupe. Pour la Guyane, pensez au y de son nom : Gu"
+            },
+            {
+             "t": "y",
+             "b": true
+            },
+            {
+             "t": "ane, FY."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-002"
+        },
+        {
+         "type": "question",
+         "id": "R6-003"
+        },
+        {
+         "type": "question",
+         "id": "R6-005"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Outre-mer et en Corse, les radio-clubs ont un suffixe de deux lettres seulement, de KA à KZ."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-010"
+        }
+       ]
+      },
+      {
+       "titre": "Le Pacifique et le Sud",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Pacifique et Sud",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Territoire"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "FK"
+            }
+           ],
+           [
+            {
+             "t": "Nouvelle-Calédonie"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FO"
+            }
+           ],
+           [
+            {
+             "t": "Polynésie française et Clipperton"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FW"
+            }
+           ],
+           [
+            {
+             "t": "Wallis-et-Futuna"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FT"
+            }
+           ],
+           [
+            {
+             "t": "Terres australes et antarctiques"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les retenir : FK comme les Kanaks de Nouvelle-Calédonie, FW comme Wallis, FT comme Terres australes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-004"
+        },
+        {
+         "type": "question",
+         "id": "R6-008"
+        },
+        {
+         "type": "question",
+         "id": "R6-006"
+        }
+       ]
+      },
+      {
+       "titre": "La Corse et les satellites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La Corse fait exception. Son préfixe est "
+          },
+          {
+           "t": "TK",
+           "b": true
+          },
+          {
+           "t": ", par exemple TK4KS. C'est le seul territoire français dont les indicatifs personnels ne commencent pas par F."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Enfin, la lettre X est réservée aux stations en orbite autour de la Terre. "
+          },
+          {
+           "t": "FX",
+           "b": true
+          },
+          {
+           "t": " désigne donc un satellite français du service d'amateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-007"
+        },
+        {
+         "type": "question",
+         "id": "R6-009"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "FG Guadeloupe, FY Guyane, FM Martinique, FP Saint-Pierre-et-Miquelon."
+       }
+      ],
+      [
+       {
+        "t": "FJ Saint-Barthélemy, FS Saint-Martin, FH Mayotte, FR Réunion."
+       }
+      ],
+      [
+       {
+        "t": "FK Nouvelle-Calédonie, FO Polynésie, FW Wallis-et-Futuna, FT Terres australes et antarctiques."
+       }
+      ],
+      [
+       {
+        "t": "TK Corse, FX satellites."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ind_ajouts",
+     "titre": "Mobile, portable, en mer",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Comprendre et utiliser les ajouts placés à la fin d'un indicatif."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois ajouts français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Votre indicatif est lié à l'adresse de votre station. Ailleurs, vous le complétez :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les ajouts prévus en France",
+         "entete": [
+          [
+           {
+            "t": "Ajout"
+           }
+          ],
+          [
+           {
+            "t": "Situation"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "/P"
+            }
+           ],
+           [
+            {
+             "t": "portable, à l'arrêt"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "/M"
+            }
+           ],
+           [
+            {
+             "t": "mobile, dans un véhicule"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "/MM"
+            }
+           ],
+           [
+            {
+             "t": "maritime mobile, en mer"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le critère entre /P et /M est simple. Vous roulez : /M. Vous avez posé votre station au sommet d'une colline : /P."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-029"
+        },
+        {
+         "type": "question",
+         "id": "R6-030"
+        },
+        {
+         "type": "question",
+         "id": "BD203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "M comme mobile : la station se trouve dans un véhicule terrestre. En mer, l'ajout serait /MM."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "P comme portable : la station a été déplacée, mais elle ne fonctionne pas en roulant."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "MM signifie « maritime mobile » : la station se trouve sur un navire en mer. Elle reste une station d'amateur, et ne fait pas partie du service maritime."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En avion",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur l'air, vous entendrez aussi "
+          },
+          {
+           "t": "/AM",
+           "b": true
+          },
+          {
+           "t": ". L'abréviation signifie "
+          },
+          {
+           "t": "aeronautical mobile",
+           "b": true
+          },
+          {
+           "t": ", mobile aéronautique : la station se trouve à bord d'un avion, d'un ballon ou d'un planeur. L'ajout n'a aucun rapport avec la modulation d'amplitude."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La réglementation française ne prévoit pas cet ajout. D'autres pays l'utilisent."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "AM signifie « aeronautical mobile » : la station est à bord d'un aéronef, par exemple un avion."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "VE est un préfixe du Canada. /AM indique que la station se trouve à bord d'un aéronef."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "/P : portable, à l'arrêt."
+       }
+      ],
+      [
+       {
+        "t": "/M : mobile, dans un véhicule."
+       }
+      ],
+      [
+       {
+        "t": "/MM : en mer, à bord d'un navire."
+       }
+      ],
+      [
+       {
+        "t": "/AM : à bord d'un aéronef, dans certains pays."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ind_speciaux",
+     "titre": "Les indicatifs spéciaux",
+     "niveau": "N",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Reconnaître un indicatif spécial temporaire et connaître ses conditions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un préfixe à part",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un événement, par exemple un anniversaire ou une exposition, l'ANFR peut attribuer un "
+          },
+          {
+           "t": "indicatif spécial temporaire",
+           "b": true
+          },
+          {
+           "t": ". Son préfixe est différent des indicatifs habituels :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les préfixes des indicatifs spéciaux",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Territoire"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "TM"
+            }
+           ],
+           [
+            {
+             "t": "France continentale"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "TO"
+            }
+           ],
+           [
+            {
+             "t": "Amérique et océan Indien"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "TX"
+            }
+           ],
+           [
+            {
+             "t": "Pacifique et Terres australes"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "TK"
+            }
+           ],
+           [
+            {
+             "t": "Corse"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le préfixe TO couvre la Guadeloupe, la Martinique, la Guyane, La Réunion, Mayotte, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le préfixe TX couvre la Polynésie française, la Nouvelle-Calédonie, Wallis-et-Futuna, Clipperton et les Terres australes et antarctiques françaises (TAAF)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-001"
+        }
+       ]
+      },
+      {
+       "titre": "Quinze jours sur six mois",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Après le préfixe viennent un à trois chiffres, puis un à quatre caractères. "
+          },
+          {
+           "t": "Le dernier caractère est toujours une lettre.",
+           "b": true
+          },
+          {
+           "t": " TM2026A et TX2F sont donc possibles. TM2026 ne l'est pas."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'utilisation est limitée à "
+          },
+          {
+           "t": "quinze jours sur une période de six mois",
+           "b": true
+          },
+          {
+           "t": ". La demande est motivée. Elle est déposée au moins vingt jours ouvrables à l'avance, par une personne qui possède déjà un indicatif personnel."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-017"
+        },
+        {
+         "type": "question",
+         "id": "R6-016"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "TM : France continentale. TO et TX : outre-mer. TK : Corse."
+       }
+      ],
+      [
+       {
+        "t": "Le dernier caractère est toujours une lettre."
+       }
+      ],
+      [
+       {
+        "t": "Quinze jours au plus sur six mois."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ind_europe",
+     "titre": "Les préfixes d'Europe",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Reconnaître le pays d'une station européenne à son préfixe."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Nos voisins",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'UIT attribue à chaque pays une ou plusieurs séries de lettres. Le préfixe ne correspond pas toujours aux initiales du pays : il faut l'apprendre."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les pays voisins de la France",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Pays"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "ON"
+            }
+           ],
+           [
+            {
+             "t": "Belgique"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "LX"
+            }
+           ],
+           [
+            {
+             "t": "Luxembourg"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "DL"
+            }
+           ],
+           [
+            {
+             "t": "Allemagne (série DA à DR)"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "HB9"
+            }
+           ],
+           [
+            {
+             "t": "Suisse"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "I"
+            }
+           ],
+           [
+            {
+             "t": "Italie"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3A"
+            }
+           ],
+           [
+            {
+             "t": "Monaco"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "EA"
+            }
+           ],
+           [
+            {
+             "t": "Espagne"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "G"
+            }
+           ],
+           [
+            {
+             "t": "Angleterre"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-020"
+        },
+        {
+         "type": "question",
+         "id": "R6-019"
+        },
+        {
+         "type": "question",
+         "id": "R6-022"
+        },
+        {
+         "type": "question",
+         "id": "R6-023"
+        },
+        {
+         "type": "question",
+         "id": "R6-021"
+        },
+        {
+         "type": "question",
+         "id": "R6-027"
+        }
+       ]
+      },
+      {
+       "titre": "Un peu plus loin",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "D'autres pays d'Europe",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Pays"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "PA"
+            }
+           ],
+           [
+            {
+             "t": "Pays-Bas"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "CT"
+            }
+           ],
+           [
+            {
+             "t": "Portugal"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "EI"
+            }
+           ],
+           [
+            {
+             "t": "Irlande"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "OE"
+            }
+           ],
+           [
+            {
+             "t": "Autriche"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "OZ"
+            }
+           ],
+           [
+            {
+             "t": "Danemark"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "SM"
+            }
+           ],
+           [
+            {
+             "t": "Suède"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "OH"
+            }
+           ],
+           [
+            {
+             "t": "Finlande"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "SP"
+            }
+           ],
+           [
+            {
+             "t": "Pologne"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "OK"
+            }
+           ],
+           [
+            {
+             "t": "République tchèque"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Quelques repères : PA comme "
+          },
+          {
+           "t": "Pa",
+           "b": true
+          },
+          {
+           "t": "ys-Bas, SP avec le P de "
+          },
+          {
+           "t": "P",
+           "b": true
+          },
+          {
+           "t": "ologne, et OE comme "
+          },
+          {
+           "t": "Oe",
+           "b": true
+          },
+          {
+           "t": "sterreich, le nom allemand de l'Autriche. L'Espagne n'utilise pas SP, mais EA."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-024"
+        },
+        {
+         "type": "question",
+         "id": "R6-025"
+        },
+        {
+         "type": "question",
+         "id": "R6-026"
+        },
+        {
+         "type": "question",
+         "id": "BD303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "OE : Autriche. ON : Belgique. OK : République tchèque. Le Danemark utilise OZ et la Finlande OH."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "OE : Autriche. PA : Pays-Bas. SM : Suède. La Pologne utilise SP et la Suisse HB9."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "F : France. PA : Pays-Bas. SP : Pologne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Encore quelques pays",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le tableau se complète avec la Grèce (SV), la Roumanie (YO), la Hongrie (HA), l'Estonie (ES) et l'Ukraine (série EM à EO). L'Arménie utilise EK."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les questions suivantes, cherchez d'abord le préfixe que vous connaissez le mieux. Il élimine souvent plusieurs réponses."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "HB9 : Suisse. EA : Espagne. ON : Belgique. SP est la Pologne, pas l'Espagne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "EA : Espagne. LX : Luxembourg. SP : Pologne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "EA : Espagne. EI : Irlande. EK : Arménie. EM : Ukraine. ES : Estonie, et non Espagne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "ON Belgique, LX Luxembourg, DL Allemagne, HB9 Suisse."
+       }
+      ],
+      [
+       {
+        "t": "I Italie, 3A Monaco, EA Espagne, CT Portugal."
+       }
+      ],
+      [
+       {
+        "t": "PA Pays-Bas, OE Autriche, OZ Danemark, SM Suède."
+       }
+      ],
+      [
+       {
+        "t": "SP Pologne, OK République tchèque, EI Irlande, OH Finlande."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ind_monde",
+     "titre": "Les préfixes du monde",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Reconnaître les principaux pays hors d'Europe."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les Amériques",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Les Amériques",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Pays"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "K, N, W, AA à AL"
+            }
+           ],
+           [
+            {
+             "t": "États-Unis"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "VE"
+            }
+           ],
+           [
+            {
+             "t": "Canada"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "XE"
+            }
+           ],
+           [
+            {
+             "t": "Mexique"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "PY"
+            }
+           ],
+           [
+            {
+             "t": "Brésil"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "LU"
+            }
+           ],
+           [
+            {
+             "t": "Argentine"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "CE"
+            }
+           ],
+           [
+            {
+             "t": "Chili"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un indicatif des États-Unis commence toujours par K, N, W ou par une série de AA à AL. K3LR et W3DZZ sont donc américains. UA3RUS est russe, et VE5VK canadien."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD315",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les États-Unis utilisent K, N, W et AA à AL. Les autres réponses contiennent VE5VK, du Canada, US2ABC, d'Ukraine, ou UA3RUS, de Russie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'Asie, l'Océanie et l'Afrique",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Asie, Océanie et Afrique",
+         "entete": [
+          [
+           {
+            "t": "Préfixe"
+           }
+          ],
+          [
+           {
+            "t": "Pays"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "JA"
+            }
+           ],
+           [
+            {
+             "t": "Japon"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "BY"
+            }
+           ],
+           [
+            {
+             "t": "Chine"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "VU"
+            }
+           ],
+           [
+            {
+             "t": "Inde"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "DS"
+            }
+           ],
+           [
+            {
+             "t": "Corée du Sud (série DS à DT)"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "DU"
+            }
+           ],
+           [
+            {
+             "t": "Philippines (série DU à DZ)"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "4X"
+            }
+           ],
+           [
+            {
+             "t": "Israël"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "VK"
+            }
+           ],
+           [
+            {
+             "t": "Australie"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "ZL"
+            }
+           ],
+           [
+            {
+             "t": "Nouvelle-Zélande"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "ZS"
+            }
+           ],
+           [
+            {
+             "t": "Afrique du Sud"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "VE, VK et VU se ressemblent : Canada, Australie, Inde. La série D ne désigne pas seulement l'Allemagne : elle va de DA à DR."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La série D est partagée entre trois pays : Allemagne jusqu'à DR, Corée du Sud avec DS et DT, Philippines à partir de DU."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "VE : Canada. VK : Australie. PY : Brésil."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD313",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "BY : Chine. VE : Canada. VK : Australie. JA est le Japon."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD312",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "W : États-Unis. ZL : Nouvelle-Zélande. LU : Argentine. ZS est l'Afrique du Sud et PY le Brésil."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "SM : Suède. SP : Pologne. ZS : Afrique du Sud."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "4X : Israël. F : France. OZ : Danemark."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Par continent",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces questions demandent de regrouper les préfixes par continent. Repérez l'intrus dans chaque réponse."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD316",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "W : États-Unis. VE : Canada. XE : Mexique. Les trois sont en Amérique du Nord."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD317",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PY : Brésil. CE : Chili. LU : Argentine. BY est la Chine, JA le Japon et VE le Canada."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BD318",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "BY : Chine. JA : Japon. VU : Inde. K, PY et LU sont en Amérique."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "K, N, W : États-Unis. VE : Canada. XE : Mexique."
+       }
+      ],
+      [
+       {
+        "t": "PY Brésil, LU Argentine, CE Chili."
+       }
+      ],
+      [
+       {
+        "t": "JA Japon, BY Chine, VU Inde, 4X Israël."
+       }
+      ],
+      [
+       {
+        "t": "VK Australie, ZL Nouvelle-Zélande, ZS Afrique du Sud."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Bandes et puissances",
+   "icone": "tune",
+   "lecons": [
+    {
+     "id": "bandes_regions",
+     "titre": "Les trois régions de l'UIT",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Situer un pays ou un territoire français dans les régions de l'UIT."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Pourquoi des régions ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les besoins ne sont pas les mêmes partout dans le monde. L'UIT a donc partagé la Terre en régions. Une même bande de fréquences peut y être attribuée à des services différents."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les régions permettent d'attribuer les bandes différemment selon les continents. Les liaisons entre régions restent bien sûr autorisées."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trois régions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il y a "
+          },
+          {
+           "t": "trois",
+           "b": true
+          },
+          {
+           "t": " régions :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les régions de l'UIT",
+         "entete": [
+          [
+           {
+            "t": "Région"
+           }
+          ],
+          [
+           {
+            "t": "Elle comprend"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "Europe, Afrique, Proche-Orient"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2"
+            }
+           ],
+           [
+            {
+             "t": "Amériques et Groenland"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "reste de l'Asie et Océanie"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La Russie est en région 1 tout entière, avec sa partie asiatique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois régions : Europe et Afrique, Amériques, Asie et Océanie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-002"
+        },
+        {
+         "type": "question",
+         "id": "VA403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'Allemagne est en Europe, donc en région 1, comme la France continentale."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le Canada est en Amérique, donc en région 2."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA405",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'Australie est en Océanie, donc en région 3."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La France dans les trois",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La France possède des territoires dans les trois régions :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "région 1",
+            "b": true
+           },
+           {
+            "t": " : France continentale, Corse, La Réunion et Mayotte ;"
+           }
+          ],
+          [
+           {
+            "t": "région 2",
+            "b": true
+           },
+           {
+            "t": " : Guadeloupe, Martinique, Guyane, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon ;"
+           }
+          ],
+          [
+           {
+            "t": "région 3",
+            "b": true
+           },
+           {
+            "t": " : Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les limites de bandes changent avec la région. En Martinique, la bande des 40 m va jusqu'à 7 300 kHz. En France continentale, elle s'arrête à 7 200 kHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-003"
+        },
+        {
+         "type": "question",
+         "id": "R7-004"
+        },
+        {
+         "type": "question",
+         "id": "R7-005"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Région 1 : Europe, Afrique, Proche-Orient."
+       }
+      ],
+      [
+       {
+        "t": "Région 2 : Amériques."
+       }
+      ],
+      [
+       {
+        "t": "Région 3 : Asie et Océanie."
+       }
+      ],
+      [
+       {
+        "t": "Réunion : région 1. Antilles et Guyane : région 2. Polynésie : région 3."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "bandes_statuts",
+     "titre": "Primaire ou secondaire ?",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Comprendre les statuts A, B et C et savoir réagir en cas de brouillage."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des priorités",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plusieurs services peuvent se partager une bande. Le statut indique qui a la priorité."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Un service "
+           },
+           {
+            "t": "primaire",
+            "b": true
+           },
+           {
+            "t": " est protégé contre les brouillages."
+           }
+          ],
+          [
+           {
+            "t": "Un service "
+           },
+           {
+            "t": "secondaire",
+            "b": true
+           },
+           {
+            "t": " ne doit pas brouiller un service primaire. Il ne peut pas non plus demander à être protégé contre lui."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur une bande où nous sommes secondaires, c'est donc à nous de céder la place."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-023"
+        }
+       ]
+      },
+      {
+       "titre": "Les lettres du tableau",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le tableau officiel français note le statut du service d'amateur par une lettre :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les statuts des bandes",
+         "entete": [
+          [
+           {
+            "t": "Lettre"
+           }
+          ],
+          [
+           {
+            "t": "Statut"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "A"
+            }
+           ],
+           [
+            {
+             "t": "primaire"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "B"
+            }
+           ],
+           [
+            {
+             "t": "primaire, en partage"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "C"
+            }
+           ],
+           [
+            {
+             "t": "secondaire"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "D"
+            }
+           ],
+           [
+            {
+             "t": "cas particulier"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec le statut B, nous partageons la bande avec d'autres services primaires, à égalité de droits. Aucun n'a la priorité sur l'autre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le statut D ne concerne qu'une seule bande, de 10,45 à 10,50 GHz : secondaire au niveau mondial, primaire en France."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-015"
+        },
+        {
+         "type": "question",
+         "id": "R7-016"
+        },
+        {
+         "type": "question",
+         "id": "R7-017"
+        }
+       ]
+      },
+      {
+       "titre": "Le statut de quelques bandes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Presque toutes nos bandes HF ont le statut A. Les exceptions sont à retenir. En région 1 :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "80 m : statut B ;"
+           }
+          ],
+          [
+           {
+            "t": "60 m et 30 m : statut C ;"
+           }
+          ],
+          [
+           {
+            "t": "6 m (50 à 52 MHz) : statut C ;"
+           }
+          ],
+          [
+           {
+            "t": "2 m (144 à 146 MHz) : statut A ;"
+           }
+          ],
+          [
+           {
+            "t": "70 cm : statut C jusqu'à 434 MHz, puis B."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-014"
+        },
+        {
+         "type": "question",
+         "id": "R7-018"
+        },
+        {
+         "type": "question",
+         "id": "R7-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "A : primaire. B : primaire partagé. C : secondaire."
+       }
+      ],
+      [
+       {
+        "t": "Secondaire : ne pas brouiller, et aucune protection contre les services primaires."
+       }
+      ],
+      [
+       {
+        "t": "30 m et 6 m : secondaire en région 1."
+       }
+      ],
+      [
+       {
+        "t": "2 m : primaire."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "bandes_hf",
+     "titre": "Jusqu'à 30 MHz",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Connaître les limites des bandes décamétriques en région 1."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les bandes basses",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On nomme une bande par sa longueur d'onde approchée. Ses limites sont fixées en kilohertz. Voici les bandes basses en région 1 :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les bandes basses en région 1",
+         "entete": [
+          [
+           {
+            "t": "Bande"
+           }
+          ],
+          [
+           {
+            "t": "De (kHz)"
+           }
+          ],
+          [
+           {
+            "t": "À (kHz)"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "160 m"
+            }
+           ],
+           [
+            {
+             "t": "1 810"
+            }
+           ],
+           [
+            {
+             "t": "1 850"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "80 m"
+            }
+           ],
+           [
+            {
+             "t": "3 500"
+            }
+           ],
+           [
+            {
+             "t": "3 800"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "60 m"
+            }
+           ],
+           [
+            {
+             "t": "5 351,5"
+            }
+           ],
+           [
+            {
+             "t": "5 366,5"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "40 m"
+            }
+           ],
+           [
+            {
+             "t": "7 000"
+            }
+           ],
+           [
+            {
+             "t": "7 200"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "30 m"
+            }
+           ],
+           [
+            {
+             "t": "10 100"
+            }
+           ],
+           [
+            {
+             "t": "10 150"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe aussi deux petites bandes sous 1 MHz : 135,7 à 137,8 kHz et 472 à 479 kHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La largeur d'une bande se calcule par une soustraction. Pour le 40 m : 7 200 − 7 000 = 200 kHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-001"
+        },
+        {
+         "type": "question",
+         "id": "R7-006"
+        },
+        {
+         "type": "question",
+         "id": "R7-007"
+        },
+        {
+         "type": "question",
+         "id": "R7-012"
+        },
+        {
+         "type": "question",
+         "id": "R7-028"
+        }
+       ]
+      },
+      {
+       "titre": "De 14 à 30 MHz",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "De 14 à 30 MHz",
+         "entete": [
+          [
+           {
+            "t": "Bande"
+           }
+          ],
+          [
+           {
+            "t": "De (kHz)"
+           }
+          ],
+          [
+           {
+            "t": "À (kHz)"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "20 m"
+            }
+           ],
+           [
+            {
+             "t": "14 000"
+            }
+           ],
+           [
+            {
+             "t": "14 350"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "17 m"
+            }
+           ],
+           [
+            {
+             "t": "18 068"
+            }
+           ],
+           [
+            {
+             "t": "18 168"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "15 m"
+            }
+           ],
+           [
+            {
+             "t": "21 000"
+            }
+           ],
+           [
+            {
+             "t": "21 450"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "12 m"
+            }
+           ],
+           [
+            {
+             "t": "24 890"
+            }
+           ],
+           [
+            {
+             "t": "24 990"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "10 m"
+            }
+           ],
+           [
+            {
+             "t": "28 000"
+            }
+           ],
+           [
+            {
+             "t": "29 700"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les bandes des 17 m et des 12 m sont étroites : 100 kHz chacune. Celle des 10 m est de loin la plus large."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-008"
+        },
+        {
+         "type": "question",
+         "id": "R7-009"
+        },
+        {
+         "type": "question",
+         "id": "R7-013"
+        }
+       ]
+      },
+      {
+       "titre": "De la fréquence à la bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vous connaissez une fréquence et vous cherchez la bande ? Calculez la longueur d'onde : 300 divisé par la fréquence en mégahertz. Puis prenez le nom de bande le plus proche."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour 21,2 MHz : 300 / 21,2 ≈ 14,2 m. C'est la bande des 15 m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-029"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "160 m : 1 810 à 1 850 kHz. 80 m : 3 500 à 3 800 kHz."
+       }
+      ],
+      [
+       {
+        "t": "40 m : 7 000 à 7 200 kHz. 30 m : 10 100 à 10 150 kHz."
+       }
+      ],
+      [
+       {
+        "t": "20 m : 14 000 à 14 350 kHz. 17 m : 18 068 à 18 168 kHz."
+       }
+      ],
+      [
+       {
+        "t": "15 m : 21 000 à 21 450 kHz. 12 m : 24 890 à 24 990 kHz."
+       }
+      ],
+      [
+       {
+        "t": "10 m : 28 à 29,7 MHz."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "bandes_vhf",
+     "titre": "Au-dessus de 30 MHz",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Connaître les bandes VHF et UHF, et celles des satellites d'amateur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Du 6 m aux hyperfréquences",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voici les premières bandes au-dessus de 30 MHz, en région 1 :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les premières bandes VHF, UHF et SHF",
+         "entete": [
+          [
+           {
+            "t": "Bande"
+           }
+          ],
+          [
+           {
+            "t": "Limites"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "6 m"
+            }
+           ],
+           [
+            {
+             "t": "50 à 52 MHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2 m"
+            }
+           ],
+           [
+            {
+             "t": "144 à 146 MHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "70 cm"
+            }
+           ],
+           [
+            {
+             "t": "430 à 440 MHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "23 cm"
+            }
+           ],
+           [
+            {
+             "t": "1 240 à 1 300 MHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "13 cm"
+            }
+           ],
+           [
+            {
+             "t": "2 300 à 2 450 MHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "6 cm"
+            }
+           ],
+           [
+            {
+             "t": "5 650 à 5 850 MHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3 cm"
+            }
+           ],
+           [
+            {
+             "t": "10 à 10,5 GHz"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "D'autres bandes suivent, de 24 GHz jusqu'à 250 GHz. En région 2, le 6 m va jusqu'à 54 MHz et le 2 m jusqu'à 148 MHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La bande des 4 m, vers 70 MHz, est ouverte dans plusieurs pays d'Europe. Elle ne l'est pas en France."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-010"
+        },
+        {
+         "type": "question",
+         "id": "R7-011"
+        }
+       ]
+      },
+      {
+       "titre": "Les bandes des satellites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "service d'amateur par satellite",
+           "b": true
+          },
+          {
+           "t": " a sa propre liste de bandes. Elle est plus courte. On y trouve notamment, en région 1 :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "7 000 à 7 100 kHz et 14 000 à 14 250 kHz ;"
+           }
+          ],
+          [
+           {
+            "t": "les bandes des 17 m, 15 m, 12 m et 10 m en entier ;"
+           }
+          ],
+          [
+           {
+            "t": "144 à 146 MHz ;"
+           }
+          ],
+          [
+           {
+            "t": "435 à 438 MHz, à titre secondaire."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les bandes des 80 m et des 30 m n'y figurent pas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-026"
+        },
+        {
+         "type": "question",
+         "id": "R7-027"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "6 m : 50 à 52 MHz. 2 m : 144 à 146 MHz."
+       }
+      ],
+      [
+       {
+        "t": "70 cm : 430 à 440 MHz. 23 cm : 1 240 à 1 300 MHz."
+       }
+      ],
+      [
+       {
+        "t": "Satellites : 144 à 146 MHz et 435 à 438 MHz."
+       }
+      ],
+      [
+       {
+        "t": "Pas de satellite d'amateur sur 30 m."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "bandes_puissances",
+     "titre": "La puissance maximale",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Connaître la puissance autorisée sur chaque bande."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "500, 250, 120",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec un certificat HAREC, la puissance maximale dépend de la fréquence. C'est la puissance "
+          },
+          {
+           "t": "en crête, à la sortie de l'émetteur",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les trois paliers",
+         "entete": [
+          [
+           {
+            "t": "Fréquences"
+           }
+          ],
+          [
+           {
+            "t": "Puissance"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "de 1,8 à 25 MHz"
+            }
+           ],
+           [
+            {
+             "t": "500 W"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "de 28 à 29,7 MHz"
+            }
+           ],
+           [
+            {
+             "t": "250 W"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "à partir de 50 MHz"
+            }
+           ],
+           [
+            {
+             "t": "120 W"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Trois petites bandes suivent une autre règle. La limite y concerne la puissance isotrope rayonnée équivalente (PIRE), qui tient compte de l'antenne :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "135,7 à 137,8 kHz : 1 W ;"
+           }
+          ],
+          [
+           {
+            "t": "472 à 479 kHz : 1 W ;"
+           }
+          ],
+          [
+           {
+            "t": "60 m (5 351,5 à 5 366,5 kHz) : 15 W."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus la fréquence monte, plus la limite descend : 500, 250, 120."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour chaque question, trouvez d'abord la fréquence de la bande, puis le palier."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-022"
+        },
+        {
+         "type": "question",
+         "id": "R7-019"
+        },
+        {
+         "type": "question",
+         "id": "R7-021"
+        },
+        {
+         "type": "question",
+         "id": "R7-020"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En dessous de 28 MHz : 500 W."
+       }
+      ],
+      [
+       {
+        "t": "Bande des 10 m : 250 W."
+       }
+      ],
+      [
+       {
+        "t": "Au-dessus de 30 MHz : 120 W."
+       }
+      ],
+      [
+       {
+        "t": "60 m : 15 W de PIRE."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "bandes_largeur",
+     "titre": "Rester dans la bande",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Vérifier qu'une émission respecte la largeur autorisée et ne dépasse pas de la bande."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La largeur autorisée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une émission occupe une certaine largeur autour de sa fréquence. La réglementation française la limite :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "La largeur de bande maximale",
+         "entete": [
+          [
+           {
+            "t": "Fréquences"
+           }
+          ],
+          [
+           {
+            "t": "Largeur maximale"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "moins de 28 MHz"
+            }
+           ],
+           [
+            {
+             "t": "6 kHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "28 à 144 MHz"
+            }
+           ],
+           [
+            {
+             "t": "12 kHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "144 à 225 MHz"
+            }
+           ],
+           [
+            {
+             "t": "20 kHz"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-027"
+        }
+       ]
+      },
+      {
+       "titre": "Une moitié de chaque côté",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En AM et en FM, l'émission s'étend de façon égale des deux côtés de la fréquence centrale. Il faut donc compter "
+          },
+          {
+           "t": "la moitié",
+           "b": true
+          },
+          {
+           "t": " de la largeur de chaque côté."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Prenons une émission de 12 kHz de large, centrée sur 29,600 MHz. La moitié vaut 6 kHz, soit 0,006 MHz. L'émission va de 29,594 à 29,606 MHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au bord d'une bande, c'est toute l'émission qui doit rester à l'intérieur, et pas seulement sa fréquence centrale."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-028"
+        },
+        {
+         "type": "question",
+         "id": "R8-029"
+        }
+       ]
+      },
+      {
+       "titre": "Les classes d'émission autorisées",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le titulaire d'un certificat HAREC peut utiliser toutes les classes d'émission, dans la limite de la largeur autorisée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ancien certificat de classe 3 n'est plus délivré. Ses titulaires gardent leurs droits, mais ils sont limités :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "à la bande 144 à 146 MHz ;"
+           }
+          ],
+          [
+           {
+            "t": "à 10 W ;"
+           }
+          ],
+          [
+           {
+            "t": "à six classes d'émission : A1A, A2A, A3E, F3E, G3E et J3E."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-029"
+        },
+        {
+         "type": "question",
+         "id": "R4-028"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Moins de 28 MHz : 6 kHz. De 28 à 144 MHz : 12 kHz. De 144 à 225 MHz : 20 kHz."
+       }
+      ],
+      [
+       {
+        "t": "La moitié de la largeur de chaque côté du centre."
+       }
+      ],
+      [
+       {
+        "t": "Toute l'émission doit rester dans la bande."
+       }
+      ],
+      [
+       {
+        "t": "HAREC : toutes les classes d'émission."
        }
       ]
      ]
