@@ -56,6 +56,9 @@ LEGENDES = {
     '335': [],
     '337': [],
     '351': [],
+    '104': [],
+    '109': [],
+    '216': [],
 }
 # Hauteur gardée : la fiche technique en allemand est sous l'objet.
 HAUTEURS = {'270': 325, '271': 235}

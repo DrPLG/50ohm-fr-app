@@ -20,6 +20,7 @@ from lecons_alimentations import LECONS as ALIMENTATIONS
 from lecons_amplis import LECONS as AMPLIS
 from lecons_composants import LECONS as COMPOSANTS
 from lecons_filtres import LECONS as FILTRES
+from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_semiconducteurs import LECONS as SEMICONDUCTEURS
 
@@ -140,6 +141,16 @@ CHAPITRES = [
                    'leistungsvertaerker', 'leistungsvertaerker_2',
                    'leistungsvertaerker_3', 'verstaerker_eigenschwingung',
                    'daempfungsglieder', 'operationsverstaerker'],
+    },
+    {
+        'titre': 'Modulations',
+        'icone': 'show_chart',
+        'lecons': ['rauch_und_morsezeichen', 'modulationsarten',
+                   'emissionsklassen', 'sprachsignale', 'am', 'am_2', 'ssb',
+                   'ssb_2', 'dynamik_compressor_2', 'senderausgangsleistung',
+                   'ssb_3', 'fm', 'fm_2', 'fm_3', 'pm', 'bandbreite',
+                   'ask_fsk_afsk', 'mischer', 'modulatoren',
+                   'modulatoren_ssb', 'modulatoren_fm'],
     },
 ]
 
@@ -1845,3 +1856,4 @@ LECONS.update(ALIMENTATIONS)
 LECONS.update(FILTRES)
 LECONS.update(OSCILLATEURS)
 LECONS.update(AMPLIS)
+LECONS.update(MODULATIONS)

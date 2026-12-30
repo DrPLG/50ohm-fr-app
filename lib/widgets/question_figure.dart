@@ -22,6 +22,8 @@ const _colourFigures = {
   'cours-1058',
   'cours-1078',
   'cours-1013',
+  'cours-711',
+  'cours-716',
   'cours-878',
   'cours-922',
   'cours-923',

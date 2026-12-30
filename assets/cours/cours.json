@@ -34868,6 +34868,5423 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Modulations",
+   "icone": "show_chart",
+   "lecons": [
+    {
+     "id": "rauch_und_morsezeichen",
+     "titre": "Moduler une porteuse",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Comprendre ce qu'est une porteuse et ce que veut dire la moduler."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des signaux de fumée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Depuis la nuit des temps, les êtres humains ont cherché à transmettre des messages sur de grandes distances. Un procédé de transmission très ancien est le signal de fumée. Pour obtenir des signaux de fumée visibles de loin, on ajoute par exemple de l'herbe humide à un feu ouvert : le feu dégage alors beaucoup de fumée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-104",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Transmission de messages par signaux de fumée"
+          }
+         ],
+         "description": "Dessin : une personne couvre un feu d'une couverture. Trois nuages de fumée forment les signes I, un cœur et U."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On couvre ensuite le foyer d'une couverture, sous laquelle la fumée s'accumule. À certains intervalles, on soulève brièvement la couverture pour libérer la fumée. Si l'on convient au préalable de la signification de différentes suites d'intervalles, on peut ainsi transmettre des messages. Deux nuages de fumée espacés d'une minute pourraient par exemple signifier qu'on souhaite se rencontrer rapidement, et trois nuages espacés de 30 secondes chacun pourraient signifier « CQ »."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le Morse",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En radio, on procède de façon semblable. À la place des signaux de fumée, il y a les signaux Morse. Dans un poste radio, un oscillateur produit une oscillation électrique, p. ex. à 144,1 MHz. Avec un manipulateur, comme ceux de la photo ci-dessous, on peut alors faire en sorte que cette oscillation électrique soit acheminée par brèves impulsions vers la prise d'antenne du poste et rayonnée par l'antenne sous forme d'onde radio. On dit qu'on "
+          },
+          {
+           "t": "manipule",
+           "b": true
+          },
+          {
+           "t": " des signaux Morse. Chez le récepteur, cette onde radio est rendue audible : un son retentit au rythme des pressions sur le manipulateur. Ce procédé de transmission est aussi appelé "
+          },
+          {
+           "t": "CW",
+           "b": true
+          },
+          {
+           "t": " (Continuous Wave)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-109",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Manipulateurs Morse"
+          }
+         ],
+         "description": "Trois manipulateurs Morse : une pioche, un manipulateur semi-automatique et une clé à deux palettes."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on convient au préalable — comme pour les signaux de fumée — de la signification de certaines suites d'intervalles différents, on peut transmettre des messages. Au milieu du XIXe siècle, on s'est accordé sur le code Morse encore usuel aujourd'hui."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on manipule par exemple la suite « — · — · » ("
+          },
+          {
+           "t": "long, court, long, court",
+           "b": true
+          },
+          {
+           "t": "), cela représente le « C », et « — — · — » ("
+          },
+          {
+           "t": "long, long, court, long",
+           "b": true
+          },
+          {
+           "t": ") signifie « Q ». La figure ci-dessous montre deux fois l'appel « CQ » en Morse."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-216",
+         "photo": true,
+         "legende": [
+          {
+           "t": "« CQ CQ » en télégraphie Morse"
+          }
+         ],
+         "description": "Les signes Morse des lettres C et Q, écrits deux fois."
+        }
+       ]
+      },
+      {
+       "titre": "Porteuse et modulation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De tels procédés de transmission s'appellent la "
+          },
+          {
+           "t": "télégraphie",
+           "b": true
+          },
+          {
+           "t": ". Les procédés de ce type ont un point commun : il faut produire un "
+          },
+          {
+           "t": "support",
+           "b": true
+          },
+          {
+           "t": ", p. ex. la fumée ou une oscillation électrique, puis l'"
+          },
+          {
+           "t": "influencer",
+           "b": true
+          },
+          {
+           "t": " de manière ciblée pour transmettre un message."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le langage technique, ce support — la fumée ou l'oscillation électrique — s'appelle la "
+          },
+          {
+           "t": "porteuse",
+           "b": true
+          },
+          {
+           "t": ", car elle porte l'information de l'émetteur au récepteur. Pour les porteuses radio, qui utilisent des fréquences assez élevées, on parle aussi de porteuse haute fréquence, ou porteuse HF. Le procédé qui consiste à modifier la porteuse — l'agitation de la couverture ou l'allumage et l'extinction rythmés de l'oscillation électrique — s'appelle la "
+          },
+          {
+           "t": "modulation",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "wordorigin",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le terme "
+            },
+            {
+             "t": "télégraphie",
+             "b": true
+            },
+            {
+             "t": " renferme deux mots du grec ancien : τηλε (tele) qui signifie « loin » et γράφειν (graphein) « écrire » ou « dessiner ». "
+            },
+            {
+             "t": "Modulation",
+             "b": true
+            },
+            {
+             "t": " vient du latin : modulatio qui désigne la mesure, le rythme."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La porteuse est présente ou absente, au rythme du manipulateur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Moduler, c'est modifier la porteuse pour lui faire transporter une information."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe aussi d'autres façons de moduler une oscillation électrique. On peut par exemple modifier l'amplitude (donc la force) ou encore la période d'une oscillation, et donc sa fréquence. C'est l'objet des leçons suivantes."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La porteuse ne doit pas s'établir ni s'arrêter trop brusquement. Des fronts trop raides élargissent le signal : les stations voisines entendent des claquements."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La porteuse est une oscillation haute fréquence."
+       }
+      ],
+      [
+       {
+        "t": "La moduler, c'est la modifier pour transmettre une information."
+       }
+      ],
+      [
+       {
+        "t": "En CW, on établit et on coupe la porteuse."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "modulationsarten",
+     "titre": "Amplitude ou fréquence ?",
+     "niveau": "N",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Reconnaître une porteuse pure, une AM et une FM sur un dessin."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une porteuse pure",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux propriétés décrivent la force et le rythme d'une oscillation électrique :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "l'"
+           },
+           {
+            "t": "amplitude",
+            "b": true
+           },
+           {
+            "t": " : l'écart maximal entre la ligne du zéro et le point le plus haut ou le plus bas de l'oscillation ;"
+           }
+          ],
+          [
+           {
+            "t": "la "
+           },
+           {
+            "t": "fréquence",
+            "b": true
+           },
+           {
+            "t": " : le nombre d'oscillations par unité de temps, qui découle de la durée de la période."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-790",
+         "legende": [
+          {
+           "t": "Oscillation"
+          }
+         ],
+         "description": "Une sinusoïde. L'amplitude va de la ligne du zéro au sommet, la période d'une oscillation à la suivante."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Quand ces propriétés ne changent pas, la porteuse n'est pas modulée. Elle n'occupe qu'une seule fréquence et ne transporte aucune information."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-904",
+         "legende": [
+          {
+           "t": "Porteuse non modulée"
+          }
+         ],
+         "description": "Une sinusoïde régulière : même hauteur et même écart partout."
+        },
+        {
+         "type": "question",
+         "id": "EE101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'amplitude et la fréquence restent constantes, et la courbe n'a pas de cassure."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Modifier l'amplitude ou la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces deux propriétés peuvent être influencées pour moduler une porteuse et transmettre ainsi des informations. Les deux types de modulation sont utilisés en radioamateurisme pour transmettre la voix, des images ou des textes :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la modulation d'amplitude (AM), dans laquelle l'amplitude est modifiée ;"
+           }
+          ],
+          [
+           {
+            "t": "la modulation de fréquence (FM), dans laquelle la fréquence est modifiée."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-905",
+         "legende": [
+          {
+           "t": "Dans la modulation d'amplitude (AM), l'amplitude d'une oscillation électrique est modifiée."
+          }
+         ],
+         "description": "Une sinusoïde de fréquence constante, tantôt haute, tantôt basse."
+        },
+        {
+         "type": "figure",
+         "id": "cours-906",
+         "legende": [
+          {
+           "t": "Dans la modulation de fréquence (FM), la durée d'oscillation, et donc la fréquence, est modifiée."
+          }
+         ],
+         "description": "Une sinusoïde de hauteur constante, tantôt serrée, tantôt étirée."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe encore d'autres types de modulation et procédés de transmission. On peut par exemple modifier la phase. Nous y reviendrons à la fin du chapitre."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Porteuse non modulée : amplitude et fréquence constantes."
+       }
+      ],
+      [
+       {
+        "t": "AM : l'amplitude change, pas la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "FM : la fréquence change, pas l'amplitude."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "emissionsklassen",
+     "titre": "Les classes d'émission",
+     "niveau": "N",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Lire un code comme J3E ou F2D."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois caractères",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le droit et le journal de bord ne parlent pas de « BLU » ou de « FM ». Ils emploient un code de trois caractères : la "
+          },
+          {
+           "t": "classe d'émission",
+           "b": true
+          },
+          {
+           "t": ". Il vient du Règlement des radiocommunications."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Chaque caractère répond à une question :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "la première lettre : comment la porteuse est-elle modulée ?"
+           }
+          ],
+          [
+           {
+            "t": "le chiffre : par quel signal est-elle modulée ?"
+           }
+          ],
+          [
+           {
+            "t": "la dernière lettre : quelle information est transmise ?"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La téléphonie en BLU s'écrit ainsi J3E : J pour la bande latérale unique, 3 pour un signal analogique, E pour la téléphonie."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-012"
+        },
+        {
+         "type": "question",
+         "id": "R4-013"
+        },
+        {
+         "type": "question",
+         "id": "R4-014"
+        }
+       ]
+      },
+      {
+       "titre": "La première lettre",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Premier caractère",
+         "entete": [
+          [
+           {
+            "t": "Lettre"
+           }
+          ],
+          [
+           {
+            "t": "Modulation de la porteuse"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "A"
+            }
+           ],
+           [
+            {
+             "t": "amplitude, double bande latérale"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "R"
+            }
+           ],
+           [
+            {
+             "t": "bande latérale unique, porteuse réduite"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "H"
+            }
+           ],
+           [
+            {
+             "t": "bande latérale unique, porteuse complète"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "J"
+            }
+           ],
+           [
+            {
+             "t": "bande latérale unique, porteuse supprimée"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "C"
+            }
+           ],
+           [
+            {
+             "t": "bande latérale résiduelle"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F"
+            }
+           ],
+           [
+            {
+             "t": "fréquence"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "G"
+            }
+           ],
+           [
+            {
+             "t": "phase"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "N"
+            }
+           ],
+           [
+            {
+             "t": "porteuse non modulée"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-026"
+        },
+        {
+         "type": "question",
+         "id": "R4-023"
+        },
+        {
+         "type": "question",
+         "id": "R4-024"
+        },
+        {
+         "type": "question",
+         "id": "R4-001"
+        },
+        {
+         "type": "question",
+         "id": "R4-025"
+        }
+       ]
+      },
+      {
+       "titre": "Le chiffre",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Deuxième caractère",
+         "entete": [
+          [
+           {
+            "t": "Chiffre"
+           }
+          ],
+          [
+           {
+            "t": "Signal modulant"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "0"
+            }
+           ],
+           [
+            {
+             "t": "aucun"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "une voie numérique, sans sous-porteuse"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2"
+            }
+           ],
+           [
+            {
+             "t": "une voie numérique, avec sous-porteuse"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "une voie analogique"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "7"
+            }
+           ],
+           [
+            {
+             "t": "plusieurs voies numériques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "8"
+            }
+           ],
+           [
+            {
+             "t": "plusieurs voies analogiques"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le Morse obtenu en coupant la porteuse est un signal « numérique » : il n'a que deux états. Il porte donc le chiffre 1. Si une tonalité manipulée module l'émetteur, elle sert de "
+          },
+          {
+           "t": "sous-porteuse",
+           "b": true
+          },
+          {
+           "t": " : c'est le chiffre 2."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-015"
+        },
+        {
+         "type": "question",
+         "id": "R4-016"
+        },
+        {
+         "type": "question",
+         "id": "R4-017"
+        },
+        {
+         "type": "question",
+         "id": "R4-018"
+        }
+       ]
+      },
+      {
+       "titre": "La dernière lettre",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Troisième caractère",
+         "entete": [
+          [
+           {
+            "t": "Lettre"
+           }
+          ],
+          [
+           {
+            "t": "Information transmise"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "N"
+            }
+           ],
+           [
+            {
+             "t": "aucune"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "A"
+            }
+           ],
+           [
+            {
+             "t": "télégraphie auditive (à l'oreille)"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "B"
+            }
+           ],
+           [
+            {
+             "t": "télégraphie automatique (par une machine)"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "C"
+            }
+           ],
+           [
+            {
+             "t": "fac-similé (image fixe)"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "D"
+            }
+           ],
+           [
+            {
+             "t": "données"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "E"
+            }
+           ],
+           [
+            {
+             "t": "téléphonie"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F"
+            }
+           ],
+           [
+            {
+             "t": "télévision"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "W"
+            }
+           ],
+           [
+            {
+             "t": "combinaison de plusieurs types"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une même lettre change de sens selon sa place. En première position, F désigne la modulation de fréquence. En dernière position, F désigne la télévision."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-019"
+        },
+        {
+         "type": "question",
+         "id": "R4-020"
+        },
+        {
+         "type": "question",
+         "id": "R4-021"
+        },
+        {
+         "type": "question",
+         "id": "R4-022"
+        },
+        {
+         "type": "question",
+         "id": "R4-030"
+        }
+       ]
+      },
+      {
+       "titre": "Lire une classe entière",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voici les classes les plus courantes :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Classes courantes",
+         "entete": [
+          [
+           {
+            "t": "Classe"
+           }
+          ],
+          [
+           {
+            "t": "Émission"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "A1A"
+            }
+           ],
+           [
+            {
+             "t": "Morse, par coupure de la porteuse"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "A3E"
+            }
+           ],
+           [
+            {
+             "t": "téléphonie en AM"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "J3E"
+            }
+           ],
+           [
+            {
+             "t": "téléphonie en BLU"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F3E"
+            }
+           ],
+           [
+            {
+             "t": "téléphonie en FM"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "G3E"
+            }
+           ],
+           [
+            {
+             "t": "téléphonie en modulation de phase"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F1B"
+            }
+           ],
+           [
+            {
+             "t": "télétype (RTTY) par déplacement de fréquence"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F2D"
+            }
+           ],
+           [
+            {
+             "t": "données par sous-porteuse en FM"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les autres, décomposez le code caractère par caractère."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-007"
+        },
+        {
+         "type": "question",
+         "id": "R4-002"
+        },
+        {
+         "type": "question",
+         "id": "R4-003"
+        },
+        {
+         "type": "question",
+         "id": "R4-005"
+        },
+        {
+         "type": "question",
+         "id": "R4-004"
+        },
+        {
+         "type": "question",
+         "id": "R4-006"
+        },
+        {
+         "type": "question",
+         "id": "R4-008"
+        },
+        {
+         "type": "question",
+         "id": "R4-009"
+        },
+        {
+         "type": "question",
+         "id": "R4-010"
+        },
+        {
+         "type": "question",
+         "id": "R4-011"
+        },
+        {
+         "type": "question",
+         "id": "R4-027"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Première lettre : la modulation. A amplitude, J bande latérale unique, F fréquence, G phase."
+       }
+      ],
+      [
+       {
+        "t": "Chiffre : le signal. 1 numérique, 2 numérique avec sous-porteuse, 3 analogique."
+       }
+      ],
+      [
+       {
+        "t": "Dernière lettre : l'information. A Morse à l'oreille, B machine, D données, E téléphonie, F télévision."
+       }
+      ],
+      [
+       {
+        "t": "A1A : Morse. A3E : AM. J3E : BLU. F3E : FM."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sprachsignale",
+     "titre": "La voix, un signal à transmettre",
+     "niveau": "N",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Lire le spectre d'un signal vocal."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Du son au signal électrique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Quand nous parlons, il se produit une multitude de sons graves et aigus, faibles et forts, sous forme d'ondes sonores. Nous appelons cela un "
+          },
+          {
+           "t": "signal vocal",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si nous parlons dans un microphone, celui-ci convertit le signal vocal. Les sons graves et aigus, faibles et forts, deviennent des oscillations électriques lentes et rapides, de petite et de grande amplitude. Le signal vocal n'existe plus sous forme d'onde sonore, mais d'oscillation électrique, et peut être traité dans le poste radio."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-742",
+         "legende": [
+          {
+           "t": "Spectre de la voix humaine ; à gauche les sons graves, à droite les aigus"
+          }
+         ],
+         "description": "Courbe de l'amplitude selon la fréquence, de 20 Hz à 20 kHz. Elle est haute de 100 à 500 Hz et s'effondre au-delà de 10 kHz."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessus montre un signal vocal typique sous forme de spectre. La plage de fréquences de 0 à 20 kHz est représentée. La courbe indique l'amplitude pour chaque fréquence. On voit bien que la voix ne contient pas des fréquences arbitrairement élevées. Pour les transmissions radio, on utilise même souvent une plage de fréquences encore plus restreinte."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un spectre simplifié",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-730",
+         "legende": [
+          {
+           "t": "Représentation symbolique du spectre audio"
+          }
+         ],
+         "description": "Une surface entre les sons graves, à gauche et forts, et les sons aigus, à droite et plus faibles."
+        },
+        {
+         "type": "figure",
+         "id": "cours-475",
+         "legende": [
+          {
+           "t": "Exemple de spectre audio"
+          }
+         ],
+         "description": "Une surface de 0,3 à 2,7 kHz, un peu plus haute à gauche."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La première figure montre la représentation symbolique d'un spectre vocal. L'axe horizontal représente, de gauche à droite, les différentes fréquences. Les sons graves, de fréquences plus basses, se trouvent plus à gauche que les sons aigus, de fréquences plus hautes, situés plus à droite. L'axe vertical représente, de bas en haut, le volume de chaque fréquence — techniquement, nous appelons cela l'amplitude. Plus on monte, plus le son est fort."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La seconde figure donne un exemple concret. On y lit une plage de fréquences utilisée de 300 à 2 700 Hz. La « largeur » du signal s'appelle d'ailleurs la largeur de bande et s'exprime en hertz (Hz). Elle vaut ici 2 700 Hz - 300 Hz = 2 400 Hz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous utiliserons ce signal vocal d'exemple pour moduler des porteuses. Un signal servant à moduler une porteuse s'appelle un "
+          },
+          {
+           "t": "signal modulant",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le microphone change le son en signal électrique."
+       }
+      ],
+      [
+       {
+        "t": "La voix tient dans une bande de 300 Hz à environ 3 kHz."
+       }
+      ],
+      [
+       {
+        "t": "Le signal qui module la porteuse est le signal modulant."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "am",
+     "titre": "La modulation d'amplitude",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir quelles fréquences contient un signal AM."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Faire varier l'amplitude",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la modulation d'amplitude (AM), un signal modulant, p. ex. un signal vocal, est modulé sur la porteuse par variation de l'amplitude. La fréquence de la porteuse n'est pas influencée en AM : elle reste inchangée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En modulation d'amplitude, seule l'amplitude change."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons déjà rencontré le cas le plus simple et le plus extrême avec la transmission de signaux Morse en Continuous Wave (CW). L'allumage et l'extinction de la porteuse au rythme du manipulateur Morse peuvent aussi se décrire comme une alternance entre amplitude minimale et maximale."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Deux bandes latérales",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour moduler un signal vocal en AM, on exploite aussi la zone entre amplitude minimale et maximale. Le diagramme en cascade (waterfall) de la figure ci-dessous montre un signal vocal modulé en amplitude. On reconnaît nettement au milieu la porteuse, ligne étroite à fréquence constante. Mais à gauche et à droite de la porteuse, on voit aussi quelque chose, alors que la fréquence de la porteuse n'a pas du tout été influencée !"
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-716",
+         "legende": [
+          {
+           "t": "Signal d'un émetteur de radiodiffusion AM (voix/musique)"
+          }
+         ],
+         "description": "Diagramme en cascade sur 60 secondes : une ligne fine et constante au milieu, et des traces symétriques de chaque côté."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cet effet inattendu provient de ce que la variation d'amplitude modifie la forme de la porteuse, qui ne correspond plus à une oscillation sinusoïdale pure. Ces fréquences supplémentaires s'appellent les "
+          },
+          {
+           "t": "bandes latérales",
+           "b": true
+          },
+          {
+           "t": ". C'est en elles que réside l'information transmise, p. ex. la voix. La figure ci-dessous montre une représentation symbolique usuelle de l'AM, avec la porteuse au milieu et les deux bandes latérales de part et d'autre."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-476",
+         "legende": [
+          {
+           "t": "Représentation symbolique d'un signal modulé en amplitude, avec porteuse et bandes latérales"
+          }
+         ],
+         "description": "Un trait haut à la fréquence de la porteuse, entre deux bandes symétriques."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pourquoi des fréquences supplémentaires ?",
+             "b": true
+            },
+            {
+             "t": " Prenons le chemin inverse et additionnons plusieurs sinusoïdes de fréquences différentes."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-738",
+           "legende": [
+            {
+             "t": "Plusieurs oscillations sinusoïdales de fréquences différentes"
+            }
+           ],
+           "description": "Trois sinusoïdes de fréquences différentes."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On obtient une oscillation déformée :"
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-739",
+           "legende": [
+            {
+             "t": "Somme de plusieurs oscillations sinusoïdales de fréquences différentes"
+            }
+           ],
+           "description": "La somme des trois : une courbe irrégulière."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ce sont deux façons de voir la même chose. Une porteuse dont l'amplitude varie est une somme de plusieurs sinusoïdes : la porteuse et les bandes latérales."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'AM contient la porteuse et ses deux bandes latérales."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La largeur de bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La largeur de bande occupée par l'AM est d'ailleurs le double de la fréquence la plus haute du signal modulant. Dans l'exemple de la leçon précédente, la fréquence la plus haute était 2 700 Hz. Ce signal occuperait donc, en émission AM, une largeur de bande de 5 400 Hz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-025"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un son de fréquence unique donne trois fréquences : la porteuse, la porteuse moins ce son, et la porteuse plus ce son."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-026"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En AM, l'amplitude de la porteuse suit le signal modulant."
+       }
+      ],
+      [
+       {
+        "t": "Un signal AM contient la porteuse et deux bandes latérales."
+       }
+      ],
+      [
+       {
+        "t": "Largeur de bande : deux fois la fréquence BF la plus haute."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "am_2",
+     "titre": "Le taux de modulation",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Reconnaître une surmodulation et calculer un taux de modulation."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "De 0 à 100 %",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus une porteuse AM est fortement modulée, plus son amplitude varie au cours du temps. Sans modulation, seule la porteuse HF est émise, avec une amplitude constante (cf. figure ci-dessous). À mesure que la modulation augmente, l'amplitude de la porteuse HF suit de plus en plus fidèlement le signal BF modulant, ce qui donne l'enveloppe caractéristique (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rapport entre l'amplitude du signal BF modulant et l'amplitude de la porteuse non modulée détermine le "
+          },
+          {
+           "t": "taux de modulation",
+           "b": true
+          },
+          {
+           "t": " "
+          },
+          {
+           "t": "m",
+           "i": true
+          },
+          {
+           "t": ". Pour un taux de modulation "
+          },
+          {
+           "m": "m=1"
+          },
+          {
+           "t": ", c'est-à-dire 100 %, la modulation est complète. L'enveloppe oscille alors entre zéro et le double de l'amplitude de la porteuse non modulée (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'enveloppe descend juste à zéro, sans y rester."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-27",
+         "legende": [
+          {
+           "t": "Taux de modulation de 0 % d'un signal AM"
+          }
+         ],
+         "description": "Une bande de hauteur constante."
+        },
+        {
+         "type": "figure",
+         "id": "cours-26",
+         "legende": [
+          {
+           "t": "Taux de modulation de 10 % d'un signal AM"
+          }
+         ],
+         "description": "Une bande dont la hauteur ondule légèrement."
+        },
+        {
+         "type": "figure",
+         "id": "cours-24",
+         "legende": [
+          {
+           "t": "Taux de modulation de 100 % d'un signal AM"
+          }
+         ],
+         "description": "Une bande qui se pince jusqu'à zéro, en un seul point."
+        }
+       ]
+      },
+      {
+       "titre": "La surmodulation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dès que le taux de modulation devient supérieur à "
+          },
+          {
+           "m": "m=1"
+          },
+          {
+           "t": ", c'est-à-dire à 100 % (cf. figure ci-dessous), on parle de "
+          },
+          {
+           "t": "surmodulation",
+           "b": true
+          },
+          {
+           "t": ". L'enveloppe n'atteint alors pas seulement la valeur zéro, mais changerait mathématiquement de polarité au-delà. De ce fait, le signal ne peut plus être restitué sans distorsion par un démodulateur d'enveloppe usuel."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur les émetteurs réels, la surmodulation peut en outre conduire à un écrêtage, et donc à des composantes spectrales indésirables supplémentaires, appelées "
+          },
+          {
+           "t": "splatter de bande latérale",
+           "b": true
+          },
+          {
+           "t": ". Pour éviter cela, le taux de modulation ne doit pas dépasser 100 % en AM classique."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-28",
+         "legende": [
+          {
+           "t": "Taux de modulation supérieur à 100 % (surmodulation) d'un signal AM"
+          }
+         ],
+         "description": "Des fuseaux séparés par des intervalles où le signal est nul."
+        },
+        {
+         "type": "question",
+         "id": "AE204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-delà de 100 %, le signal est écrêté et déborde sur les fréquences voisines."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La porteuse disparaît pendant un moment : l'enveloppe reste à zéro."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer le taux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le taux de modulation se calcule d'après la formule suivante (voir la figure ci-dessous) :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "m = \\frac{\\hat{U}_\\mathrm{mod}}{\\hat{U}_\\mathrm{p}}"
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-328",
+         "legende": [
+          {
+           "t": "Taux de modulation d'un signal AM"
+          }
+         ],
+         "description": "L'enveloppe ondule autour de l'amplitude de la porteuse, notée Ûp. L'écart maximal est noté Ûmod."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur un oscillogramme, on relève l'amplitude la plus grande et la plus petite de l'enveloppe. Le taux vaut leur différence divisée par leur somme :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "m = \\frac{\\hat{U}_\\mathrm{max} - \\hat{U}_\\mathrm{min}}{\\hat{U}_\\mathrm{max} + \\hat{U}_\\mathrm{min}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec 10 V et 6 V : 4 / 16 = 0,25, soit 25 %."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Maximum : 3 divisions. Minimum : 1 division. (3 − 1) / (3 + 1) = 0,5, soit 50 %."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Taux de modulation : amplitude du signal modulant / amplitude de la porteuse."
+       }
+      ],
+      [
+       {
+        "t": "À 100 %, l'enveloppe descend juste à zéro."
+       }
+      ],
+      [
+       {
+        "t": "Au-delà, il y a surmodulation : distorsion et splatter."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ssb",
+     "titre": "La bande latérale unique",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Comprendre ce que la BLU supprime, et distinguer LSB et USB."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Supprimer ce qui ne sert pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons appris qu'en modulation d'amplitude, deux bandes latérales existent en plus de la porteuse. On les appelle bande latérale inférieure et supérieure. Comme le montre la figure ci-dessous, la « bande latérale inférieure » se situe en fréquence au-dessous de la porteuse et la « bande latérale supérieure » au-dessus. En anglais, on parle de « lower sideband » (LSB) pour la bande inférieure et de « upper sideband » (USB) pour la bande supérieure."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-482",
+         "legende": [
+          {
+           "t": "Modulation d'amplitude — porteuse avec bande latérale inférieure (a) et supérieure (b)"
+          }
+         ],
+         "description": "La porteuse au milieu, une bande a au-dessous et une bande b au-dessus."
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'abréviation courante "
+            },
+            {
+             "t": "USB",
+             "b": true
+            },
+            {
+             "t": " ne désigne pas la bande latérale inférieure mais, conformément à la dénomination anglaise, la "
+            },
+            {
+             "t": "bande latérale supérieure",
+             "b": true
+            },
+            {
+             "t": " !"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Fait remarquable : toute l'information du signal modulant se trouve intégralement dans les bandes latérales, à l'identique et en miroir dans les bandes inférieure et supérieure. La porteuse elle-même ne contient aucune information ! Il suffit donc en réalité de n'émettre qu'une seule bande latérale et de renoncer à la porteuse et à l'autre bande latérale. C'est exactement ce que fait la modulation à bande latérale unique. En français, on l'abrège en "
+          },
+          {
+           "t": "BLU",
+           "b": true
+          },
+          {
+           "t": ". L'abréviation anglaise "
+          },
+          {
+           "t": "SSB",
+           "b": true
+          },
+          {
+           "t": ", pour single sideband, est très courante aussi. Elle peut techniquement se réaliser, par exemple, en supprimant la porteuse pendant la modulation et en filtrant la bande latérale souhaitée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'avantage de la SSB est qu'aucune puissance d'émission n'est « gaspillée » pour la porteuse superflue et la seconde bande latérale. Toute la puissance d'émission peut au contraire servir à la transmission de l'information."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "LSB ou USB",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Selon la bande latérale émise, on désigne le procédé de transmission par LSB ou USB. En LSB, seule la bande latérale inférieure est émise ; en USB, seule la supérieure. Le choix de la bande latérale se fait sur l'émetteur-récepteur."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-743",
+         "legende": [
+          {
+           "t": "Comparaison des bandes latérales en AM, LSB et USB"
+          }
+         ],
+         "description": "Pour un signal de 300 Hz à 3 kHz : l'AM occupe 6 kHz, l'USB et la LSB 2,7 kHz, au-dessus ou au-dessous de la porteuse."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En SSB, il n'y a pratiquement plus d'émission pendant les pauses de parole, puisque la porteuse est supprimée. La largeur de bande occupée en SSB correspond à celle du signal modulant. Dans les exemples de SSB de la figure ci-dessus, elle vaut 2 700 Hz : de 300 Hz à 3 kHz. C'est un peu moins de la moitié de la largeur de bande de l'AM, 6 kHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bande a est sous la porteuse : LSB. La bande b est au-dessus : USB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La BLU supprime la porteuse et une bande latérale."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-028"
+        },
+        {
+         "type": "question",
+         "id": "NE204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L comme lower, inférieure. U comme upper, supérieure."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une seule bande, au-dessous de la fréquence de la porteuse, et pas de porteuse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une seule bande, au-dessus de la fréquence de la porteuse, et pas de porteuse."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La BLU n'émet qu'une bande latérale, sans porteuse."
+       }
+      ],
+      [
+       {
+        "t": "LSB : bande inférieure. USB : bande supérieure."
+       }
+      ],
+      [
+       {
+        "t": "Toute la puissance sert à l'information."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ssb_2",
+     "titre": "La BLU en pratique",
+     "niveau": "E",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Calculer la fréquence émise en BLU et régler son microphone."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Calculer la fréquence émise",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec la modulation à bande latérale unique (SSB), le signal émis contient — selon la bande latérale choisie sur l'émetteur-récepteur — soit la fréquence porteuse plus la fréquence de modulation BF (en USB), soit la fréquence porteuse moins la fréquence de modulation BF (en LSB). Si l'on module en USB un émetteur de fréquence porteuse 7,100 MHz avec un signal BF de 1 kHz, l'émetteur rayonne une fréquence de 7,100 MHz + 1 kHz = 7,101 MHz. Si l'on module en revanche l'émetteur en LSB, celui-ci rayonne une fréquence de 7,100 MHz - 1 kHz = 7,099 MHz."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1056",
+         "legende": [
+          {
+           "t": "Un son de 1 kHz en USB et en LSB"
+          }
+         ],
+         "description": "Un son de 1 kHz et une porteuse de 7,100 MHz : 7,101 MHz en USB, 7,099 MHz en LSB."
+        },
+        {
+         "type": "question",
+         "id": "EE203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En USB, on ajoute : 21,250 MHz + 0,001 MHz = 21,251 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En LSB, on retranche : 3,650 MHz − 0,002 MHz = 3,648 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un signal vocal contient de nombreuses fréquences. En USB, le signal émis va de la porteuse plus la fréquence BF la plus basse à la porteuse plus la fréquence BF la plus haute."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-027"
+        }
+       ]
+      },
+      {
+       "titre": "Une bande étroite",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les signaux AM transmettent les deux bandes latérales et la porteuse, et ont donc une largeur de bande d'un peu plus du double de celle du signal BF modulant (cf. figure ci-dessous). La largeur de bande d'un signal SSB correspond à peu près à la largeur de bande du signal BF modulant (après filtrage et limitation de la largeur de bande du signal BF). En SSB, les composantes du signal en dessous de 300 Hz ainsi que la porteuse (0 Hz) ne sont pas non plus transmises et sont supprimées. La SSB occupe donc un peu moins de la moitié de la largeur de bande de l'AM."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-743",
+         "legende": [
+          {
+           "t": "Bandes latérales en AM et en SSB"
+          }
+         ],
+         "description": "Pour un signal de 300 Hz à 3 kHz : l'AM occupe 6 kHz, l'USB et la LSB 2,7 kHz."
+        },
+        {
+         "type": "question",
+         "id": "EE202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La BLU déplace le signal BF vers la haute fréquence, sans l'élargir."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'AM occupe deux fois la fréquence BF la plus haute. La BLU n'a qu'une bande latérale."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Et la CW ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En "
+          },
+          {
+           "t": "CW",
+           "b": true
+          },
+          {
+           "t": ", on établit et on coupe une porteuse constante. Les signaux CW nécessitent la plus faible largeur de bande en comparaison des signaux modulés par la voix comme l'AM et la SSB. Cela tient au fait qu'en CW, une seule fréquence est manipulée, et non, comme pour les signaux vocaux, plusieurs composantes de fréquence d'un signal BF transmises simultanément."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La largeur de bande des signaux CW dépend de la vitesse de manipulation et s'élève, pour des vitesses de transmission moyennes de 20 mots par minute (100 caractères par minute), à environ 300 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une seule porteuse coupée lentement occupe quelques centaines de hertz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "2,7 kHz suffisent",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour éviter de perturber les stations voisines dans la bande de fréquences, la largeur de bande occupée par un signal SSB devrait être limitée à environ 2,7 kHz au maximum. Cette largeur suffit pour bien comprendre la parole. Le signal BF du microphone est limité en bande dans l'émetteur : les composantes de fréquence en dessous d'environ 300 Hz ainsi qu'au-dessus d'environ 3 kHz sont supprimées, car elles ne contribuent que peu à l'intelligibilité de la parole."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-delà de 3 kHz, le son n'apporte presque rien à la compréhension."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De 300 Hz à 3 kHz : 2,7 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En pratique, les filtres SSB servant à produire un signal SSB ont souvent une largeur de bande d'environ 2,4 kHz seulement. Cette largeur de bande plus réduite suffit elle aussi, dans de nombreux cas, pour une bonne intelligibilité de la parole, tout en permettant une utilisation encore plus efficace du spectre de fréquences disponible."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le filtre laisse passer une seule bande latérale, à peu près aussi large que la voix."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le gain du microphone",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des perturbations des stations voisines peuvent aussi être causées par ce qu'on appelle le "
+          },
+          {
+           "t": "splatter",
+           "b": true
+          },
+          {
+           "t": ", qui peut résulter d'un gain de microphone réglé trop haut et donc d'une saturation des étages BF. Dans le signal émis, cela se traduit par une augmentation de la largeur de bande de la transmission SSB, ce qui peut perturber d'autres stations."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les étages saturent. Le signal s'élargit et déborde sur les voisins."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un gain de microphone trop faible (amplitude BF) conduit à une modulation plus faible de l'émetteur SSB, ce qui a pour conséquence une diminution de la puissance de sortie. Il est donc important que le gain de microphone soit réglé de manière optimale pour une bonne communication en SSB : ni trop fort, ni trop faible."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En BLU, la puissance émise suit l'amplitude du signal BF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Moins de signal BF, donc moins de puissance HF."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "USB : porteuse + BF. LSB : porteuse − BF."
+       }
+      ],
+      [
+       {
+        "t": "La BLU occupe la largeur du signal BF : 2,7 kHz au plus."
+       }
+      ],
+      [
+       {
+        "t": "De la plus étroite à la plus large : CW, BLU, AM."
+       }
+      ],
+      [
+       {
+        "t": "Trop de gain au microphone : splatter. Trop peu : faible puissance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "dynamik_compressor_2",
+     "titre": "Le compresseur de dynamique",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Savoir ce que fait un compresseur, et ne pas en abuser."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Rapprocher le fort et le faible",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Du fait des différences de volume sonore pendant la parole, un signal vocal BF présente de fortes variations entre les petites et les grandes amplitudes de signal. On désigne cette plage sous le nom de "
+          },
+          {
+           "t": "plage de dynamique",
+           "b": true
+          },
+          {
+           "t": ". Un "
+          },
+          {
+           "t": "compresseur de dynamique BF",
+           "b": true
+          },
+          {
+           "t": ", ou processeur de parole, réduit cette plage. Les composantes fortes du signal sont moins amplifiées que les composantes faibles, de sorte que les écarts entre elles diminuent. Le niveau d'ensemble peut ensuite être relevé (voir la figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le niveau moyen du signal vocal s'en trouve accru, et avec lui le niveau moyen d'émission, sans que la puissance de crête doive être augmentée pour autant. La puissance d'émission moyenne peut ainsi être relevée avec peu de distorsion. C'est pourquoi un compresseur de dynamique est fréquemment employé lors des liaisons DX et dans les concours (contests), où un signal fort et bien intelligible est particulièrement important."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il réduit l'écart entre les sons faibles et les sons forts."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dynamique : l'écart entre le plus faible et le plus fort. Le compresseur le réduit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les passages faibles sont relevés. La puissance de crête, elle, ne change pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1043",
+         "legende": [
+          {
+           "t": "Au-delà d'un seuil, la sortie augmente moins que l'entrée"
+          }
+         ],
+         "description": "Un signal d'entrée à deux bosses inégales passe par une caractéristique qui se redresse au-delà d'un seuil. À la sortie, la grande bosse est réduite et la petite est intacte."
+        }
+       ]
+      },
+      {
+       "titre": "Sans excès",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lors de l'emploi d'un compresseur de parole, il faut cependant veiller à éviter une compression trop forte. Une compression excessive peut rendre le signal vocal artificiel et moins intelligible. Si le processeur de parole ou les étages suivants sont alors surmodulés, des distorsions et un élargissement du signal émis ("
+          },
+          {
+           "t": "splatter",
+           "b": true
+          },
+          {
+           "t": ") peuvent en outre apparaître. La compression ne doit donc être augmentée que dans la mesure où le signal reste propre et bien intelligible."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trop comprimée, la voix devient artificielle et le bruit de fond remonte."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour bien régler le compresseur :"
+            }
+           ]
+          },
+          {
+           "type": "numeros",
+           "elements": [
+            [
+             {
+              "t": "Régler le gain du microphone sans le compresseur. L'indicateur ALC doit réagir tout juste."
+             }
+            ],
+            [
+             {
+              "t": "Augmenter peu à peu la compression, en demandant à un correspondant si le signal reste clair."
+             }
+            ]
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On peut aussi s'écouter avec un second récepteur, l'émetteur étant relié à une charge fictive. On ne dérange ainsi personne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le compresseur réduit l'écart entre sons forts et faibles."
+       }
+      ],
+      [
+       {
+        "t": "La puissance moyenne augmente, pas la puissance de crête."
+       }
+      ],
+      [
+       {
+        "t": "Trop de compression rend la voix moins intelligible."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "senderausgangsleistung",
+     "titre": "La puissance de crête",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Savoir où et comment se mesure la puissance d'un émetteur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Pourquoi la mesurer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, la puissance d'un émetteur d'amateur est limitée. Sauf sur trois bandes basses, la limite porte sur la "
+          },
+          {
+           "t": "puissance en crête",
+           "b": true
+          },
+          {
+           "t": " à la sortie de l'émetteur. En anglais, on parle de Peak Envelope Power, ou "
+          },
+          {
+           "t": "PEP",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La limite dépend de la bande :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Puissance en crête autorisée en France",
+         "entete": [
+          [
+           {
+            "t": "Bandes"
+           }
+          ],
+          [
+           {
+            "t": "Puissance maximale"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "de 1,8 à 24,99 MHz"
+            }
+           ],
+           [
+            {
+             "t": "500 W"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "de 28 à 29,7 MHz"
+            }
+           ],
+           [
+            {
+             "t": "250 W"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "à partir de 50 MHz"
+            }
+           ],
+           [
+            {
+             "t": "120 W"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les bandes de 136 kHz, 472 kHz et 5 MHz ont des limites particulières, exprimées en puissance rayonnée. L'opérateur doit disposer d'un indicateur de puissance."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À la sortie de l'émetteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme le montre la figure ci-dessous, la puissance de sortie d'un émetteur se mesure toujours directement à la sortie de l'émetteur — sans qu'aucun appareil supplémentaire, filtre ou câble ne soit intercalé. Pour déterminer la puissance d'un émetteur SSB, celui-ci doit être excité par une modulation appropriée d'amplitude constante. Un procédé simple consiste à injecter un signal à une tonalité, par exemple en appuyant sur le manipulateur Morse en mode CW ; une excitation à deux tonalités est toutefois encore meilleure. Une mesure avec de la parole est inadaptée, car la puissance de sortie fluctue alors fortement."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-916",
+         "legende": [
+          {
+           "t": "Mesure de la puissance de sortie de l'émetteur"
+          }
+         ],
+         "description": "Un émetteur-récepteur, un ROS-mètre, un filtre passe-bas et une antenne. La puissance de sortie se mesure juste après l'émetteur."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un "
+            },
+            {
+             "t": "signal à deux tonalités",
+             "b": true
+            },
+            {
+             "t": " est idéal pour la mesure de puissance et de linéarité d'un émetteur SSB, parce qu'il contient deux tonalités sinusoïdales propres d'amplitude constante. Il se forme ainsi dans l'émetteur exactement les produits de mélange typiques des signaux de parole réels, mais sous une forme clairement définie et reproductible."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On mesure à la prise de sortie, avant le ROS-mètre, les filtres et le câble."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans signal BF, un émetteur BLU n'émet rien. Il faut un ou deux sons d'amplitude constante."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Puissance de crête, puissance moyenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La PEP décrit la puissance de crête de l'émetteur dans des conditions normales d'exploitation : c'est la puissance que l'émetteur peut fournir en moyenne à une charge résistive réelle, pendant une période de l'oscillation haute fréquence, au sommet le plus élevé de l'enveloppe de modulation (cf. figure ci-dessous). La leçon suivante montre comment la mesurer avec un oscilloscope."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-875",
+         "legende": [
+          {
+           "t": "Sommet le plus élevé de l'enveloppe de modulation"
+          }
+         ],
+         "description": "Une porteuse dont l'enveloppe varie. Une période est marquée en rouge au sommet de l'enveloppe."
+        },
+        {
+         "type": "question",
+         "id": "EB501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les mots à repérer : une période de la haute fréquence, au sommet de l'enveloppe."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-015"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Outre la puissance de crête d'un émetteur (PEP), il existe aussi la "
+          },
+          {
+           "t": "puissance moyenne",
+           "b": true
+          },
+          {
+           "t": ". Elle est indépendante de l'enveloppe, parce que la puissance mesurée au cours du temps est moyennée sur un intervalle long par rapport à la période de la fréquence de modulation la plus basse."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les mots à repérer : un intervalle de temps long par rapport à la modulation."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La puissance se mesure à la sortie de l'émetteur, avant tout accessoire."
+       }
+      ],
+      [
+       {
+        "t": "PEP : puissance moyenne sur une période HF, au sommet de l'enveloppe."
+       }
+      ],
+      [
+       {
+        "t": "Puissance moyenne : sur une durée longue par rapport à la modulation."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ssb_3",
+     "titre": "Le signal à deux tons",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Contrôler un émetteur BLU et calculer sa puissance de crête."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un signal propre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La largeur de bande de modulation BF maximale d'un signal SSB ne devrait pas dépasser 2,7 kHz. Cela permet un écart minimal entre signaux SSB de 3 kHz, pour un fonctionnement sans perturbation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La largeur émise en BLU est celle du signal BF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2,7 kHz par signal, plus une petite marge."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'un signal SSB est saturé dans le modulateur de l'émetteur, il en résulte des distorsions qui conduisent à des émissions parasites. Ces émissions parasites sont aussi appelées familièrement « splatter » et peuvent perturber les émissions voisines, car la largeur de bande du signal émis dépasse dans ce cas les 2,7 kHz requis."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trop de modulation déforme le signal, qui déborde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La voix de chaque personne a un spectre de fréquences individuel. Pour la meilleure intelligibilité possible lors des émissions SSB, les fréquences vocales de la partie supérieure du spectre devraient être rehaussées et celles des plages de fréquences plus basses atténuées. C'est à cela que sert un égaliseur dans l'amplificateur de microphone de l'émetteur, qui permet un réglage individuel de la réponse en fréquence du signal de modulation. La réponse en fréquence du microphone est ainsi adaptée de façon optimale à l'opérateur concerné."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Chaque voix est différente. L'égaliseur renforce ou atténue certaines fréquences."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un ton, deux tons",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour pouvoir apprécier la forme de l'enveloppe d'un émetteur SSB du point de vue de la qualité et de la linéarité, un signal à deux tons peut être utilisé pour moduler l'émetteur SSB. L'émetteur SSB est alors modulé par un signal BF constitué de deux fréquences BF superposées. Ces fréquences BF ne doivent pas être dans un rapport entier l'une par rapport à l'autre. Par la superposition apparaissent, dans la HF émise, des maxima et des minima (passages par zéro) du signal HF. Pour la modulation, on peut par exemple utiliser un ton de 700 Hz et un ton de 1 200 Hz. Il en résulte, lors de la mesure du signal HF au moyen d'un oscilloscope (sur une résistance de charge), un battement de 500 Hz. Dans le cas idéal, l'enveloppe est faite d'arches de sinusoïde. Le signal à deux tons permet aussi la mesure de la puissance d'enveloppe (PEP) d'un émetteur SSB par la représentation de la forme de la courbe sur l'oscilloscope."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'oscilloscope montre la forme de l'enveloppe. Sa bande passante doit couvrir la HF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1092",
+         "legende": [
+          {
+           "t": "Signal à deux tons pour apprécier la forme de l'enveloppe d'un émetteur SSB"
+          }
+         ],
+         "description": "Six courbes : un son BF, son émission en AM (enveloppe qui ondule) et en BLU (enveloppe constante) ; puis deux sons, leur émission en AM et en BLU (enveloppe en arches)."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur la figure ci-dessus, la courbe 1 est un seul son BF. Les courbes 2 et 3 montrent ce que l'on émet en AM, puis en BLU. La courbe 3 se compose d'une unique composante HF d'amplitude constante et apparaît donc comme une porteuse HF non modulée sur une fréquence décalée par rapport à la porteuse supprimée. Sur un tel signal à un ton, la qualité et la linéarité d'un émetteur SSB ne peuvent cependant être appréciées que de façon limitée ; en particulier, aucun produit d'intermodulation significatif entre plusieurs signaux utiles n'apparaît."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La courbe 4 est un signal à deux tons : la superposition de deux sons de 700 Hz et 1 200 Hz. Les courbes 5 et 6 montrent ce que l'on émet en AM, puis en BLU. Dans la courbe 6 apparaissent deux composantes HF écartées de 500 Hz. Par leur superposition apparaît un battement périodique de l'enveloppe HF à la fréquence différence de 500 Hz. Cette enveloppe permet la mesure de la puissance de crête d'enveloppe (PEP) et sert en même temps à apprécier la linéarité de l'émetteur, car les non-linéarités conduisent à des produits d'intermodulation supplémentaires dans le spectre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'enveloppe est faite d'arches qui se touchent au zéro, sans porteuse : c'est la BLU à deux tons."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer la puissance de crête",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'oscilloscope permet aussi de mesurer la puissance de crête (PEP). La PEP décrit la puissance efficace que l'émetteur délivre pendant la crête de l'enveloppe de modulation. Elle ne se rapporte donc pas à la puissance moyenne sur l'ensemble de la modulation, mais à la valeur de puissance au maximum de l'enveloppe, comme représenté sur la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On relève l'amplitude "
+          },
+          {
+           "m": "\\hat{U}"
+          },
+          {
+           "t": " au sommet de l'enveloppe, du milieu de l'écran jusqu'en haut. Sur une charge "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = \\frac{\\hat{U}^2}{2 \\cdot R}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : 50 V de crête sur 50 Ω donnent 2500 / 100 = 25 W."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Tenez compte de la sonde. Une sonde 10:1 divise la tension par 10 : il faut multiplier la valeur lue par 10."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-875",
+         "legende": [
+          {
+           "t": "Enveloppe de modulation pour le calcul de la puissance"
+          }
+         ],
+         "description": "Une porteuse dont l'enveloppe varie. Une période est marquée en rouge au sommet de l'enveloppe."
+        },
+        {
+         "type": "question",
+         "id": "AI305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2 divisions × 50 V = 100 V de crête. 100² / (2 × 50) = 100 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AI306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2 divisions × 3 V = 6 V, soit 60 V avec la sonde 10:1. 60² / (2 × 50) = 36 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Signal BF limité à 2,7 kHz, stations BLU espacées de 3 kHz."
+       }
+      ],
+      [
+       {
+        "t": "Deux tons en BLU donnent une enveloppe en arches."
+       }
+      ],
+      [
+       {
+        "m": "P_\\mathrm{PEP} = \\hat{U}^2 / (2 R)"
+       },
+       {
+        "t": ", sans oublier le rapport de la sonde."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "fm",
+     "titre": "La modulation de fréquence",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Comprendre la FM, l'excursion et leur effet sur la puissance."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Faire varier la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la modulation de fréquence (FM), un signal modulant est modulé sur la porteuse par variation de la fréquence. L'amplitude de la porteuse, en revanche, n'est pas modifiée et reste idéalement constante."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-711",
+         "legende": [
+          {
+           "t": "Signal d'une émission radioamateur en FM (voix)"
+          }
+         ],
+         "description": "Diagramme en cascade sur 60 secondes : une bande large et irrégulière autour de la fréquence de la porteuse."
+        },
+        {
+         "type": "figure",
+         "id": "cours-357",
+         "legende": [
+          {
+           "t": "Modulation de fréquence"
+          }
+         ],
+         "description": "Une sinusoïde de hauteur constante, tantôt serrée, tantôt étirée."
+        },
+        {
+         "type": "question",
+         "id": "NE301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En modulation de fréquence, seule la fréquence change."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le nom le dit : c'est la fréquence qui est modifiée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'amplitude de la porteuse reste constante."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus on parle fort dans le microphone — donc plus l'amplitude du signal modulant est grande —, plus la variation de la fréquence de la porteuse vers le haut et vers le bas est importante. En conséquence, la largeur de bande occupée par l'émission augmente aussi."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'excursion",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La valeur maximale de la variation de la fréquence de la porteuse s'appelle l'"
+          },
+          {
+           "t": "excursion de fréquence",
+           "b": true
+          },
+          {
+           "t": ", ou simplement "
+          },
+          {
+           "t": "excursion",
+           "b": true
+          },
+          {
+           "t": ". Sur certains postes, elle est réglable, sur d'autres non. Souvent, on peut aussi commuter entre deux valeurs fixes : la FM « normale » et la FM à bande étroite (en anglais Narrow-FM, NFM), qui n'occupe qu'environ la moitié de la largeur de bande."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'"
+            },
+            {
+             "t": "excursion de fréquence",
+             "b": true
+            },
+            {
+             "t": " s'exprime, comme la largeur de bande, en Hz, mais ne doit pas être confondue avec celle-ci. L'excursion désigne la variation maximale de la fréquence de la porteuse. La largeur de bande vaut approximativement le double de la somme de l'excursion et de la fréquence la plus haute du signal BF. Exemple : un signal BF montant jusqu'à 3 kHz est modulé avec une excursion de 3 kHz. La largeur de bande vaut alors : "
+            },
+            {
+             "m": "2 \\cdot (\\mathrm{3\\ kHz} + \\mathrm{3\\ kHz}) = \\mathrm{12\\ kHz}"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, une émission d'amateur ne doit pas occuper plus de 20 kHz sur la bande des 2 m."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Certains postes anciens ont une excursion fixe trop grande. Leur émission peut alors atteindre 25 kHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans ces situations, on peut s'aider en parlant plus doucement dans le microphone. L'amplitude du signal modulant, et donc la variation de la fréquence de la porteuse, diminue, et l'émission occupe par conséquent moins de largeur de bande."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une voix plus faible fait varier la fréquence moins loin."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une puissance constante",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme l'amplitude de la porteuse n'est pas modifiée, la puissance d'émission ne change pas non plus avec la modulation. Tant qu'on appuie sur la touche PTT, la puissance d'émission est maximale, que l'on parle fort, doucement ou pas du tout dans le microphone. L'avantage est que les perturbations ne font pas fluctuer le volume du signal vocal."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'amplitude ne change pas, la puissance non plus."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En FM, l'amplitude et la puissance restent constantes."
+       }
+      ],
+      [
+       {
+        "t": "L'excursion est l'écart maximal de la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Parler plus fort augmente l'excursion et la largeur de bande."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "fm_2",
+     "titre": "Excursion et parasites",
+     "niveau": "E",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Savoir ce que transporte l'excursion et pourquoi la FM résiste aux parasites."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Reconnaître une FM",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la modulation d'amplitude (AM) ainsi qu'en SSB, l'information à transmettre est véhiculée par une variation de l'amplitude de la porteuse haute fréquence. En modulation de fréquence (FM), l'amplitude de la porteuse reste au contraire constante — l'information est ici transmise par une variation de la fréquence instantanée de la porteuse."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre l'évolution temporelle d'un signal FM à amplitude constante. Un signal FM se reconnaît donc au fait que l'amplitude de la porteuse reste (idéalement) constante, tandis que sa fréquence instantanée varie continuellement en fonction du signal modulant."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-906",
+         "legende": [
+          {
+           "t": "Évolution temporelle d'un signal FM"
+          }
+         ],
+         "description": "Une sinusoïde de hauteur constante, tantôt serrée, tantôt étirée."
+        },
+        {
+         "type": "question",
+         "id": "EE301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'amplitude est constante et la fréquence varie : c'est de la FM."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le rôle de l'excursion",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre à titre d'exemple un signal BF sinusoïdal qui provoque dans le spectre un écart de fréquence correspondant (excursion de fréquence) d'une porteuse haute fréquence. Autrement dit, dans un signal FM, l'information de volume sonore est transmise par l'"
+          },
+          {
+           "t": "excursion de la fréquence porteuse (excursion de fréquence)",
+           "b": true
+          },
+          {
+           "t": ". Un signal BF plus fort conduirait à une plus grande excursion de la fréquence porteuse et donc à une largeur de bande plus élevée du signal FM."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-827",
+         "legende": [
+          {
+           "t": "Excursion de la porteuse en modulation de fréquence"
+          }
+         ],
+         "description": "Un signal BF sinusoïdal déplace la porteuse de Δf vers le haut et vers le bas."
+        },
+        {
+         "type": "question",
+         "id": "EE306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus le son est fort, plus la fréquence s'écarte."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La fréquence balaie une plage plus grande."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour respecter la largeur de bande autorisée, le signal du microphone est d'abord limité en amplitude dans les émetteurs FM (par un amplificateur limiteur), puis modulé en FM sur la porteuse. L'excursion obtenue pour le son le plus fort est soit fixe, soit réglable."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Moins d'excursion, moins de largeur de bande."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Peu sensible aux parasites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Du fait que l'information modulée n'est pas contenue dans l'amplitude mais uniquement dans la fréquence, les signaux FM sont relativement insensibles aux perturbations d'amplitude (par exemple dues aux éclairs, aux systèmes d'allumage, aux moteurs) en comparaison de l'AM ou de la SSB. Il en résulte des avantages en matière de sensibilité aux perturbations, en particulier pour le trafic en véhicule et dans les environnements perturbés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les parasites modifient l'amplitude. L'information, elle, est dans la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'allumage d'un moteur crée des parasites d'amplitude, que la FM ignore."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En FM, le volume sonore est transmis par l'excursion."
+       }
+      ],
+      [
+       {
+        "t": "Plus d'excursion, plus de largeur de bande."
+       }
+      ],
+      [
+       {
+        "t": "La FM résiste bien aux parasites d'amplitude."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "fm_3",
+     "titre": "La règle de Carson",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Calculer la largeur de bande et l'indice de modulation d'une FM."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une information hors de l'amplitude",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En modulation de fréquence, l'information du signal modulant ne se trouve pas dans l'amplitude, mais uniquement dans la variation de fréquence du signal porteur. C'est pourquoi le récepteur n'exploite que les passages par zéro du signal."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les fluctuations d'amplitude sont ici masquées par un amplificateur limiteur. La modulation de fréquence est donc, de par sa nature, insensible aux perturbations impulsionnelles de l'amplitude, provoquées par exemple par l'allumage d'un moteur. La FM convient donc bien au trafic en voiture."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une étincelle modifie l'amplitude. En FM, l'information n'y est pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Volume et hauteur du son",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une diode à capacité variable, placée dans un oscillateur, suffit à produire une FM : le signal BF fait varier sa capacité, donc la fréquence. La dernière leçon du chapitre montre le montage."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La diode change la capacité, donc la fréquence de l'oscillateur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un son plus fort éloigne davantage la fréquence. Un son plus aigu la fait varier plus souvent."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un son de 1 kHz fait varier la fréquence 1000 fois par seconde. L'ampleur de la variation dépend, elle, du volume."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'"
+          },
+          {
+           "t": "excursion de fréquence",
+           "b": true
+          },
+          {
+           "t": " indique de quelle valeur la fréquence instantanée du signal FM est écartée de la fréquence porteuse par le signal modulant. Plus l'amplitude du signal modulant est grande, plus cette excursion de fréquence est grande elle aussi."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lors de la démodulation dans le récepteur FM, cette excursion de fréquence est reconvertie en une amplitude correspondante du signal démodulé. Une excursion plus grande conduit donc, toutes choses égales par ailleurs, à une amplitude plus grande du signal BF démodulé."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une excursion plus grande augmente la largeur de bande nécessaire au signal FM. Si les valeurs prévues sont dépassées, le signal émis peut de ce fait déborder sur les canaux voisins et y provoquer des perturbations."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le récepteur retransforme l'excursion en volume sonore."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal devient trop large et déborde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une attaque plus forte augmente l'excursion, donc la largeur de bande."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La largeur de bande dépend aussi de la fréquence de modulation."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la largeur de bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La largeur de bande occupée d'une émission FM n'est pas déterminée seulement par l'excursion, mais aussi par la fréquence de modulation maximale (voir la figure ci-dessous). La "
+          },
+          {
+           "t": "règle de Carson",
+           "b": true
+          },
+          {
+           "t": " en donne une bonne approximation. Elle indique dans quelle largeur de bande se situent 99 % de la puissance d'émission."
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "B\\approx2 \\cdot \\left(\\Delta f + f_{\\textrm{mod max}} \\right)"
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-910",
+         "legende": [
+          {
+           "t": "Largeur de bande en modulation de fréquence"
+          }
+         ],
+         "description": "La porteuse au centre. De chaque côté, l'excursion Δf, puis la fréquence de modulation maximale."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : une excursion de 3 kHz et un son de 2 kHz donnent 2 × (3 + 2) = 10 kHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour trouver l'excursion ou la fréquence de modulation, divisez la largeur de bande par 2, puis retranchez l'autre valeur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2 × (1,8 + 2) = 7,6 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2 × (2,5 + 2,7) = 10,4 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-024"
+        },
+        {
+         "type": "question",
+         "id": "AE311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "10 / 2 = 5 kHz. 5 − 2,5 = 2,5 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE312",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "10 / 2 = 5 kHz. 5 − 2,7 = 2,3 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec 2,5 kHz d'excursion et 2,7 kHz de modulation, on occupe 10,4 kHz : cela tient dans 12,5 kHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'indice de modulation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'"
+          },
+          {
+           "t": "indice de modulation",
+           "b": true
+          },
+          {
+           "t": " compare l'excursion à la fréquence de modulation :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "m = \\frac{\\Delta f}{f_{\\textrm{mod}}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec une excursion de 5 kHz et un son de 2 kHz, il vaut 2,5. C'est un nombre sans unité. En FM, il peut dépasser 1 sans créer de distorsion, contrairement au taux de modulation de l'AM."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-023"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le volume fixe l'excursion ; la hauteur du son fixe le rythme de la variation."
+       }
+      ],
+      [
+       {
+        "t": "Règle de Carson : "
+       },
+       {
+        "m": "B \\approx 2 \\cdot (\\Delta f + f_\\mathrm{mod\\,max})"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Indice de modulation : "
+       },
+       {
+        "m": "m = \\Delta f / f_\\mathrm{mod}"
+       },
+       {
+        "t": "."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pm",
+     "titre": "La modulation de phase",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Distinguer la modulation de phase de la modulation de fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Décaler la porteuse",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la modulation de phase, la phase d'une onde porteuse est modifiée en fonction du signal de modulation. Cela signifie que le déphasage de l'onde porteuse varie directement proportionnellement à l'amplitude du signal de modulation. L'amplitude, elle, ne change pas."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut se représenter la modulation de phase comme le décalage de la courbe sinusoïdale le long de l'axe du temps, chaque variation de la phase étant commandée par le signal de modulation. Plus l'amplitude du signal de modulation est forte, plus la phase du signal porteur se décale."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE313",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PM vient de l'anglais phase modulation : c'est la phase qui change."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Phase ou fréquence ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La modulation de phase et la modulation de fréquence appartiennent toutes deux au groupe des techniques de modulation angulaire, car elles influencent toutes deux l'angle de l'onde porteuse. La différence réside dans le fait qu'en modulation de fréquence, c'est la fréquence qui est directement influencée et, en modulation de phase, la phase."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cela se manifeste particulièrement nettement avec un signal rectangulaire comme signal utile : en modulation de phase, chaque front du rectangle provoque un saut de phase immédiat du signal porteur, tandis qu'en modulation de fréquence, le front du signal ne déclenche qu'un changement de fréquence – la variation de phase qui en résulte n'apparaît qu'indirectement, en s'accumulant continûment au cours du temps."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-907",
+         "legende": [
+          {
+           "t": "Modulation de phase : la courbe saute d'une demi-période"
+          }
+         ],
+         "description": "Une sinusoïde de hauteur et de fréquence constantes, avec des cassures là où la phase s'inverse."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux types de modulation FM et PM sont étroitement liés : la modulation de phase d'un signal entraîne indirectement une variation de la fréquence, et inversement la modulation de fréquence produit une variation de la phase. La fréquence mesure en effet la vitesse à laquelle la phase change. Un émetteur peut donc produire de la FM avec un modulateur de phase, si le signal BF est d'abord corrigé."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sa classe d'émission en téléphonie est G3E."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En modulation de phase, le signal décale la porteuse dans le temps."
+       }
+      ],
+      [
+       {
+        "t": "L'amplitude reste constante, comme en FM."
+       }
+      ],
+      [
+       {
+        "t": "Les deux sont des modulations angulaires."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "bandbreite",
+     "titre": "Rester dans la bande",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Connaître la largeur de bande autorisée et l'écart à garder avec les limites."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Mesurer une largeur de bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "largeur de bande",
+           "b": true
+          },
+          {
+           "t": " d'un signal est la place qu'il occupe dans le spectre. C'est la différence entre sa fréquence la plus haute et sa fréquence la plus basse. Elle se mesure en hertz (Hz)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EA105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une largeur de bande est une différence de fréquences."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un signal ne s'arrête pas net. Le Règlement des radiocommunications retient donc la bande qui contient 99 % de la puissance moyenne. Il reste au plus 0,5 % de la puissance en dessous, et 0,5 % au-dessus."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1121",
+         "legende": [
+          {
+           "t": "Répartition de la puissance d'une émission"
+          }
+         ],
+         "description": "Un spectre dont 99 % de la surface est à l'intérieur de la bande, et 0,5 % de chaque côté."
+        },
+        {
+         "type": "question",
+         "id": "AE101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "0,5 % de chaque côté : il reste 99 % dans la bande."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour mesurer la largeur de bande d'une émission, il faut un analyseur de spectre."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour un filtre ou un récepteur, on emploie une autre définition : la largeur entre les deux points où la puissance est tombée à la moitié du maximum, soit −3 dB."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1044",
+           "legende": [
+            {
+             "t": "Largeur de bande à mi-puissance"
+            }
+           ],
+           "description": "Une courbe en cloche. La largeur de bande est prise à 50 % du maximum."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les plafonds français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La réglementation française plafonne la largeur de bande occupée, selon la fréquence d'émission. Ces plafonds valent pour tous les modes."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Largeur de bande occupée en France",
+         "entete": [
+          [
+           {
+            "t": "Fréquence d'émission"
+           }
+          ],
+          [
+           {
+            "t": "Largeur maximale"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "en dessous de 28 MHz"
+            }
+           ],
+           [
+            {
+             "t": "6 kHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "de 28 à 144 MHz"
+            }
+           ],
+           [
+            {
+             "t": "12 kHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "de 144 à 225 MHz"
+            }
+           ],
+           [
+            {
+             "t": "20 kHz"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "au-dessus de 225 MHz"
+            }
+           ],
+           [
+            {
+             "t": "pas de limite chiffrée"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La BLU, avec moins de 3 kHz, tient partout. La télévision d'amateur demande plusieurs mégahertz : elle n'est possible qu'à partir de la bande des 430 MHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-024"
+        },
+        {
+         "type": "question",
+         "id": "R8-025"
+        },
+        {
+         "type": "question",
+         "id": "R8-026"
+        }
+       ]
+      },
+      {
+       "titre": "Près des limites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il faut être particulièrement vigilant lors d'émissions à proximité des limites des bandes radioamateur. Un exemple : supposons qu'un signal FM occupe une largeur de bande de 15 kHz et que nous réglions l'émetteur sur la limite inférieure de la bande des 70 cm, soit 430 MHz. Le signal d'émission s'étend autour de la fréquence de la porteuse, soit 7,5 kHz de part et d'autre. Il irait donc de 429,9925 MHz à 430,0075 MHz. Comme le signal serait ainsi pour moitié hors de la bande, nous ne devons pas émettre ! En FM, mais aussi en AM, il faut donc toujours respecter, par rapport à la limite de bande, une distance d'au moins la moitié de la largeur de bande occupée."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "figure",
+           "id": "cours-908",
+           "legende": [
+            {
+             "t": "Incorrect — émission au-delà des limites de bande"
+            }
+           ],
+           "description": "Un signal centré sur 430 MHz : sa moitié gauche sort de la bande des 70 cm."
+          },
+          {
+           "type": "figure",
+           "id": "cours-909",
+           "legende": [
+            {
+             "t": "Correct — émission à l'intérieur des limites de bande"
+            }
+           ],
+           "description": "Un signal centré sur 430,0075 MHz : il est tout entier dans la bande."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En SSB, la situation à la limite de bande est un peu différente. Le signal ne se trouve ici que d'un seul côté de la fréquence (supprimée) de la porteuse. En LSB, le signal est entièrement au-dessous de la fréquence de la porteuse ; en USB, entièrement au-dessus. Si l'on règle par exemple la fréquence d'émission sur la limite supérieure de la bande, on pourrait tout à fait émettre en LSB, car tout le signal reste dans la bande. En USB, en revanche, on ne pourrait pas y émettre, car tout le signal serait hors de la bande."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal s'étend de 15 / 2 = 7,5 kHz de chaque côté."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La bande occupée contient 99 % de la puissance."
+       }
+      ],
+      [
+       {
+        "t": "Plafonds : 6 kHz sous 28 MHz, 12 kHz de 28 à 144 MHz, 20 kHz de 144 à 225 MHz."
+       }
+      ],
+      [
+       {
+        "t": "En AM et en FM, restez à au moins une demi-largeur de bande de la limite."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ask_fsk_afsk",
+     "titre": "Moduler avec des 0 et des 1",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Reconnaître une modulation par déplacement d'amplitude ou de fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux amplitudes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tout comme il existe différents procédés de modulation analogiques (par exemple FM, AM, SSB), il existe aussi différents procédés de modulation numériques. Les possibilités fondamentales de moduler un signal, c'est-à-dire de l'imprimer sur une porteuse haute fréquence, sont les mêmes : variation de l'amplitude, de la fréquence ou de la phase de la porteuse."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la modulation par déplacement d'amplitude (Amplitude Shift Keying, ASK), on alterne, dans le cas le plus simple, entre deux amplitudes. Une petite amplitude peut alors représenter un bit de valeur 0 et une grande amplitude un bit de valeur 1, comme le montre la figure ci-dessous. Mais cela peut aussi être exactement l'inverse. Souvent, par exemple en CW, on distingue simplement entre porteuse coupée et porteuse enclenchée. Ce cas particulier de l'ASK est appelé On-Off-Keying (OOK)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE406",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La hauteur de la courbe passe d'une valeur à une autre, la fréquence ne change pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-700",
+         "legende": [
+          {
+           "t": "Modulation par déplacement d'amplitude (Amplitude-shift Keying)"
+          }
+         ],
+         "description": "Les bits 0 0 1 0 1 1 : la porteuse est basse pour un 0 et haute pour un 1."
+        }
+       ]
+      },
+      {
+       "titre": "Deux fréquences",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la modulation par déplacement de fréquence (Frequency Shift Keying, FSK), l'émetteur alterne, au lieu des amplitudes, entre des fréquences déterminées, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-703",
+         "legende": [
+          {
+           "t": "Modulation par déplacement de fréquence (Frequency-shift Keying)"
+          }
+         ],
+         "description": "Les bits 0 0 1 0 1 1 : la porteuse est moins serrée pour un 0 et plus serrée pour un 1."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les amplitudes et fréquences prédéfinies entre lesquelles on commute sont appelées « symboles »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EE407",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'écart entre les oscillations change, leur hauteur non."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "ASK : deux amplitudes. La CW en est un cas particulier."
+       }
+      ],
+      [
+       {
+        "t": "FSK : deux fréquences."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mischer",
+     "titre": "Mélanger deux fréquences",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer les fréquences qui sortent d'un mélangeur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Déplacer un signal",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À l'aide d'un mélangeur, une fréquence donnée (ou une plage de fréquences de largeur de bande définie) peut être transposée vers une fréquence plus haute ou plus basse. Pour cela, les signaux sont multipliés entre eux."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une multiplication de signaux dans le domaine temporel conduit à une addition (ou une soustraction) dans le domaine fréquentiel. Cette relation s'explique de manière parlante avec l'identité trigonométrique suivante (un peu simplifiée : les facteurs "
+            },
+            {
+             "m": "2\\pi\\cdot t"
+            },
+            {
+             "t": " ont été omis pour plus de clarté) :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\sin(f_1)\\cdot\\sin(f_2) = \\frac{1}{2}\\left(\\cos(f_1-f_2)-\\cos(f_1+f_2)\\right)"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lorsque deux signaux sinusoïdaux sont multipliés entre eux — l'un à la fréquence "
+            },
+            {
+             "m": "f_1"
+            },
+            {
+             "t": " et l'autre à la fréquence "
+            },
+            {
+             "m": "f_2"
+            },
+            {
+             "t": " —, deux nouveaux signaux en cosinus apparaissent dans le domaine fréquentiel (ce qui n'est rien d'autre qu'un sinus déphasé). Ils se situent aux fréquences "
+            },
+            {
+             "m": "f_1 - f_2"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "f_1 + f_2"
+            },
+            {
+             "t": ". On peut se représenter cela comme une composante de fréquence décalée vers le bas et une autre décalée vers le haut. C'est exactement ce principe que le mélangeur met à profit."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il en résulte fondamentalement toujours deux composantes de fréquence. En pratique, une seule d'entre elles est cependant le plus souvent souhaitée, raison pour laquelle des filtres appropriés sont placés à la suite du mélangeur pour sélectionner le produit de mélange voulu. À strictement parler, des fréquences négatives peuvent aussi apparaître lors de la différence, raison pour laquelle on considère en général la valeur absolue "
+            },
+            {
+             "m": "| f_1 \\pm f_2 |"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le mélangeur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un mélangeur utilise des composants non linéaires, par exemple des diodes, pour multiplier des signaux entre eux. Il en résulte ce qu'on appelle des produits de mélange, dont les fréquences correspondent mathématiquement à la somme et à la différence des fréquences des signaux d'entrée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Grâce à cette propriété, les mélangeurs sont employés de façon ciblée pour transposer des signaux vers d'autres plages de fréquences souhaitées — par exemple pour la transposition vers le haut ou vers le bas dans les émetteurs et les récepteurs. Dans les schémas synoptiques, un mélangeur est symbolisé, comme représenté sur la figure ci-dessous, par un cercle contenant un signe de multiplication, qui rappelle l'effet multiplicatif de ce bloc fonctionnel."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-903",
+         "legende": [
+          {
+           "t": "Mélangeur"
+          }
+         ],
+         "description": "Un cercle barré d'une croix reçoit le signal d'entrée et celui d'un oscillateur. Il en sort la somme et la différence des fréquences."
+        }
+       ]
+      },
+      {
+       "titre": "Somme et différence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les fréquences produites à une sortie d'un mélangeur se composent principalement des deux produits de mélange des signaux appliqués : "
+          },
+          {
+           "m": "f_\\text{e}"
+          },
+          {
+           "t": ", le signal d'entrée, et "
+          },
+          {
+           "m": "f_\\text{o}"
+          },
+          {
+           "t": ", le signal provenant d'un oscillateur. Il en résulte deux produits de mélange souhaités, sous forme de somme et de valeur absolue de la différence des signaux appliqués :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{z}=|f_\\text{e}\\pm f_\\text{o}|"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À cause du "
+          },
+          {
+           "m": "\\pm"
+          },
+          {
+           "t": ", il faut distinguer deux cas : on obtient ainsi "
+          },
+          {
+           "m": "f_\\text{z1} = f_\\text{e}+f_\\text{o}"
+          },
+          {
+           "t": " ainsi que "
+          },
+          {
+           "m": "f_\\text{z2}=|f_\\text{e}-f_\\text{o}|"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les barres "
+          },
+          {
+           "m": "|x|"
+          },
+          {
+           "t": " indiquent la valeur absolue : on ignore le signe moins."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : 14 MHz et 5 MHz donnent 19 MHz et 9 MHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Normalement, un seul des produits de mélange souhaités est utilisé pour le traitement ultérieur du signal. L'autre produit de mélange (ainsi que, le cas échéant, d'autres produits de mélange indésirables — voir l'approfondissement) doit ensuite être éliminé du mélange de signaux par filtrage."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un mélangeur réel produit, outre les produits de mélange souhaités, des produits de mélange d'ordre supérieur, comme par exemple "
+            },
+            {
+             "m": "2 \\cdot f_1 + f_2"
+            },
+            {
+             "t": ". Ces produits de mélange indésirables doivent ensuite être également éliminés par des filtres appropriés. Dans les mélangeurs réels, les deux fréquences d'entrée ne sont pas non plus complètement supprimées dans le signal de sortie et doivent être prises en compte lors du traitement ultérieur du signal. L'utilisation d'un mélangeur en anneau équilibré permet de supprimer très fortement les deux signaux d'entrée dans le signal de sortie, raison pour laquelle ce type de mélangeur est fréquemment employé."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Somme : 21 + 31,7 = 52,7 MHz. Différence : 31,7 − 21 = 10,7 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "38,7 − 28 = 10,7 MHz et 38,7 + 28 = 66,7 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "39 − 30 = 9 MHz et 39 + 30 = 69 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "145 − 136 = 9 MHz et 145 + 136 = 281 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "145 − 136 = 9 MHz et 145 + 136 = 281 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme les mélangeurs produisent les fréquences les plus diverses lors du processus de mélange, les "
+          },
+          {
+           "t": "étages mélangeurs doivent toujours être très bien blindés",
+           "b": true
+          },
+          {
+           "t": ", afin qu'aucun rayonnement ne puisse se propager vers d'autres étages ou appareils et, en particulier, que d'autres services radio ne soient pas perturbés !"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le blindage retient les nombreuses fréquences produites par le mélange."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un mélangeur donne la somme et la différence des deux fréquences."
+       }
+      ],
+      [
+       {
+        "t": "Un filtre garde ensuite le produit voulu."
+       }
+      ],
+      [
+       {
+        "t": "Un étage mélangeur doit être bien blindé."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "modulatoren",
+     "titre": "Produire une AM",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Reconnaître un modulateur AM et un modulateur équilibré."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une diode",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons déjà rencontré les diodes dans différents montages. Nous allons maintenant voir comment leur caractéristique non linéaire peut être mise à profit pour moduler un signal porteur haute fréquence par un signal utile basse fréquence."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'un signal HF et un signal BF sont appliqués ensemble à une diode, comme le montre la figure ci-dessous, la tension BF influence la conductivité de la diode. Le signal HF est ainsi transmis avec une intensité variable selon la valeur instantanée de la BF. Son amplitude varie donc au rythme du signal BF."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À la sortie apparaissent ainsi, outre la porteuse HF d'origine, deux bandes latérales situées au-dessus et en dessous de la fréquence porteuse. Un circuit oscillant accordé sur la fréquence porteuse supprime les autres composantes de fréquence indésirables. On obtient ainsi, à la sortie, un signal modulé en amplitude (AM)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-772",
+         "legende": [
+          {
+           "t": "Modulateur AM simple à diode et circuit oscillant"
+          }
+         ],
+         "description": "Une source de 3,7 MHz et une source de 1 kHz arrivent sur une diode. Un circuit oscillant accordé sur 3,7 MHz précède la sortie."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un son de fréquence "
+            },
+            {
+             "m": "f_\\mathrm{m}"
+            },
+            {
+             "t": " donne trois raies : la porteuse "
+            },
+            {
+             "m": "f_\\mathrm{p}"
+            },
+            {
+             "t": ", puis "
+            },
+            {
+             "m": "f_\\mathrm{p} - f_\\mathrm{m}"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "f_\\mathrm{p} + f_\\mathrm{m}"
+            },
+            {
+             "t": ". La porteuse reste présente même quand personne ne parle."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1127",
+           "legende": [
+            {
+             "t": "Spectre d'un signal AM avec porteuse et deux bandes latérales"
+            }
+           ],
+           "description": "Trois raies : la bande latérale inférieure, la porteuse et la bande latérale supérieure."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD507",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une porteuse de 3,7 MHz et un son de 1 kHz arrivent sur une diode, suivie d'un circuit accordé sur 3,7 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un anneau de diodes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec quatre diodes disposées en anneau, on peut construire un modulateur de telle sorte que la porteuse soit supprimée à la sortie. On l'appelle "
+          },
+          {
+           "t": "mélangeur équilibré",
+           "b": true
+          },
+          {
+           "t": ", ou modulateur équilibré."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-759",
+         "legende": [
+          {
+           "t": "Modulateur équilibré à anneau de diodes"
+          }
+         ],
+         "description": "Quatre diodes en anneau reçoivent la BF et le signal de l'oscillateur. Un potentiomètre et un condensateur ajustable équilibrent le montage."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On reconnaît typiquement un mélangeur équilibré, ou modulateur équilibré, à son anneau de diodes, tel que représenté sur la figure ci-dessus. L'anneau de diodes est piloté par le signal d'oscillateur "
+          },
+          {
+           "m": "f_\\mathrm{osc}"
+          },
+          {
+           "t": ". Selon la polarité du signal d'oscillateur, l'une ou l'autre des deux paires de diodes opposées devient conductrice."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signal BF est ainsi transmis alternativement vers la sortie avec la même polarité ou avec une polarité inversée. En simplifiant, on peut donc considérer que le signal BF est multiplié par le signal d'oscillateur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'avantage décisif du montage symétrique est la "
+          },
+          {
+           "t": "suppression de la porteuse",
+           "b": true
+          },
+          {
+           "t": " : les composantes du signal d'oscillateur s'annulent idéalement entre elles à la sortie. En l'absence de signal BF, aucun signal de sortie n'apparaît donc. Si un signal BF est appliqué, la bande latérale supérieure et la bande latérale inférieure apparaissent en revanche, tandis que la porteuse reste supprimée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signal de sortie est appelé "
+          },
+          {
+           "t": "signal à double bande latérale avec porteuse supprimée",
+           "b": true
+          },
+          {
+           "t": " (DSB)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AE206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La symétrie du montage annule la porteuse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Équilibré veut dire symétrique : la porteuse s'annule."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'anneau de quatre diodes est la signature du modulateur équilibré."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD510",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La porteuse est supprimée, les deux bandes latérales restent."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Équilibrer le montage",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour que le signal d'oscillateur s'annule le plus complètement possible à la sortie, le montage doit être symétrique, c'est-à-dire "
+          },
+          {
+           "t": "équilibré",
+           "b": true
+          },
+          {
+           "t": ". De faibles différences d'amplitude ou de phase entre les deux voies de signal suffisent déjà à laisser subsister un résidu de porteuse à la sortie. La symétrie d'amplitude peut par exemple être ajustée à l'aide d'un potentiomètre. Pour l'ajustement de phase, certains montages utilisent en outre un condensateur ajustable. Le but de ce réglage est d'obtenir une suppression de la porteuse aussi élevée que possible, tout en conservant les deux bandes latérales de modulation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "R1 égalise les amplitudes, C1 les phases. La porteuse s'annule alors au mieux."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "BF et HF sur une diode, puis un circuit accordé : modulateur AM."
+       }
+      ],
+      [
+       {
+        "t": "Quatre diodes en anneau : modulateur équilibré."
+       }
+      ],
+      [
+       {
+        "t": "Sa sortie : deux bandes latérales, sans porteuse (DSB)."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "modulatoren_ssb",
+     "titre": "Produire une BLU",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Suivre le signal dans un émetteur BLU."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Filtrer une bande latérale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le modulateur équilibré constitue le premier étage d'un modulateur SSB et produit un signal DSB. Derrière le modulateur équilibré vient, comme second étage, un filtre passe-bande à bande étroite, comme le montre la figure ci-dessous. Celui-ci ne laisse passer qu'une seule des deux bandes latérales et supprime l'autre. Il en résulte, à la sortie, un signal à bande latérale unique (SSB)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-500",
+         "legende": [
+          {
+           "t": "Schéma fonctionnel de la modulation SSB par la méthode du filtre"
+          }
+         ],
+         "description": "Microphone, amplificateur, mélangeur, filtre passe-bande. Un générateur alimente le mélangeur, avec un quartz pour la LSB et un pour l'USB."
+        },
+        {
+         "type": "question",
+         "id": "AF306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La BF et l'oscillateur arrivent sur un mélangeur. Il en sort un signal DSB : le mélangeur est équilibré."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le modulateur équilibré supprime la porteuse, le filtre une bande latérale."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux étapes : le modulateur équilibré, puis le filtre de bande latérale."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un filtre pour LSB et USB",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une bonne façon de réaliser un émetteur-récepteur capable de produire aussi bien l'USB que la LSB consiste à concevoir le filtre passe-bande pour une plage de fréquences fixe. Le choix de la bande latérale filtrée, supérieure ou inférieure, ne se fait pas en modifiant le filtre, mais par la fréquence de l'oscillateur du modulateur équilibré. Deux oscillateurs à quartz différents sont disponibles à cet effet."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on choisit par exemple, pour l'USB, la fréquence d'oscillateur 8 998,5 kHz, la modulation produit deux bandes latérales. La bande latérale supérieure est alors décalée exactement dans la bande passante du filtre fixe, tandis que la bande latérale inférieure se trouve en dehors de la bande passante et est supprimée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la LSB, on commute sur l'autre fréquence de quartz, 9 001,5 kHz. L'ensemble du spectre DSB se décale alors de telle sorte que c'est maintenant la bande latérale inférieure qui tombe dans la bande passante du même filtre, tandis que la bande latérale supérieure est supprimée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'astuce décisive consiste donc à laisser le filtre inchangé et à décaler la position du signal DSB en jouant sur des fréquences d'oscillateur différentes. De façon similaire à la fréquence intermédiaire d'un récepteur, cela permet d'utiliser un filtre fixe et de haute qualité pour différentes positions de fréquence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En USB, la porteuse est sous le filtre : 9 MHz − 1,5 kHz = 8,9985 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-831",
+         "legende": [
+          {
+           "t": "LSB : la porteuse est au-dessus du filtre"
+          }
+         ],
+         "description": "Position LSB : quartz de 9001,5 kHz. Le filtre garde la bande de 8998,5 à 9001,2 kHz."
+        },
+        {
+         "type": "figure",
+         "id": "cours-940",
+         "legende": [
+          {
+           "t": "LSB : seule la bande inférieure passe"
+          }
+         ],
+         "description": "Le filtre garde la bande latérale inférieure, sous 9001,5 kHz."
+        },
+        {
+         "type": "figure",
+         "id": "cours-832",
+         "legende": [
+          {
+           "t": "USB : la porteuse est au-dessous du filtre"
+          }
+         ],
+         "description": "Position USB : quartz de 8998,5 kHz. Le filtre garde la bande de 8998,8 à 9001,5 kHz."
+        },
+        {
+         "type": "figure",
+         "id": "cours-941",
+         "legende": [
+          {
+           "t": "USB : seule la bande supérieure passe"
+          }
+         ],
+         "description": "Le filtre garde la bande latérale supérieure, au-dessus de 8998,5 kHz."
+        }
+       ]
+      },
+      {
+       "titre": "Lire un synoptique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voici la suite des étages d'un émetteur BLU :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "l'amplificateur BF, après le microphone ;"
+           }
+          ],
+          [
+           {
+            "t": "le modulateur équilibré, relié à l'oscillateur de porteuse ;"
+           }
+          ],
+          [
+           {
+            "t": "le filtre à quartz, qui garde une bande latérale ;"
+           }
+          ],
+          [
+           {
+            "t": "un mélangeur, qui déplace le signal vers la bande d'émission ;"
+           }
+          ],
+          [
+           {
+            "t": "l'amplificateur HF."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-009"
+        },
+        {
+         "type": "question",
+         "id": "T9-010"
+        },
+        {
+         "type": "question",
+         "id": "T9-016"
+        },
+        {
+         "type": "question",
+         "id": "AF305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Entre le modulateur équilibré et le mélangeur, il faut un filtre étroit : un filtre à quartz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Modulateur équilibré : porteuse supprimée."
+       }
+      ],
+      [
+       {
+        "t": "Filtre à quartz : une seule bande latérale passe."
+       }
+      ],
+      [
+       {
+        "t": "On passe de LSB à USB en changeant la fréquence de l'oscillateur, pas le filtre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "modulatoren_fm",
+     "titre": "Produire une FM",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Reconnaître un modulateur FM et un limiteur d'excursion."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La diode à capacité variable",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour produire un signal modulé en fréquence (FM), on peut utiliser une "
+          },
+          {
+           "t": "diode à capacité variable",
+           "b": true
+          },
+          {
+           "t": ". Elle se reconnaît sur les schémas au petit symbole de condensateur accolé à celui de la diode, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une diode à capacité variable est polarisée en sens inverse. Sa capacité dépend alors de la tension inverse appliquée à ses bornes. Lorsqu'elle est utilisée comme élément du circuit oscillant déterminant la fréquence d'un oscillateur, une variation de cette tension modifie la fréquence de résonance du circuit oscillant, et donc la fréquence de l'oscillateur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la modulation de fréquence, le signal BF est superposé à la tension continue appliquée à la diode à capacité variable. Sa capacité varie alors au rythme du signal BF, et la fréquence de l'oscillateur se trouve décalée vers le haut et vers le bas en conséquence. On obtient ainsi un signal modulé en fréquence."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-155",
+         "legende": [
+          {
+           "t": "Modulateur FM à diode à capacité variable"
+          }
+         ],
+         "description": "Le signal BF arrive sur une diode à capacité variable, reliée au circuit oscillant d'un oscillateur à transistor."
+        },
+        {
+         "type": "question",
+         "id": "AD508",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La diode à capacité variable, dans le circuit de l'oscillateur, fait varier la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sa capacité suit la tension BF. Elle déplace la résonance du circuit."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Limiter l'excursion",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec de grandes tensions BF, on peut aisément provoquer des variations de fréquence de l'oscillateur (l'excursion) bien plus grandes qu'il n'est permis. Il faut donc limiter l'amplitude du signal BF. Des diodes montées tête-bêche limitent la tension à leur tension de seuil, environ 0,6 V. Un potentiomètre règle ensuite l'excursion. Les deux figures ci-dessous en montrent un exemple."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-44",
+         "legende": [
+          {
+           "t": "Montage de limitation de l'excursion"
+          }
+         ],
+         "description": "Microphone, amplificateur, deux diodes tête-bêche, potentiomètre et filtre passe-bas de 3 kHz, vers l'oscillateur."
+        },
+        {
+         "type": "figure",
+         "id": "cours-828",
+         "legende": [
+          {
+           "t": "Les crêtes trop hautes sont coupées"
+          }
+         ],
+         "description": "Un petit signal est amplifié ; ce qui dépasse la limite est coupé."
+        },
+        {
+         "type": "question",
+         "id": "AD509",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux diodes limitent la tension BF, et le potentiomètre la règle. L'excursion en dépend."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une diode à capacité variable dans un oscillateur produit une FM."
+       }
+      ],
+      [
+       {
+        "t": "Deux diodes tête-bêche limitent la tension BF, donc l'excursion."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

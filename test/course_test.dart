@@ -114,15 +114,19 @@ void main() {
 
   testWidgets('les chapitres du sommaire se déplient et se replient',
       (tester) async {
-    await tester.binding.setSurfaceSize(const Size(320, 6000));
+    await tester.binding.setSurfaceSize(const Size(320, 20000));
     addTearDown(() => tester.binding.setSurfaceSize(null));
-    await tester.runAsync(() async {
-      await tester.pumpWidget(app(const CoursePage()));
-      await Future<void>.delayed(const Duration(milliseconds: 500));
-    });
-    await tester.pumpAndSettle();
     final chapter = course.chapters.last;
     final header = find.byKey(ValueKey('chapitre-${chapter.title}'));
+    await tester.runAsync(() async {
+      await tester.pumpWidget(app(const CoursePage()));
+      // Le cours se charge plus ou moins vite selon la machine.
+      for (var i = 0; i < 100 && header.evaluate().isEmpty; i++) {
+        await Future<void>.delayed(const Duration(milliseconds: 100));
+        await tester.pump();
+      }
+    });
+    await tester.pumpAndSettle();
     final lesson = find.text(chapter.lessons.first.title);
     expect(lesson, findsNothing);
     await tester.tap(header);

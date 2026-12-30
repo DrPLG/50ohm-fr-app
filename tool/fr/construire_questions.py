@@ -37,6 +37,8 @@ CORR=[
  ("AC303","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),
  ("AC521","= 44 V$","= 44\\,\\textrm{V}$"),("AC521","R_1 = 10 k","R_1 = 10\\,k"),("AC521","R_2 = 1 k","R_2 = 1\\,k"),("AC521","R_3 = 2,2 k","R_3 = 2{,}2\\,k"),("AC521","$ ...","$"),
  ("AC522","}}$=44","}}$ = 44"),("AC522","R_1$=10","R_1$ = 10"),("AC522","R_3$=2","R_3$ = 2"),("AC522","kOhm ...","kOhm"),
+ ("AE301","Comment la fréquence d'un signal de modulation sinusoïdal influence-t-elle la porteuse HF en modulation de fréquence ?","En modulation de fréquence, sur quoi la fréquence d'un signal de modulation sinusoïdal agit-elle ?"),
+ ("AE301","Sur la fréquence à laquelle la porteuse HF change.","Sur le nombre de variations de la fréquence de la porteuse par seconde."),
  ("AC304","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),
 ]
 VU=set()
