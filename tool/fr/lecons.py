@@ -17,6 +17,8 @@ Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 
 from lecons_alimentations import LECONS as ALIMENTATIONS
 from lecons_composants import LECONS as COMPOSANTS
+from lecons_filtres import LECONS as FILTRES
+from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_semiconducteurs import LECONS as SEMICONDUCTEURS
 
 # Passages d'origine déplacés ou retirés.
@@ -109,6 +111,22 @@ CHAPITRES = [
                    'brueckengleichrichter', 'restwelligkeit',
                    'spannungsstabilisierung', 'spannungswandler',
                    'schaltnetzteil_1', 'schaltnetzteil_2'],
+    },
+    {
+        'titre': 'Filtres et circuits oscillants',
+        'icone': 'equalizer',
+        'lecons': ['schwingkreis_1', 'schwingkreis_1b', 'schwingkreis_1c',
+                   'schwingkreis_2', 'schwingkreis_2b', 'schwingkreis_2c',
+                   'schwingkreis_2d'],
+    },
+    {
+        'titre': 'Oscillateurs',
+        'icone': 'loop',
+        'lecons': ['oszillatoren', 'oszillator_schaltungen', 'oszillator_vco',
+                   'oszillator_spannungsstabilitaet', 'oszillator_tcxo_ocxo',
+                   'oszillator_gpsdo', 'frequenzvervielfacher_1',
+                   'frequenzvervielfacher_2', 'oszillator_pll',
+                   'oszillator_dds'],
     },
 ]
 
@@ -1811,3 +1829,5 @@ Dans les questions françaises, l'harmonique de rang 3 est à trois fois la fré
 LECONS.update(COMPOSANTS)
 LECONS.update(SEMICONDUCTEURS)
 LECONS.update(ALIMENTATIONS)
+LECONS.update(FILTRES)
+LECONS.update(OSCILLATEURS)

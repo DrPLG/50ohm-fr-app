@@ -24985,6 +24985,4829 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Filtres et circuits oscillants",
+   "icone": "equalizer",
+   "lecons": [
+    {
+     "id": "schwingkreis_1",
+     "titre": "Passe-bas et passe-haut",
+     "niveau": "E",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Reconnaître un passe-bas et un passe-haut sur un schéma et sur une courbe."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des composants sensibles à la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons déjà vu que le condensateur et la bobine ont une résistance qui dépend de la fréquence, la "
+          },
+          {
+           "t": "réactance",
+           "b": true
+          },
+          {
+           "t": ". La figure ci-dessous montre qualitativement que la valeur d'une résistance est indépendante de la fréquence, tandis que la résistance d'un condensateur diminue de façon hyperbolique lorsque la fréquence augmente et que la résistance d'une bobine croît linéairement avec la fréquence."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1019",
+         "legende": [
+          {
+           "t": "Résistance, condensateur et bobine : la résistance selon la fréquence"
+          }
+         ],
+         "description": "Trois courbes selon la fréquence : la résistance reste constante, la réactance du condensateur diminue, celle de la bobine augmente."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À partir de ces composants, on peut construire des filtres. Un "
+          },
+          {
+           "t": "passe-bas",
+           "b": true
+          },
+          {
+           "t": " laisse passer les fréquences basses, un "
+          },
+          {
+           "t": "passe-haut",
+           "b": true
+          },
+          {
+           "t": " les fréquences hautes. La limite s'appelle la "
+          },
+          {
+           "t": "fréquence de coupure",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le passe-bas le plus simple est la "
+          },
+          {
+           "t": "cellule RC",
+           "b": true
+          },
+          {
+           "t": ", faite d'une résistance et d'un condensateur. Le point de départ, à l'étape (1), est le circuit d'un diviseur de tension, tel qu'il est représenté sur la figure ci-dessous et que nous avons déjà rencontré. Pour un diviseur de tension :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\frac{U_1}{U_2} = \\frac{R_1}{R_2}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cela signifie par exemple : si la résistance "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " est deux fois plus grande que la résistance "
+          },
+          {
+           "m": "R_1"
+          },
+          {
+           "t": ", alors la tension "
+          },
+          {
+           "m": "U_2"
+          },
+          {
+           "t": " est elle aussi deux fois plus grande que la tension "
+          },
+          {
+           "m": "U_1"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À l'étape (2), nous remplaçons la résistance "
+          },
+          {
+           "m": "R_2"
+          },
+          {
+           "t": " par le condensateur "
+          },
+          {
+           "m": "C_1"
+          },
+          {
+           "t": ". Ensuite, à l'étape (3), nous redessinons encore un peu le circuit, de manière à obtenir la représentation habituelle d'un passe-bas."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1020",
+         "legende": [
+          {
+           "t": "Du diviseur de tension au passe-bas, en trois étapes"
+          }
+         ],
+         "description": "Un diviseur de deux résistances. R2 est remplacée par un condensateur C1, puis le schéma est redessiné."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur les schémas, "
+          },
+          {
+           "m": "U_E"
+          },
+          {
+           "t": " est la tension d'entrée et "
+          },
+          {
+           "m": "U_A"
+          },
+          {
+           "t": " la tension de sortie."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le passe-bas",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-1021",
+         "legende": [
+          {
+           "t": "Le passe-bas : résistance en série, condensateur vers la masse"
+          }
+         ],
+         "description": "Résistance en série et condensateur vers la masse, avec la courbe de leur résistance selon la fréquence."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Considérons d'abord les basses fréquences : dans ce cas, la résistance du condensateur est grande, de sorte qu'une tension élevée est présente en sortie. Si la fréquence augmente, la résistance du condensateur devient de plus en plus petite et, conformément au principe du diviseur de tension, la tension de sortie diminue elle aussi."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1024",
+         "legende": [
+          {
+           "t": "Tension de sortie du passe-bas selon la fréquence"
+          }
+         ],
+         "description": "La tension de sortie est constante aux basses fréquences, puis elle chute après la fréquence de coupure fg."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les hautes fréquences sont fortement atténuées, tandis que les basses fréquences traversent le filtre pratiquement sans entrave. Un exemple d'application d'un passe-bas est son utilisation derrière les amplificateurs d'émission, afin de filtrer les harmoniques apparaissant à cause des distorsions."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le condensateur envoie les fréquences élevées à la masse : il reste les basses."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-012"
+        },
+        {
+         "type": "question",
+         "id": "ED201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les fréquences basses, à gauche, passent. Les hautes sont affaiblies."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La "
+            },
+            {
+             "t": "fréquence de coupure",
+             "b": true
+            },
+            {
+             "t": " ("
+            },
+            {
+             "m": "f_g"
+            },
+            {
+             "t": ") d'un passe-bas est la fréquence à laquelle le signal de sortie commence tout juste à être affaibli de manière sensible. Elle marque donc la transition entre la plage de fréquences que le filtre laisse passer pratiquement sans entrave et la plage dans laquelle l'atténuation augmente nettement. Formellement, la fréquence de coupure est définie de telle sorte qu'à cette fréquence, la puissance de sortie est tombée à la moitié de la puissance d'entrée (−3 dB). Comme la puissance est proportionnelle au carré de la tension, cela correspond à une diminution de la tension de sortie à environ 70 % de sa valeur initiale ("
+            },
+            {
+             "m": "\\frac{1}{\\sqrt{2}}"
+            },
+            {
+             "t": "). En pratique, on reconnaît donc souvent la fréquence de coupure au point où la tension de sortie devient nettement plus petite et où la réponse en fréquence commence à « fléchir ». En dessous de la fréquence de coupure, les basses fréquences sont transmises quasiment sans altération ; au-dessus de la fréquence de coupure, les fréquences plus élevées sont de plus en plus atténuées."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le passe-haut",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un passe-haut, au contraire, les basses fréquences sont fortement atténuées, tandis que les hautes fréquences traversent ce filtre presque sans atténuation. On y parvient en échangeant le condensateur et la résistance, comme sur la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1025",
+         "legende": [
+          {
+           "t": "Le passe-haut : condensateur en série, résistance vers la masse"
+          }
+         ],
+         "description": "Condensateur en série et résistance vers la masse, avec la courbe de leur résistance selon la fréquence."
+        },
+        {
+         "type": "figure",
+         "id": "cours-1022",
+         "legende": [
+          {
+           "t": "Tension de sortie du passe-haut selon la fréquence"
+          }
+         ],
+         "description": "La tension de sortie est nulle aux basses fréquences, monte, puis reste constante après la fréquence de coupure fg."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un exemple d'application d'un passe-haut est son utilisation en amont d'un récepteur VHF, pour éviter les perturbations dues au trafic en ondes courtes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le condensateur est en série : il arrête les fréquences basses."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-013"
+        },
+        {
+         "type": "question",
+         "id": "ED202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les fréquences hautes, à droite, passent. Les basses sont affaiblies."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec une bobine",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les cellules RC simples ont l'inconvénient de présenter des flancs plutôt plats au voisinage de la fréquence de coupure. De plus, la plus petite impédance d'un passe-bas RC est déterminée par la résistance "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": ". Or, la résistance "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": " peut être remplacée par une bobine, dont le comportement en fréquence est opposé à celui d'un condensateur. Il est donc naturel de combiner bobines et condensateurs pour former des passe-haut et des passe-bas. Aux "
+          },
+          {
+           "t": "hautes fréquences, la résistance de la bobine est élevée",
+           "b": true
+          },
+          {
+           "t": ", celle du condensateur en revanche est petite. Aux "
+          },
+          {
+           "t": "basses fréquences, la résistance de la bobine est faible",
+           "b": true
+          },
+          {
+           "t": ", celle du condensateur en revanche est grande. Selon le composant aux bornes duquel la tension de sortie est mesurée, on obtient un passe-haut ou un passe-bas. Si l'on retient que la résistance de la bobine "
+          },
+          {
+           "m": "X_L"
+          },
+          {
+           "t": " est elle aussi élevée à haute fréquence, on peut rapidement identifier un circuit comme passe-haut ou passe-bas en regardant aux bornes de quel composant la tension de sortie est mesurée."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Regardez le composant placé en série, sur la ligne du haut. Le symbole du condensateur, avec ses deux fils, ressemble à un "
+            },
+            {
+             "t": "H",
+             "b": true
+            },
+            {
+             "t": " : c'est un passe-"
+            },
+            {
+             "t": "H",
+             "b": true
+            },
+            {
+             "t": "aut. Si c'est une résistance ou une bobine, c'est un passe-bas."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1023",
+           "legende": [
+            {
+             "t": "Astuce mnémotechnique"
+            }
+           ],
+           "description": "Passe-haut : le condensateur en série forme le H du mot « passe-haut »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La bobine en série retient les fréquences élevées et le condensateur les envoie à la masse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le condensateur est en série et la bobine relie la sortie à la masse : les basses fréquences sont arrêtées."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Filtres en pi et en T",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut utiliser plusieurs composants dépendants de la fréquence dans un même circuit. La transition au voisinage de la fréquence de coupure devient alors plus raide. L'astuce du "
+          },
+          {
+           "t": "H",
+           "b": true
+          },
+          {
+           "t": " fonctionne toujours."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un passe-bas a une résistance ou une bobine en série et des condensateurs vers la masse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un passe-haut a un condensateur en série et des bobines vers la masse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-014"
+        },
+        {
+         "type": "question",
+         "id": "T10-015"
+        }
+       ]
+      },
+      {
+       "titre": "À quoi servent-ils ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un passe-bas placé derrière un émetteur retient ses harmoniques, dont les fréquences sont plus élevées que celle du signal. Un passe-haut placé devant un téléviseur retient les signaux décamétriques, plus bas en fréquence que la télévision."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-027"
+        },
+        {
+         "type": "question",
+         "id": "T10-028"
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un "
+            },
+            {
+             "t": "diplexeur",
+             "b": true
+            },
+            {
+             "t": " réunit un passe-bas et un passe-haut. L'exemple ci-dessous sépare les bandes des 2 m et des 70 cm. Il peut être utilisé, par exemple, pour exploiter un poste 2 m et un poste 70 cm sur une antenne bibande commune. Inversement, on pourrait aussi utiliser des antennes séparées pour le 2 m et le 70 cm avec un appareil VHF/UHF bibande, par exemple une antenne omnidirectionnelle pour le trafic direct sur 2 m et une antenne directive pour le trafic via relais sur 70 cm. Devant la sortie 2 m se trouve un passe-bas, devant la sortie 70 cm un passe-haut — chacun combinant 5 composants dépendants de la fréquence."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-939",
+           "legende": [
+            {
+             "t": "Schéma du diplexeur 2 m et 70 cm"
+            }
+           ],
+           "description": "Passe-bas en T vers la sortie 2 m : trois bobines en série et deux condensateurs à la masse. Passe-haut vers la sortie 70 cm : trois condensateurs en série et deux bobines à la masse."
+          },
+          {
+           "type": "figure",
+           "id": "photo-171",
+           "photo": true,
+           "legende": [
+            {
+             "t": "Un diplexeur réalisé dans un boîtier en métal, sur fond de courbes de mesure"
+            }
+           ],
+           "description": "Boîtier métallique ouvert avec trois connecteurs coaxiaux et des bobines à air en cuivre."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "figure",
+           "id": "photo-320",
+           "photo": true,
+           "legende": [
+            {
+             "t": "Filtre passe-bas de construction personnelle"
+            }
+           ],
+           "description": "Trois bobines toriques et des condensateurs alignés sur une plaque, entre deux connecteurs coaxiaux."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ces filtres peuvent être calculés et construits soi-même. Il existe de nombreux plans et programmes de calcul. Pour les petites inductances, des bobines à air en fil de cuivre émaillé de 0,8 mm suffisent. Pour les bandes décamétriques, on bobine du fil plus fin sur un noyau, dont la valeur "
+            },
+            {
+             "m": "A_L"
+            },
+            {
+             "t": " permet de calculer le nombre de spires."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Passe-bas : résistance ou bobine en série, condensateur vers la masse."
+       }
+      ],
+      [
+       {
+        "t": "Passe-haut : condensateur en série, résistance ou bobine vers la masse."
+       }
+      ],
+      [
+       {
+        "t": "À la fréquence de coupure, la puissance est divisée par 2 (−3 dB) et la tension vaut environ 70 %."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schwingkreis_1b",
+     "titre": "Le circuit oscillant",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Savoir comment un circuit oscillant se comporte à la résonance, en série et en parallèle."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une bobine et un condensateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut associer une bobine et un condensateur pour former un "
+          },
+          {
+           "t": "circuit oscillant",
+           "b": true
+          },
+          {
+           "t": ", appelé aussi "
+          },
+          {
+           "t": "circuit accordé",
+           "b": true
+          },
+          {
+           "t": ". Sa résistance devient très élevée ou très faible à une fréquence donnée. Il y a deux montages : en série (a) et en parallèle (b)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1026",
+         "legende": [
+          {
+           "t": "(a) Circuit oscillant série (b) circuit oscillant parallèle"
+          }
+         ],
+         "description": "(a) Bobine L et condensateur C l'un à la suite de l'autre. (b) Bobine L et condensateur C côte à côte, reliés aux deux bouts."
+        }
+       ]
+      },
+      {
+       "titre": "Un va-et-vient d'énergie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Appliquons une courte impulsion à une bobine et un condensateur montés en parallèle. L'ensemble se met à osciller. Le condensateur chargé a emmagasiné de l'énergie dans son champ électrique, laquelle se décharge cependant à travers la bobine. Le courant qui traverse la bobine y fait naître un champ magnétique, qui oppose d'abord une résistance au passage du courant. Mais dès que le champ magnétique est établi, le condensateur se décharge complètement. L'énergie est alors emmagasinée dans le champ magnétique de la bobine. Comme le condensateur ne peut toutefois pas se décharger davantage ni maintenir un courant, le champ magnétique ne peut pas être entretenu. Le champ magnétique de la bobine se dissipe et engendre une tension de sens inverse. Cette tension charge alors le condensateur en sens inverse, jusqu'à ce que le champ magnétique de la bobine soit dissipé et ne puisse plus opposer de résistance au champ électrique du condensateur. Le processus recommence ensuite."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est pour cette raison que l'on parle de circuit oscillant. La fréquence à laquelle ce circuit oscille est appelée fréquence de résonance ("
+          },
+          {
+           "m": "f_0"
+          },
+          {
+           "t": "). Elle est comparable à la fréquence de résonance d'un diapason mis en vibration par un choc. À la résonance, les résistances de la bobine "
+          },
+          {
+           "m": "X_\\text{L}"
+          },
+          {
+           "t": " et du condensateur "
+          },
+          {
+           "m": "X_\\text{C}"
+          },
+          {
+           "t": " sont égales. De tels circuits oscillants peuvent d'une part servir à produire des oscillations : ce sera le chapitre des oscillateurs. D'autre part, ils peuvent servir de filtres, comme nous le verrons à la leçon suivante."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En série : résistance minimale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un "
+          },
+          {
+           "t": "circuit oscillant série",
+           "b": true
+          },
+          {
+           "t": ", la résistance totale est minimale à la résonance."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1037",
+         "legende": [
+          {
+           "t": "Circuit oscillant série : impédance selon la fréquence"
+          }
+         ],
+         "description": "Courbe en V : l'impédance est minimale et vaut R à la fréquence de résonance f0."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aux fréquences supérieures à la fréquence de résonance, la résistance de la bobine augmente, de sorte que la résistance totale du circuit oscillant série croît elle aussi. Il se passe la même chose aux fréquences inférieures à la fréquence de résonance, mais c'est alors la résistance du condensateur qui est grande. Dans les circuits oscillants série, la résistance est donc minimale à la fréquence de résonance. Du fait du montage en série, aux fréquences éloignées de la résonance, c'est le composant présentant la plus grande résistance qui détermine l'impédance du circuit oscillant."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'impédance d'un circuit oscillant série composé d'une résistance, d'une bobine et d'un condensateur se calcule selon la formule suivante :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "Z = \\sqrt{R^2+\\left(X_\\text{L} - X_\\text{C}\\right)^2}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À la résonance, lorsque "
+            },
+            {
+             "m": "X_\\text{C}"
+            },
+            {
+             "t": " = "
+            },
+            {
+             "m": "X_\\text{L}"
+            },
+            {
+             "t": ", il ne reste que la résistance "
+            },
+            {
+             "t": "R",
+             "i": true
+            },
+            {
+             "t": ". Dans le cas idéal, lorsque la résistance "
+            },
+            {
+             "m": "R=\\mathrm{0\\ \\Omega }"
+            },
+            {
+             "t": ", la résistance est même nulle. Si nous remplaçons "
+            },
+            {
+             "m": "X_\\text{L}"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "X_\\text{C}"
+            },
+            {
+             "t": " par leurs valeurs, nous obtenons :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "Z = \\sqrt{R^2+\\left(2\\pi f \\cdot L-\\frac{1}{2\\pi f \\cdot C} \\right)^2}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans la formule, on retrouve très bien la courbe ci-dessus : si l'on fait tendre la fréquence vers 0 Hz, la contribution de la bobine disparaît et seul le condensateur agit. Si l'on fait au contraire tendre la fréquence vers l'infini, seule la bobine agit et la contribution du condensateur s'évanouit."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On peut même calculer la fréquence de résonance. Lorsque "
+            },
+            {
+             "m": "X_\\text{L} = X_\\text{C}"
+            },
+            {
+             "t": ", on peut résoudre la formule par rapport à "
+            },
+            {
+             "t": "f",
+             "i": true
+            },
+            {
+             "t": " :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "2\\pi f \\cdot L = \\frac{1}{2\\pi f \\cdot C}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On obtient ainsi la formule :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "f_0 = \\frac{1}{2\\pi \\sqrt{L\\cdot C}}"
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'impédance a un minimum à la résonance : c'est le circuit série."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-021"
+        }
+       ]
+      },
+      {
+       "titre": "En parallèle : résistance maximale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on assemble le condensateur et la bobine en un "
+          },
+          {
+           "t": "circuit oscillant parallèle",
+           "b": true
+          },
+          {
+           "t": ", le comportement est exactement inverse : la résistance est très élevée à la fréquence de résonance."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1036",
+         "legende": [
+          {
+           "t": "Circuit oscillant parallèle : impédance selon la fréquence"
+          }
+         ],
+         "description": "Courbe en cloche : l'impédance a un pic à la fréquence de résonance."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aux fréquences supérieures à la fréquence de résonance, le condensateur présente cependant une faible résistance, de sorte que la résistance de ce circuit oscillant diminue. Aux fréquences inférieures à la fréquence de résonance, c'est en revanche la bobine qui présente une faible résistance, de sorte que la résistance du circuit oscillant diminue également aux fréquences plus basses. Dans les circuits oscillants parallèle, la résistance est donc maximale à la fréquence de résonance. Aux fréquences éloignées de la résonance, c'est le composant présentant la résistance la plus faible qui détermine l'impédance du circuit oscillant parallèle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'impédance a un maximum à la résonance : c'est le circuit parallèle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED207"
+        },
+        {
+         "type": "question",
+         "id": "T10-022"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "À la résonance, la bobine et le condensateur ont la même réactance."
+       }
+      ],
+      [
+       {
+        "t": "Circuit série : impédance minimale à la résonance."
+       }
+      ],
+      [
+       {
+        "t": "Circuit parallèle : impédance maximale à la résonance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schwingkreis_1c",
+     "titre": "Coupe-bande et passe-bande",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Reconnaître un circuit bouchon, un circuit d'absorption et un passe-bande."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Éliminer une bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Selon la façon dont les circuits oscillants parallèle et série sont insérés sur le trajet du signal, on peut alors soit atténuer, soit extraire des plages de fréquences. L'idée du diviseur de tension sert encore une fois."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "filtre coupe-bande",
+           "b": true
+          },
+          {
+           "t": " affaiblit une bande de fréquences et laisse passer le reste. Il existe deux façons de le construire."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "circuit bouchon",
+           "b": true
+          },
+          {
+           "t": " est un circuit oscillant parallèle, placé en série sur le trajet du signal. À la résonance, sa résistance est très élevée : il bouche le passage."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1040",
+         "legende": [
+          {
+           "t": "Circuit bouchon : impédance en bleu, tension de sortie en rouge"
+          }
+         ],
+         "description": "Bobine et condensateur en parallèle, en série sur la ligne. L'impédance a un pic, la tension de sortie un creux."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "circuit d'absorption",
+           "b": true
+          },
+          {
+           "t": " est un circuit oscillant série, placé entre la ligne et la masse. À la résonance, sa résistance est très faible : il envoie le signal à la masse."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1038",
+         "legende": [
+          {
+           "t": "Circuit d'absorption : impédance en bleu, tension de sortie en rouge"
+          }
+         ],
+         "description": "Bobine et condensateur en série, vers la masse. L'impédance a un creux, la tension de sortie aussi."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On combine souvent les deux. Une application des filtres coupe-bande est par exemple la suppression de certaines portions de bande, par exemple lorsqu'un émetteur de radiodiffusion FM proche perturbe la réception."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Tout passe, sauf une bande étroite."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-029"
+        },
+        {
+         "type": "question",
+         "id": "ED214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Bobine et condensateur en parallèle, placés en série sur la ligne : ils bouchent le passage à la résonance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Bobine et condensateur en série, placés vers la masse : ils absorbent le signal à la résonance."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Garder une seule bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "passe-bande",
+           "b": true
+          },
+          {
+           "t": " fait l'inverse : il ne laisse passer qu'une bande de fréquences. On échange les places des deux circuits oscillants."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un circuit oscillant série, placé en série sur le trajet du signal, a une faible résistance à la résonance : seule cette fréquence passe bien. On l'appelle aussi "
+          },
+          {
+           "t": "circuit passant",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1039",
+         "legende": [
+          {
+           "t": "Circuit série sur le trajet du signal : impédance en bleu, tension de sortie en rouge"
+          }
+         ],
+         "description": "Bobine et condensateur en série sur la ligne. L'impédance a un creux, la tension de sortie un pic."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un circuit oscillant parallèle, placé entre la ligne et la masse, a une faible résistance loin de la résonance : il envoie les autres fréquences à la masse."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1041",
+         "legende": [
+          {
+           "t": "Circuit parallèle vers la masse : impédance en bleu, tension de sortie en rouge"
+          }
+         ],
+         "description": "Bobine et condensateur en parallèle, vers la masse. L'impédance a un pic, la tension de sortie aussi."
+        },
+        {
+         "type": "question",
+         "id": "ED203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une seule bande passe, tout le reste est affaibli."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un exemple d'application évident des passe-bande est leur emploi dans les récepteurs, où un préfiltrage de certaines bandes de fréquences est nécessaire. Dans ce cas, on utilise un filtre qui ne laisse passer que la bande de fréquences souhaitée, tandis que toutes les autres fréquences sont atténuées. De tels passe-bande se trouvent donc dans presque tous les récepteurs, souvent même séparément pour chacune des bandes décamétriques. Dimensionnés pour des puissances suffisamment élevées, les passe-bande sont aussi utilisés à l'émission, par exemple lors de concours en équipe, afin de minimiser les perturbations mutuelles entre stations voisines."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Quel condensateur choisir ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les filtres, seuls certains types de condensateurs appropriés peuvent être utilisés. Les condensateurs électrolytiques, par exemple, ne conviennent pas aux circuits HF, d'une part parce que leur capacité dépend fortement de la fréquence, d'autre part parce qu'ils présentent une résistance interne élevée aux hautes fréquences. Les condensateurs à film ne conviennent pas non plus, car leurs enroulements (inductance propre) les rendent fortement dépendants de la fréquence, en particulier à partir des bandes décamétriques, et leur confèrent un mauvais facteur de qualité. Les condensateurs céramiques, en revanche, ne présentent que de faibles pertes et leur capacité ne dépend que peu de la fréquence et de la température. De plus, ils sont faciles à se procurer, même pour des tensions élevées. Conviennent également les condensateurs constitués de plaques avec l'air comme isolant, que l'on rencontre le plus souvent sous forme de condensateurs variables. Pour les tensions élevées, les condensateurs variables sont également employés dans les boîtes d'accord d'antenne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les condensateurs électrolytiques et à film ont trop de pertes ou d'inductance en haute fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Circuit bouchon : LC parallèle, en série sur la ligne."
+       }
+      ],
+      [
+       {
+        "t": "Circuit d'absorption : LC série, vers la masse."
+       }
+      ],
+      [
+       {
+        "t": "Passe-bande : LC série sur la ligne, LC parallèle vers la masse."
+       }
+      ],
+      [
+       {
+        "t": "En haute fréquence : condensateurs céramique ou à air."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schwingkreis_2",
+     "titre": "Calculer la fréquence de coupure",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Calculer la fréquence de coupure d'un filtre RC."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La formule",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence de coupure d'une cellule RC, passe-bas ou passe-haut, se calcule ainsi :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_g = \\frac{1}{2 \\pi \\cdot R \\cdot C}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": " en ohms et "
+          },
+          {
+           "t": "C",
+           "i": true
+          },
+          {
+           "t": " en farads, le résultat est en hertz. Prenons "
+          },
+          {
+           "m": "R = \\mathrm{1\\ k\\Omega }"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "C = \\mathrm{100\\ nF}"
+          },
+          {
+           "t": " : "
+          },
+          {
+           "m": "R \\cdot C = 10^{3} \\cdot 10^{-7} = 10^{-4}"
+          },
+          {
+           "t": ", donc "
+          },
+          {
+           "m": "f_g = \\frac{10^{4}}{2\\pi} \\approx \\mathrm{1\\,590\\ Hz}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-016"
+        },
+        {
+         "type": "question",
+         "id": "AD201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "f = 1 / (2π × 4 700 × 2,2·10⁻⁹) ≈ 15 400 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "f = 1 / (2π × 10 000 × 47·10⁻⁹) ≈ 339 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À la fréquence de coupure, la tension de sortie vaut environ 70 % de la tension d'entrée. C'est une baisse de 3 dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-017"
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La formule de la fréquence de coupure d'une cellule RC peut aussi être établie par l'examen des impédances complexes de la résistance et du condensateur. Nous considérons le passe-bas RC comme un diviseur de tension dépendant de la fréquence."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-175",
+           "legende": [
+            {
+             "t": "Passe-bas RC"
+            }
+           ],
+           "description": "Résistance en série, puis condensateur vers la masse. Tension d'entrée UE à gauche, tension de sortie UA à droite."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour le rapport entre la tension de sortie et la tension d'entrée, on a :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{|U_A|}{|U_E|} = \\frac{|X_C|}{|R + X_C|}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La réactance capacitive du condensateur s'écrit :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "X_C = \\frac{1}{j\\omega C}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il en résulte :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{|U_A|}{|U_E|} = \\frac{\\left|\\frac{1}{j\\omega C}\\right|}{\\left|R + \\frac{1}{j\\omega C}\\right|}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour les modules, nous obtenons :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{|U_A|}{|U_E|} = \\frac{\\frac{1}{\\omega C}}{\\sqrt{R^2 + \\frac{1}{\\omega^2 C^2}}}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En multipliant le numérateur et le dénominateur par "
+            },
+            {
+             "m": "\\omega C"
+            },
+            {
+             "t": ", l'expression se simplifie en :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{|U_A|}{|U_E|} = \\frac{1}{\\sqrt{1 + R^2\\omega^2 C^2}}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La fréquence de coupure est définie de telle sorte que la tension de sortie est retombée au facteur "
+            },
+            {
+             "m": "\\frac{1}{\\sqrt{2}} \\approx 0{,}707"
+            },
+            {
+             "t": " de la tension d'entrée. Cela correspond à environ 70 % de cette tension, soit une chute de niveau de 3 dB."
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{|U_A|}{|U_E|} = \\frac{1}{\\sqrt{2}}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il s'ensuit :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\frac{1}{\\sqrt{1 + R^2\\omega^2 C^2}} = \\frac{1}{\\sqrt{2}}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut donc que :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "R^2\\omega^2 C^2 = 1"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "et donc :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\omega R C = 1"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec "
+            },
+            {
+             "m": "\\omega = 2\\pi f"
+            },
+            {
+             "t": ", il vient :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "2\\pi f_g R C = 1"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il en résulte pour la fréquence de coupure :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "f_g = \\frac{1}{2\\pi R C}"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trouver les bons composants",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur un schéma complet, il faut d'abord repérer la résistance et le condensateur qui forment le filtre. Les condensateurs placés sur l'alimentation servent au "
+          },
+          {
+           "t": "découplage",
+           "b": true
+          },
+          {
+           "t": " : ils ne comptent pas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le filtre est formé de R1 et C1. C2 découple l'alimentation. f = 1 / (2π × 4 700 × 6,8·10⁻⁹) ≈ 4 980 Hz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La pente du filtre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Loin de sa fréquence de coupure, une cellule RC affaiblit le signal de façon régulière. Quand la fréquence double, le signal perd 6 dB de plus : c'est une pente de "
+          },
+          {
+           "t": "6 dB par octave",
+           "b": true
+          },
+          {
+           "t": ". Une octave est un doublement de la fréquence, comme en musique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-018"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un filtre qui réunit une bobine et un condensateur a une pente deux fois plus forte, de 12 dB par octave."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Filtre RC : "
+       },
+       {
+        "m": "f_g = \\frac{1}{2\\pi \\cdot R \\cdot C}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "À la fréquence de coupure : −3 dB."
+       }
+      ],
+      [
+       {
+        "t": "Au-delà : 6 dB de plus par octave."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schwingkreis_2b",
+     "titre": "La formule de Thomson",
+     "niveau": "A",
+     "duree": 18,
+     "objectif": [
+      {
+       "t": "Calculer la fréquence de résonance d'un circuit oscillant et savoir comment la modifier."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "À la résonance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'impédance d'un circuit oscillant série composé d'une résistance, d'une bobine et d'un condensateur se calcule ainsi :"
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-181",
+         "legende": [
+          {
+           "t": "Circuit oscillant série"
+          }
+         ],
+         "description": "Une résistance, une bobine et un condensateur l'un à la suite de l'autre."
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z = \\sqrt{R^2+\\left(X_\\text{L} - X_\\text{C}\\right)^2}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque la réactance de la bobine est exactement aussi grande que la réactance du condensateur, c'est-à-dire "
+          },
+          {
+           "m": "X_\\text{L} = X_\\text{C}"
+          },
+          {
+           "t": ", il en résulte pour l'impédance :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z=\\sqrt{R^2}=R"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans ce cas, il s'agit de ce qu'on appelle la "
+          },
+          {
+           "t": "fréquence de résonance",
+           "b": true
+          },
+          {
+           "t": " "
+          },
+          {
+           "m": "f_0"
+          },
+          {
+           "t": " du circuit oscillant, à laquelle l'impédance n'est plus déterminée que par la résistance ohmique. Aux fréquences supérieures et inférieures à la fréquence de résonance, l'impédance est plus grande que la résistance ohmique, car soit la bobine, soit le condensateur présente une réactance plus élevée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1037",
+         "legende": [
+          {
+           "t": "Impédance d'un circuit oscillant série selon la fréquence"
+          }
+         ],
+         "description": "Courbe en V : l'impédance est minimale et vaut R à la fréquence de résonance f0."
+        },
+        {
+         "type": "question",
+         "id": "AD206"
+        },
+        {
+         "type": "question",
+         "id": "AD207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux réactances s'annulent : il ne reste que R."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un circuit série a une impédance minimale à la résonance. Un circuit parallèle aurait une impédance maximale."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les circuits oscillants parallèles et série, la relation suivante est donc vérifiée à la résonance, comme montré ci-dessus :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "X_\\text{C} = X_\\text{L}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si nous introduisons maintenant les formules des réactances de la bobine et du condensateur dans l'équation ci-dessus, nous obtenons :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "2\\pi f \\cdot L = \\frac{1}{2\\pi f \\cdot C}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On obtient ainsi la formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_0 = \\frac{1}{2\\pi \\sqrt{L\\cdot C}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est la "
+          },
+          {
+           "t": "formule de Thomson",
+           "b": true
+          },
+          {
+           "t": ". Elle vaut pour les circuits oscillants série et parallèle. La fréquence de résonance ne dépend que de l'inductance de la bobine et de la capacité du condensateur. La résistance ne la change pas."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Prenons "
+          },
+          {
+           "m": "L = \\mathrm{2\\ \\mu H}"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "C = \\mathrm{50\\ pF}"
+          },
+          {
+           "t": " : "
+          },
+          {
+           "m": "L \\cdot C = 2 \\cdot 10^{-6} \\cdot 50 \\cdot 10^{-12} = 10^{-16}"
+          },
+          {
+           "t": ". La racine vaut "
+          },
+          {
+           "m": "10^{-8}"
+          },
+          {
+           "t": ". Donc "
+          },
+          {
+           "m": "f_0 = \\frac{10^{8}}{2\\pi} \\approx \\mathrm{15{,}9\\ MHz}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-019"
+        },
+        {
+         "type": "question",
+         "id": "AD208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L × C = 1,2·10⁻⁶ × 6,8·10⁻¹² = 8,16·10⁻¹⁸. La racine vaut 2,86·10⁻⁹. f = 1 / (2π × 2,86·10⁻⁹) ≈ 55,7 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L × C = 10⁻⁵ × 10⁻⁹ = 10⁻¹⁴. La racine vaut 10⁻⁷. f = 10⁷ / 2π ≈ 1,592 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L × C = 10⁻⁴ × 10⁻⁸ = 10⁻¹². La racine vaut 10⁻⁶. f = 10⁶ / 2π ≈ 159 kHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En parallèle, la même formule",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence de résonance des circuits oscillants parallèles se calcule exactement comme pour les circuits oscillants série avec la formule de Thomson. Des condensateurs en parallèle s'additionnent."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L × C = 2,2·10⁻⁶ × 56·10⁻¹² = 1,23·10⁻¹⁶. La racine vaut 1,11·10⁻⁸. f ≈ 14,34 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C = 0,1 + 1,5 + 0,22 = 1,82 nF. L × C = 1,2·10⁻³ × 1,82·10⁻⁹ = 2,18·10⁻¹². f ≈ 107,7 kHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Changer la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour modifier la fréquence de résonance des circuits oscillants, on peut modifier soit l'inductance de la bobine, soit la capacité du condensateur du circuit oscillant. Dans la formule, "
+          },
+          {
+           "t": "L",
+           "i": true
+          },
+          {
+           "t": " et "
+          },
+          {
+           "t": "C",
+           "i": true
+          },
+          {
+           "t": " sont au dénominateur. Si "
+          },
+          {
+           "t": "L",
+           "i": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "C",
+           "i": true
+          },
+          {
+           "t": " augmente, la fréquence diminue. Si "
+          },
+          {
+           "t": "L",
+           "i": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "C",
+           "i": true
+          },
+          {
+           "t": " diminue, la fréquence augmente."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À cause de la racine carrée, il faut multiplier "
+          },
+          {
+           "t": "C",
+           "i": true
+          },
+          {
+           "t": " par 4 pour diviser la fréquence par 2."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-020"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'inductance d'une bobine peut être augmentée en augmentant le nombre de spires, en resserrant les spires ou en introduisant un noyau de ferrite. Inversement, l'inductance d'une bobine peut être diminuée en réduisant le nombre de spires, en écartant les spires, en retirant un noyau de ferrite ou en introduisant un noyau de cuivre. La capacité des condensateurs peut être influencée par remplacement ou par l'utilisation de condensateurs ajustables ou variables."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une inductance plus faible augmente la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Moins de spires : l'inductance baisse et la fréquence monte."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une capacité plus grande diminue la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des spires plus serrées augmentent l'inductance et diminuent la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le noyau de ferrite augmente l'inductance et diminue la fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Résonance : "
+       },
+       {
+        "m": "X_L = X_C"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Formule de Thomson : "
+       },
+       {
+        "m": "f_0 = \\frac{1}{2\\pi \\sqrt{L \\cdot C}}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "L ou C augmente : la fréquence diminue."
+       }
+      ],
+      [
+       {
+        "t": "La résistance ne change pas la fréquence de résonance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schwingkreis_2c",
+     "titre": "Bande passante et facteur Q",
+     "niveau": "A",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Lire une bande passante et calculer un facteur de qualité."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La bande passante",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une combinaison de circuits oscillants parallèles et série peut, avec une disposition appropriée, être utilisée comme filtre passe-bande. À la résonance, les circuits oscillants parallèles se comportent comme des résistances de haute impédance et le circuit oscillant série comme une résistance de basse impédance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le circuit série laisse passer sa fréquence de résonance. Les circuits parallèles envoient les autres fréquences à la masse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "bande passante",
+           "b": true
+          },
+          {
+           "t": " est la largeur de la bande que le filtre laisse passer. On la mesure en général aux points à −3 dB, de chaque côté du maximum."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au point à −3 dB :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la puissance est divisée par 2 ;"
+           }
+          ],
+          [
+           {
+            "t": "la tension vaut environ 0,7 fois la valeur maximale."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La bande passante est la différence entre ces deux fréquences, la plus haute "
+          },
+          {
+           "m": "f_2"
+          },
+          {
+           "t": " et la plus basse "
+          },
+          {
+           "m": "f_1"
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "B = f_2 - f_1"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD220",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une tension de 0,7 fois le maximum correspond à la moitié de la puissance, soit −3 dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Choisir un filtre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La bande passante du filtre se choisit selon le mode de trafic :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "environ 500 Hz pour la télégraphie (CW) ;"
+           }
+          ],
+          [
+           {
+            "t": "environ 2,7 kHz pour la parole en BLU (SSB)."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD221",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La parole en BLU occupe environ 2,7 kHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD222",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La télégraphie occupe une bande très étroite."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, la largeur se lit à −60 dB, beaucoup plus bas sur les flancs. Comptez les carreaux."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À −60 dB, soit 6 carreaux sous 0 dB, la courbe a une largeur d'environ 4 carreaux de 1 kHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le facteur Q",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "facteur de qualité",
+           "b": true
+          },
+          {
+           "t": " "
+          },
+          {
+           "t": "Q",
+           "i": true
+          },
+          {
+           "t": " indique si la résonance est étroite. Plus "
+          },
+          {
+           "t": "Q",
+           "i": true
+          },
+          {
+           "t": " est grand, plus la bande passante est étroite :"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "Q = \\frac{f_0}{B}"
+          },
+          {
+           "t": " et donc "
+          },
+          {
+           "m": "B = \\frac{f_0}{Q}"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-001"
+        },
+        {
+         "type": "question",
+         "id": "T10-025"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un circuit réel, les pertes de la bobine et du condensateur limitent le facteur "
+          },
+          {
+           "t": "Q",
+           "i": true
+          },
+          {
+           "t": ". Un quartz en a très peu : son facteur "
+          },
+          {
+           "t": "Q",
+           "i": true
+          },
+          {
+           "t": " est très élevé. C'est pourquoi on utilise des "
+          },
+          {
+           "t": "filtres à quartz",
+           "b": true
+          },
+          {
+           "t": " quand il faut une bande étroite et des flancs raides."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-026"
+        }
+       ]
+      },
+      {
+       "titre": "Q d'un circuit série",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un circuit série, la résistance "
+          },
+          {
+           "m": "R_S"
+          },
+          {
+           "t": " crée des pertes. Plus elle est faible, plus "
+          },
+          {
+           "t": "Q",
+           "i": true
+          },
+          {
+           "t": " est grand :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Q = \\frac{X_L}{R_S}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "m": "X_L"
+          },
+          {
+           "t": " est la réactance de la bobine à la résonance. On calcule donc d'abord "
+          },
+          {
+           "m": "f_0"
+          },
+          {
+           "t": ", puis "
+          },
+          {
+           "m": "X_L = 2\\pi f_0 L"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-023"
+        },
+        {
+         "type": "question",
+         "id": "AD225",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "f0 ≈ 159 kHz. XL = 2π × 159 000 × 10⁻⁴ ≈ 100 Ω. Q = 100 / 10 = 10."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD223",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec les mêmes valeurs, f0 ≈ 159 kHz et Q = 10. B = 159 / 10 ≈ 15,9 kHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Q d'un circuit parallèle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un circuit parallèle, c'est l'inverse : plus la résistance "
+          },
+          {
+           "m": "R_P"
+          },
+          {
+           "t": " est grande, moins elle prend de courant, et plus "
+          },
+          {
+           "t": "Q",
+           "i": true
+          },
+          {
+           "t": " est grand :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Q = \\frac{R_P}{X_L}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-024"
+        },
+        {
+         "type": "question",
+         "id": "AD226",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "f0 ≈ 14,3 MHz. XL = 2π × 14,3·10⁶ × 2,2·10⁻⁶ ≈ 198 Ω. Q = 1 000 / 198 ≈ 5."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD224",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec les mêmes valeurs, f0 ≈ 14,3 MHz et Q ≈ 5,05. B = 14,34 / 5,05 ≈ 2,84 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Bande passante : écart entre les deux points à −3 dB."
+       }
+      ],
+      [
+       {
+        "m": "Q = \\frac{f_0}{B}"
+       },
+       {
+        "t": " : un grand Q donne une bande étroite."
+       }
+      ],
+      [
+       {
+        "t": "Circuit série : "
+       },
+       {
+        "m": "Q = X_L / R_S"
+       },
+       {
+        "t": ". Circuit parallèle : "
+       },
+       {
+        "m": "Q = R_P / X_L"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "Filtre de 500 Hz pour la CW, de 2,7 kHz pour la BLU."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schwingkreis_2d",
+     "titre": "Deux circuits couplés",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Reconnaître un couplage critique et un couplage surcritique."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le couplage",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la transmission de signaux entre deux étages ainsi que dans les filtres des émetteurs et des récepteurs, on utilise fréquemment des circuits oscillants couplés. Deux circuits oscillants y sont couplés l'un à l'autre de façon inductive ou capacitive."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-184",
+         "legende": [
+          {
+           "t": "Couplage inductif de deux circuits oscillants, et courbes de transmission"
+          }
+         ],
+         "description": "Deux circuits oscillants parallèles dont les bobines sont couplées. En dessous, quatre courbes : d basse et étroite, c plus haute, b au sommet plat, a avec deux bosses."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur la figure, le couplage est inductif. Il peut être :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "lâche",
+            "b": true
+           },
+           {
+            "t": " (d),"
+           }
+          ],
+          [
+           {
+            "t": "sous-critique",
+            "b": true
+           },
+           {
+            "t": " (c),"
+           }
+          ],
+          [
+           {
+            "t": "critique",
+            "b": true
+           },
+           {
+            "t": " (b) ou"
+           }
+          ],
+          [
+           {
+            "t": "surcritique",
+            "b": true
+           },
+           {
+            "t": " (a)"
+           }
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Lire les courbes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le couplage détermine la largeur et la forme de la courbe. Lisons-la."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un couplage lâche et sous-critique, les deux circuits s'influencent très peu. Le signal est nettement affaibli et la bande passante est étroite."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un couplage critique, les deux circuits oscillants s'influencent juste assez pour que le sommet de la courbe soit plat, avec peu d'atténuation. La bande passante du dispositif est ici plus grande que pour un couplage lâche et sous-critique."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un couplage surcritique, l'influence mutuelle des deux circuits oscillants est très forte, et la bande passante est encore plus grande. Deux bosses se forment de chaque côté de la fréquence centrale, avec un creux au milieu. C'est à ce creux qu'on le reconnaît."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD227",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus le couplage est lâche, plus la courbe est basse et étroite. Dans l'ordre, du plus lâche au plus serré : d, c, b, a."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD228",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sommet plat pour b : couplage critique. Deux bosses pour a : couplage surcritique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD229",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un peu plus de couplage, et un creux apparaîtrait au milieu."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Couplage critique : courbe la plus large avec un sommet plat."
+       }
+      ],
+      [
+       {
+        "t": "Couplage surcritique : deux bosses et un creux."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Oscillateurs",
+   "icone": "loop",
+   "lecons": [
+    {
+     "id": "oszillatoren",
+     "titre": "L'oscillateur LC et le quartz",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir ce qui fixe la fréquence d'un oscillateur et ce qui la fait varier."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "À quoi sert un oscillateur ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les oscillateurs comptent parmi les éléments de circuit les plus importants du radioamateurisme. Ils sont pour ainsi dire le cœur de tout appareil radio. Les oscillateurs servent à produire des oscillations haute fréquence dans les émetteurs et les récepteurs."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La forme la plus simple d'oscillateur est ce qu'on appelle l'"
+          },
+          {
+           "t": "oscillateur LC",
+           "b": true
+          },
+          {
+           "t": ", qui contient comme éléments déterminant la fréquence un circuit oscillant (composé d'une bobine et d'un condensateur)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED501"
+        }
+       ]
+      },
+      {
+       "titre": "L'effet de la température",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les oscillateurs LC ont l'inconvénient que leurs composants déterminant la fréquence (L et C) peuvent varier fortement en fonction de la température, ce qui peut conduire à d'importants écarts de fréquence."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence est celle du circuit oscillant, donnée par la formule de Thomson :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_0 = \\frac{1}{2\\pi \\sqrt{L\\cdot C}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence d'un oscillateur LC change lorsque la valeur du condensateur ou de la bobine varie, par exemple sous l'effet de la température. Lorsque la capacité du condensateur "
+          },
+          {
+           "t": "augmente",
+           "b": true
+          },
+          {
+           "t": " ou que l'inductance de la bobine augmente, "
+          },
+          {
+           "t": "la fréquence du circuit oscillant diminue",
+           "b": true
+          },
+          {
+           "t": ". Inversement, "
+          },
+          {
+           "t": "la fréquence augmente",
+           "b": true
+          },
+          {
+           "t": " lorsque la capacité ou l'inductance "
+          },
+          {
+           "t": "diminue",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C diminue : le dénominateur diminue, la fréquence augmente."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED505",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L diminue : la fréquence augmente."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C augmente : la fréquence diminue."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED504",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L augmente : la fréquence diminue."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La vitesse de variation de la température détermine aussi la vitesse de variation de la fréquence d'un oscillateur. La fréquence ne varie cependant pas par sauts, car les effets thermiques sont toujours soumis à une certaine inertie. C'est pourquoi la fréquence d'un oscillateur exposé à des températures fluctuantes varie la plupart du temps lentement dans un sens ou dans l'autre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La chaleur agit lentement : la fréquence dérive sans saut."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le quartz",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un oscillateur nettement plus stable est l'"
+          },
+          {
+           "t": "oscillateur à quartz",
+           "b": true
+          },
+          {
+           "t": ". On utilise ici comme composant déterminant la fréquence un quartz, dont la fréquence de résonance ne dépend que très faiblement de la température (en comparaison avec les oscillateurs LC)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "ED506"
+        },
+        {
+         "type": "question",
+         "id": "ED507"
+        },
+        {
+         "type": "question",
+         "id": "T8-016"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "calibrateur à quartz",
+           "b": true
+          },
+          {
+           "t": " utilise cette précision : il produit des signaux de fréquence connue, qui servent de repères sur le cadran d'un récepteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-029"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour éviter les rayonnements indésirables, les oscillateurs ainsi que les étages tampons devraient toujours être aussi bien blindés que possible. On peut y parvenir, par exemple, en montant l'oscillateur dans un boîtier métallique mis à la terre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF207"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Oscillateur LC : fréquence fixée par une bobine et un condensateur."
+       }
+      ],
+      [
+       {
+        "t": "L ou C augmente : la fréquence diminue."
+       }
+      ],
+      [
+       {
+        "t": "Oscillateur à quartz : beaucoup plus stable en fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Un boîtier métallique évite les rayonnements indésirables."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszillator_schaltungen",
+     "titre": "Le schéma d'un oscillateur",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Connaître les conditions d'oscillation et savoir où prélever le signal."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux conditions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le cœur d'un oscillateur est un élément amplificateur dont le "
+          },
+          {
+           "t": "signal de sortie est réinjecté sur son entrée",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour qu'un oscillateur puisse produire des oscillations non amorties, "
+          },
+          {
+           "t": "deux conditions fondamentales",
+           "b": true
+          },
+          {
+           "t": " doivent être remplies. D'une part, le "
+          },
+          {
+           "t": "signal de sortie doit être réinjecté en phase sur le point d'entrée du montage",
+           "b": true
+          },
+          {
+           "t": ". D'autre part, l'"
+          },
+          {
+           "t": "amplitude du signal réinjecté doit avoir au moins la même valeur",
+           "b": true
+          },
+          {
+           "t": " que celle du signal d'entrée. On dit aussi que le "
+          },
+          {
+           "t": "gain de boucle",
+           "b": true
+          },
+          {
+           "t": " doit être supérieur à 1 pour que l'oscillation démarre toute seule."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD613",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal doit revenir en phase, avec au moins la même amplitude."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La réaction capacitive",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-760",
+         "legende": [
+          {
+           "t": "Oscillateur à réaction capacitive"
+          }
+         ],
+         "description": "Transistor en collecteur commun. Une bobine et un condensateur ajustable sont reliés à la base. Deux condensateurs en série ont leur point commun sur l'émetteur, où l'on prélève la sortie."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ce montage est un oscillateur à trois points à réaction capacitive. Le signal de sortie est réinjecté depuis l'émetteur du montage sur la base du transistor via un diviseur de tension capacitif. La fréquence de l'oscillateur est principalement déterminée par le circuit oscillant situé dans la base (constitué d'une bobine et d'un condensateur ajustable) ainsi que par le diviseur de tension capacitif monté en parallèle sur le circuit oscillant. Le montage est en collecteur commun, car le collecteur est relié à la masse, pour le signal alternatif, par un condensateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD614",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal de l'émetteur revient sur la base par deux condensateurs en série : la réaction est capacitive."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD616",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Leur point commun est relié à l'émetteur : ils forment le diviseur de tension de la réaction."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec un quartz",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour augmenter la stabilité de fréquence d'un oscillateur, son composant déterminant la fréquence (circuit oscillant) peut être remplacé par un quartz. Les quartz peuvent être excités à osciller aussi bien sur leur fréquence fondamentale que sur leurs fréquences harmoniques (harmoniques/partiels). Pour travailler sur une harmonique, l'amplificateur doit comporter un circuit oscillant qui la sélectionne. S'il n'y en a pas, comme sur ce schéma, le quartz travaille sur sa fréquence fondamentale."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-497",
+         "legende": [
+          {
+           "t": "Oscillateur à quartz en collecteur commun"
+          }
+         ],
+         "description": "Même principe avec un quartz et un condensateur ajustable à la place du circuit oscillant."
+        },
+        {
+         "type": "question",
+         "id": "AD617",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pas de circuit oscillant : fréquence fondamentale. Sortie sur l'émetteur : collecteur commun."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Prélever sans perturber",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un oscillateur devrait toujours être suivi d'un étage dit tampon, qui fait en sorte que l'oscillateur soit découplé des autres parties du montage et que sa fréquence ne soit pas influencée par la charge de la sortie. Il est le plus souvent monté en collecteur commun : son impédance d'entrée est élevée et charge très peu l'oscillateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD610"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans l'oscillateur lui-même, on prélève le signal au point de plus basse impédance. Dans un montage collecteur commun, c'est l'émetteur du transistor."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD615",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le point D est l'émetteur, à basse impédance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les mesures sur les oscillateurs devraient toujours être effectuées après l'étage tampon, faute de quoi l'oscillateur est chargé par des capacités parasites et sa fréquence en est influencée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD619",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le point 4 est après l'étage tampon."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD618",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le point 3 est avant l'étage tampon : la sonde ajoute sa capacité au circuit."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Il faut une réaction en phase et un gain de boucle d'au moins 1."
+       }
+      ],
+      [
+       {
+        "t": "Réaction capacitive : diviseur de deux condensateurs."
+       }
+      ],
+      [
+       {
+        "t": "Un étage tampon isole l'oscillateur de la suite."
+       }
+      ],
+      [
+       {
+        "t": "On mesure la fréquence après l'étage tampon."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszillator_vco",
+     "titre": "L'oscillateur commandé en tension",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Comprendre comment une tension règle la fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une diode varicap dans le circuit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence d'un "
+          },
+          {
+           "t": "VCO",
+           "b": true
+          },
+          {
+           "t": " (voltage controlled oscillator) se règle avec une tension : c'est un "
+          },
+          {
+           "t": "oscillateur commandé en tension",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD601"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour que la fréquence de l'oscillateur devienne variable, on peut insérer dans son circuit oscillant une "
+          },
+          {
+           "t": "diode varicap",
+           "b": true
+          },
+          {
+           "t": ", appelée aussi diode à capacité variable. Sa capacité dépend de la tension continue qu'on lui applique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-017"
+        },
+        {
+         "type": "figure",
+         "id": "cours-752",
+         "legende": [
+          {
+           "t": "Circuit oscillant réglé par une diode varicap"
+          }
+         ],
+         "description": "Un potentiomètre alimenté par une pile fournit, à travers une résistance, la tension inverse d'une diode varicap. Celle-ci est dans un circuit avec un condensateur et une bobine."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une variation de cette tension continue conduit alors à une variation correspondante de la fréquence de l'oscillateur. L'oscillateur devient ainsi accordable au moyen d'une tension de commande."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La diode varicap travaille en sens inverse. Plus la tension inverse est élevée, plus la zone isolante de la jonction PN s'élargit. La capacité diminue alors et la fréquence augmente. Si la tension diminue, c'est le contraire. La tension inverse peut être produite par un potentiomètre ou par un circuit de commande."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension monte, la capacité baisse, la fréquence monte."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension baisse, la capacité monte, la fréquence baisse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Vers X, la tension inverse de la diode augmente. Sa capacité diminue, donc la fréquence augmente."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tous les oscillateurs craignent les retours de haute fréquence. Un signal de l'émetteur qui revient sur l'oscillateur rend sa fréquence instable."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD611"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "VCO : oscillateur commandé en tension."
+       }
+      ],
+      [
+       {
+        "t": "Tension inverse plus grande : capacité plus petite, fréquence plus élevée."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszillator_spannungsstabilitaet",
+     "titre": "Une alimentation bien stable",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Savoir alimenter un oscillateur et reconnaître le chirp."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Stabiliser et filtrer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "VFO",
+           "b": true
+          },
+          {
+           "t": " (variable frequency oscillator) est un oscillateur à fréquence variable. Sa fréquence dépend un peu de sa tension d'alimentation."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette tension doit donc être continue et "
+          },
+          {
+           "t": "stabilisée",
+           "b": true
+          },
+          {
+           "t": ", par exemple par un régulateur. Il faut aussi la "
+          },
+          {
+           "t": "filtrer",
+           "b": true
+          },
+          {
+           "t": " et la "
+          },
+          {
+           "t": "découpler",
+           "b": true
+          },
+          {
+           "t": " des autres étages, surtout de l'amplificateur de puissance."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-200",
+         "legende": [
+          {
+           "t": "Régulateur de tension fixe"
+          }
+         ],
+         "description": "Un régulateur entre l'entrée UE et la sortie UA, avec un condensateur vers la masse de chaque côté."
+        },
+        {
+         "type": "question",
+         "id": "AD612"
+        },
+        {
+         "type": "question",
+         "id": "AD608"
+        },
+        {
+         "type": "question",
+         "id": "AD607"
+        }
+       ]
+      },
+      {
+       "titre": "Le chirp",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque l'on manipule, un émetteur télégraphique tire plus de courant et la tension d'alimentation varie. Si elle est mal stabilisée, la hauteur du son varie aussi : c'est le "
+          },
+          {
+           "t": "chirp",
+           "b": true
+          },
+          {
+           "t": ". À l'oreille, au début de chaque point ou de chaque trait, la hauteur du son est d'abord un peu plus élevée ou un peu plus basse, puis se rapproche de la hauteur véritable. Le mot anglais « chirp » signifie littéralement « gazouillis ». Lorsque la hauteur du son se rapproche par le haut, l'effet acoustique évoque effectivement un gazouillis."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD609"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un VFO demande une tension continue stabilisée, filtrée et découplée."
+       }
+      ],
+      [
+       {
+        "t": "Chirp : la fréquence bouge à chaque manipulation, car la tension varie."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszillator_tcxo_ocxo",
+     "titre": "TCXO et OCXO",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Classer les oscillateurs à quartz selon leur stabilité."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Éloigner la chaleur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence d'un oscillateur dépend toujours de la température ambiante, car les propriétés des composants utilisés varient avec la température. C'est vrai des transistors et des diodes, mais aussi des condensateurs, des résistances et des quartz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour maintenir la fréquence d'un oscillateur aussi stable que possible, celui-ci devrait être bien isolé thermiquement, dans l'appareil, des autres sources de chaleur et de froid. Cela peut être obtenu par exemple par une distance aussi grande que possible aux sources de chaleur et de froid internes et externes ainsi qu'aux courants d'air. En outre, un oscillateur à quartz est à préférer à un oscillateur RC, LC ou VCO, car il présente une stabilité de fréquence nettement plus élevée en raison du facteur de qualité élevé du quartz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même compensé, un VFO craint les variations de température."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "XO, TCXO, OCXO",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe différents types d'oscillateurs à quartz, qui se distinguent par leur stabilité de fréquence :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "L'oscillateur à quartz le plus simple est appelé "
+           },
+           {
+            "t": "XO",
+            "b": true
+           },
+           {
+            "t": ", pour « crystal oscillator »."
+           }
+          ],
+          [
+           {
+            "t": "Un "
+           },
+           {
+            "t": "TCXO",
+            "b": true
+           },
+           {
+            "t": " (temperature compensated crystal oscillator) est compensé en température : il corrige les influences de la température avec des composants supplémentaires, dont les effets se compensent."
+           }
+          ],
+          [
+           {
+            "t": "Un "
+           },
+           {
+            "t": "OCXO",
+            "b": true
+           },
+           {
+            "t": " (oven controlled crystal oscillator) stabilise la température de l'oscillateur à quartz au moyen d'un chauffage régulé. L'oscillateur se trouve pour cela dans un boîtier isolé thermiquement, qui le protège largement des influences extérieures de chaleur et de froid. Parmi les types d'oscillateurs cités, l'OCXO offre la stabilité de fréquence la plus élevée."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-333",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Circuit avec un oscillateur à quartz simple (XO) de 433,75 MHz"
+          }
+         ],
+         "description": "Intérieur d'un émetteur : bobines blindées, condensateurs et un quartz marqué 433,75."
+        },
+        {
+         "type": "figure",
+         "id": "photo-337",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Oscillateur OCXO de 10 MHz"
+          }
+         ],
+         "description": "Boîtier métallique carré soudé sur un circuit, marqué OCXO, 10 MHz."
+        },
+        {
+         "type": "question",
+         "id": "AD602"
+        },
+        {
+         "type": "question",
+         "id": "AD603"
+        },
+        {
+         "type": "question",
+         "id": "AD605",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'OCXO garde son quartz à température constante."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En très haute fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour atteindre une fréquence très élevée, l'appareil multiplie celle de son oscillateur de référence. Les écarts sont multipliés aussi. Une petite dérive devient alors très gênante, surtout en BLU, où quelques dizaines de hertz s'entendent. Sur la bande des 3 cm, vers 10 GHz, il faut donc au moins un "
+          },
+          {
+           "t": "TCXO",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD604"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "TCXO : quartz compensé en température."
+       }
+      ],
+      [
+       {
+        "t": "OCXO : quartz chauffé à température constante, le plus stable."
+       }
+      ],
+      [
+       {
+        "t": "Loin des sources de chaleur, la fréquence dérive moins."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszillator_gpsdo",
+     "titre": "L'oscillateur asservi au GPS",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Savoir ce qu'est un GPSDO et ce qu'il apporte."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Quand un quartz ne suffit plus",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les appareils radio modernes atteignent par exemple, avec un TCXO, une précision de fréquence de ± 0,5 ppm, soit 0,5 millionième. Pour une fréquence souhaitée de 10 MHz, la fréquence réelle se situe donc dans la plage de 9,999995 à 10,000005 MHz, soit au plus ± 5 Hz à côté de la fréquence nominale. Cet écart est faible et, en règle générale, plus que suffisant pour le trafic en ondes courtes."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si nous travaillons cependant non pas à 10 MHz mais à 10 GHz, l'écart possible passe à ± 5 000 Hz. C'est plus que la largeur d'un filtre BLU. Lors d'une liaison radio sur une fréquence convenue à l'avance, le signal peut donc se situer en dehors de la plage de réception. Pour de telles applications, par exemple avec le satellite géostationnaire QO-100 qui émet sur 10 GHz, des références de fréquence encore plus précises sont donc nécessaires."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'heure des satellites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les systèmes de navigation par satellite comme le GPS ou Galileo ont besoin de références de temps très précises. La position du récepteur est déterminée à partir des temps de propagation des signaux transmis par plusieurs satellites vers le récepteur. Comme toute horloge précise a besoin d'un oscillateur stable comme base de temps, nous pouvons utiliser la référence de temps tirée des signaux satellites pour stabiliser notre propre TCXO ou OCXO. Un tel oscillateur est appelé "
+          },
+          {
+           "t": "GPSDO",
+           "b": true
+          },
+          {
+           "t": " (GPS disciplined oscillator), oscillateur asservi au GPS."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1081",
+         "legende": [
+          {
+           "t": "Un GPSDO donne sa fréquence de référence à une station pour le satellite QO-100"
+          }
+         ],
+         "description": "Schéma d'une station pour QO-100. Le bloc GPSDO, en bleu, est relié à la radio logicielle (SDR), elle-même reliée à l'ordinateur, à la réception à 10 GHz et à l'émission à 2,4 GHz."
+        }
+       ]
+      },
+      {
+       "titre": "Le meilleur des deux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pourquoi ne pas utiliser directement le signal du GPS ? Le récepteur GPS tire habituellement des signaux satellites, faibles et modulés, un signal de temps précis, par exemple une impulsion par seconde. L'instant exact de cette impulsion peut cependant fluctuer à court terme du fait du bruit, de la propagation par trajets multiples, des influences atmosphériques et des retards dans le récepteur. Considérée sur de longues durées, la fréquence qui en est dérivée est en revanche très précise."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un TCXO ou un OCXO possède quant à lui une bonne, voire une très bonne stabilité à court terme, mais peut s'écarter lentement de la fréquence nominale à long terme, du fait des influences résiduelles de la température et du vieillissement de ses composants. Dans un GPSDO, ces deux propriétés sont donc combinées : le TCXO ou l'OCXO local fournit un signal de sortie stable à court terme et peu bruité, tandis qu'une boucle de régulation lente corrige son écart à long terme à l'aide de la référence de temps GPS. Un GPSDO est donc très stable à court terme et à long terme, grâce à un signal de référence externe."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-335",
+         "photo": true,
+         "legende": [
+          {
+           "t": "GPSDO de construction personnelle"
+          }
+         ],
+         "description": "Circuit imprimé vert avec un récepteur GPS, des connecteurs coaxiaux et une prise USB."
+        },
+        {
+         "type": "question",
+         "id": "AD606",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le quartz assure la stabilité à court terme, le GPS, référence externe, la stabilité à long terme."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "GPSDO : un quartz corrigé en permanence par le GPS."
+       }
+      ],
+      [
+       {
+        "t": "Il est stable à court terme et à long terme."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "frequenzvervielfacher_1",
+     "titre": "Multiplier une fréquence",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Calculer la fréquence à la sortie d'une chaîne de multiplicateurs."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Pourquoi multiplier ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Autrefois, pour ne pas devoir construire et régler un oscillateur distinct pour chaque gamme de fréquences dans les émetteurs radioamateurs multibandes, on utilisait le principe de la multiplication de fréquence. Un oscillateur stable fonctionnait sur la fréquence de la bande la plus basse (par exemple 3,5 MHz), et son signal de sortie était ensuite transposé sur les bandes radioamateurs souhaitées au moyen de multiplicateurs de fréquence. Plusieurs bandes sont en effet des multiples de la plus basse (par exemple 3,5 MHz, 7 MHz, 14 MHz, etc.). Il est plus facile de concevoir et de construire des oscillateurs à haute stabilité sur les basses fréquences que sur les hautes fréquences."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une chaîne de multiplicateurs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre le schéma synoptique d'un multiplicateur de fréquence de facteur 2, dans lequel la fréquence d'entrée est élevée de 3,5 MHz à 7 MHz. Un composant non linéaire, par exemple une diode, produit de façon ciblée des harmoniques du signal d'entrée, parmi lesquelles la fréquence multiple souhaitée est ensuite sélectionnée à l'aide d'un filtre passe-bande."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1042",
+         "legende": [
+          {
+           "t": "Schéma synoptique d'un multiplicateur de fréquence"
+          }
+         ],
+         "description": "Un bloc marqué f, 2f : 3,5 MHz à l'entrée, 7 MHz à la sortie."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On utilise fréquemment une chaîne de multiplicateurs de fréquence pour atteindre les facteurs de multiplication souhaités. Lorsque des multiplicateurs sont montés en cascade, leurs facteurs individuels se multiplient entre eux. Pour remonter de la sortie à l'oscillateur, on divise par ces facteurs."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sortie a suit deux doubleurs : 3,51 × 2 × 2 = 14,04 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sortie a suit un doubleur puis un tripleur : 21,360 / 6 = 3,560 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2 × 3 × 2 = 12. 145,2 / 12 = 12,1 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-011"
+        },
+        {
+         "type": "question",
+         "id": "T9-012"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un multiplicateur produit des harmoniques et en garde une."
+       }
+      ],
+      [
+       {
+        "t": "Dans une chaîne, les facteurs se multiplient entre eux."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "frequenzvervielfacher_2",
+     "titre": "Le multiplicateur de l'intérieur",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Reconnaître un multiplicateur sur un schéma et prévoir les fréquences gênantes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Déformer puis filtrer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Techniquement, un multiplicateur de fréquence est réalisé de telle sorte que le signal d'entrée est d'abord appliqué à un étage distordeur non linéaire. Il peut s'agir d'un amplificateur de classe C. Ensuite, l'harmonique souhaitée est sélectionnée par un filtre et transmise à l'étage suivant. Comme la multiplication de fréquence repose sur les harmoniques, seuls des multiples entiers de la fréquence fondamentale sont possibles. En pratique, on n'utilise guère que l'harmonique 2 ou 3 : on parle de "
+          },
+          {
+           "t": "doubleur",
+           "b": true
+          },
+          {
+           "t": " et de "
+          },
+          {
+           "t": "tripleur",
+           "b": true
+          },
+          {
+           "t": ". Pour atteindre des multiplications de fréquence plus élevées, on met donc en cascade des étages de doublement ou de triplement, de sorte que leurs facteurs se multiplient ensuite."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut déformer le signal pour créer des harmoniques, puis garder la bonne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un schéma typique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un montage typique contient un étage amplificateur qui est délibérément exploité sans tension de polarisation de base. Il en résulte un amplificateur de classe C, qui distord fortement le signal d'entrée et à la sortie duquel le signal est prélevé au moyen de filtres. Pour les filtres, on utilise ici des circuits oscillants appropriés, qui sont en résonance sur la fréquence souhaitée et sont le plus souvent accordables."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-489",
+         "legende": [
+          {
+           "t": "Multiplicateur de fréquence : 96 MHz à l'entrée, 288 MHz à la sortie"
+          }
+         ],
+         "description": "Un transistor sans polarisation de base reçoit 96 MHz. Deux circuits accordés couplés donnent 288 MHz à la sortie."
+        },
+        {
+         "type": "question",
+         "id": "AF312",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "96 MHz à l'entrée, 288 MHz à la sortie : la fréquence est multipliée par 3."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les fréquences intermédiaires",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Chaque étage d'une chaîne produit sa propre fréquence. Si elle rayonne, elle peut gêner d'autres services. Les étages doivent donc être bien "
+          },
+          {
+           "t": "blindés",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF313"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces fréquences dépendent de l'ordre des étages. Pour les trouver, on calcule la fréquence après chaque étage."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF314",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "12 × 2 = 24, × 2 = 48, × 3 = 144 MHz, puis × 3 = 432 MHz. Les autres ordres ne passent pas par 144 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un étage non linéaire crée des harmoniques, un filtre en garde une."
+       }
+      ],
+      [
+       {
+        "t": "Doubleur : × 2. Tripleur : × 3."
+       }
+      ],
+      [
+       {
+        "t": "Bien blindés, les étages rayonnent moins."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszillator_pll",
+     "titre": "La boucle à verrouillage de phase (PLL)",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Connaître les éléments d'une PLL et calculer sa fréquence de sortie."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les éléments",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une boucle à verrouillage de phase (PLL) synchronise un VCO, peu stable, avec un oscillateur de référence très stable (G). Pour cela, elle compare les phases des deux signaux et réajuste le VCO de telle sorte qu'une fréquence de sortie stable soit produite. Presque tous les émetteurs-récepteurs en utilisent une pour produire leurs fréquences."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une PLL se compose pour l'essentiel des composants suivants :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Comparateur de phase",
+            "b": true
+           },
+           {
+            "t": " : compare les phases des signaux du VCO et de l'oscillateur de référence."
+           }
+          ],
+          [
+           {
+            "t": "Filtre passe-bas",
+            "b": true
+           },
+           {
+            "t": " : convertit les impulsions produites par le comparateur de phase en une tension continue."
+           }
+          ],
+          [
+           {
+            "t": "VCO",
+            "b": true
+           },
+           {
+            "t": " : produit le signal de sortie, dont la fréquence est commandée par la tension continue délivrée par le filtre passe-bas."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD701"
+        },
+        {
+         "type": "question",
+         "id": "T8-018"
+        }
+       ]
+      },
+      {
+       "titre": "La boucle se verrouille",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "diviseur de fréquence",
+           "b": true
+          },
+          {
+           "t": ", placé entre la sortie et le comparateur, permet d'obtenir un multiple de la fréquence de référence."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le comparateur de phase mesure la différence de phase entre les signaux du VCO ("
+          },
+          {
+           "m": "f_\\mathrm{out}"
+          },
+          {
+           "t": ") et de l'oscillateur de référence ("
+          },
+          {
+           "m": "f_\\mathrm{ref}"
+          },
+          {
+           "t": "). En cas d'écart de phase, il délivre des impulsions correspondant à l'erreur. Ces impulsions sont lissées par le filtre passe-bas et converties en une tension continue proportionnelle. La tension continue produite sert de signal de commande pour le VCO, dont elle réajuste la fréquence de telle sorte que la différence de phase se réduise progressivement à zéro. Lorsque cet état est atteint, on dit que la PLL est « verrouillée » (locked), donc dans un "
+          },
+          {
+           "t": "état stable",
+           "b": true
+          },
+          {
+           "t": ". Dans l'état stable de la PLL, les fréquences et les positions de phase des deux signaux sont identiques. On a alors :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\mathrm{ref}=\\frac{f_\\mathrm{out}}{n}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence de sortie vaut donc "
+          },
+          {
+           "t": "n",
+           "i": true
+          },
+          {
+           "t": " fois la fréquence de référence."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-45",
+         "legende": [
+          {
+           "t": "Boucle à verrouillage de phase"
+          }
+         ],
+         "description": "Le générateur de référence (point A) et le diviseur par n (point B) entrent dans le comparateur de phase. Suivent le passe-bas, le VCO et la sortie. La sortie revient au diviseur (point C)."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Prenons un exemple sur cette figure. L'oscillateur de référence délivre au point A une fréquence de "
+          },
+          {
+           "m": "f_\\mathrm{ref}=\\mathrm{10\\ MHz}"
+          },
+          {
+           "t": ". La fréquence de sortie du VCO est divisée au point C par le diviseur de fréquence, avec un rapport de division "
+          },
+          {
+           "m": "n=100"
+          },
+          {
+           "t": ". Si la PLL est verrouillée, donc dans l'"
+          },
+          {
+           "t": "état stable",
+           "b": true
+          },
+          {
+           "t": ", les fréquences aux points A et B sont égales. Il en résulte, pour la fréquence de sortie :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\mathrm{out}=n\\cdot f_\\mathrm{ref}=100\\cdot\\mathrm{10\\ MHz}=\\mathrm{1\\ GHz}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le VCO produit ainsi une fréquence de 1 GHz, qui est ramenée par le diviseur de fréquence à 10 MHz et comparée à la fréquence de référence."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une PLL peut être réalisée en technique analogique, en technique numérique ou sous une forme mixte. Dans les appareils radio, on combine fréquemment des comparateurs de phase et des diviseurs de fréquence numériques avec un filtre de boucle et un VCO analogiques."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD702",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le comparateur compare A et B : quand la boucle est verrouillée, les deux fréquences sont égales."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une référence précise",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La précision et la stabilité de la fréquence de sortie dépendent en premier lieu de la qualité de l'oscillateur de référence, qui est habituellement un oscillateur à quartz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD705",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La sortie suit la référence : c'est le quartz qui compte."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Choisir la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour régler une PLL sur différentes fréquences, on peut agir sur le diviseur de fréquence. Il devient ainsi possible de produire la fréquence de sortie comme un multiple entier de la fréquence de référence. Le plus petit intervalle de fréquence sélectionnable correspond alors à la fréquence de l'oscillateur de référence, car la division ne peut s'effectuer que par pas entiers. Pour un appareil radio FM ayant un pas de canal de 12,5 kHz, on peut donc utiliser une fréquence de comparaison de 12,5 kHz. Si le rapport de division "
+          },
+          {
+           "t": "n",
+           "i": true
+          },
+          {
+           "t": " est augmenté ou diminué d'une unité, la fréquence de sortie varie en conséquence de 12,5 kHz. La PLL peut ainsi être réglée sur chacun des canaux radio."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD703",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un pas de n change la sortie d'une fois la fréquence de référence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour atteindre une fréquence de sortie déterminée à partir d'une fréquence de référence donnée, le facteur de division est choisi de telle sorte que la même fréquence soit présente aux entrées du comparateur de phase. On peut ainsi calculer le rapport de division nécessaire pour la fréquence de sortie souhaitée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD704",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "12 000 / 12,5 = 960 et 14 000 / 12,5 = 1 120."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-019"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Au minimum : VCO, passe-bas, comparateur de phase."
+       }
+      ],
+      [
+       {
+        "t": "Boucle verrouillée : fréquences égales à l'entrée du comparateur."
+       }
+      ],
+      [
+       {
+        "t": "Fréquence de sortie : "
+       },
+       {
+        "t": "n",
+        "i": true
+       },
+       {
+        "t": " fois la fréquence de référence."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "oszillator_dds",
+     "titre": "La synthèse numérique directe (DDS)",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Reconnaître le schéma d'une DDS et comprendre son principe."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une sinusoïde lue dans une table",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "synthèse numérique directe",
+           "b": true
+          },
+          {
+           "t": ", en anglais "
+          },
+          {
+           "t": "Direct Digital Synthesis",
+           "b": true
+          },
+          {
+           "t": " ou en abrégé DDS, sert à produire des signaux périodiques dont la fréquence se règle très finement. Elle est fréquente dans les appareils modernes, à côté de la PLL. Un avantage essentiel d'une DDS tient à ce que la fréquence de sortie se règle numériquement avec une très haute résolution. En outre, le passage d'une fréquence à une autre est très rapide, car aucune boucle de régulation n'a besoin de se verrouiller sur la nouvelle fréquence, comme c'est le cas avec une PLL classique."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une horloge donne le rythme, à fréquence fixe. À chaque coup d'horloge, un accumulateur de phase, appelé aussi, de façon simplifiée, compteur d'adresses, augmente sa valeur de phase courante de l'incrément de phase "
+          },
+          {
+           "t": "K",
+           "i": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\varphi_{n+1} = \\varphi_n + K"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'incrément de phase "
+          },
+          {
+           "t": "K",
+           "i": true
+          },
+          {
+           "t": " est également appelé "
+          },
+          {
+           "t": "tuning word",
+           "b": true
+          },
+          {
+           "t": ". Il détermine de combien de pas de phase l'accumulateur de phase avance à chaque coup d'horloge. La valeur courante de l'accumulateur de phase sert d'adresse pour une table de valeurs, appelée aussi "
+          },
+          {
+           "t": "table de correspondance",
+           "b": true
+          },
+          {
+           "t": " (en anglais « lookup table »). Pour produire une oscillation sinusoïdale, cette table contient les valeurs d'amplitude numériques d'une période complète de sinusoïde. À chaque valeur de phase correspond une valeur d'amplitude, lue dans la table de sinus. La grandeur de l'incrément de phase "
+          },
+          {
+           "t": "K",
+           "i": true
+          },
+          {
+           "t": " détermine la vitesse à laquelle la table de sinus est parcourue, et donc la fréquence du signal de sortie. L'incrément de phase peut par exemple être commandé par un microcontrôleur. Un registre reprend la valeur d'amplitude numérique en synchronisme avec le signal d'horloge et la transmet à un convertisseur N/A. Celui-ci convertit la suite des valeurs d'amplitude numériques en un signal analogique, d'abord en escalier. Un filtre passe-bas placé en aval élimine les composantes indésirables de haute fréquence et lisse le signal de sortie."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1082",
+         "legende": [
+          {
+           "t": "Schéma fonctionnel d'une DDS"
+          }
+         ],
+         "description": "De gauche à droite : générateur d'horloge, compteur d'adresses, table de sinus, registre et convertisseur numérique-analogique."
+        }
+       ]
+      },
+      {
+       "titre": "Changer la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un incrément de phase "
+          },
+          {
+           "m": "K=1"
+          },
+          {
+           "t": ", la valeur de phase est augmentée d'exactement un pas à chaque coup d'horloge ("
+          },
+          {
+           "m": "\\varphi_{n+1} = \\varphi_n + 1"
+          },
+          {
+           "t": "). La table de sinus est ainsi parcourue pas à pas. Lorsqu'une période complète a été produite, le compteur d'adresses est remis à zéro et l'accumulateur de phase repart du début."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1083",
+         "legende": [
+          {
+           "t": "Sortie de la DDS avec K = 1"
+          }
+         ],
+         "description": "Sinusoïde en escalier : deux périodes."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'incrément de phase est doublé à "
+          },
+          {
+           "m": "K=2"
+          },
+          {
+           "t": ", la valeur de phase augmente de deux pas à chaque coup d'horloge ("
+          },
+          {
+           "m": "\\varphi_{n+1} = \\varphi_n + 2"
+          },
+          {
+           "t": "). Une valeur de phase sur deux seulement est ainsi appelée, et la table de sinus est parcourue deux fois plus vite. La période du signal de sortie est divisée par deux et sa fréquence est doublée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1084",
+         "legende": [
+          {
+           "t": "Sortie avec K = 2 : la fréquence est doublée"
+          }
+         ],
+         "description": "Sinusoïde en escalier sur la même durée : quatre périodes."
+        }
+       ]
+      },
+      {
+       "titre": "La reconnaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour reconnaître une DDS, cherchez la table de sinus suivie d'un convertisseur numérique-analogique (D/A sur le schéma)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD620",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Compteur, table de sinus et convertisseur numérique-analogique : c'est une DDS."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si l'accumulateur de phase a une largeur de "
+            },
+            {
+             "t": "N",
+             "i": true
+            },
+            {
+             "t": " bits, il peut représenter "
+            },
+            {
+             "m": "2^N"
+            },
+            {
+             "t": " valeurs de phase différentes. Lorsque la valeur maximale est dépassée, le compteur déborde et recommence au début :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\varphi_{n+1} = \\left(\\varphi_n + K\\right) \\bmod 2^N"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ce débordement correspond au passage de 360° à 0°. L'incrément de phase "
+            },
+            {
+             "t": "K",
+             "i": true
+            },
+            {
+             "t": " peut être choisi de façon quasiment quelconque et n'a pas besoin d'être une puissance de deux. Il est ainsi possible de produire aussi des fréquences de sortie qui ne sont pas des sous-multiples entiers de la fréquence d'horloge."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une DDS n'est en outre pas limitée aux oscillations sinusoïdales. Si la table de valeurs contient par exemple les valeurs d'amplitude d'une oscillation triangulaire ou en dents de scie, la DDS peut également produire ces formes de signal."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La qualité du signal de sortie dépend avant tout de la stabilité et de la gigue du générateur d'horloge, ainsi que de la résolution et de la linéarité du convertisseur N/A. Le nombre limité de valeurs de phase et d'amplitude engendre des erreurs de quantification et des composantes spectrales supplémentaires. Un filtre passe-bas placé en aval supprime une grande partie de ces composantes indésirables."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "DDS : une table de sinus lue au rythme d'une horloge."
+       }
+      ],
+      [
+       {
+        "t": "Un pas de lecture deux fois plus grand double la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "La fréquence se règle très finement et change très vite."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

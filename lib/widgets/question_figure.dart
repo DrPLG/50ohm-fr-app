@@ -42,6 +42,13 @@ const _colourFigures = {
   'cours-1072',
   'cours-1073',
   'cours-1074',
+  'cours-1021',
+  'cours-1025',
+  'cours-1038',
+  'cours-1039',
+  'cours-1040',
+  'cours-1041',
+  'cours-1081',
 };
 
 const _invert = ColorFilter.matrix(<double>[
