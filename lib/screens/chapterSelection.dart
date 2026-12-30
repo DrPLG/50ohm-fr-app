@@ -4,11 +4,11 @@ import 'package:fuenfzigohm/constants.dart';
 import 'package:fuenfzigohm/custom_libs/database.dart';
 import 'package:fuenfzigohm/custom_libs/icons.dart';
 import 'package:fuenfzigohm/custom_libs/json.dart';
-import 'package:fuenfzigohm/custom_libs/url_launcher.dart';
 import 'package:fuenfzigohm/learning/continuous_course.dart';
 import 'package:fuenfzigohm/learning/learning_mode.dart';
 import 'package:fuenfzigohm/screens/continuous_learning.dart';
 import 'package:fuenfzigohm/repository/models/course_class.dart';
+import 'package:fuenfzigohm/screens/course.dart';
 import 'package:fuenfzigohm/screens/question.dart';
 import 'package:fuenfzigohm/screens/settings.dart';
 import 'package:fuenfzigohm/screens/aboutApp.dart';
@@ -129,6 +129,11 @@ class _LearningmoduleState extends State<Learningmodule> {
       appBar: AppBar(
         title: const Text(appName),
         actions: [
+          IconButton(
+            tooltip: "Cours",
+            icon: const Icon(Icons.menu_book),
+            onPressed: () => _openCourse(context),
+          ),
           PopupMenuButton(
             tooltip: "Ouvrir le menu",
             itemBuilder: (context) => [
@@ -164,7 +169,7 @@ class _LearningmoduleState extends State<Learningmodule> {
                 value: 2,
                 child: ListTile(
                   leading: Icon(Icons.menu_book),
-                  title: Text("Cours en français"),
+                  title: Text("Cours"),
                 ),
               ),
               PopupMenuItem(
@@ -211,6 +216,10 @@ class _LearningmoduleState extends State<Learningmodule> {
     );
   }
 
+  void _openCourse(BuildContext context) => Navigator.of(context)
+      .push(MaterialPageRoute(builder: (context) => const CoursePage()))
+      .then((_) => setState(() {}));
+
   _selectItem(BuildContext context, Object item) {
     switch (item) {
       case 6:
@@ -246,7 +255,7 @@ class _LearningmoduleState extends State<Learningmodule> {
             .push(MaterialPageRoute(builder: (context) => AboutAppPage()));
         break;
       case 2:
-        launchExternalURL(courseMaterialUrl);
+        _openCourse(context);
         break;
     }
   }

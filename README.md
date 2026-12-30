@@ -18,6 +18,8 @@ Application non officielle : elle n'est éditée ni par l'ANFR ni par le DARC.
 - Examen blanc au format ANFR : 20 questions par épreuve, 2 par famille,
   15 et 30 minutes, 10/20 à chaque épreuve.
 - Explication et source après chaque réponse, recherche dans le texte.
+- Cours intégré, à lire étape par étape, avec les questions dans le texte (une
+  première leçon pour l'instant).
 - Écrans en français. Vidéos, aides PDF et liens d'adhésion allemands retirés.
 
 ## Signaler une erreur
@@ -41,5 +43,14 @@ python3 construire_questions.py banque_app.json <50ohm-fr> <50ohm-pocket d'origi
 `carte.py` range chaque question allemande dans une famille française ou
 l'écarte ; `figures.py` traduit les légendes des schémas. Ces scripts recréent
 `assets/questions` et `assets/svgs`.
+
+## Mettre à jour le cours
+
+```bash
+python3 tool/fr/construire_cours.py <50ohm-fr> <50ohm-contents-dl>
+```
+
+`lecons.py` liste les leçons et contient toutes les adaptations faites au texte
+de 50ohm-fr. Le script recrée `assets/cours/cours.json`.
 
 Licences des bibliothèques : `dart run dart_pubspec_licenses:generate`.

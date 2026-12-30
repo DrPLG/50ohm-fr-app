@@ -1,0 +1,590 @@
+{
+ "chapitres": [
+  {
+   "titre": "Électricité de base",
+   "icone": "power",
+   "lecons": [
+    {
+     "id": "ohmsches_gesetz",
+     "titre": "La loi d'Ohm",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Calculer une tension, une intensité ou une résistance quand on connaît les deux autres."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois grandeurs à connaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons déjà fait connaissance avec les trois grandeurs les plus importantes de l'électrotechnique, à savoir la tension électrique, le courant électrique et la résistance :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Nous avons d'abord appris que des charges électriques sont séparées dans les sources de tension et qu'il en résulte une tension électrique. Nous la désignons par la lettre "
+           },
+           {
+            "t": "U",
+            "i": true
+           },
+           {
+            "t": " et la mesurons en volts (V)."
+           }
+          ],
+          [
+           {
+            "t": "Nous avons ensuite appris que la tension électrique fait circuler dans un circuit fermé un courant électrique, que nous désignons par la lettre "
+           },
+           {
+            "t": "I",
+            "i": true
+           },
+           {
+            "t": " et mesurons en ampères (A)."
+           }
+          ],
+          [
+           {
+            "t": "Et au début de ce chapitre, nous avons enfin appris que les consommateurs dans un circuit exercent une résistance et freinent ainsi le passage du courant. Nous désignons la résistance par la lettre "
+           },
+           {
+            "t": "R",
+            "i": true
+           },
+           {
+            "t": " et la mesurons en ohms (Ω)."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NA203",
+         "corrige": [
+          {
+           "t": "Le volt mesure la tension, l'ampère l'intensité et le watt la puissance."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Que se passe-t-il si la tension double ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Mais comment ces trois grandeurs sont-elles liées ? Examinons un exemple dans la figure ci-dessous. Nous avons un circuit composé d'une pile comme source de tension et d'une résistance. Nous connaissons la tension et nous pouvons mesurer le courant. La pile a une tension de 10 V, et il circule un courant de 1 mA."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-664",
+         "legende": "Circuit avec pile",
+         "description": "Une pile de 10 V alimente une résistance. Le courant dans le circuit est de 1 mA."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on remplaçait la pile de 10 V de l'exemple par une pile de 20 V, le courant augmenterait lui aussi de 1 mA à 2 mA. Si l'on double donc la tension, le courant double aussi. De même, le courant serait divisé par deux, à 0,5 mA, si l'on divisait la tension par deux, à 5 V."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous pouvons reconnaître un motif : dans notre exemple, la tension "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": " en volts est toujours 10 000 fois plus grande que le courant "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": " en ampères. Ou, exprimé mathématiquement :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "tex": "\\dfrac{U}{I} = \\dfrac{\\mathrm{10\\ V}}{\\mathrm{0{,}001\\ A}} = \\dfrac{\\mathrm{20\\ V}}{\\mathrm{0{,}002\\ A}} = \\dfrac{\\mathrm{5\\ V}}{\\mathrm{0{,}0005\\ A}} = 10\\,000 \\frac{\\mathrm{V}}{\\mathrm{A}}"
+        }
+       ]
+      },
+      {
+       "titre": "La résistance, lien entre tension et courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le langage technique, on appelle cela la proportionnalité : "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": " est proportionnel à "
+          },
+          {
+           "t": "U",
+           "i": true
+          },
+          {
+           "t": ". Si l'on met de côté les unités, le "
+          },
+          {
+           "t": "facteur de proportionnalité",
+           "b": true
+          },
+          {
+           "t": " vaut 10 000 dans notre exemple : en multipliant une valeur par 10 000, on obtient l'autre valeur."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le "
+            },
+            {
+             "t": "facteur de proportionnalité",
+             "b": true
+            },
+            {
+             "t": " est le rapport numérique de deux grandeurs proportionnelles l'une à l'autre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il reste toutefois une question. D'où vient ce facteur de 10 000 ? La réponse est simple : c'est notre résistance "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": " ! Et si nous considérons maintenant aussi les unités, un tableau d'ensemble se dessine : l'unité ohm est en effet définie de telle sorte que 1 Ω est identique à 1 V/A. Nous pouvons donc écrire simplement 10 000 Ω au lieu de 10 000 V/A ! Notre résistance vaut donc 10 000 Ω, ou en abrégé 10 kΩ :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "tex": "\\mathrm{10\\,000\\ V/A\\ = 10\\,000\\ \\Omega }"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous avons appris : la valeur de la résistance peut être calculée à partir de la tension et du courant. Elle est le "
+          },
+          {
+           "t": "rapport de la tension au courant",
+           "b": true
+          },
+          {
+           "t": ", ou autrement dit : en divisant la tension par le courant, on obtient la valeur de la résistance."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La loi d'Ohm",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette relation peut être représentée par la formule suivante, appelée "
+          },
+          {
+           "t": "loi d'Ohm",
+           "b": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "tex": "R = \\dfrac{U}{I}"
+        },
+        {
+         "type": "encart",
+         "genre": "person",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le physicien allemand "
+            },
+            {
+             "t": "Georg Simon Ohm",
+             "b": true
+            },
+            {
+             "t": " a découvert en 1826 la relation entre la tension électrique, le courant électrique et la résistance. En son honneur, la formule "
+            },
+            {
+             "m": "R = \\frac{U}{I}"
+            },
+            {
+             "t": " est appelée loi d'Ohm."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB505",
+         "corrige": [
+          {
+           "m": "R = \\dfrac{U}{I} = \\dfrac{12}{0{,}3} = 40"
+          },
+          {
+           "t": ", soit 40 Ω. Les zéros après la virgule n'y changent rien : 40,000 ohms, c'est 40 ohms."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trouver le courant ou la tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Mais si l'on ne connaît que la résistance et la tension et que l'on veut calculer le courant correspondant, on peut utiliser la loi d'Ohm de la façon suivante :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "tex": "I = \\dfrac{U}{R}"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le cas où l'on ne connaît que la résistance et le courant et que l'on veut calculer la tension correspondante, il existe une autre variante de la formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "tex": "U = R\\cdot I"
+        },
+        {
+         "type": "question",
+         "id": "NB504",
+         "corrige": [
+          {
+           "t": "On convertit d'abord : 90 mA = 0,09 A. Puis "
+          },
+          {
+           "m": "U = R \\cdot I = 100 \\cdot 0{,}09 = 9"
+          },
+          {
+           "t": ", soit 9 V."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Reconnaître la bonne formule",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il suffit de retenir une seule formule, "
+          },
+          {
+           "m": "U = R \\cdot I"
+          },
+          {
+           "t": ". En divisant par "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": " on trouve "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": ", en divisant par "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": " on trouve "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB502",
+         "corrige": [
+          {
+           "t": "On part de "
+          },
+          {
+           "m": "U = R \\cdot I"
+          },
+          {
+           "t": " et on divise par "
+          },
+          {
+           "t": "R",
+           "i": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB503",
+         "corrige": [
+          {
+           "t": "On part de "
+          },
+          {
+           "m": "U = R \\cdot I"
+          },
+          {
+           "t": " et on divise par "
+          },
+          {
+           "t": "I",
+           "i": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB501",
+         "corrige": [
+          {
+           "t": "La tension est le produit de la résistance par le courant."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avant de calculer, mettez toutes les valeurs dans les "
+          },
+          {
+           "t": "unités de base",
+           "b": true
+          },
+          {
+           "t": " : volts, ampères et ohms."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "1 kΩ = 1 000 Ω"
+           }
+          ],
+          [
+           {
+            "t": "1 mA = 0,001 A"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "exemple",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Quel courant traverse une résistance de 1,5 kΩ sous 12 V ?"
+            }
+           ]
+          },
+          {
+           "type": "numeros",
+           "elements": [
+            [
+             {
+              "t": "Convertir : 1,5 kΩ = 1 500 Ω"
+             }
+            ],
+            [
+             {
+              "t": "Choisir la formule : "
+             },
+             {
+              "m": "I = \\dfrac{U}{R}"
+             }
+            ],
+            [
+             {
+              "t": "Calculer : "
+             },
+             {
+              "m": "I = \\dfrac{12}{1\\,500} = \\mathrm{0{,}008\\ A}"
+             },
+             {
+              "t": ", soit 8 mA"
+             }
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À vous :"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-002"
+        },
+        {
+         "type": "question",
+         "id": "T6-003"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La tension "
+       },
+       {
+        "t": "U",
+        "i": true
+       },
+       {
+        "t": " se mesure en volts, le courant "
+       },
+       {
+        "t": "I",
+        "i": true
+       },
+       {
+        "t": " en ampères, la résistance "
+       },
+       {
+        "t": "R",
+        "i": true
+       },
+       {
+        "t": " en ohms."
+       }
+      ],
+      [
+       {
+        "t": "Loi d'Ohm : "
+       },
+       {
+        "m": "U = R \\cdot I"
+       },
+       {
+        "t": ", donc "
+       },
+       {
+        "m": "I = \\dfrac{U}{R}"
+       },
+       {
+        "t": " et "
+       },
+       {
+        "m": "R = \\dfrac{U}{I}"
+       },
+       {
+        "t": "."
+       }
+      ],
+      [
+       {
+        "t": "À résistance égale, doubler la tension double le courant."
+       }
+      ],
+      [
+       {
+        "t": "Convertir les kΩ en Ω et les mA en A avant de calculer."
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
