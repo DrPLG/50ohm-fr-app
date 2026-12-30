@@ -47564,6 +47564,5492 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Antennes",
+   "icone": "settings_input_antenna",
+   "lecons": [
+    {
+     "id": "antennen",
+     "titre": "À quoi sert l'antenne",
+     "niveau": "N",
+     "duree": 2,
+     "objectif": [
+      {
+       "t": "Connaître le rôle de l'antenne et son symbole."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des oscillations aux ondes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'antenne opère la véritable « magie » de la radio : à l'émission, elle rayonne les oscillations électriques sous forme d'ondes radio qui se propagent au loin. Inversement, à la réception, les ondes radio venues de loin atteignent l'antenne. Celle-ci capte les ondes radio et les achemine, sous forme d'oscillations électriques, vers le poste par le câble d'antenne."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-63",
+         "photo": true,
+         "legende": [
+          {
+           "t": "En pratique : un portatif VHF/UHF avec une antenne extérieure"
+          }
+         ],
+         "description": "Un poste portatif relié par un câble à une petite antenne à deux tiges parallèles, montée sur un support en bois. L'antenne d'origine est posée à côté."
+        },
+        {
+         "type": "figure",
+         "id": "cours-657",
+         "legende": [
+          {
+           "t": "Schéma d'une station radioamateur avec poste, ligne d'alimentation et antenne"
+          }
+         ],
+         "description": "Un émetteur-récepteur, un câble, puis le symbole de l'antenne."
+        },
+        {
+         "type": "question",
+         "id": "NG101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le triangle posé sur sa pointe est le symbole de l'antenne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "À l'émission, l'antenne change les oscillations électriques en ondes radio."
+       }
+      ],
+      [
+       {
+        "t": "À la réception, elle fait l'inverse."
+       }
+      ],
+      [
+       {
+        "t": "Son symbole : un triangle posé sur sa pointe."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "dipol",
+     "titre": "Le dipôle",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Reconnaître un dipôle et savoir l'accorder."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux fils",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La forme fondamentale de l'antenne est le "
+          },
+          {
+           "t": "dipôle",
+           "b": true
+          },
+          {
+           "t": " (figure ci-dessous). Les radioamateurs français l'appellent aussi "
+          },
+          {
+           "t": "doublet",
+           "b": true
+          },
+          {
+           "t": ". Un dipôle se compose de deux parties, habituellement des fils ou des tiges métalliques. L'un des conducteurs du câble d'antenne se raccorde à une partie, l'autre conducteur à l'autre partie."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-589",
+         "legende": [
+          {
+           "t": "Représentation d'une antenne dipôle"
+          }
+         ],
+         "description": "Deux brins alignés, séparés au milieu. L'ensemble mesure une demi-longueur d'onde."
+        },
+        {
+         "type": "encart",
+         "genre": "wordorigin",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le terme "
+            },
+            {
+             "t": "dipôle",
+             "b": true
+            },
+            {
+             "t": " vient du grec et signifie à peu près « deux pôles »."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une demi-longueur d'onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En pratique, on utilise souvent le dipôle demi-onde, d'une longueur de "
+          },
+          {
+           "m": "\\lambda / 2"
+          },
+          {
+           "t": ", c'est-à-dire une demi-longueur d'onde. Exemple : dans la bande des 10 m, la longueur d'onde est d'environ 10 m. La demi-longueur d'onde est donc de 5 m. Un dipôle demi-onde pour la bande des 10 m doit donc mesurer 5 m. Chaque brin doit par conséquent avoir une longueur d'environ 2,5 m. On dit alors que le dipôle demi-onde est en "
+          },
+          {
+           "t": "résonance",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il existe aussi d'autres "
+            },
+            {
+             "t": "variantes du dipôle",
+             "b": true
+            },
+            {
+             "t": ", par exemple le dipôle pleine onde, le dipôle raccourci ou le dipôle à alimentation asymétrique, où le câble d'antenne n'est pas raccordé au milieu et où les deux parties ont donc des longueurs différentes."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La résonance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un dipôle de la bonne longueur a un bon "
+          },
+          {
+           "t": "rayonnement",
+           "b": true
+          },
+          {
+           "t": ". À l'émission, il rayonne autant que possible d'oscillation électrique sous forme d'onde radio ; à la réception, il capte autant que possible d'onde radio sous forme d'oscillation électrique. Si l'on utilise le dipôle sur des fréquences plus hautes ou plus basses, il fonctionne de plus en plus mal."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La "
+            },
+            {
+             "t": "résonance",
+             "b": true
+            },
+            {
+             "t": " n'existe pas seulement pour les antennes, mais aussi par exemple pour les instruments de musique. Cela apparaît clairement avec la contrebasse et le violon : une contrebasse a des cordes relativement longues et produit des sons graves, donc des fréquences basses. Un violon, en revanche, a des cordes plutôt courtes et produit des sons aigus, donc des fréquences hautes. Pour les antennes, c'est en principe pareil. Les dipôles longs conviennent aux fréquences basses et les dipôles courts aux fréquences hautes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux brins alignés, alimentés au milieu : c'est un dipôle."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trop long ou trop court ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la fréquence de résonance est en dessous de la fréquence souhaitée, le dipôle est trop long. On peut ramener le dipôle sur la fréquence souhaitée en le raccourcissant uniformément des deux côtés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Fréquence trop basse : le dipôle est trop long. On le raccourcit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Inversement, une fréquence de résonance trop haute peut être abaissée en allongeant uniformément les deux côtés."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un fil se raccourcit bien plus facilement qu'il ne s'allonge. Prévoyez donc le dipôle un peu plus long que calculé, puis raccourcissez-le prudemment, pas à pas, jusqu'à la résonance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Fréquence trop haute : le dipôle est trop court. On l'allonge."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un dipôle demi-onde a deux brins d'un quart d'onde."
+       }
+      ],
+      [
+       {
+        "t": "Résonance trop basse : raccourcir."
+       }
+      ],
+      [
+       {
+        "t": "Résonance trop haute : allonger."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "rundstrahler",
+     "titre": "Les antennes omnidirectionnelles",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Reconnaître une ground-plane et une antenne Marconi."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le brin et les radians",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on oriente une partie d'un dipôle verticalement vers le haut et l'autre parallèlement au sol, on obtient une antenne « Up-and-Outer » (figure ci-dessous). La partie verticale de cette antenne s'appelle le "
+          },
+          {
+           "t": "brin rayonnant",
+           "b": true
+          },
+          {
+           "t": ", la partie horizontale le "
+          },
+          {
+           "t": "radian",
+           "b": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "contrepoids",
+           "b": true
+          },
+          {
+           "t": ". On trouve aussi le mot « radial »."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-659",
+         "legende": [
+          {
+           "t": "Antenne Up-and-Outer"
+          }
+         ],
+         "description": "L'âme du câble coaxial est reliée à un brin vertical, le radiateur. La tresse est reliée à un fil horizontal, le radial."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même si la partie verticale des antennes verticales comme l'Up-and-Outer est appelée "
+            },
+            {
+             "t": "brin rayonnant",
+             "b": true
+            },
+            {
+             "t": ", cela ne signifie pas qu'elle est la seule partie de l'antenne à rayonner l'onde radio. L'onde est en réalité rayonnée par l'ensemble constitué du brin rayonnant et du contrepoids. Ce n'est que pour certaines formes de construction que l'onde rayonnée est presque exclusivement déterminée par le brin rayonnant, par exemple pour une ground-plane à contrepoids horizontaux disposés de façon exactement symétrique. Mais même pour ces antennes, un « champ proche » peut se former au niveau des contrepoids, avec des intensités de champ élevées. Pour cette raison, les radians doivent toujours être pris en compte dans l'examen de la distance de sécurité."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'antenne Up-and-Outer fait partie des antennes dites verticales, car le brin rayonnant est disposé verticalement. Comme pour le dipôle, la longueur totale des deux parties de l'Up-and-Outer est de "
+          },
+          {
+           "m": "\\lambda{} / 2"
+          },
+          {
+           "t": ", c'est-à-dire une demi-longueur d'onde. Le brin rayonnant et le contrepoids mesurent donc chacun "
+          },
+          {
+           "m": "\\lambda{} / 4"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on multiplie le radian conduit parallèlement au sol, on obtient une "
+          },
+          {
+           "t": "antenne ground-plane",
+           "b": true
+          },
+          {
+           "t": ", très courante chez les radioamateurs. Son nom s'écrit aussi « Groundplane »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un brin vertical et des radians à sa base : une ground-plane, ou « plan de sol »."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Réflecteurs et directeurs appartiennent aux antennes directives."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne Marconi",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut aussi remplacer le radian d'une antenne Up-and-Outer par le sol. On obtient alors l'"
+          },
+          {
+           "t": "antenne Marconi",
+           "b": true
+          },
+          {
+           "t": " représentée sur la figure ci-dessous. Le contrepoids, c'est-à-dire la deuxième partie de l'antenne, est maintenant constitué par la "
+          },
+          {
+           "t": "terre",
+           "b": true
+          },
+          {
+           "t": ", qui idéalement conduit très bien. Pour représenter la terre, on utilise dans les schémas le symbole montré sur la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-669",
+         "legende": [
+          {
+           "t": "Antenne Marconi"
+          }
+         ],
+         "description": "L'âme du câble coaxial est reliée à un brin vertical, la tresse à la terre."
+        },
+        {
+         "type": "figure",
+         "id": "cours-544",
+         "legende": [
+          {
+           "t": "Symbole de la terre"
+          }
+         ],
+         "description": "Un trait vertical, puis trois barres horizontales de plus en plus courtes."
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En pratique, il n'est parfois pas si simple d'établir une bonne liaison entre le câble d'antenne et la "
+            },
+            {
+             "t": "terre",
+             "b": true
+            },
+            {
+             "t": ". Dans le cas le plus simple, on utilise un piquet de terre : une tige métallique est enfoncée dans le sol et reliée au câble d'antenne à la place du radian. On peut aussi, et c'est souvent plus efficace, enterrer de nombreux fils et les disposer autour de l'antenne comme les radians d'une ground-plane. On peut ainsi établir une bonne liaison à la terre, adaptée aussi aux hautes fréquences."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme pour l'Up-and-Outer, le brin rayonnant vertical de l'antenne Marconi mesure "
+          },
+          {
+           "m": "\\lambda{} / 4"
+          },
+          {
+           "t": ". Comme la terre est utilisée à la place d'un contrepoids, on peut aussi décrire l'antenne Marconi comme une « antenne verticale "
+          },
+          {
+           "m": "\\lambda{} / 4"
+          },
+          {
+           "t": " excitée contre terre », c'est-à-dire alimentée entre le brin et le sol."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le sol remplace le second quart d'onde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois barres de plus en plus courtes : la terre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Dans toutes les directions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes ground-plane et Marconi rayonnent uniformément dans toutes les directions. C'est pourquoi on les appelle aussi des « antennes omnidirectionnelles ». Contrairement aux antennes directives, les omnidirectionnelles conviennent pour atteindre des radioamateurs ou des stations relais situés dans différentes directions alentour. Une antenne directive devrait sans cesse être réorientée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les correspondants sont tout autour : il faut rayonner dans toutes les directions."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Où la placer ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour qu'une antenne omnidirectionnelle fonctionne bien, elle devrait être placée le plus haut possible et dégagée tout autour. La position optimale est donc sur un mât élevé dominant les bâtiments et arbres environnants, ou sur le toit de la maison."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Haut, dehors et sans direction privilégiée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les "
+            },
+            {
+             "t": "antennes à embase magnétique",
+             "b": true
+            },
+            {
+             "t": " mentionnées dans la mauvaise réponse sont d'ailleurs volontiers utilisées pour le trafic mobile sur un toit de voiture. Le toit forme alors le contrepoids, comme la terre pour l'antenne Marconi."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Ground-plane : un brin vertical d'un quart d'onde et des radians."
+       }
+      ],
+      [
+       {
+        "t": "Marconi : un brin vertical d'un quart d'onde alimenté contre la terre."
+       }
+      ],
+      [
+       {
+        "t": "Les deux rayonnent tout autour. On les place haut et dégagées."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "endgespeiste_antennen",
+     "titre": "Les antennes alimentées à une extrémité",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Reconnaître une antenne alimentée en bout et une long fil."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Alimenter par un bout",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au lieu du milieu, on peut aussi raccorder le câble d'antenne à une extrémité du dipôle (figure ci-dessous). Cette antenne s'appelle alors "
+          },
+          {
+           "t": "antenne à alimentation en bout",
+           "b": true
+          },
+          {
+           "t": " ou, en abrégé, "
+          },
+          {
+           "t": "End-Fed",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-615",
+         "legende": [
+          {
+           "t": "Schéma d'une antenne à alimentation en bout"
+          }
+         ],
+         "description": "Une prise, un adaptateur relié à la terre, puis un fil horizontal d'une demi-longueur d'onde."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une forme de construction fréquente est le dipôle demi-onde à alimentation en bout. La longueur du fil est alors de "
+          },
+          {
+           "m": "\\lambda / 2"
+          },
+          {
+           "t": ", correspondant à la longueur totale du dipôle demi-onde normal. Pour que l'antenne fonctionne, un dispositif d'adaptation spécial doit être utilisé."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le "
+            },
+            {
+             "t": "dispositif d'adaptation",
+             "b": true
+            },
+            {
+             "t": " est nécessaire car l'antenne, contrairement à celles présentées jusqu'ici, ne possède pas la bonne résistance d'alimentation. Les leçons suivantes expliquent de quoi il s'agit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'End-Fed est une forme d'antenne appréciée. Elle a l'avantage que le raccordement de la ligne d'alimentation se fait non pas au milieu, mais à l'une des extrémités."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Où se trouve donc le "
+            },
+            {
+             "t": "contrepoids de l'antenne End-Fed",
+             "b": true
+            },
+            {
+             "t": " ? Nous avons appris qu'une antenne se compose toujours de deux parties. Dans l'antenne à alimentation en bout, une partie de la ligne d'alimentation sert souvent de contrepoids. Cela peut toutefois provoquer des perturbations des appareils électriques et de sa propre installation radio. De telles perturbations peuvent être évitées, par exemple, par un radian de "
+            },
+            {
+             "m": "\\lambda / 4"
+            },
+            {
+             "t": " servant de contrepoids, une bonne liaison à la terre et l'emploi d'un dispositif anti-courant de gaine."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le fil n'est raccordé que d'un côté, par une boîte d'accord."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-020"
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne long fil",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le domaine des ondes courtes, on utilise souvent des antennes à alimentation en bout particulièrement longues. Une antenne à alimentation en bout dont le fil est plus long que "
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": " s'appelle une "
+          },
+          {
+           "t": "antenne long fil",
+           "b": true
+          },
+          {
+           "t": ". Dans le domaine VHF/UHF, on n'utilise habituellement pas d'antennes long fil."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le terme "
+            },
+            {
+             "t": "antenne long fil",
+             "b": true
+            },
+            {
+             "t": " est parfois utilisé, à tort, pour le dipôle demi-onde à alimentation en bout, bien que celui-ci soit plus court que "
+            },
+            {
+             "m": "\\lambda"
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En VHF, la longueur d'onde est courte : une long fil n'y a guère d'intérêt."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une demi-onde alimentée en bout a besoin d'un dispositif d'adaptation."
+       }
+      ],
+      [
+       {
+        "t": "À l'extrémité, l'impédance est élevée."
+       }
+      ],
+      [
+       {
+        "t": "Une long fil mesure plus d'une longueur d'onde."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "yagi_uda_1",
+     "titre": "L'antenne Yagi-Uda",
+     "niveau": "N",
+     "duree": 3,
+     "objectif": [
+      {
+       "t": "Reconnaître une antenne directive."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Concentrer les ondes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on place des tiges conductrices, à des distances bien choisies, derrière et devant un dipôle, on obtient une "
+          },
+          {
+           "t": "antenne Yagi-Uda",
+           "b": true
+          },
+          {
+           "t": ". Celle-ci concentre les ondes radio dans une direction donnée à l'émission, et capte particulièrement bien les ondes venant de cette direction à la réception. Les antennes Yagi-Uda font partie des "
+          },
+          {
+           "t": "antennes directives",
+           "b": true
+          },
+          {
+           "t": ", car on les oriente vers la station avec laquelle on trafique. L'effet des antennes directives est comparable à la lumière concentrée d'une lampe de poche ou d'un projecteur."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "person",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'antenne Yagi-Uda est nommée d'après ses inventeurs, les scientifiques japonais "
+            },
+            {
+             "t": "Hidetsugu Yagi",
+             "b": true
+            },
+            {
+             "t": " et "
+            },
+            {
+             "t": "Shintaro Uda",
+             "b": true
+            },
+            {
+             "t": ", qui publièrent leur découverte pour la première fois en 1926."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plusieurs tiges parallèles sur un même support : une Yagi-Uda."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une antenne directive concentre les ondes dans une direction."
+       }
+      ],
+      [
+       {
+        "t": "Elle reçoit aussi mieux dans cette direction."
+       }
+      ],
+      [
+       {
+        "t": "La Yagi-Uda en est l'exemple le plus courant."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "verkuerzungsfaktor_1",
+     "titre": "Le coefficient de vélocité",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Savoir pourquoi on raccourcit une antenne de 5 %."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Plus lent que la lumière",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans l'espace libre (le vide), et aussi approximativement dans l'air, la longueur d'onde ("
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": ") et la fréquence ("
+          },
+          {
+           "t": "f",
+           "i": true
+          },
+          {
+           "t": ") peuvent se convertir l'une en l'autre au moyen de la vitesse de la lumière dans le vide ("
+          },
+          {
+           "t": "c",
+           "i": true
+          },
+          {
+           "t": ") :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\lambda = \\dfrac{c}{f}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les lignes, y compris les fils d'antenne, sur lesquelles se forment des ondes, on ne peut pas prendre la vitesse de la lumière dans le vide, mais on a besoin d'un facteur de correction, le "
+          },
+          {
+           "t": "coefficient de vélocité",
+           "b": true
+          },
+          {
+           "t": " "
+          },
+          {
+           "m": "k_\\mathrm{v}"
+          },
+          {
+           "t": ", ou facteur de raccourcissement, qui est souvent de l'ordre de 95 %, soit 0,95. Il compare la vitesse "
+          },
+          {
+           "t": "le long d'une ligne donnée",
+           "b": true
+          },
+          {
+           "t": " à la vitesse dans l'espace libre. On le multiplie par la vitesse de la lumière dans le vide :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\lambda_\\mathrm{ligne} = k_\\mathrm{v} \\cdot \\dfrac{c}{f}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le coefficient de vélocité est donc le rapport de la vitesse de propagation le long d'une ligne à la vitesse de propagation dans le vide."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il compare une vitesse à celle de la lumière dans le vide. Il est donc inférieur à 1."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Raccourcir de 5 %",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le facteur de correction dépend entre autres du diamètre du fil, de l'isolation du fil (diélectrique) et des influences de l'environnement."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans une ligne, c'est différent : seul le diélectrique utilisé joue un rôle pour le coefficient de vélocité d'un "
+            },
+            {
+             "t": "câble coaxial",
+             "b": true
+            },
+            {
+             "t": ". Son diamètre ne compte pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme le facteur de correction est souvent d'environ 0,95 (soit 95 %), les antennes doivent souvent être raccourcies d'environ 5 % pour devenir résonantes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "66 % est la valeur de nombreux câbles coaxiaux, pas celle d'un fil d'antenne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le coefficient de vélocité compare la vitesse sur la ligne à celle dans le vide."
+       }
+      ],
+      [
+       {
+        "t": "Pour une antenne filaire, on prend 0,95."
+       }
+      ],
+      [
+       {
+        "t": "On coupe donc environ 5 % plus court."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "verkuerzungsfaktor_2",
+     "titre": "Calculer la longueur d'une antenne",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Passer d'une fréquence à une longueur de fil."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La méthode",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque le coefficient de vélocité est connu, la longueur d'antenne d'un dipôle demi-onde ou d'un brin quart d'onde d'une antenne se calcule aisément, en multipliant la moitié ou le quart de la longueur d'onde par le coefficient de vélocité (le plus souvent 0,95)."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Prenons un dipôle demi-onde pour 14,2 MHz. Avec la fréquence en mégahertz, on obtient la longueur d'onde en mètres :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\lambda = \\dfrac{300}{14{,}2} = \\mathrm{21{,}13\\ m}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La moitié vaut 10,56 m. On multiplie par 0,95 : le dipôle mesure 10,03 m en tout, soit 5,02 m pour chacun de ses deux fils."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour trouver la fréquence à partir de la longueur, on fait le calcul dans l'autre sens :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f = \\dfrac{300}{2 \\cdot l} \\cdot 0{,}95"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici, "
+          },
+          {
+           "t": "l",
+           "i": true
+          },
+          {
+           "t": " est la longueur totale en mètres et "
+          },
+          {
+           "t": "f",
+           "i": true
+          },
+          {
+           "t": " la fréquence en mégahertz."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lisez bien la question : demande-t-elle la longueur totale, ou celle d'un seul fil ? Les deux valeurs figurent souvent parmi les réponses."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À vous de calculer",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "AG101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "300 / 14,2 = 21,13 m. Un quart : 5,28 m. Multiplié par 0,95 : 5,02 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "300 / 7,1 = 42,25 m. Un quart : 10,56 m. Multiplié par 0,95 : 10,04 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "20 m valent une demi-onde : 300 / 40 = 7,5 MHz. Multiplié par 0,95 : 7,125 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un quart d'onde : 10,56 m. Multiplié par 0,95 : 10,04 m, pour le brin comme pour les radians."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "21,13 m × 5/8 = 13,20 m. Multiplié par 0,97 : 12,81 m. La réponse la plus proche est 12,80 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pourquoi 0,95 ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une antenne, le facteur de raccourcissement a une cause simple. Le fil n'est pas infiniment fin, et il forme une petite capacité avec ce qui l'entoure. L'antenne se comporte comme si elle était plus longue. On la coupe donc un peu plus court."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'environnement et l'épaisseur du fil l'allongent électriquement : on compense en coupant plus court."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "λ en mètres = 300 / f en mégahertz."
+       }
+      ],
+      [
+       {
+        "t": "Un fil de dipôle : λ/4 × 0,95."
+       }
+      ],
+      [
+       {
+        "t": "Totale ou par brin : bien lire la question."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "strom_spannung_speisung_1",
+     "titre": "Courant et tension sur le dipôle",
+     "niveau": "E",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Distinguer l'alimentation en courant et en tension."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le rapport entre tension et courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'alimentation d'une antenne s'effectue toujours avec une tension et un courant qui sont dans un rapport déterminé l'un avec l'autre. Ce rapport est appelé résistance d'alimentation."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour qu'une puissance puisse être délivrée, il faut toujours que la tension "
+          },
+          {
+           "t": "et",
+           "b": true
+          },
+          {
+           "t": " le courant soient présents, car la puissance résulte de la multiplication de la tension par le courant. Si la tension ou le courant était nul, il n'y aurait pas non plus de puissance délivrée ou absorbée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous parlons néanmoins, pour certaines antennes, d'antennes "
+          },
+          {
+           "t": "alimentées en courant",
+           "b": true
+          },
+          {
+           "t": " et, pour certaines autres antennes, d'antennes "
+          },
+          {
+           "t": "alimentées en tension",
+           "b": true
+          },
+          {
+           "t": ". On entend par là que, pour certaines antennes, un courant élevé est présent au point d'alimentation avec une tension comparativement faible, ou une tension élevée avec un courant comparativement faible."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Ventres et nœuds",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un dipôle demi-onde, la résistance d'alimentation dépend de l'endroit où s'effectue l'alimentation. Cela tient au fait que, dans le dipôle, les porteurs de charge oscillent d'avant en arrière, un nombre particulièrement grand de porteurs de charge étant déplacés au centre, ce que nous appelons un ventre de courant, tandis que des tensions particulièrement élevées apparaissent aux extrémités, ce que nous appelons un ventre de tension. Là où le courant est nul, nous parlons d'un nœud de courant, et là où la tension est nulle, nous parlons d'un nœud de tension. La figure ci-dessous montre la répartition du courant et de la tension sur le dipôle."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-787",
+         "legende": [
+          {
+           "t": "Dipôle demi-onde avec répartition de la tension et du courant"
+          }
+         ],
+         "description": "En haut, le courant I : maximal au centre, nul aux deux bouts. En bas, la tension U : nulle au centre, maximale aux bouts, avec des signes opposés."
+        },
+        {
+         "type": "question",
+         "id": "EG203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au bout du fil, le courant s'arrête et la tension est maximale. Au point d'alimentation, tout dépend de la fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-019"
+        }
+       ]
+      },
+      {
+       "titre": "Au centre ou à l'extrémité",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si nous alimentons donc un dipôle demi-onde au centre, de nombreuses charges doivent être déplacées et nous parlons d'une antenne alimentée en courant (résistance d'alimentation basse). Un dipôle demi-onde alimenté en extrémité est en revanche une antenne alimentée en tension (résistance d'alimentation élevée). Pour l'alimentation en extrémité, comme montré sur la figure ci-dessous, un dispositif d'adaptation est nécessaire. Une autre leçon présente les montages possibles."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-851",
+         "legende": [
+          {
+           "t": "Dipôle demi-onde alimenté en extrémité"
+          }
+         ],
+         "description": "Un adaptateur alimente un fil d'une demi-longueur d'onde par un bout. La tension y est maximale."
+        }
+       ]
+      },
+      {
+       "titre": "Basse ou haute impédance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes alimentées en courant présentent en conséquence une résistance basse et les antennes alimentées en tension une résistance élevée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cela s'illustre bien à l'aide de la loi d'Ohm :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "R = \\frac{U}{I}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on alimente un dipôle au centre, on y trouve une tension comparativement faible avec en même temps un courant élevé. Le quotient de la tension par le courant est donc petit, et la résistance résultante est en conséquence basse. Si l'alimentation s'effectue en revanche à l'extrémité du dipôle, une tension élevée y est présente, tandis que le courant tend vers zéro. Le quotient devient alors très grand, et la résistance résultante prend en conséquence des valeurs élevées."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les résistances basses, nous parlons aussi de comportement "
+          },
+          {
+           "t": "à basse impédance",
+           "b": true
+          },
+          {
+           "t": " ("
+          },
+          {
+           "m": "\\downarrow\\mathrm{\\Omega }"
+          },
+          {
+           "t": ") et pour les résistances élevées, en conséquence, de comportement "
+          },
+          {
+           "t": "à haute impédance",
+           "b": true
+          },
+          {
+           "t": " ("
+          },
+          {
+           "m": "\\uparrow\\mathrm{\\Omega }"
+          },
+          {
+           "t": ")."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un ordre de grandeur habituel pour la "
+            },
+            {
+             "t": "résistance d'alimentation",
+             "b": true
+            },
+            {
+             "t": " d'une antenne alimentée en courant est par exemple de 36 Ω à 100 Ω, et pour les antennes alimentées en tension de 1 500 Ω à 4 000 Ω."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Sur d'autres fréquences",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La répartition du courant sur un dipôle dépend de la fréquence à laquelle l'antenne est exploitée. La figure ci-dessous montre la répartition du courant pour des multiples entiers de la fréquence fondamentale "
+          },
+          {
+           "t": "f",
+           "i": true
+          },
+          {
+           "t": " dans le cas d'un dipôle alimenté au centre. On y reconnaît que, pour les multiples pairs de la fréquence fondamentale, un nœud de courant apparaît au point d'alimentation. Dans ce cas, le courant y est très petit, la tension en revanche élevée, et l'antenne apparaît à haute impédance au point d'alimentation. Pour cette raison, un dipôle alimenté au centre n'est facile à alimenter que sur les multiples impairs de la fréquence fondamentale. Une utilisation de plusieurs bandes peut être obtenue en déplaçant le point d'alimentation, par exemple vers l'un des ventres de courant, comme pour l'antenne Windom, ou vers l'extrémité de l'antenne (antenne Fuchs). Dans ces cas, des appareils d'adaptation sont toutefois nécessaires."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1050",
+         "legende": [
+          {
+           "t": "Répartitions du courant pour différents multiples de la fréquence fondamentale"
+          }
+         ],
+         "description": "Répartition du courant sur un dipôle, de f à 4 f. À f et 3 f, un ventre de courant est au centre : basse impédance. À 2 f et 4 f, c'est un nœud : haute impédance."
+        },
+        {
+         "type": "question",
+         "id": "EG204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Beaucoup de courant, peu de tension : U / I est petit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Beaucoup de tension, peu de courant : U / I est grand."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au centre se trouve le ventre de courant."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Au bout d'un dipôle : nœud de courant et ventre de tension."
+       }
+      ],
+      [
+       {
+        "t": "Alimenté en courant : basse impédance."
+       }
+      ],
+      [
+       {
+        "t": "Alimenté en tension : haute impédance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "strom_spannung_speisung_2",
+     "titre": "Le dipôle sur plusieurs bandes",
+     "niveau": "A",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Prévoir l'impédance sur les multiples de la fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Multiples impairs et pairs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un dipôle demi-onde alimenté au centre est alimenté en courant non seulement à sa fréquence fondamentale, mais aussi aux multiples "
+          },
+          {
+           "t": "impairs",
+           "b": true
+          },
+          {
+           "t": " de sa fréquence fondamentale, comme le montre la figure."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1050",
+         "legende": [
+          {
+           "t": "Répartitions du courant pour différents multiples de la fréquence fondamentale"
+          }
+         ],
+         "description": "Répartition du courant sur un dipôle, de f à 4 f. À f et 3 f, un ventre de courant est au centre : basse impédance. À 2 f et 4 f, c'est un nœud : haute impédance."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ainsi, un dipôle prévu pour la bande des 80 m, de fréquence fondamentale 3,5 MHz, présente d'autres résonances approximativement à "
+          },
+          {
+           "m": "3\\cdot\\mathrm{3{,}5\\ MHz}=\\mathrm{10{,}5\\ MHz}"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "5\\cdot\\mathrm{3{,}5\\ MHz}=\\mathrm{17{,}5\\ MHz}"
+          },
+          {
+           "t": ", et il est à ces fréquences alimenté en courant et de basse impédance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur f, 3 f, 5 f, un ventre de courant tombe au centre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aux multiples "
+          },
+          {
+           "t": "pairs",
+           "b": true
+          },
+          {
+           "t": ", en revanche, on obtient une alimentation en tension, car le point d'alimentation se situe alors sur un ventre de tension. Sur un dipôle pour la bande des 80 m, une excitation à "
+          },
+          {
+           "m": "2\\cdot\\mathrm{3{,}5\\ MHz}=\\mathrm{7\\ MHz}"
+          },
+          {
+           "t": " ou à "
+          },
+          {
+           "m": "4\\cdot\\mathrm{3{,}5\\ MHz}=\\mathrm{14\\ MHz}"
+          },
+          {
+           "t": " donne au point d'alimentation central un minimum de courant, et donc une impédance élevée. Ces fréquences ne sont de ce fait pas directement utilisables sur un simple dipôle alimenté au centre. La leçon « Les traps » montre comment y remédier."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur 2 f, 4 f, un nœud de courant tombe au centre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Compter les ventres",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les deux figures montrent le courant sur un dipôle de 40 m : à 3,5 MHz et sur des multiples pairs d'abord, puis sur les multiples impairs. Elles représentent la "
+          },
+          {
+           "t": "valeur",
+           "b": true
+          },
+          {
+           "t": " du courant, sans son signe. La hauteur des ventres de courant représentés ne sert qu'à l'illustration et ne correspond à aucune intensité absolue."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rang du multiple se reconnaît directement au nombre de ventres de courant : deux ventres de courant correspondent au double de la fréquence fondamentale, trois ventres de courant au triple de la fréquence fondamentale, etc."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les questions suivantes, nous considérons de nouveau le dipôle déjà connu pour la bande des 80 m, d'une longueur totale d'environ 40 m. Sa fréquence fondamentale se situe approximativement à 3,5 MHz. Pour déterminer la fréquence d'excitation représentée dans chaque cas, il suffit donc de compter les ventres de courant et de multiplier par la fréquence fondamentale de 3,5 MHz."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1137",
+         "legende": [
+          {
+           "t": "Répartitions du courant pour 3,5 MHz et des multiples pairs"
+          }
+         ],
+         "description": "Courant sur un dipôle de 40 m : un ventre à 3,5 MHz, deux à 7 MHz, quatre à 14 MHz, huit à 28 MHz."
+        },
+        {
+         "type": "figure",
+         "id": "cours-1138",
+         "legende": [
+          {
+           "t": "Répartitions du courant pour 3,5 MHz et ses multiples impairs"
+          }
+         ],
+         "description": "Courant sur un dipôle de 40 m : un ventre à 3,5 MHz, trois à 10,5 MHz, cinq à 17,5 MHz, sept à 24,5 MHz."
+        },
+        {
+         "type": "question",
+         "id": "AG203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Huit ventres : 8 × 3,5 = 28 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Quatre ventres : 4 × 3,5 = 14 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux ventres : 2 × 3,5 = 7 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un seul ventre : la fréquence fondamentale, 3,5 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Multiples impairs : basse impédance au centre."
+       }
+      ],
+      [
+       {
+        "t": "Multiples pairs : haute impédance au centre."
+       }
+      ],
+      [
+       {
+        "t": "Fréquence = nombre de ventres × fréquence fondamentale."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "fusspunktimpedanz_1",
+     "titre": "L'impédance au point d'alimentation",
+     "niveau": "E",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Connaître l'impédance des antennes courantes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le dipôle demi-onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un dipôle demi-onde résonant alimenté au centre dans l'espace libre, l'impédance d'alimentation se situe, de manière idéalisée, à environ 73,1 Ω, donc approximativement à 75 Ω. Cette valeur est certes déjà de l'ordre de grandeur des 50 Ω souhaités, mais ne coïncide pas exactement avec eux. Si un tel dipôle est exploité directement avec une ligne d'alimentation de 50 Ω, il en résulte donc une légère désadaptation. Pour un transfert de puissance optimal, c'est-à-dire pour un ROS (rapport d'ondes stationnaires) aussi bas que possible, une adaptation peut donc être judicieuse même pour un dipôle. Cela vaut en principe aussi pour des hauteurs d'installation d'environ une longueur d'onde ou plus, l'impédance d'alimentation réelle pouvant légèrement varier selon l'épaisseur du fil, l'environnement et la hauteur d'installation."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-788",
+         "legende": [
+          {
+           "t": "Impédance au point d'alimentation d'un dipôle en fonction de la hauteur d'installation (simulation)"
+          }
+         ],
+         "description": "Impédance en ohms selon la hauteur en longueurs d'onde. La courbe vaut 50 Ω à 0,17 λ, monte à 95 Ω, puis oscille de moins en moins autour de 73 Ω."
+        },
+        {
+         "type": "question",
+         "id": "EG207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "73 Ω en espace libre, soit environ 75 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En cas d'interaction avec le sol due à une hauteur d'installation plus faible, l'impédance d'alimentation d'un dipôle alimenté au centre se situe dans la plage de 40 Ω à 90 Ω, comme représenté sur la figure ci-dessus."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La courbe varie autour de 73 Ω selon la hauteur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est la même plage, quand la hauteur n'est pas précisée."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le dipôle replié",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "dipôle replié",
+           "b": true
+          },
+          {
+           "t": " est une boucle d'une longueur d'onde entière, aplatie jusqu'à former deux fils parallèles. D'un bout à l'autre, il mesure donc une demi-longueur d'onde, mais il faut deux fois plus de fil."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-562",
+         "legende": [
+          {
+           "t": "Un dipôle replié et sa boucle de câble coaxial"
+          }
+         ],
+         "description": "Deux fils parallèles reliés aux bouts, longs d'une demi-onde. Le fil du bas est coupé au milieu. Une boucle de câble coaxial longue de λ/2 fois kv relie ses deux côtés, avec un câble 60 Ω."
+        },
+        {
+         "type": "question",
+         "id": "EG110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux fils parallèles d'une demi-onde : une longueur d'onde de fil."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une même puissance, la tension au point d'alimentation y est deux fois plus grande que dans un dipôle simple, et le courant deux fois plus petit. L'impédance est donc multipliée par quatre. C'est pourquoi un dipôle replié a une impédance au point d'alimentation de 240 à 300 Ω."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur la figure, une boucle de câble coaxial relie les deux côtés de l'antenne. Elle mesure une demi-longueur d'onde dans le câble. Elle divise l'impédance par quatre, de 240 Ω à 60 Ω, et raccorde un câble asymétrique à une antenne symétrique. C'est un "
+            },
+            {
+             "t": "symétriseur",
+             "b": true
+            },
+            {
+             "t": ", ou "
+            },
+            {
+             "t": "balun",
+             "b": true
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Quatre fois l'impédance d'un dipôle simple."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La ground-plane",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une antenne Groundplane, en revanche, l'un des brins du dipôle est supprimé et remplacé par une terre de résistance aussi faible que possible. On arrive donc ici à une résistance d'alimentation d'environ 37 Ω, ce qui correspond à la moitié de la résistance d'alimentation d'un dipôle dans l'espace libre. Pour les antennes Groundplane dont les radians sont inclinés vers le bas de 45°, on obtient, grâce au rayonnement supplémentaire des radians, une résistance d'alimentation proche de 50 Ω, de sorte qu'aucune adaptation supplémentaire aux câbles coaxiaux usuels n'est nécessaire. C'est pourquoi l'impédance au point d'alimentation d'une Groundplane se situe entre 30 et 50 Ω."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En cas de mauvaise mise à la terre ou d'interaction avec le sol, une antenne Groundplane peut aussi présenter, même avec des radians posés horizontalement (par exemple à la surface du sol), une résistance d'alimentation supérieure à 37 Ω. La résistance supplémentaire résulte alors des pertes dans le sol."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "37 Ω avec des radians horizontaux, 50 Ω avec des radians inclinés."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Dipôle demi-onde : 40 à 90 Ω, environ 73 Ω en espace libre."
+       }
+      ],
+      [
+       {
+        "t": "Dipôle replié : 240 à 300 Ω."
+       }
+      ],
+      [
+       {
+        "t": "Ground-plane : 30 à 50 Ω."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "fusspunktimpedanz_2",
+     "titre": "L'impédance autour de la résonance",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Savoir si une antenne est capacitive ou inductive."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La hauteur compte",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un dipôle demi-onde alimenté en son centre présente en espace libre une résistance d'alimentation d'environ 73,1 Ω. En pratique, la résistance d'alimentation est cependant influencée par l'environnement, et en particulier par la hauteur d'installation au-dessus du sol."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À partir d'une hauteur d'installation d'environ une longueur d'onde, la résistance d'alimentation se rapproche de la valeur en espace libre. Selon la hauteur d'installation exacte et l'environnement, elle se situe typiquement aux alentours de 65 à 75 Ω, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-788",
+         "legende": [
+          {
+           "t": "Impédance au point d'alimentation d'un dipôle en fonction de la hauteur d'installation (simulation)"
+          }
+         ],
+         "description": "Impédance en ohms selon la hauteur en longueurs d'onde. La courbe vaut 50 Ω à 0,17 λ, monte à 95 Ω, puis oscille de moins en moins autour de 73 Ω."
+        },
+        {
+         "type": "question",
+         "id": "AG211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À une longueur d'onde de hauteur, on est proche des 73 Ω de l'espace libre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À la résonance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À sa fréquence de résonance, un dipôle demi-onde présente au point d'alimentation une "
+          },
+          {
+           "t": "résistance active",
+           "b": true
+          },
+          {
+           "t": " pour l'essentiel. Les composantes réactives capacitive et inductive s'annulent mutuellement, de sorte que l'impédance d'alimentation ne présente aucune composante réactive, ou seulement une très faible. Le courant et la tension sont alors en phase au point d'alimentation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À la résonance, les effets capacitif et inductif s'annulent."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À côté de la résonance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque le dipôle demi-onde est exploité en dehors de sa résonance fondamentale, son impédance d'alimentation présente en outre une composante réactive. En dessous de la fréquence fondamentale, le dipôle est électriquement trop court et l'impédance d'alimentation est "
+          },
+          {
+           "t": "capacitive",
+           "b": true
+          },
+          {
+           "t": ". Au-dessus de la fréquence fondamentale, le dipôle est électriquement trop long et l'impédance d'alimentation est "
+          },
+          {
+           "t": "inductive",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour mémoire : pour une impédance capacitive, le courant est en avance sur la tension ; pour une impédance inductive, le courant est en retard sur la tension."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trop court : capacitif. Trop long : inductif."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-021"
+        },
+        {
+         "type": "question",
+         "id": "T1-022"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "À la résonance : une résistance pure, ou presque."
+       }
+      ],
+      [
+       {
+        "t": "Au-dessous (antenne trop courte) : capacitif."
+       }
+      ],
+      [
+       {
+        "t": "Au-dessus (antenne trop longue) : inductif."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennenformen_2",
+     "titre": "Symétriques, cadres et boucles",
+     "niveau": "E",
+     "duree": 12,
+     "objectif": [
+      {
+       "t": "Reconnaître une Delta-Loop, une boucle magnétique et une antenne Fuchs."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les antennes symétriques",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les dipôles alimentés au centre sont des "
+          },
+          {
+           "t": "antennes symétriques",
+           "b": true
+          },
+          {
+           "t": ". Par antenne symétrique, nous entendons une antenne qui, dans le cas idéal, présente en fonctionnement, à ses deux pôles (par exemple les points d'alimentation de chaque brin d'un dipôle), la même tension par rapport à la terre, au signe près. C'est le cas des dipôles, y compris le dipôle replié, ainsi que des antennes Yagi-Uda qui en dérivent. Une antenne Groundplane, en revanche, présente idéalement au point de raccordement des radians le potentiel de la terre (donc une tension nulle par rapport à la terre) et ne compte donc pas parmi les antennes symétriques."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour les câbles de transmission de signaux également, par exemple la ligne d'alimentation d'une antenne, on distingue les "
+            },
+            {
+             "t": "câbles symétriques et asymétriques",
+             "b": true
+            },
+            {
+             "t": ". Ici aussi, la symétrie se rapporte aux tensions électriques par rapport à la terre régnant dans le cas idéal. Dans un câble coaxial, les courants devraient certes être symétriques, mais seul le conducteur intérieur devrait présenter une tension par rapport à la terre. Les câbles coaxiaux comptent donc parmi les lignes d'alimentation asymétriques. Ces lignes d'alimentation asymétriques ne devraient être raccordées à une antenne symétrique qu'au moyen d'un dispositif dit symétriseur (balun)."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Côté radians, la ground-plane est au potentiel de la terre. Le brin seul porte la tension."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les cadres onde entière",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une forme d'antenne appréciée est un fil d'une longueur totale d'environ une longueur d'onde, en forme de cercle, de carré, de triangle ou d'une forme similaire. On parle alors d'"
+          },
+          {
+           "t": "antennes cadres",
+           "b": true
+          },
+          {
+           "t": " (antennes boucles) onde entière. En raison de sa construction simple, l'antenne dite Delta-Loop, qui, comme le grand delta (Δ) de l'alphabet grec, a la forme d'un triangle, est très appréciée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-311",
+         "legende": [
+          {
+           "t": "Exemple d'antenne Delta-Loop"
+          }
+         ],
+         "description": "Triangle de fil, l = 43,18 m pour 7,1 MHz, alimenté au milieu de la base par un quart d'onde de câble 75 Ω, puis un câble 50 Ω."
+        },
+        {
+         "type": "question",
+         "id": "EG101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois côtés égaux : un triangle, comme la lettre grecque delta."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La "
+            },
+            {
+             "t": "forme",
+             "b": true
+            },
+            {
+             "t": " exacte n'a pas d'importance pour les antennes cadres onde entière, pour autant que la longueur du fil corresponde à environ une longueur d'onde. Selon la forme, on peut toutefois obtenir des résistances d'alimentation différentes ou des gains d'antenne légèrement meilleurs ou moins bons."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les boucles magnétiques",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des antennes cadres onde entière, il faut distinguer les "
+          },
+          {
+           "t": "antennes boucles magnétiques",
+           "b": true
+          },
+          {
+           "t": " (en anglais « magnetic loops »), qui présentent des dimensions beaucoup plus petites par rapport à la longueur d'onde et produisent un champ proche magnétique (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-977",
+         "legende": [
+          {
+           "t": "Exemple de boucle magnétique"
+          }
+         ],
+         "description": "Une grande boucle fermée par un condensateur variable. Une boucle plus petite, à l'intérieur, est reliée au câble coaxial."
+        },
+        {
+         "type": "question",
+         "id": "EG105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La ferrite sert à la réception. Le dipôle replié et la Cubical-Quad sont de grandes antennes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Bien que de telles antennes boucles magnétiques conviennent en principe aussi à l'émission, il est difficile d'obtenir un "
+            },
+            {
+             "t": "rendement",
+             "b": true
+            },
+            {
+             "t": " élevé. Plus la boucle est petite par rapport à la longueur d'onde, plus il baisse : il peut tomber à quelques pour cent sur les bandes basses. Ces boucles peuvent néanmoins offrir des avantages par rapport à d'autres antennes : outre leur construction compacte, elles sont souvent moins perturbées par les objets électriquement conducteurs ou absorbants situés dans le champ proche, par exemple les murs ou les tuiles en cas de montage à l'intérieur ou sous un toit."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne Fuchs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "antennes alimentées en extrémité",
+           "b": true
+          },
+          {
+           "t": " sont alimentées par l'une de leurs extrémités. Leur longueur est le plus souvent d'une demi-longueur d'onde. On parle alors aussi de dipôle demi-onde alimenté en extrémité (en anglais : end fed half wave, EFHW). Une telle antenne nécessite une tension nettement plus élevée par rapport au courant, qui peut être produite par un dispositif d'adaptation approprié, par exemple un circuit de Fuchs. Les dipôles demi-onde alimentés en extrémité qui sont adaptés au moyen d'un circuit de Fuchs sont appelés en conséquence antennes Fuchs."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un fil alimenté en bout par un circuit oscillant parallèle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est la même antenne, décrite avec d'autres mots."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-310",
+         "legende": [
+          {
+           "t": "Exemple d'antenne Fuchs"
+          }
+         ],
+         "description": "Un câble coaxial alimente une petite bobine. Elle est couplée à un circuit oscillant parallèle, relié à la terre d'un côté et au fil d'antenne de l'autre."
+        },
+        {
+         "type": "encart",
+         "genre": "person",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le circuit de Fuchs et l'antenne Fuchs sont nommés d'après le "
+            },
+            {
+             "t": "Dr Josef Fuchs",
+             "b": true
+            },
+            {
+             "t": " (indicatifs radioamateur OE1JF, UO1JF et EAAA), qui les a d'ailleurs fait breveter en 1927."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une antenne alimentée en extrémité nécessite elle aussi un "
+            },
+            {
+             "t": "contrepoids",
+             "b": true
+            },
+            {
+             "t": ", par exemple sous la forme d'un fil de "
+            },
+            {
+             "m": "\\lambda / 4"
+            },
+            {
+             "t": " ou d'une autre forme de mise à la terre HF. Toutefois, les courants qui apparaissent au point d'alimentation des EFHW sont nettement plus faibles, raison pour laquelle une mise à la terre moins bonne peut aussi suffire, par exemple un bout de fil court d'un dixième, voire d'un vingtième de la longueur d'onde seulement. Parfois, seuls le blindage de la ligne d'alimentation ou d'autres éléments métalliques (servant en réalité à d'autres fins) font office de mise à la terre."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À ne pas confondre avec les dipôles demi-onde alimentés en extrémité : les "
+            },
+            {
+             "t": "antennes long-fil",
+             "b": true
+            },
+            {
+             "t": " alimentées en extrémité, dont la longueur dépasse nettement une longueur d'onde. La confusion vient de ce que les dipôles demi-onde alimentés en extrémité sont souvent aussi exploités sur des fréquences plus élevées, pour lesquelles ils constituent alors de facto une antenne long-fil."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Dipôle et Yagi-Uda sont symétriques, la ground-plane ne l'est pas."
+       }
+      ],
+      [
+       {
+        "t": "Delta-Loop : un triangle d'une longueur d'onde de fil."
+       }
+      ],
+      [
+       {
+        "t": "Boucle magnétique : très petite, champ proche magnétique."
+       }
+      ],
+      [
+       {
+        "t": "Fuchs : une demi-onde alimentée en bout par un circuit oscillant."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennenformen_extremite",
+     "titre": "Adapter une antenne alimentée en bout",
+     "niveau": "A",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Reconnaître les trois montages d'adaptation."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le circuit de Fuchs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un dipôle demi-onde peut aussi être alimenté à l'une de ses extrémités. La résistance d'alimentation est à haute impédance (env. 2 000 à 2 500 Ω) pour une longueur de fil de "
+          },
+          {
+           "m": "\\lambda / 2"
+          },
+          {
+           "t": " ou un multiple de celle-ci."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il existe différentes possibilités d'adapter une telle antenne alimentée en extrémité. Nous examinons ci-après trois variantes typiques :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Circuit de Fuchs"
+           }
+          ],
+          [
+           {
+            "t": "Transformateur d'adaptation d'impédance"
+           }
+          ],
+          [
+           {
+            "t": "Antenne Zeppelin"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une possibilité d'adaptation est le circuit de Fuchs déjà évoqué (cf. figure ci-dessous). Il s'agit d'un circuit résonnant parallèle, accordé sur la fréquence de travail. Il transforme la faible impédance de la ligne d'alimentation en la haute impédance d'alimentation de l'antenne demi-onde alimentée en extrémité et compense en même temps les composantes réactives présentes."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-310",
+         "legende": [
+          {
+           "t": "Circuit de Fuchs pour l'adaptation d'une antenne demi-onde alimentée en extrémité"
+          }
+         ],
+         "description": "Un câble coaxial alimente une petite bobine. Elle est couplée à un circuit oscillant parallèle, relié à la terre d'un côté et au fil d'antenne de l'autre."
+        },
+        {
+         "type": "question",
+         "id": "AG419",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le circuit de Fuchs fournit une haute impédance : il faut un ventre de tension au bout du fil."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le transformateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre possibilité est un transformateur (cf. figure ci-dessous) ayant un rapport de transformation de "
+          },
+          {
+           "m": "m = 1:7"
+          },
+          {
+           "t": ". La tension est multipliée par 7 et le courant est divisé par 7. La résistance, qui est leur quotient, est donc multipliée par 7 × 7 = 49 :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "49 \\cdot \\mathrm{50\\ \\Omega } = \\mathrm{2\\,450\\ \\Omega }"
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-332",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Unun de rapport 1 à 49 pour l'adaptation d'une antenne demi-onde alimentée en extrémité"
+          }
+         ],
+         "description": "Boîtier transparent avec une prise coaxiale, un tore de ferrite bobiné de fil de cuivre et un écrou papillon pour le fil d'antenne."
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour ce qui est de la "
+            },
+            {
+             "t": "transformation d'impédance",
+             "b": true
+            },
+            {
+             "t": " (transformation de la résistance), le rapport de spires d'un transformateur intervient au carré, c'est-à-dire qu'un transformateur ayant un rapport de spires de 1:7 assure une transformation d'impédance de 1:49. Pour les baluns et les ununs, il n'est souvent pas précisé s'il s'agit du rapport de spires ou du rapport d'impédances. Il y a donc un risque de confusion. L'usage est d'indiquer le rapport d'impédances. Pour un transformateur ayant un rapport de spires ("
+            },
+            {
+             "t": "m",
+             "i": true
+            },
+            {
+             "t": ") de 1:7, on parle alors p. ex. d'un unun 1:49."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le contrepoids",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme contrepoids, on utilise souvent un court brin de fil (au moins un vingtième de la longueur d'onde), cf. figure ci-dessous, ou une partie de la ligne coaxiale d'alimentation (au moins 0,05 λ), cf. figure ci-dessous. Un "
+          },
+          {
+           "t": "bloqueur d'ondes de gaine",
+           "b": true
+          },
+          {
+           "t": " (noté MWS sur les figures, une abréviation allemande) empêche que la suite du câble d'alimentation ne devienne une partie de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-315",
+         "legende": [
+          {
+           "t": "Contrepoids : un fil court"
+          }
+         ],
+         "description": "Câble 50 Ω, bloqueur d'ondes de gaine, transformateur de rapport 1 à 7, puis un fil d'environ λ/2. Un fil court, d'au moins 0,05 λ, part du bas du transformateur."
+        },
+        {
+         "type": "figure",
+         "id": "cours-260",
+         "legende": [
+          {
+           "t": "Contrepoids : un bout de câble coaxial"
+          }
+         ],
+         "description": "Même montage, mais 0,05 λ de câble coaxial sépare le bloqueur d'ondes de gaine du transformateur."
+        },
+        {
+         "type": "question",
+         "id": "AG123",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "MWS : bloqueur d'ondes de gaine. Un fil court sert de contrepoids."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG124",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ici, le contrepoids est un bout de câble coaxial de 0,05 λ."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne Zeppelin",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au lieu d'un circuit de Fuchs ou d'un transformateur, on peut aussi utiliser une ligne bifilaire de longueur "
+          },
+          {
+           "m": "\\lambda / 4"
+          },
+          {
+           "t": ". On parle alors d'une "
+          },
+          {
+           "t": "antenne Zeppelin",
+           "b": true
+          },
+          {
+           "t": " (cf. figure ci-dessous). Une ligne d'un quart d'onde change en effet l'impédance : une faible impédance à un bout devient une forte impédance à l'autre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette désignation remonte à l'emploi de ces antennes sur les dirigeables. Grâce à la ligne bifilaire longue de "
+          },
+          {
+           "m": "\\lambda / 4"
+          },
+          {
+           "t": ", la tension élevée n'apparaît qu'à l'extrémité de celle-ci, et donc loin du dirigeable rempli de gaz (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-314",
+         "legende": [
+          {
+           "t": "Structure d'une antenne Zeppelin"
+          }
+         ],
+         "description": "Un fil d'une demi-onde, relié à un seul conducteur d'une ligne bifilaire d'un quart d'onde."
+        },
+        {
+         "type": "figure",
+         "id": "photo-336",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Antenne Zeppelin (photo d'illustration)"
+          }
+         ],
+         "description": "Un dirigeable en vol au-dessus de bâtiments, avec une échelle de fils qui pend sous lui."
+        },
+        {
+         "type": "question",
+         "id": "AG120",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une ligne bifilaire d'un quart d'onde au bout d'un fil d'une demi-onde."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Alimentée en bout, une demi-onde présente 2000 à 2500 Ω."
+       }
+      ],
+      [
+       {
+        "t": "Rapport de spires 1 à 7 : impédance multipliée par 49."
+       }
+      ],
+      [
+       {
+        "t": "Zeppelin : une ligne bifilaire d'un quart d'onde."
+       }
+      ],
+      [
+       {
+        "t": "Il faut toujours un contrepoids, même court."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennenformen_cadres",
+     "titre": "Cadres et antennes multibandes",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Dimensionner un cadre, reconnaître G5RV et Windom."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La Delta-Loop",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une ligne d'un quart d'onde peut aussi adapter d'autres antennes, par exemple les cadres onde entière : la Delta-Loop en triangle ou l'antenne Quad en carré. Une antenne Delta-Loop (cf. figure ci-dessous) dont les côtés sont de même longueur a une impédance d'alimentation d'environ 100 Ω. L'insertion d'une ligne "
+          },
+          {
+           "m": "\\lambda / 4"
+          },
+          {
+           "t": " d'impédance caractéristique 75 Ω permet une transformation vers les 50 Ω usuels chez les radioamateurs."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-311",
+         "legende": [
+          {
+           "t": "Antenne Delta-Loop"
+          }
+         ],
+         "description": "Triangle de fil, l = 43,18 m pour 7,1 MHz, alimenté au milieu de la base par un quart d'onde de câble 75 Ω, puis un câble 50 Ω."
+        },
+        {
+         "type": "question",
+         "id": "AG117",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un triangle dont le fil mesure une longueur d'onde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La valeur optimale de l'impédance caractéristique d'une ligne d'alimentation "
+            },
+            {
+             "m": "\\lambda / 4"
+            },
+            {
+             "t": " utilisée pour l'adaptation se calcule par la "
+            },
+            {
+             "t": "moyenne géométrique",
+             "b": true
+            },
+            {
+             "t": " des deux impédances, p. ex. 50 Ω et 100 Ω :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\sqrt{50 \\cdot 100} \\approx \\mathrm{70{,}7\\ \\Omega }"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un câble de 75 Ω convient donc bien."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne Quad",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on réalise le cadre onde entière sous forme de carré, la longueur de chaque côté doit alors être égale au quart de la longueur d'onde."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG119",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Quatre côtés pour une longueur d'onde : λ/4 chacun."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La longueur du fil",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La longueur mécanique d'un cadre onde entière diffère elle aussi de sa longueur électrique. Mais ici, le facteur de correction est de façon surprenante un "
+          },
+          {
+           "t": "facteur d'allongement",
+           "b": true
+          },
+          {
+           "t": " : le cadre doit être de quelques pour cent plus long qu'une longueur d'onde dans l'espace libre. On compte souvent avec 1,02."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un facteur supérieur à 1 ne signifie pas que l'onde va "
+            },
+            {
+             "t": "plus vite que la lumière",
+             "b": true
+            },
+            {
+             "t": ". C'est une grandeur de calcul, qui tient compte de la forme du cadre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG118",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "300 / 7,1 = 42,25 m. Multiplié par 1,02 : 43,10 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "G5RV et Windom",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme les bandes de fréquences présentent des conditions de propagation différentes selon l'heure de la journée, la saison et le moment du cycle solaire, les radioamateurs aiment pouvoir trafiquer sur le plus grand nombre possible de bandes. Deux exemples d'antennes multibandes sont l'"
+          },
+          {
+           "t": "antenne G5RV à deux brins de même longueur",
+           "b": true
+          },
+          {
+           "t": " (cf. figure ci-dessous) avec une ligne bifilaire, ainsi que l'"
+          },
+          {
+           "t": "antenne Windom à excitation asymétrique",
+           "b": true
+          },
+          {
+           "t": " (cf. figure ci-dessous) ; des dimensions bien choisies y font apparaître de nombreuses résonances et permettent ainsi une utilisation sur le plus grand nombre possible de bandes radioamateurs."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-313",
+         "legende": [
+          {
+           "t": "Antenne G5RV"
+          }
+         ],
+         "description": "Deux brins égaux, 31,2 m en tout, alimentés au milieu par 10,3 m de ligne bifilaire, puis 75 Ω."
+        },
+        {
+         "type": "figure",
+         "id": "cours-309",
+         "legende": [
+          {
+           "t": "Antenne Windom"
+          }
+         ],
+         "description": "Un fil de 41,5 m alimenté à 13,8 m d'un bout, par un transformateur 1 à 6 et un câble coaxial."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La Windom est alimentée à environ un tiers de sa longueur. L'impédance y est plus élevée qu'au centre : un transformateur 1 à 6 l'adapte au câble."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG121",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "31,2 m de fil en deux brins égaux et 10,3 m de ligne bifilaire : la G5RV."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG122",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Alimentation décalée, à 13,8 m d'un bout sur 41,5 m : la Windom."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Cadre onde entière : λ × 1,02 de fil en tout."
+       }
+      ],
+      [
+       {
+        "t": "Antenne Quad : quatre côtés d'un quart d'onde."
+       }
+      ],
+      [
+       {
+        "t": "G5RV : symétrique, avec une ligne bifilaire."
+       }
+      ],
+      [
+       {
+        "t": "Windom : alimentée hors du centre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennenformen_diagrammes",
+     "titre": "Les diagrammes de rayonnement",
+     "niveau": "E",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Reconnaître une antenne à son diagramme."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Lire un diagramme",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La directivité d'une antenne peut être représentée dans un "
+          },
+          {
+           "t": "diagramme de rayonnement",
+           "b": true
+          },
+          {
+           "t": ". On se place dans un plan, par exemple vu de dessus. Pour chaque direction, on place un point d'autant plus loin du centre que l'antenne y rayonne fort. On obtient une courbe fermée. Ses renflements s'appellent des "
+          },
+          {
+           "t": "lobes",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "gain",
+           "b": true
+          },
+          {
+           "t": " d'une antenne mesure cette concentration : une antenne qui a du gain envoie plus de puissance dans une direction et moins dans les autres. Si aucune échelle avec des angles n'est utilisée, on représente aussi souvent la disposition mécanique de l'antenne dans le même diagramme, afin de montrer clairement quelle direction du diagramme correspond à quelle direction par rapport à la disposition de l'antenne."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le dipôle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un dipôle ne rayonne pas, comme on pourrait le supposer à tort, dans la direction du fil, mais perpendiculairement à celui-ci. Considéré dans un plan et reporté sous forme de diagramme de rayonnement, on obtient des lobes correspondants (par exemple à gauche et à droite) de part et d'autre du dipôle (cf. figure ci-dessous). Un dipôle suspendu verticalement rayonne donc par exemple vers la gauche et la droite ainsi que vers l'avant et l'arrière. Comme le diagramme de rayonnement ne considère qu'un seul plan, on ne voit par exemple qu'un lobe pour le rayonnement vers la gauche et un lobe pour le rayonnement vers la droite. Selon l'échelle, ces lobes peuvent paraître circulaires. Dans l'espace, le diagramme complet ressemble à un anneau dont le fil traverse le trou."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1045",
+         "legende": [
+          {
+           "t": "Exemple de rayonnement du dipôle"
+          }
+         ],
+         "description": "Deux cercles de part et d'autre d'un trait vertical, le dipôle : le rayonnement est maximal perpendiculairement au fil et nul dans son axe."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un "
+            },
+            {
+             "t": "lobe de section circulaire",
+             "b": true
+            },
+            {
+             "t": " s'obtient, avec une échelle linéaire par rapport à l'intensité de champ, lorsqu'on considère un dipôle fortement raccourci (dipôle hertzien). Un dipôle demi-onde a en réalité un gain un peu plus élevé, correspondant à un lobe un peu plus étroit. Les questions montrent néanmoins des cercles : c'est une approximation. Avec une échelle linéaire par rapport à la puissance rayonnée dans la direction considérée, le lobe devrait être encore plus étroit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux lobes égaux, de part et d'autre du fil."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Rien dans l'axe du fil, le maximum perpendiculairement."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le dipôle vertical",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En raison de la caractéristique de rayonnement perpendiculaire au dipôle, un dipôle demi-onde monté verticalement peut ainsi permettre un rayonnement à angle bas, ce qui peut être souhaité par exemple en trafic DX, mais aussi pour des contacts par onde directe ou onde de sol."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le dipôle vertical rayonne perpendiculairement à lui-même, donc vers l'horizon."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-316",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Dipôle "
+          },
+          {
+           "m": "\\frac{\\lambda}{2}"
+          },
+          {
+           "t": " vertical"
+          }
+         ],
+         "description": "Une antenne verticale à deux brins, tenue à distance d'un mât par un bras. Le câble arrive par le bras."
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne 5/8 λ",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un cas particulier d'antenne verticale est l'antenne "
+          },
+          {
+           "m": "\\frac{5}{8}\\lambda"
+          },
+          {
+           "t": " alimentée entre le brin et la terre, ou la carrosserie d'un véhicule (cf. figure ci-dessous). Le brin rayonnant est ainsi mécaniquement environ 2,5 fois plus long que celui d'une Groundplane "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": " ordinaire. Cette plus grande longueur de brin modifie avantageusement le diagramme de rayonnement vertical, comme le montre la figure ci-dessous : une plus grande part de la puissance rayonnée est concentrée en direction de l'horizon, et une moindre part est rayonnée vers le haut ou vers le bas. Pour des liaisons terrestres, cela donne en règle générale une portée supérieure à puissance égale. Une longueur de brin d'environ "
+          },
+          {
+           "m": "\\frac{5}{8} \\lambda"
+          },
+          {
+           "t": " est optimale pour cet effet : si l'on allonge davantage le brin, davantage de puissance se perd de nouveau vers le haut et vers le bas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Elle concentre davantage la puissance vers l'horizon."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1134",
+         "legende": [
+          {
+           "t": "Diagrammes de rayonnement et répartitions du courant d'antennes verticales sur terre idéale"
+          }
+         ],
+         "description": "Quatre antennes verticales sur le sol, avec leur courant et leur diagramme. Quart d'onde et demi-onde : un seul lobe bas. 5/8 λ : un lobe très rasant et un petit lobe vers le haut. Onde entière : le lobe se relève."
+        },
+        {
+         "type": "figure",
+         "id": "cours-650",
+         "legende": [
+          {
+           "t": "Antenne "
+          },
+          {
+           "m": "5/8 \\lambda"
+          }
+         ],
+         "description": "Brin vertical long de 5/8 λ, avec une bobine à sa base et quatre radians d'un quart d'onde."
+        }
+       ]
+      },
+      {
+       "titre": "La ground-plane",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne Groundplane rayonne elle aussi perpendiculairement au brin rayonnant (et non aux radians). Comme le diagramme de rayonnement considère souvent l'antenne Groundplane vue de dessus, on obtient presque un rayonnement omnidirectionnel, qui présente un gain presque identique dans toutes les directions (cf. figure ci-dessous). Les radians n'ont qu'une faible influence et peuvent légèrement « cabosser » le diagramme de rayonnement, ce qui correspond à un gain légèrement différent dans certaines directions."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1046",
+         "legende": [
+          {
+           "t": "Rayonnement d'une antenne Groundplane"
+          }
+         ],
+         "description": "Vue de dessus : trois radians en étoile, entourés d'une courbe presque circulaire, légèrement creusée près des radians."
+        },
+        {
+         "type": "question",
+         "id": "EG216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Presque un cercle : le rayonnement est le même tout autour."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même si le diagramme de rayonnement d'une antenne Groundplane avec radians est légèrement "
+            },
+            {
+             "t": "« cabossé »",
+             "b": true
+            },
+            {
+             "t": ", cet écart est en théorie beaucoup plus petit que ce qui est souvent représenté. Une antenne Groundplane est donc effectivement un radiateur omnidirectionnel presque idéal dans le plan."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les antennes directives",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes directives (par exemple l'antenne Yagi-Uda) se caractérisent par un gain nettement plus élevé dans une direction que dans les autres, comme représenté sur la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un grand lobe d'un côté, un petit de l'autre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1047",
+         "legende": [
+          {
+           "t": "Rayonnement d'une antenne directive"
+          }
+         ],
+         "description": "Un petit lobe à gauche du trait vertical, un grand lobe à droite."
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Dipôle : deux lobes perpendiculaires au fil."
+       }
+      ],
+      [
+       {
+        "t": "Ground-plane : presque un cercle, vue de dessus."
+       }
+      ],
+      [
+       {
+        "t": "Antenne directive : un grand lobe et un petit lobe arrière."
+       }
+      ],
+      [
+       {
+        "t": "Antenne verticale : rayonnement vers l'horizon."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antenne_laenge_resonanz",
+     "titre": "Une antenne sans résonance ?",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Savoir qu'une antenne filaire peut avoir une longueur quelconque."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une longueur quelconque",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme nous l'avons vu avec l'antenne "
+          },
+          {
+           "m": "5/8 \\lambda"
+          },
+          {
+           "t": ", les longueurs de fil ne sont pas toujours choisies de manière à être résonantes par elles-mêmes. En principe, les antennes peuvent avoir des longueurs quelconques, pour autant qu'on les adapte en conséquence à la ligne d'alimentation. Cela peut se faire par exemple au moyen d'un appareil d'adaptation ou boîte d'accord."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec un dispositif d'adaptation, toutes les longueurs sont possibles."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer 5/8 λ",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Calculons le brin d'une antenne 5/8 λ pour 145 MHz. Avec la fréquence en mégahertz, on obtient la longueur en mètres :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "l = \\dfrac{300}{145} \\cdot \\dfrac{5}{8} \\approx \\mathrm{1{,}29\\ m}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La question suivante demande la longueur "
+          },
+          {
+           "t": "électrique",
+           "b": true
+          },
+          {
+           "t": ". Il n'y a donc pas de coefficient de vélocité à appliquer."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "300 / 28,5 = 10,53 m. Multiplié par 5/8 : 6,58 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une antenne filaire peut avoir une longueur quelconque."
+       }
+      ],
+      [
+       {
+        "t": "Il faut alors l'adapter à la ligne, avec une boîte d'accord."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "elektrische_verlaengerung_verkuerzung",
+     "titre": "Allonger ou raccourcir une antenne",
+     "niveau": "A",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Choisir entre une bobine et un condensateur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Longueur mécanique ou électrique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les antennes, nous devons distinguer la longueur "
+          },
+          {
+           "t": "mécanique",
+           "b": true
+          },
+          {
+           "t": " de la longueur "
+          },
+          {
+           "t": "électrique",
+           "b": true
+          },
+          {
+           "t": ". La longueur mécanique est simplement la longueur réellement mesurable du fil d'antenne ou du brin rayonnant. La longueur électrique décrit en revanche la longueur à laquelle l'antenne agit électriquement à la fréquence considérée. Elle peut notamment être modifiée par des bobines et des condensateurs, sans qu'il faille changer la longueur mécanique du brin rayonnant."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Considérons d'abord les antennes au voisinage de leur résonance fondamentale. Un dipôle demi-onde est à peu près résonant pour une longueur totale de "
+          },
+          {
+           "m": "\\lambda/2"
+          },
+          {
+           "t": ", une Groundplane à brin vertical unique à peu près pour une longueur de brin de "
+          },
+          {
+           "m": "\\lambda/4"
+          },
+          {
+           "t": ". Si une telle antenne est trop courte pour la fréquence souhaitée, son impédance d'alimentation présente une composante réactive "
+          },
+          {
+           "t": "capacitive",
+           "b": true
+          },
+          {
+           "t": ". Une bobine peut compenser cette composante réactive capacitive. On parle alors d'"
+          },
+          {
+           "t": "allongement électrique",
+           "b": true
+          },
+          {
+           "t": " de l'antenne. Si l'antenne est en revanche trop longue pour la fréquence souhaitée, son impédance d'alimentation présente une composante réactive "
+          },
+          {
+           "t": "inductive",
+           "b": true
+          },
+          {
+           "t": ". Celle-ci peut être compensée par un condensateur. On parle alors de "
+          },
+          {
+           "t": "raccourcissement électrique",
+           "b": true
+          },
+          {
+           "t": ". Une bobine allonge donc électriquement une antenne, un condensateur la raccourcit électriquement. La longueur mécanique du brin rayonnant reste ce faisant inchangée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-023"
+        }
+       ]
+      },
+      {
+       "titre": "L'exemple de l'antenne 5/8 λ",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un exemple intéressant est l'antenne verticale "
+          },
+          {
+           "m": "\\frac{5}{8}\\lambda"
+          },
+          {
+           "t": " (cf. figure ci-dessous). Le brin rayonnant est ainsi mécaniquement environ 2,5 fois plus long que celui d'une Groundplane "
+          },
+          {
+           "m": "\\frac{\\lambda}{4}"
+          },
+          {
+           "t": " ordinaire. Il concentre mieux la puissance vers l'horizon, comme on l'a vu avec les diagrammes de rayonnement."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette antenne n'est toutefois pas résonante pour cette longueur. Pour obtenir la résonance, on pourrait raccourcir le brin à λ/2, ou l'allonger à 3/4 λ. Dans les deux cas, moins de puissance irait vers l'horizon. On garde donc 5/8 λ et on allonge l'antenne "
+          },
+          {
+           "t": "électriquement",
+           "b": true
+          },
+          {
+           "t": ". L'une des possibilités pour cela est une bobine de pied. La bobine fournit une composante réactive inductive, qui compense la composante réactive capacitive du brin "
+          },
+          {
+           "m": "\\frac{5}{8}\\lambda"
+          },
+          {
+           "t": ". L'impédance ainsi obtenue est très voisine de celle d'une antenne dont la longueur de brin serait "
+          },
+          {
+           "m": "\\frac{3}{4}\\lambda"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-650",
+         "legende": [
+          {
+           "t": "Antenne verticale "
+          },
+          {
+           "m": "\\frac{5}{8}\\lambda"
+          }
+         ],
+         "description": "Brin vertical long de 5/8 λ, avec une bobine à sa base et quatre radians d'un quart d'onde."
+        },
+        {
+         "type": "question",
+         "id": "AG106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une bobine allonge électriquement l'antenne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une antenne trop longue",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Inversement, une antenne mécaniquement un peu trop longue au voisinage de sa résonance fondamentale peut être raccourcie électriquement par un condensateur (cf. figure ci-dessous). Le condensateur fournit une composante réactive capacitive et compense ainsi la composante réactive inductive du brin trop long."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un condensateur raccourcit électriquement l'antenne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-563",
+         "legende": [
+          {
+           "t": "Antenne verticale avec condensateur de raccourcissement"
+          }
+         ],
+         "description": "Brin vertical plus long qu'un quart d'onde, avec un condensateur à sa base et quatre radians d'un quart d'onde."
+        }
+       ]
+      },
+      {
+       "titre": "Un dipôle trop court",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un dipôle également, on peut d'abord estimer d'après sa longueur mécanique si un allongement ou un raccourcissement électrique est nécessaire pour obtenir la résonance fondamentale souhaitée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La longueur du dipôle doit valoir environ λ/2. À 3,6 MHz, c'est un peu plus de 40 m. Avec deux fois 15 m, il est trop court."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "30 m au lieu de 40 m environ : trop court, donc une bobine dans chaque brin."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Rayonner vers l'horizon",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le fait qu'une antenne soit résonante ne signifie pas encore qu'elle rayonne dans la bonne direction. On souhaite souvent un rayonnement aussi rasant que possible. Pour les antennes verticales alimentées par rapport à la terre, une longueur d'environ 5/8 λ constitue l'optimum."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1134",
+         "legende": [
+          {
+           "t": "Diagrammes de rayonnement et répartitions du courant d'antennes verticales sur une terre idéale"
+          }
+         ],
+         "description": "Quatre antennes verticales sur le sol, avec leur courant et leur diagramme. Quart d'onde et demi-onde : un seul lobe bas. 5/8 λ : un lobe très rasant et un petit lobe vers le haut. Onde entière : le lobe se relève."
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'optimum de 5/8 λ ne vaut que pour les antennes alimentées par rapport à la terre, et le calcul suppose un sol parfaitement conducteur. Pour un dipôle vertical alimenté au centre, l'optimum se situe à 5/4 λ."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG223",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-delà de 5/8 λ, le lobe se relève. C'est la réponse attendue, bien que le résultat réel dépende beaucoup du sol."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Trop courte : capacitive, on ajoute une bobine."
+       }
+      ],
+      [
+       {
+        "t": "Trop longue : inductive, on ajoute un condensateur."
+       }
+      ],
+      [
+       {
+        "t": "5/8 λ donne le rayonnement le plus rasant contre la terre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traps",
+     "titre": "Les traps",
+     "niveau": "A",
+     "duree": 18,
+     "objectif": [
+      {
+       "t": "Comprendre le dipôle à circuits bouchons."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un circuit bouchon dans chaque brin",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un dipôle demi-onde alimenté au centre fonctionne aussi sur les multiples impairs de sa fréquence. Prévu pour 3,5 MHz, il résonne ainsi vers 10,5 MHz et 17,5 MHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aux multiples pairs de la fréquence fondamentale, p. ex. à 7 MHz ou 14 MHz, on trouve en revanche au point d'alimentation central un minimum de courant, et donc une impédance élevée. Ces fréquences ne sont de ce fait pas directement utilisables sur un simple dipôle alimenté au centre. Une possibilité de produire délibérément des résonances supplémentaires sur de telles fréquences est le "
+          },
+          {
+           "t": "dipôle à circuits bouchons",
+           "b": true
+          },
+          {
+           "t": ", que l'on désigne aussi comme "
+          },
+          {
+           "t": "dipôle à traps",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un dipôle à circuits bouchons, chaque moitié de dipôle comporte au moins un circuit oscillant parallèle formé d'une bobine et d'un condensateur. Un tel circuit oscillant est appelé "
+          },
+          {
+           "t": "trap",
+           "b": true
+          },
+          {
+           "t": " (de l'anglais « piège »). Un circuit oscillant parallèle est à haute impédance à sa fréquence de résonance (cf. figure ci-dessous). Il agit alors comme un "
+          },
+          {
+           "t": "circuit bouchon",
+           "b": true
+          },
+          {
+           "t": " et empêche très largement le courant de circuler dans la partie du dipôle située plus à l'extérieur. Un même dipôle peut ainsi présenter des longueurs électriques différentes selon les bandes de fréquences."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1036",
+         "legende": [
+          {
+           "t": "Allure de l'impédance d'un circuit oscillant parallèle (circuit bouchon)"
+          }
+         ],
+         "description": "Impédance en fonction de la fréquence : une pointe étroite à la fréquence de résonance."
+        },
+        {
+         "type": "question",
+         "id": "AG109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un circuit oscillant parallèle dans chaque brin : des circuits bouchons."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Selon la fréquence, l'antenne travaille avec toute sa longueur ou avec sa partie centrale."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le plus connu des dipôles à traps est l'antenne "
+          },
+          {
+           "t": "W3DZZ",
+           "b": true
+          },
+          {
+           "t": ", qui porte l'indicatif de son inventeur. Elle couvre plusieurs bandes, dont 80 m et 40 m."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trois cas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La manière dont un trap agit sur le dipôle dépend de la position de la fréquence de travail par rapport à sa fréquence de résonance "
+          },
+          {
+           "m": "f_\\mathrm{res}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "À "
+           },
+           {
+            "m": "f=f_\\mathrm{res}"
+           },
+           {
+            "t": ", le circuit oscillant parallèle est à haute impédance et agit en circuit bouchon. La partie extérieure du dipôle se trouve ainsi très largement séparée de la partie intérieure."
+           }
+          ],
+          [
+           {
+            "t": "À "
+           },
+           {
+            "m": "f<f_\\mathrm{res}"
+           },
+           {
+            "t": ", l'effet inductif du trap prédomine. Il agit à la manière d'une bobine d'allongement et allonge électriquement le brin rayonnant."
+           }
+          ],
+          [
+           {
+            "t": "À "
+           },
+           {
+            "m": "f>f_\\mathrm{res}"
+           },
+           {
+            "t": ", l'effet capacitif du trap prédomine. Le brin rayonnant s'en trouve électriquement un peu raccourci."
+           }
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À la résonance du trap",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le cas de la résonance est d'abord particulièrement parlant. Lorsque le dipôle est exploité à la fréquence de résonance du trap (p. ex. 7,05 MHz sur la figure de la question), le circuit oscillant parallèle est à haute impédance. Il ne circule donc que peu de courant dans la partie extérieure du dipôle. Le dipôle se comporte approximativement comme s'il se terminait à l'emplacement du trap."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "7 MHz est proche de 7,05 MHz, la résonance des traps : ils bloquent le courant."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette relation peut être mise à profit pour concevoir un dipôle bibande. Pour la bande la plus haute en fréquence, c'est la distance entre les deux traps qui détermine pour l'essentiel la longueur utile du dipôle. À cette fréquence, les tronçons de fil extérieurs sont très largement séparés par l'effet de blocage des traps, comme s'ils n'étaient pas là, et le dipôle se comporte comme un dipôle plus court."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG116",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Entre les traps : une demi-onde pour 80 m, soit 40 m. Les traps sont accordés sur 80 m, vers 3,65 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Au-dessous de sa résonance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si le dipôle est en revanche exploité à une fréquence "
+          },
+          {
+           "t": "inférieure",
+           "b": true
+          },
+          {
+           "t": " à la fréquence de résonance du trap (p. ex. à 3,5 MHz), le circuit oscillant n'est plus à haute impédance. Son effet inductif prédomine. Le trap agit de ce fait à la manière d'une bobine d'allongement et allonge électriquement le dipôle. Le dipôle tout entier, tronçons de fil extérieurs compris, peut ainsi être utilisé pour une bande de fréquences plus basse."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-dessous de la résonance, l'effet de la bobine l'emporte."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Au-dessus de sa résonance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À une fréquence "
+          },
+          {
+           "t": "supérieure",
+           "b": true
+          },
+          {
+           "t": " à la fréquence de résonance, c'est en revanche l'effet capacitif du trap qui prédomine. Le trap agit alors en raccourcissant électriquement, et le dipôle peut même devenir résonant sur une autre bande, p. ex. à 14 MHz. Cet effet doit lui aussi être pris en compte lors du dimensionnement d'un dipôle à circuits bouchons."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-dessus de la résonance, l'effet du condensateur l'emporte."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trois bandes et plus",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plusieurs paires de traps permettent de construire des dipôles pour trois bandes ou plus. Les traps destinés aux fréquences les plus élevées sont alors placés le plus à l'intérieur, car c'est pour elles qu'est requise la plus courte longueur utile de dipôle."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le trap le plus intérieur est donc accordé sur la fréquence la plus haute prévue. La paire de traps immédiatement plus extérieure est accordée sur la fréquence immédiatement inférieure, et ainsi de suite. Plus la fréquence de travail est basse, plus les portions du dipôle qui deviennent actives sont grandes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les traps b, les plus proches du centre, bloquent la bande la plus haute : 10 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les traps a viennent ensuite : bande des 15 m, soit 21,2 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les traps ne sont pas employés uniquement dans les antennes dipôles. Sur les antennes directives comme les antennes Yagi, des circuits bouchons peuvent également être utilisés dans les différents éléments, afin de rendre l'antenne utilisable sur plusieurs bandes de fréquences."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Trap : un circuit oscillant parallèle, ou circuit bouchon."
+       }
+      ],
+      [
+       {
+        "t": "À sa résonance, il bloque le courant."
+       }
+      ],
+      [
+       {
+        "t": "Au-dessous, il allonge ; au-dessus, il raccourcit."
+       }
+      ],
+      [
+       {
+        "t": "Les traps de la bande la plus haute sont près du centre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "yagi_uda_2",
+     "titre": "Comment fonctionne une Yagi-Uda",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Nommer les éléments et expliquer la directivité."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Réflecteur, radiateur, directeur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne Yagi-Uda fonctionne ainsi : un signal est injecté dans un dipôle, parfois réalisé sous forme de dipôle replié. L'onde qui se propage à partir de cet élément, appelé "
+          },
+          {
+           "t": "radiateur",
+           "b": true
+          },
+          {
+           "t": ", rencontre aussi bien un "
+          },
+          {
+           "t": "réflecteur",
+           "b": true
+          },
+          {
+           "t": " un peu plus long qu'un "
+          },
+          {
+           "t": "directeur",
+           "b": true
+          },
+          {
+           "t": " un peu plus court (cf. figure ci-dessous). Beaucoup d'antennes Yagi-Uda ont aussi plusieurs directeurs. Le réflecteur et les directeurs se mettent alors à osciller eux-mêmes, et cela bien qu'ils n'aient aucune liaison électrique directe avec le radiateur."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1048",
+         "legende": [
+          {
+           "t": "Antenne Yagi-Uda avec réflecteur, radiateur et un seul directeur"
+          }
+         ],
+         "description": "Trois éléments parallèles : à gauche le réflecteur, le plus long ; au milieu le radiateur, un dipôle replié ; à droite le directeur. La flèche de rayonnement va vers le directeur."
+        },
+        {
+         "type": "question",
+         "id": "EG111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le plus long est le réflecteur, le plus court le directeur. L'élément alimenté est entre les deux."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le réflecteur et les directeurs sont aussi appelés "
+          },
+          {
+           "t": "éléments parasites",
+           "b": true
+          },
+          {
+           "t": ", car aucun câble d'antenne n'y est raccordé, mais ils absorbent et restituent néanmoins de l'énergie (de manière semblable aux organismes du règne animal et végétal qui soutirent leurs ressources à d'autres organismes)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Seul le radiateur est relié au câble. Les autres éléments sont parasites."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "D'où vient la directivité",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-1049",
+         "legende": [
+          {
+           "t": "Directivité d'une antenne Yagi-Uda"
+          }
+         ],
+         "description": "Une antenne Yagi-Uda sur un mât, avec un grand lobe vers l'avant et un petit lobe vers l'arrière."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La directivité naît du fait que le radiateur ainsi que les autres éléments présentent un déphasage temporel et spatial, c'est-à-dire que les crêtes et les creux des ondes n'apparaissent pas au même instant ni au même endroit. Par la superposition du rayonnement (déphasé) de tous les éléments naît une directivité, car dans certaines directions les ondes s'annulent (interférence destructive, là où une crête rencontre un creux) et dans d'autres directions les ondes se renforcent (interférence constructive, là où une crête rencontre une crête et un creux rencontre un creux)."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le diagramme de rayonnement, on voit cette directivité sous la forme d'un grand "
+          },
+          {
+           "t": "lobe principal",
+           "b": true
+          },
+          {
+           "t": ", comme représenté sur la figure ci-dessus. Le lobe principal se trouve dans la direction principale de rayonnement. C'est là que l'antenne envoie l'essentiel du signal, et qu'elle reçoit le mieux."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il peut toutefois y avoir aussi des lobes secondaires et en particulier un lobe arrière. Autrement dit, une antenne Yagi-Uda rayonne aussi dans une certaine mesure vers l'arrière, bien que cela soit en réalité indésirable. Les lobes arrière et les éventuels lobes secondaires sont cependant plus petits."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un grand lobe vers l'avant, un petit vers l'arrière : une antenne directive."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Réflecteur : plus long, derrière."
+       }
+      ],
+      [
+       {
+        "t": "Radiateur : le seul élément alimenté."
+       }
+      ],
+      [
+       {
+        "t": "Directeur : plus court, devant."
+       }
+      ],
+      [
+       {
+        "t": "Les ondes s'ajoutent vers l'avant et s'annulent ailleurs."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "yagi_uda_3",
+     "titre": "Yagi longues et Yagi croisées",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Prévoir l'effet du nombre d'éléments, obtenir une polarisation circulaire."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Plus d'éléments",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le réflecteur et les directeurs ont une incidence non seulement sur la directivité d'une antenne Yagi-Uda, mais aussi sur sa résistance d'alimentation. Le radiateur excite des courants dans les éléments parasites. Les champs électromagnétiques de ces derniers réagissent à leur tour sur le radiateur. Ce couplage mutuel dépend entre autres des écartements et des longueurs des différents éléments, et modifie de ce fait l'impédance d'alimentation de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les éléments parasites agissent en retour sur le radiateur, d'autant plus qu'ils sont proches."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le gain d'une antenne Yagi-Uda peut être augmenté en accroissant le nombre de directeurs et la longueur du support, appelé "
+          },
+          {
+           "t": "boom",
+           "b": true
+          },
+          {
+           "t": ". La puissance rayonnée est alors de plus en plus concentrée dans la direction de rayonnement principal. Comme l'antenne ne produit elle-même aucune énergie supplémentaire, un gain plus élevé dans la direction principale s'accompagne d'un "
+          },
+          {
+           "t": "angle d'ouverture",
+           "b": true
+          },
+          {
+           "t": " plus petit : le lobe principal est plus étroit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG222",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus de directeurs : plus de gain, donc un lobe plus étroit."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La Yagi croisée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une forme de construction particulière de l'antenne Yagi-Uda est la "
+          },
+          {
+           "t": "Yagi croisée",
+           "b": true
+          },
+          {
+           "t": ". Deux antennes Yagi-Uda y sont tournées de 90° l'une par rapport à l'autre autour de l'axe de rayonnement. L'une des deux antennes peut par exemple être polarisée horizontalement et l'autre verticalement. Si les deux antennes sont alimentées par des signaux de même amplitude et en phase, les deux composantes de champ se superposent en une onde à polarisation linéaire, dont le plan de polarisation se situe entre les deux antennes. Si les deux antennes Yagi-Uda sont en revanche alimentées par des signaux de même amplitude déphasés de 90° l'un par rapport à l'autre, il apparaît une onde à "
+          },
+          {
+           "t": "polarisation circulaire",
+           "b": true
+          },
+          {
+           "t": ". Un tel déphasage peut par exemple être produit par une ligne d'alimentation dimensionnée en conséquence. On peut aussi décaler les deux antennes d'un quart de longueur d'onde le long de l'axe de rayonnement. Une onde à polarisation circulaire tourne sur elle-même en avançant, un peu comme un tire-bouchon. La différence de trajet des ondes rayonnées engendre également un déphasage de 90°."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1103",
+         "legende": [
+          {
+           "t": "Yagi croisée à polarisation circulaire"
+          }
+         ],
+         "description": "Deux antennes Yagi-Uda sur le même support, l'une horizontale, l'autre verticale."
+        },
+        {
+         "type": "question",
+         "id": "AG126",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un quart d'onde de retard vaut 90° : la condition de la polarisation circulaire."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Plus d'éléments : plus de gain et un lobe plus étroit."
+       }
+      ],
+      [
+       {
+        "t": "Les écartements entre éléments changent l'impédance."
+       }
+      ],
+      [
+       {
+        "t": "Yagi croisée et retard de λ/4 : polarisation circulaire."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "parabolspiegel_1",
+     "titre": "La parabole",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Comprendre l'antenne des micro-ondes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les micro-ondes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "micro-ondes",
+           "b": true
+          },
+          {
+           "t": " n'ont rien à voir avec le préfixe d'unité « micro- » : les micro-ondes désignent des ondes électromagnétiques de fréquences comprises entre environ 1 GHz et environ 300 GHz. La longueur d'onde des micro-ondes va donc de 30 cm environ à 1 mm."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un miroir pour les ondes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À ces longueurs d'onde, la forme du réflecteur parabolique convient particulièrement bien. On exploite ici le fait qu'une surface métallique de forme parabolique (ou une grille à mailles suffisamment serrées) agit comme un miroir pour les ondes incidentes parallèles, mais les concentre, en raison de la courbure du miroir, en un point situé devant celui-ci, le "
+          },
+          {
+           "t": "foyer",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-850",
+         "legende": [
+          {
+           "t": "Fonctionnement d'un réflecteur parabolique"
+          }
+         ],
+         "description": "Des rayons parallèles se réfléchissent sur une surface courbe et se rejoignent sur une antenne placée devant elle, reliée à un poste."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On place au foyer une petite antenne, l'"
+          },
+          {
+           "t": "antenne d'excitation",
+           "b": true
+          },
+          {
+           "t": " (en anglais « feed »). À l'émission, elle éclaire le réflecteur. À la réception, elle recueille les ondes concentrées."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En mathématiques, on entend par "
+            },
+            {
+             "t": "parabole",
+             "b": true
+            },
+            {
+             "t": " une courbe, c'est-à-dire le graphe décrit par une équation du second degré (par exemple "
+            },
+            {
+             "m": "y = x^2"
+            },
+            {
+             "t": "). Un paraboloïde est la surface obtenue par rotation d'une telle parabole."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une antenne isotrope n'existe pas en pratique : elle ne sert qu'aux calculs."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Assez grande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ce n'est que dans le modèle idéalisé de l'optique géométrique (c'est-à-dire si l'onde électromagnétique se comportait comme un faisceau de rayons) qu'il y a concentration en exactement un point devant le miroir. En réalité, la focalisation n'est toutefois pas parfaite, car des effets de diffraction apparaissent en raison des propriétés ondulatoires. L'ampleur de cet écart par rapport au modèle idéal des rayons dépend de la taille de la parabole. Plus la parabole est grande par rapport à la longueur d'onde, meilleure est la directivité. Les réflecteurs paraboliques n'atteignent une directivité utile que si leur diamètre représente quelques longueurs d'onde ou plus, par exemple cinq."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-dessous de quelques longueurs d'onde, la parabole concentre mal."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Micro-ondes : environ 1 à 300 GHz."
+       }
+      ],
+      [
+       {
+        "t": "Le réflecteur concentre les ondes sur l'antenne d'excitation."
+       }
+      ],
+      [
+       {
+        "t": "Son diamètre : au moins cinq longueurs d'onde."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "parbolspiegel_2",
+     "titre": "L'antenne d'excitation",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Choisir l'antenne placée au foyer."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Cornet, hélice ou dipôle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au point situé devant le réflecteur parabolique où les ondes sont concentrées, on place ce que l'on appelle l'"
+          },
+          {
+           "t": "antenne d'excitation",
+           "b": true
+          },
+          {
+           "t": ". Les réflecteurs paraboliques servent avant tout aux micro-ondes. On choisit donc une antenne d'excitation adaptée à ce domaine. Outre les dipôles, il s'agit des "
+          },
+          {
+           "t": "antennes hélicoïdales",
+           "b": true
+          },
+          {
+           "t": ", qui produisent une polarisation circulaire, ainsi que des "
+          },
+          {
+           "t": "antennes cornet",
+           "b": true
+          },
+          {
+           "t": ", qui peuvent p. ex. être alimentées par un guide d'ondes."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1105",
+         "legende": [
+          {
+           "t": "Antenne cornet"
+          }
+         ],
+         "description": "Un tube de section rectangulaire, le guide d'ondes, qui s'élargit en forme de cornet."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les "
+            },
+            {
+             "t": "guides d'ondes",
+             "b": true
+            },
+            {
+             "t": " sont des tubes métalliques dans lesquels les micro-ondes sont guidées. En simplifiant, l'onde est réfléchie sur les parois métalliques extérieures et parvient ainsi, p. ex., dans un cornet d'où elle est rayonnée, ou depuis lequel les ondes incidentes sont reçues et guidées vers le guide d'ondes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG225",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le radiateur isotrope est théorique, et la ground-plane rayonne tout autour."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le réflecteur offset",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'antenne d'excitation se trouve devant le réflecteur, donc dans le faisceau de rayonnement. Elle masque une partie de l'onde rayonnée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "réflecteur offset",
+           "b": true
+          },
+          {
+           "t": " (aussi appelé antenne offset) évite ce défaut. L'antenne d'excitation y est placée en dehors du faisceau, le plus souvent en dessous. Le réflecteur est une portion de paraboloïde choisie en conséquence. Beaucoup d'antennes de télévision par satellite sont construites ainsi."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1104",
+         "legende": [
+          {
+           "t": "Réflecteur offset avec antenne d'excitation"
+          }
+         ],
+         "description": "Une portion de parabole renvoie les rayons parallèles vers une antenne placée plus bas, hors du faisceau."
+        },
+        {
+         "type": "question",
+         "id": "AG127",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Placée en dehors du faisceau, elle ne fait plus d'ombre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Au foyer : dipôle, hélice ou cornet."
+       }
+      ],
+      [
+       {
+        "t": "L'hélice produit une polarisation circulaire."
+       }
+      ],
+      [
+       {
+        "t": "Réflecteur offset : rien ne masque le faisceau."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennenformen_choix",
+     "titre": "Quelle antenne pour quelle bande ?",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Écarter les antennes qui ne conviennent pas aux ondes courtes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une question de taille",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aux fréquences plus élevées, par exemple dans le domaine UHF ou au-delà, on utilise aussi des cornets ou des antennes paraboliques. De même, on trouve des antennes patch sur les circuits imprimés des petits appareils. Toutes ces formes d'antennes sont inhabituelles pour le domaine des ondes courtes, car elles atteindraient des tailles peu maniables. Pour les ondes courtes, les antennes habituelles sont l'antenne long-fil, l'antenne Yagi-Uda, l'antenne dipôle, l'antenne Windom et l'antenne Delta-Loop."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Parabole, patch, fente et cornet sont des antennes de micro-ondes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, l'antenne "
+          },
+          {
+           "t": "à pot de blocage",
+           "b": true
+          },
+          {
+           "t": " est entourée à sa base d'un tube long d'un quart d'onde. Ce tube empêche le courant de redescendre sur le câble. Dans la bande des 80 m, il mesurerait vingt mètres. Une Yagi-Uda croisée ou une parabole seraient tout aussi peu maniables. Quant à la W3DZZ, c'est un dipôle à traps."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois antennes filaires, faciles à tendre même sur 80 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Ondes courtes : long-fil, Yagi-Uda, dipôle, Windom, Delta-Loop."
+       }
+      ],
+      [
+       {
+        "t": "Micro-ondes : parabole, cornet, patch."
+       }
+      ],
+      [
+       {
+        "t": "La taille d'une antenne suit la longueur d'onde."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "standortwahl",
+     "titre": "Où installer son antenne",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Limiter les perturbations dès l'installation."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Loin des câbles de la maison",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lors du choix de l'emplacement d'une antenne, il faut veiller à éviter les interactions avec les autres installations et appareils électriques de son propre logement et de ceux des voisins. De telles interactions peuvent aussi bien perturber sa propre réception radio que, en émission, le fonctionnement d'autres appareils."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une première règle est qu'une antenne devrait, autant que possible, être installée à l'extérieur, afin d'éviter au maximum un couplage entre l'antenne et les lignes électriques de la maison."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG223",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dehors, l'antenne est plus loin des câbles de la maison. Les harmoniques, elles, ne dépendent pas de son emplacement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le domaine des ondes courtes, il est recommandé d'éloigner autant que possible l'antenne perpendiculairement à la maison. On évite ainsi que l'antenne se trouve parallèle à des lignes électriques."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Perpendiculaire aux maisons, le fil s'éloigne vite des câbles et ne leur est pas parallèle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes directives devraient par principe être positionnées aussi haut et aussi loin que possible, car l'intensité de champ (même dans la direction principale de rayonnement) diminue avec la distance."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Haut et loin, mais en sécurité : jamais à proximité d'une ligne électrique aérienne. L'antenne ne doit pas pouvoir la toucher, même en tombant."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le champ diminue avec la distance."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une antenne d'émission se place à l'extérieur."
+       }
+      ],
+      [
+       {
+        "t": "Un fil se tend perpendiculairement à la maison."
+       }
+      ],
+      [
+       {
+        "t": "Une antenne directive se place haut et loin."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nvis",
+     "titre": "Rayonner vers le ciel (NVIS)",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Couvrir quelques centaines de kilomètres en ondes décamétriques."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une liaison par le haut",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En ondes décamétriques, l'"
+          },
+          {
+           "t": "ionosphère",
+           "b": true
+          },
+          {
+           "t": ", une couche de la haute atmosphère, renvoie les ondes vers le sol. D'habitude, on vise l'horizon pour aller loin. Mais entre la portée de l'onde de sol et le point où l'onde retombe, il reste une "
+          },
+          {
+           "t": "zone morte",
+           "b": true
+          },
+          {
+           "t": ", où personne ne vous entend."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la fréquence est assez basse, l'ionosphère renvoie même une onde envoyée à la verticale. L'onde retombe alors tout autour de l'émetteur, et la zone morte disparaît. La fréquence limite s'appelle la "
+          },
+          {
+           "t": "fréquence critique",
+           "b": true
+          },
+          {
+           "t": ". Elle change selon l'heure et l'activité du Soleil."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette méthode s'appelle "
+          },
+          {
+           "t": "NVIS",
+           "b": true
+          },
+          {
+           "t": ", de l'anglais « Near Vertical Incidence Skywave » : onde d'espace à incidence quasi verticale. Il faut une antenne décamétrique qui rayonne vers le haut."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG224",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'onde part à la verticale et retombe tout autour : plus de zone morte."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si l'on suspendait un dipôle horizontal plus haut, le retard à la réflexion et le déphasage qui l'accompagne conduiraient l'onde réfléchie à provoquer en partie une extinction en direction du zénith et procureraient en conséquence un gain dans une direction de rayonnement plus rasante, ce qui n'est justement pas souhaité en communication NVIS. Les antennes verticales sont tout aussi inadaptées, car elles auraient un angle de rayonnement rasant."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne qui convient",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En radiocommunication d'urgence en particulier, les liaisons NVIS présentent l'avantage de permettre de franchir des obstacles (p. ex. un relief montagneux). Les antennes appropriées sont les dipôles horizontaux, suspendus à une hauteur d'installation d'un quart de longueur d'onde au maximum. La surface de la Terre agit ainsi comme un réflecteur et procure un gain en direction du ciel, verticalement vers le haut (donc en direction du zénith)."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La NVIS permet d'établir des liaisons régionales sur quelques centaines de kilomètres, sans relais ni autre infrastructure. C'est ce qui la rend utile en situation d'urgence."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes NVIS sont donc typiquement des dipôles horizontaux, suspendus relativement bas au regard de la longueur d'onde utilisée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG125",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Près du sol, un fil horizontal rayonne surtout vers le haut."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "NVIS : rayonner presque à la verticale."
+       }
+      ],
+      [
+       {
+        "t": "La fréquence doit être inférieure à la fréquence critique."
+       }
+      ],
+      [
+       {
+        "t": "Un fil horizontal, à un quart d'onde de hauteur au plus."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

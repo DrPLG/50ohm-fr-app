@@ -33,10 +33,10 @@
     \draw[dashed] (lo.core west|-h4.center) coordinate(h3)
          to [short] (h3-|lo.core east);
 
-    \DARCmeasure{feed}{end}{0,1.1}{0}{\LARGE$\approx\frac{\lambda}{2}$}
-    \DARCmeasure[black][top]{tl2.top left}{tl2.top right}{0,0.5}{0}{\LARGE$0{,}05\,\lambda$}
+    \DARCmeasure{feed}{end}{0,1.1}{0}{$\approx\frac{\lambda}{2}$}
+    \DARCmeasure[black][top]{tl2.top left}{tl2.top right}{0,0.5}{0}{$\qty{0,05}\cdot\lambda$}
 
-    \draw (lu.south) node[anchor=north]{\LARGE{Choke}};
-    \draw (bar.north) node[anchor=south]{\LARGE{$\qty{50}{\ohm}$}};
-    \draw (l2.south) node[anchor=west]{\LARGE{$m$~=~${1}:{7}$}};
+    \draw (lu.south) node[anchor=north]{\small{MWS}};
+    \draw (bar.north) node[anchor=south]{\small{$\qty{50}{\ohm}$}};
+    \draw (l2.south) node[anchor=west]{\small{$m$~=~${1}:{7}$}};
 \end{circuitikz}

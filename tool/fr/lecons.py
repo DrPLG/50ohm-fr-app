@@ -18,6 +18,7 @@ Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 
 from lecons_alimentations import LECONS as ALIMENTATIONS
 from lecons_amplis import LECONS as AMPLIS
+from lecons_antennes import LECONS as ANTENNES
 from lecons_composants import LECONS as COMPOSANTS
 from lecons_emetteurs import LECONS as EMETTEURS
 from lecons_filtres import LECONS as FILTRES
@@ -179,6 +180,22 @@ CHAPITRES = [
                    'unerwuenschte_aussendungen_3',
                    'unerwuenschte_aussendungen_3b',
                    'parasitaere_schwingungen'],
+    },
+    {
+        'titre': 'Antennes',
+        'icone': 'settings_input_antenna',
+        'lecons': ['antennen', 'dipol', 'rundstrahler',
+                   'endgespeiste_antennen', 'yagi_uda_1',
+                   'verkuerzungsfaktor_1', 'verkuerzungsfaktor_2',
+                   'strom_spannung_speisung_1', 'strom_spannung_speisung_2',
+                   'fusspunktimpedanz_1', 'fusspunktimpedanz_2',
+                   'antennenformen_2', 'antennenformen_extremite',
+                   'antennenformen_cadres', 'antennenformen_diagrammes',
+                   'antenne_laenge_resonanz',
+                   'elektrische_verlaengerung_verkuerzung', 'traps',
+                   'yagi_uda_2', 'yagi_uda_3', 'parabolspiegel_1',
+                   'parbolspiegel_2', 'antennenformen_choix', 'standortwahl',
+                   'nvis'],
     },
 ]
 
@@ -1887,3 +1904,4 @@ LECONS.update(AMPLIS)
 LECONS.update(MODULATIONS)
 LECONS.update(RECEPTEURS)
 LECONS.update(EMETTEURS)
+LECONS.update(ANTENNES)

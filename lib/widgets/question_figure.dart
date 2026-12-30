@@ -10,6 +10,13 @@ bool figureNeedsTrueColours(String id) =>
     id.startsWith('T2-') || _colourFigures.contains(id);
 
 const _colourFigures = {
+  'cours-787',
+  'cours-1045',
+  'cours-1046',
+  'cours-1047',
+  'cours-1134',
+  'cours-1137',
+  'cours-1138',
   'cours-665',
   'cours-666',
   'cours-667',
@@ -56,6 +63,9 @@ const _colourFigures = {
   'cours-1041',
   'cours-1081',
 };
+
+/// Simples symboles : affichés en petit, sinon ils occupent tout l'écran.
+const _symbolFigures = {'NG101_q', 'NG102_q', 'cours-544'};
 
 const _invert = ColorFilter.matrix(<double>[
   -1, 0, 0, 0, 255, //
@@ -107,7 +117,11 @@ class _QuestionFigureState extends State<QuestionFigure> {
           constraints.hasBoundedWidth ? constraints.maxWidth : screen * 0.8;
       final natural = widget.naturalWidth;
       final scrolls = natural != null && available / natural < 0.6;
-      final width = scrolls ? natural * 0.8 : min(available, 500.0);
+      final width = _symbolFigures.contains(id)
+          ? min(available, 500.0) * 0.35
+          : scrolls
+              ? natural * 0.8
+              : min(available, 500.0);
       Widget image = _pngFigures.contains(id)
           ? Image.asset('assets/svgs/$id.png', width: width)
           : SvgPicture.asset('assets/svgs/$id.svg', width: width);

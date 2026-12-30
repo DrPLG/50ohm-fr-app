@@ -69,6 +69,12 @@ def texte(k,s):
     for a,b in MOTS: s=s.replace(a,b)
     s=re.sub(r'^Calcule ','Calculez ',s); s=re.sub(r'  +',' ',s).strip()
     s=re.sub(r' ?\.\.\.(?=$| )','…',s)
+    # « λ/2 » en une seule formule, sans blanc ni coupure ; angles sans espace.
+    s=re.sub(r'(?<![\d/])(\d/\d)\$ \\lambda\$',r'$\1\\,\\lambda$',s)
+    s=re.sub(r'(?<![\d/])(\d/\d)[ -]\$\\lambda\$',r'$\1\\,\\lambda$',s)
+    s=re.sub(r'\$\\lambda\$/(\d+)',r'$\\lambda/\1$',s)
+    s=re.sub(r'(?<=\d)[ \u00a0]°(?!C)','°',s)
+    s=s.replace(' et *pas* en ',' et <u>pas</u> en ')
     return insecables(unites(s))
 
 FAM={}; EPR={'R':'Réglementation','T':'Technique'}
