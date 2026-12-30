@@ -12,7 +12,7 @@ questions n'ont pas encore été relues. Application non officielle, qui n'est
 
 - 1 884 questions : 600 françaises et 1 284 traduites du catalogue allemand.
 - Examen blanc au format de l'ANFR.
-- Cours intégré : trois cent quarante leçons en vingt-quatre chapitres (électricité de base, groupements de résistances, courant alternatif et ondes, condensateurs, bobines et transformateurs, diodes et transistors, alimentations, filtres et circuits oscillants, oscillateurs, décibels et amplificateurs, modulations, récepteurs, émetteurs, antennes, rayonnement et puissance, lignes et ROS, propagation, perturbations, sécurité, mesures, numérique). Installez cette version
+- Cours intégré : trois cent quarante leçons en vingt-quatre chapitres (électricité de base, groupements de résistances, courant alternatif et ondes, condensateurs, bobines et transformateurs, diodes et transistors, alimentations, filtres et circuits oscillants, oscillateurs, décibels et amplificateurs, modulations, récepteurs, émetteurs, antennes, rayonnement et puissance, lignes et ROS, propagation, perturbations, sécurité, mesures, numérique, réglementation, indicatifs, bandes et puissances, trafic). Installez cette version
   par-dessus la précédente pour garder votre progression.
 
 [Signaler une erreur](https://github.com/DrPLG/50ohm-fr-app/issues) avec le numéro de la question, par exemple
