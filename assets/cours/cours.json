@@ -44646,6 +44646,2924 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Émetteurs",
+   "icone": "wifi_tethering",
+   "lecons": [
+    {
+     "id": "aufbau_sender",
+     "titre": "Les étages d'un émetteur",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Suivre le signal du microphone à l'antenne."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un émetteur AM",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-735",
+         "legende": [
+          {
+           "t": "Schéma-bloc d'un émetteur simple"
+          }
+         ],
+         "description": "De gauche à droite : 1 microphone, 2 amplificateur, 3 mélangeur relié à 4 oscillateur, 5 filtre passe-bande, 6 amplificateur, 7 filtre passe-bas, 8 antenne."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessus montre à partir de quels composants on peut construire un émetteur AM. Certains blocs nous sont déjà connus du récepteur, d'autres sont nouveaux :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Microphone : le microphone convertit les ondes sonores de la parole en oscillations électriques basse fréquence. On peut aussi, à la place, utiliser le signal basse fréquence issu de la sortie audio d'un ordinateur, par exemple pour les procédés de transmission numériques."
+           }
+          ],
+          [
+           {
+            "t": "Amplificateur basse fréquence : le signal provenant du microphone ou de l'ordinateur est d'abord amplifié."
+           }
+          ],
+          [
+           {
+            "t": "Mélangeur : le mélangeur combine la porteuse haute fréquence produite par l'oscillateur (4) avec l'oscillation basse fréquence provenant du microphone ou de l'ordinateur. Il en résulte que la porteuse haute fréquence est modulée en amplitude par le signal vocal ou le signal de données."
+           }
+          ],
+          [
+           {
+            "t": "Oscillateur : l'oscillateur produit l'oscillation haute fréquence à la fréquence sur laquelle on souhaite émettre, par exemple 29,5 MHz."
+           }
+          ],
+          [
+           {
+            "t": "Filtre passe-bande : comme le mélangeur, de par son principe de fonctionnement, produit non seulement les fréquences souhaitées mais aussi d'autres fréquences indésirables, celles-ci doivent être bloquées par un filtre de bande."
+           }
+          ],
+          [
+           {
+            "t": "Amplificateur haute fréquence : le signal haute fréquence est maintenant amplifié afin d'atteindre la puissance d'émission souhaitée."
+           }
+          ],
+          [
+           {
+            "t": "Filtre passe-bas : comme l'amplification peut elle aussi produire des fréquences indésirables, un nouveau filtrage est nécessaire."
+           }
+          ],
+          [
+           {
+            "t": "Antenne : le signal haute fréquence est enfin transmis à l'antenne, qui le rayonne sous forme d'onde radio."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lorsqu'un mélangeur combine deux signaux, cela correspond mathématiquement à une multiplication des deux signaux. C'est pourquoi on retrouve le signe de multiplication dans le symbole de bloc du mélangeur. Une leçon lui est consacrée dans le chapitre « Modulations »."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Reconnaître l'émetteur",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "NF401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal va du microphone à l'antenne : c'est un émetteur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF403",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La BF est d'abord amplifiée, puis mélangée à l'oscillateur. On filtre, on amplifie en HF, on filtre encore."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la question suivante, il est important de se rappeler qu'un émetteur a besoin d'un oscillateur et d'un mélangeur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Seule cette réponse contient l'oscillateur et le mélangeur. Un démodulateur appartient à un récepteur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'émetteur de télégraphie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un émetteur de télégraphie est encore plus simple. Il n'a ni microphone ni modulateur : on coupe et on rétablit la porteuse avec un "
+          },
+          {
+           "t": "manipulateur",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voici ses étages :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "L'"
+           },
+           {
+            "t": "oscillateur",
+            "b": true
+           },
+           {
+            "t": " fixe la fréquence."
+           }
+          ],
+          [
+           {
+            "t": "Le "
+           },
+           {
+            "t": "séparateur",
+            "b": true
+           },
+           {
+            "t": ", ou étage tampon, isole l'oscillateur du reste du montage. Sans lui, chaque appui sur le manipulateur changerait la charge de l'oscillateur, et sa fréquence glisserait."
+           }
+          ],
+          [
+           {
+            "t": "L'étage d'"
+           },
+           {
+            "t": "excitation",
+            "b": true
+           },
+           {
+            "t": " fournit assez de puissance pour commander l'amplificateur final."
+           }
+          ],
+          [
+           {
+            "t": "L'"
+           },
+           {
+            "t": "amplificateur HF",
+            "b": true
+           },
+           {
+            "t": " donne la puissance d'émission."
+           }
+          ],
+          [
+           {
+            "t": "Le "
+           },
+           {
+            "t": "filtre en pi",
+            "b": true
+           },
+           {
+            "t": " réduit les harmoniques et adapte l'impédance de l'amplificateur à celle de la ligne d'antenne."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-011"
+        },
+        {
+         "type": "question",
+         "id": "T9-013"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Micro, ampli BF, mélangeur et oscillateur, filtre, ampli HF, filtre, antenne."
+       }
+      ],
+      [
+       {
+        "t": "Le séparateur protège l'oscillateur des variations de charge."
+       }
+      ],
+      [
+       {
+        "t": "Le filtre en pi réduit les harmoniques et adapte l'impédance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "trxmodulation",
+     "titre": "Choisir le mode",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Choisir la bonne modulation et la bonne bande latérale."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le bouton « Mode »",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Beaucoup de postes disposent d'un commutateur pour choisir le type de modulation à utiliser. Il est le plus souvent étiqueté « Mode » et permet par exemple de choisir entre CW, AM, FM et SSB. Les postes qui ne prennent en charge qu'un seul type de modulation n'ont naturellement pas de tel commutateur."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Types de modulation fréquemment utilisés",
+         "entete": [
+          [
+           {
+            "t": "Abréviation"
+           }
+          ],
+          [
+           {
+            "t": "Mode"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "CW"
+            }
+           ],
+           [
+            {
+             "t": "Télégraphie"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "AM"
+            }
+           ],
+           [
+            {
+             "t": "Modulation d'amplitude"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "FM"
+            }
+           ],
+           [
+            {
+             "t": "Modulation de fréquence"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "LSB"
+            }
+           ],
+           [
+            {
+             "t": "SSB bande latérale inférieure"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "USB"
+            }
+           ],
+           [
+            {
+             "t": "SSB bande latérale supérieure"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ne confondez pas les types de modulation avec les procédés de transmission numériques, comme RTTY, PSK31 ou FT8."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les autres réponses citent des procédés numériques ou la télévision à balayage lent (SSTV)."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "LSB ou USB ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En SSB, il faut veiller à choisir la bonne bande latérale (LSB ou USB). Chez les radioamateurs, à quelques exceptions près, on utilise la bande latérale inférieure en dessous de 10 MHz et la bande latérale supérieure à partir de 10 MHz. C'est aussi ce que recommande le plan de bande IARU."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour les procédés de transmission numériques, on utilise toujours la bande latérale supérieure, même en dessous de 10 MHz !"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "USB : upper sideband, bande latérale supérieure."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "LSB : lower sideband, bande latérale inférieure."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "USB : upper sideband, bande latérale supérieure."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une voix incompréhensible",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on choisit la mauvaise bande latérale en SSB, la parole est totalement incompréhensible. En SSB, il est également important de régler la fréquence de réception très finement avec le bouton VFO. De petits écarts par rapport à la fréquence correcte suffisent déjà à rendre la parole incompréhensible."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si le "
+            },
+            {
+             "t": "mauvais choix de bande latérale",
+             "b": true
+            },
+            {
+             "t": " en SSB rend la parole incompréhensible, c'est parce que les deux bandes latérales sont en miroir. Alors que dans la bande latérale supérieure, les fréquences vocales graves se trouvent plus bas et les aiguës plus haut, c'est exactement l'inverse dans la bande latérale inférieure. Si l'on reçoit donc avec la mauvaise bande latérale, les sons normalement graves sont restitués comme des aigus et les sons normalement aigus comme des graves."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En AM ou en FM, en revanche, de légers écarts de fréquence passent pratiquement inaperçus, car le récepteur peut s'appuyer sur la porteuse pour la démodulation, c'est-à-dire la reconstruction du signal vocal. En SSB, il n'y a pas de porteuse : il faut donc viser la fréquence aussi précisément que possible pour que la voix sonne juste."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Mauvaise bande latérale ou fréquence décalée : ce sont les deux causes habituelles."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "LSB au-dessous de 10 MHz, USB à partir de 10 MHz."
+       }
+      ],
+      [
+       {
+        "t": "Modes numériques : toujours USB."
+       }
+      ],
+      [
+       {
+        "t": "Voix incompréhensible : vérifier la bande latérale, puis affiner avec le VFO."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "vox",
+     "titre": "L'émission déclenchée par la voix (VOX)",
+     "niveau": "N",
+     "duree": 3,
+     "objectif": [
+      {
+       "t": "Savoir ce que fait le VOX."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Émettre sans les mains",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Normalement, on utilise la touche PTT pour faire passer un émetteur-récepteur en émission. Sur de nombreux émetteurs-récepteurs, il est toutefois aussi possible de déclencher automatiquement l'émission simplement en parlant. Cette fonction s'appelle "
+          },
+          {
+           "t": "voice-operated exchange",
+           "b": true
+          },
+          {
+           "t": ", en abrégé "
+          },
+          {
+           "t": "VOX",
+           "b": true
+          },
+          {
+           "t": ". Dès que l'on parle, l'émetteur-récepteur passe en émission. Quand on cesse de parler, l'émission s'arrête après un court délai."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le VOX réagit à tous les bruits : une toux, une porte, le son du haut-parleur. Coupez-le quand vous ne vous en servez pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "VOX : voice-operated exchange. Le PTT est la touche d'émission."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec le VOX, un simple bruit suffit à déclencher l'émission."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "PTT : la touche d'émission."
+       }
+      ],
+      [
+       {
+        "t": "VOX : la voix déclenche l'émission."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "alc",
+     "titre": "L'ALC, gardien de l'étage final",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Comprendre et lire l'indicateur d'ALC."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Limiter le niveau",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'"
+          },
+          {
+           "t": "Automatic-Level-Control (ALC)",
+           "b": true
+          },
+          {
+           "t": " (régulation automatique de niveau) régule l'excitation de l'étage final d'émission du poste et réduit, en cas de saturation de celui-ci, l'amplitude du signal dans la chaîne d'émission. L'ALC ne doit pas être confondue avec l'AGC (Automatic-Gain-Control), qui se trouve dans la chaîne de réception (voir figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-914",
+         "legende": [
+          {
+           "t": "Automatic-Level-Control dans un émetteur"
+          }
+         ],
+         "description": "Ampli BF, modulateur équilibré, filtre, mélangeur, filtre, étage pilote, étage final PA, filtre, antenne. L'ALC, en couleur, relie la sortie du PA à l'étage pilote."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ALC mesure la puissance de sortie de l'étage final d'émission et la compare à une valeur maximale prédéfinie. En cas de dépassement de cette valeur limite, l'ALC délivre une tension de régulation correspondante à l'étage amplificateur HF situé en amont dans la chaîne d'émission et réduit ainsi l'amplitude du signal d'émission."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Lire l'écran",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tant que l'indicateur d'ALC ne réagit pas, on peut considérer que la régulation n'intervient pas et que l'émetteur n'est pas saturé par un signal BF trop fort. Dès que l'indicateur d'ALC réagit, on peut considérer que la régulation devient, au moins partiellement, active."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les émissions en SSB, une légère intervention de l'ALC est tout à fait souhaitable, car elle compense les variations de volume de la voix et assure une utilisation optimale de la puissance d'émission disponible. Beaucoup d'émetteurs-récepteurs possèdent un indicateur d'ALC correspondant, sur lequel on peut le plus souvent voir jusqu'à quel degré l'ALC peut réagir (zone verte) et à partir de quelle zone se produit une excitation trop forte, que l'ALC ne peut plus compenser sans distorsion (zone rouge)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-915",
+         "legende": [
+          {
+           "t": "ALC sur l'afficheur d'un poste radio"
+          }
+         ],
+         "description": "Écran d'un poste en émission sur 144,315 MHz : barre de puissance, et barre ALC à moitié remplie, au-dessus d'une zone verte puis rouge."
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En pratique, on peut trouver le point optimal, où l'ALC n'intervient tout juste pas encore, en augmentant lentement le niveau BF jusqu'au point où l'ALC réagit. On réduit ensuite un peu le niveau BF, de sorte que l'ALC ne réagisse tout juste plus et que l'indicateur de puissance d'émission affiche encore la puissance de sortie souhaitée (éventuellement un peu moins)."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'autre barre de l'écran, graduée jusqu'à 20, montre la puissance d'émission. C'est le "
+          },
+          {
+           "t": "power-mètre",
+           "b": true
+          },
+          {
+           "t": ", ou wattmètre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En émission, l'échelle P indique la puissance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'ALC agit à l'émission, avant l'étage final. C'est l'AGC qui agit à la réception."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "ALC : à l'émission, elle réduit un signal trop fort."
+       }
+      ],
+      [
+       {
+        "t": "AGC : à la réception."
+       }
+      ],
+      [
+       {
+        "t": "En BLU, une légère action de l'ALC est normale."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "digimod_uebersteuerung",
+     "titre": "Régler le niveau en numérique",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Éviter la saturation avec FT8, PSK31 et les autres."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un son trop fort",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Chacun a certainement déjà entendu un amplificateur saturé ou un enregistrement sonore saturé. Si, lors de l'enregistrement ou de la lecture, le volume est trop poussé, des distorsions peuvent apparaître."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si, par exemple, un signal audio trop fort est appliqué à l'entrée d'un émetteur, des harmoniques peuvent naître et être rayonnées. La figure ci-dessous montre un signal FT8 ainsi saturé dans le diagramme en chute d'eau : à gauche, en jaune, le signal souhaité, et à sa droite les harmoniques indésirables."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-720",
+         "legende": [
+          {
+           "t": "Un signal FT8 saturé, tout à gauche le signal souhaité, à sa droite les harmoniques indésirables"
+          }
+         ],
+         "description": "Chute d'eau : une trace jaune à gauche et neuf copies bleues, de plus en plus larges, vers la droite."
+        },
+        {
+         "type": "figure",
+         "id": "photo-328",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Un signal FT8 saturé dans la chute d'eau du logiciel WSJT-X"
+          }
+         ],
+         "description": "Fenêtre de WSJT-X, de 200 à 3000 Hz : la même émission apparaît plusieurs fois, à intervalles réguliers."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des distorsions par saturation peuvent aussi se produire dans l'amplificateur d'émission. Pour l'empêcher, beaucoup de postes radio disposent d'une régulation automatique de niveau (ALC). Elle peut intervenir en réduisant le gain."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Surveiller l'ALC",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les émissions avec des procédés de transmission numériques à amplitude constante comme par exemple FT8, WSPR ou RTTY, la réaction de l'ALC est souvent l'indice que le signal audio provenant du PC est trop fort et qu'il y a saturation. Cela peut conduire à du "
+          },
+          {
+           "t": "splatter",
+           "b": true
+          },
+          {
+           "t": " indésirable sur la bande. C'est pourquoi le signal audio devrait toujours être soigneusement contrôlé avec ces procédés de transmission. Une réduction du niveau par l'ALC serait en soi d'abord sans gravité, puisque dans ces procédés l'information réside dans le déplacement de fréquence. Le déclenchement de l'ALC est néanmoins un indice fort que le signal BF est déjà saturé."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le manuel du logiciel WSJT-X donne à ce sujet une bonne recommandation : dans un premier temps, on passe l'émetteur-récepteur en émission en appuyant sur la touche TUNE, afin de produire une tonalité régulière. Cette tonalité peut être vérifiée à l'oreille avec la fonction Monitor de l'appareil, ou contrôlée visuellement dans la chute d'eau du poste. Aucune distorsion, aucun clic ni autre perturbation ne devrait alors apparaître. On abaisse ensuite lentement le réglage PWR depuis son maximum jusqu'à ce que la sortie HF de l'émetteur diminue légèrement — cela est généralement considéré comme un bon niveau pour l'excitation audio. L'indicateur d'ALC ainsi que la puissance de sortie de l'émetteur-récepteur peuvent également aider à trouver le niveau de signal BF optimal."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Quand l'amplitude porte l'information",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec les procédés de transmission numériques à amplitude variable (par exemple PSK31, QPSK, 16-QAM), l'ALC peut cependant conduire à de nouveaux problèmes. Selon le volume ou la fréquence, le signal pourrait déclencher l'ALC à des instants différents et avec une intensité différente, et ainsi modifier de manière indésirable l'amplitude au fil du temps. Autrement dit, notre signal utile se retrouve en plus modulé en amplitude. Il en résulte des composantes de fréquence supplémentaires, qui sont rayonnées comme émissions parasites. D'une part, d'autres radioamateurs ou services radio sur des fréquences voisines peuvent en être perturbés. D'autre part, le décodage chez le correspondant est rendu plus difficile."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La survenue de problèmes dus à l'ALC et leur ampleur dépendent de nombreux facteurs. Outre le procédé de transmission utilisé, la réalisation concrète de l'ALC dans l'émetteur-récepteur, par exemple en ce qui concerne les temps de réaction et de maintien, joue aussi un rôle. L'affichage de l'ALC diffère également d'un appareil à l'autre. Un coup d'œil dans le manuel peut renseigner sur le moment où la régulation de niveau intervient et sur la façon dont cela est affiché. On peut cependant dire de manière générale : si l'ALC n'intervient pas, elle ne crée pas non plus de problèmes."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À retenir : avec les procédés de transmission numériques par signal BF, il faut veiller à maintenir le niveau BF suffisamment bas pour qu'aucune saturation ne se produise et que la régulation automatique de niveau n'intervienne pas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si l'ALC ne bouge pas, elle ne déforme rien."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal s'élargit et déborde sur les fréquences voisines."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La cause est un niveau BF trop fort : c'est lui qu'il faut baisser."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Numérique : l'ALC ne doit pas intervenir."
+       }
+      ],
+      [
+       {
+        "t": "Si elle intervient, baisser le niveau BF."
+       }
+      ],
+      [
+       {
+        "t": "Trop fort, le signal gêne les fréquences voisines."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "transverter_1",
+     "titre": "Convertisseurs et transverters",
+     "niveau": "E",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Utiliser un poste sur une bande qu'il ne couvre pas."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Changer de bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les "
+          },
+          {
+           "t": "convertisseurs",
+           "b": true
+          },
+          {
+           "t": " et les "
+          },
+          {
+           "t": "transverters",
+           "b": true
+          },
+          {
+           "t": " sont employés par les radioamateurs pour donner accès, avec des appareils radio existants, à des gammes de fréquences supplémentaires que ces appareils ne couvrent pas à l'origine. Un "
+          },
+          {
+           "t": "convertisseur",
+           "b": true
+          },
+          {
+           "t": " ne transpose le signal que dans une seule direction, soit sur le trajet d'émission, soit sur le trajet de réception. Un "
+          },
+          {
+           "t": "transverter",
+           "b": true
+          },
+          {
+           "t": ", en revanche, dispose d'une commutation émission/réception interne et assure la transposition de fréquence aussi bien à l'émission qu'à la réception. La transposition de fréquence dans les convertisseurs et les transverters s'effectue toujours par mélange dans un ou plusieurs mélangeurs."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par exemple, avec un transverter approprié et un émetteur-récepteur décamétrique existant, on peut aussi trafiquer dans les gammes VHF/UHF/SHF. On transposerait par exemple la bande des 10 m de l'émetteur-récepteur décamétrique, au moyen d'un transverter, vers la bande des 2 m, des 70 cm ou des 23 cm, dans les deux directions."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le sens s'inverse entre la réception et l'émission. La modulation, elle, ne change pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un oscillateur et un mélangeur : c'est toujours un mélange."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le convertisseur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Considérons dans un premier temps le schéma synoptique d'un convertisseur sur la figure ci-dessous. Un tel convertisseur pourrait par exemple être utilisé pour transposer un signal issu d'un appareil VHF à destination du satellite radioamateur QO-100, qui nécessite une fréquence d'entrée dans la bande des 2,4 GHz. Un transverter n'est ici pas forcément nécessaire, car la réception s'effectue via une clé SDR et un LNB."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le schéma synoptique fait apparaître qu'une plage de fréquences d'entrée définie est transposée vers une autre plage de fréquences de sortie à l'aide d'au moins un mélangeur. Aucune commutation émission/réception n'est prévue. Un convertisseur ne peut donc transposer un signal que dans une seule direction, soit sur le trajet de réception (RX), soit sur le trajet d'émission (TX). Les convertisseurs destinés à l'émission comportent souvent une commande PTT, qui active les étages amplificateurs du convertisseur en cas d'émission."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La bande de fréquences vers laquelle un convertisseur transpose le signal peut se déterminer par calcul à partir de la fréquence d'oscillateur appliquée au mélangeur ainsi que de la fréquence d'entrée ou de sortie. Dans l'exemple concret, la fréquence cible résulte du produit de mélange de 144 MHz + 2,256 GHz = 2,4 GHz, le produit souhaité étant ensuite sélectionné par des filtres appropriés."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-651",
+         "legende": [
+          {
+           "t": "Circuit convertisseur, par ex. pour QO-100"
+          }
+         ],
+         "description": "Entrée 144 MHz, filtre, mélangeur, filtre, sortie 2,4 GHz. Un TCXO de 10 MHz et une PLL fournissent 2,256 GHz au mélangeur."
+        },
+        {
+         "type": "question",
+         "id": "EF504",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "144 MHz + 2,256 GHz = 2,4 GHz, soit 13 cm. Un seul sens : c'est un convertisseur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le transverter",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le circuit d'un transverter se distingue bien de celui d'un convertisseur. Les deux figures ci-dessous montrent le schéma synoptique d'un transverter qui permet de trafiquer sur la bande des 2 m avec un émetteur-récepteur décamétrique 10 m. On utilise pour cela une commutation émission/réception ainsi que deux mélangeurs et deux trajets de signal séparés — un pour la réception (RX) et un pour l'émission (TX)."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En émission, la branche TX transpose le signal de sortie de l'émetteur-récepteur vers la bande de fréquences supérieure souhaitée, tandis qu'en réception, la branche RX abaisse par mélange le signal provenant de l'antenne vers la bande de fréquences adaptée à l'émetteur-récepteur. Les bandes de fréquences entre lesquelles le transverter travaille peuvent se déterminer par calcul, en connaissant la fréquence de l'oscillateur appliquée aux mélangeurs ainsi que les fréquences d'entrée et de sortie respectives. Ces relations sont représentées sur les figures."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'oscillateur stabilisé par quartz ("
+          },
+          {
+           "t": "G",
+           "i": true
+          },
+          {
+           "t": ") produit une fréquence de 38,666 MHz, qui est portée à 116 MHz à l'aide d'un multiplicateur de fréquence 1:3. En réception, comme représenté sur la figure ci-dessous, le signal d'entrée de la plage 144 à 146 MHz est abaissé par mélange vers la plage 28 à 30 MHz. En émission, comme montré sur la figure ci-dessous, le signal de sortie de l'appareil radio, dans la plage 28 à 30 MHz, est élevé par mélange vers la plage 144 à 146 MHz. Comme d'habitude, des filtres appropriés sont employés dans les deux trajets de signal pour sélectionner les produits de mélange souhaités ; ils ne sont pas représentés ici par souci de lisibilité."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "28 MHz + 3 × 38,666 MHz = 144 MHz. Il y a deux trajets, RX et TX : c'est un transverter."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-842",
+         "legende": [
+          {
+           "t": "Transverter sur le trajet RX"
+          }
+         ],
+         "description": "Commutateurs sur RX : antenne, ampli HF, mélangeur, poste 28-30 MHz. 144 − 116 = 28 MHz et 146 − 116 = 30 MHz."
+        },
+        {
+         "type": "figure",
+         "id": "cours-843",
+         "legende": [
+          {
+           "t": "Transverter sur le trajet TX"
+          }
+         ],
+         "description": "Commutateurs sur TX : poste 28-30 MHz, mélangeur, étage pilote, PA, antenne. 28 + 116 = 144 MHz et 30 + 116 = 146 MHz."
+        }
+       ]
+      },
+      {
+       "titre": "La stabilité de l'oscillateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les transverters et convertisseurs conçus pour des fréquences d'entrée ou de sortie élevées (dans le domaine des GHz) doivent disposer d'un oscillateur très stable. À cause de la multiplication de fréquence interne, les erreurs de la fréquence d'oscillateur conduisent, du fait des fréquences de sortie élevées, à des écarts inacceptables sur la fréquence cible pour les modes à bande étroite ou la SSB. Un écart de la fréquence d'oscillateur est en effet multiplié lui aussi par la multiplication de celle-ci. On utilise souvent un TCXO ou un OCXO, qui peut en outre être synchronisé par une source de référence externe (par exemple GPS), afin de stabiliser au mieux la fréquence de l'oscillateur et de maintenir faibles les écarts sur la fréquence cible."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Convertisseur : un seul sens."
+       }
+      ],
+      [
+       {
+        "t": "Transverter : dans les deux sens, à l'émission et à la réception."
+       }
+      ],
+      [
+       {
+        "t": "Le changement de bande se fait par mélange."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "transverter_2",
+     "titre": "Calculer un convertisseur",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Trouver la fréquence de l'oscillateur et du quartz."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des bandes de largeurs différentes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour passer d'une bande à une autre, comme sur la figure ci-dessous, il faut un oscillateur, un mélangeur et un filtre de bande."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "5,3 MHz + 9 MHz = 14,3 MHz. Le filtre retire l'autre produit du mélange, 3,7 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un problème se pose alors, que nous voulons maintenant approfondir : les bandes radioamateur ont des largeurs différentes. Ainsi, la bande des 70 cm, de 430 à 440 MHz, avec une largeur de 10 MHz, est nettement plus large que la bande des 10 m, de 28 à 29,7 MHz, avec une largeur de 1,7 MHz. Il en résulte qu'un convertisseur transposant la plage de fréquences de 430 à 440 MHz sur la plage de 28 à 30 MHz ne peut pas couvrir la totalité de la largeur de bande des 70 cm."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-651",
+         "legende": [
+          {
+           "t": "Convertisseur élévateur pour QO-100"
+          }
+         ],
+         "description": "Entrée 144 MHz, filtre, mélangeur, filtre, sortie 2,4 GHz. Un TCXO de 10 MHz et une PLL fournissent 2,256 GHz au mélangeur."
+        }
+       ]
+      },
+      {
+       "titre": "Deux quartz pour deux sous-bandes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est pourquoi un convertisseur doit le cas échéant être commutable, comme le montre la figure ci-dessous, afin de pouvoir transposer de plus grandes plages de fréquences. Si l'on veut par exemple transposer une plage de 436 à 440 MHz, soit 4 MHz de largeur de bande, sur une plage de 28 à 30 MHz de 2 MHz (en supposant que la fréquence de l'oscillateur se situe en dessous du signal utile), il faut deux plages de fréquences commutables : la première de 436 à 438 MHz et la seconde de 438 à 440 MHz."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-85",
+         "legende": [
+          {
+           "t": "Convertisseur avec commutation de la fréquence de l'oscillateur"
+          }
+         ],
+         "description": "Antenne, filtre 436-440 MHz, ampli HF, mélangeur, filtre 28-30 MHz. L'oscillateur, avec deux quartz au choix, passe par un multiplicateur par neuf."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lorsque la fréquence de l'oscillateur se situe en dessous du signal utile, la position de la bande latérale d'un signal SSB (USB/LSB) est conservée. Si la fréquence de l'oscillateur se situe au-dessus du signal utile, la position de la bande latérale d'un signal SSB est inversée (l'USB devient LSB et inversement)."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les calculs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la première sous-plage, de 436 à 438 MHz, on peut calculer la fréquence d'oscillateur suivante :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{osc} = \\mathrm{436\\ MHz} - \\mathrm{28\\ MHz} = \\mathrm{408\\ MHz}"
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{osc} = \\mathrm{438\\ MHz} - \\mathrm{30\\ MHz} = \\mathrm{408\\ MHz}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les deux limites de bande, il vient logiquement une fréquence d'oscillateur de 408 MHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la seconde sous-plage, de 438 à 440 MHz, il vient la fréquence d'oscillateur suivante :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{osc} = \\mathrm{440\\ MHz} - \\mathrm{30\\ MHz} = \\mathrm{410\\ MHz}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si cette fréquence d'oscillateur est produite par multiplication de fréquence, il faut encore en tenir compte par une division lors du calcul en retour vers la fréquence nécessaire de l'oscillateur à quartz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si les 408 MHz et 410 MHz calculés ci-dessus sont obtenus par multiplication par neuf de la fréquence de l'oscillateur à quartz, les deux fréquences de l'oscillateur à quartz s'établissent à (valeurs arrondies) :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\mathrm{quartz,1}=\\frac{\\mathrm{408\\ MHz}}{9} = \\mathrm{45{,}333\\ MHz}"
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\mathrm{quartz,2}=\\frac{\\mathrm{410\\ MHz}}{9} = \\mathrm{45{,}556\\ MHz}"
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Mélangeur, oscillateur et filtre de bande."
+       }
+      ],
+      [
+       {
+        "t": "Oscillateur au-dessous du signal : on soustrait la fréquence du poste."
+       }
+      ],
+      [
+       {
+        "t": "Quartz : la fréquence obtenue, divisée par le facteur de multiplication."
+       }
+      ],
+      [
+       {
+        "t": "Oscillateur au-dessus du signal : USB et LSB s'échangent."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "dummy_load_1",
+     "titre": "La charge fictive",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Régler un émetteur sans rien rayonner."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Remplacer l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'on veut vérifier la puissance d'émission d'un émetteur, on branche à la place de l'antenne ce qu'on appelle une "
+          },
+          {
+           "t": "charge fictive",
+           "b": true
+          },
+          {
+           "t": " (figure ci-dessous). On la désigne aussi par son nom anglais "
+          },
+          {
+           "t": "dummy load",
+           "b": true
+          },
+          {
+           "t": ". Elle se compose d'une résistance de charge et d'un dissipateur thermique."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-68",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Charge fictive"
+          }
+         ],
+         "description": "Un bloc noir à ailettes de refroidissement, avec un connecteur N sur sa face avant."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une charge fictive est utilisée lors des travaux de réglage et des mesures sur les émetteurs. Contrairement à une véritable antenne, la puissance d'émission y est presque entièrement convertie en chaleur. On évite ainsi que des signaux soient rayonnés. Les émissions inutiles et les éventuelles perturbations d'autres liaisons radio sont ainsi évitées."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il est important, dans tous les cas, qu'une antenne aussi bien adaptée que possible ou une charge fictive soit raccordée à l'émetteur-récepteur lorsque celui-ci émet. Sinon, toute la puissance d'émission est réfléchie au connecteur d'antenne et peut, par exemple, endommager l'amplificateur haute fréquence (étage final)."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Du point de vue de l'émetteur, une charge fictive est indiscernable d'une antenne bien adaptée, car la puissance d'émission n'est pas réfléchie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NJ202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La charge fictive transforme la puissance en chaleur : presque rien n'est rayonné."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans charge, la puissance revient vers l'étage final."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Accorder l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une boîte d'accord automatique a besoin d'un signal pour se régler : ces émissions d'accord ne peuvent pas être totalement évitées. Faites-les aussi brèves que possible."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Lorsqu'on accorde sa boîte d'accord d'antenne, cela ne devrait se faire que sur des fréquences libres. Sinon, on risque de perturber d'autres liaisons."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le seul appareil obligatoire",
+             "b": true
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'annexe de la décision ARCEP n° 2012-1241 se conclut par une phrase brève : l'utilisateur d'une station du service d'amateur doit disposer d'un indicateur de puissance. C'est la seule obligation d'équipement du droit français."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ni la charge non rayonnante, ni l'indicateur d'ondes stationnaires, ni le filtre secteur, ni le générateur à deux tons ne sont exigés. Plusieurs de ces équipements l'étaient avant 2012, et leur mention subsiste dans beaucoup de documents de préparation encore en circulation : c'est un piège classique."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cela ne dispense évidemment pas la station de rester conforme aux exigences essentielles et de ne pas perturber son environnement. Simplement, c'est le résultat qui est réglementé, non les moyens."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Charge fictive : une résistance à la place de l'antenne."
+       }
+      ],
+      [
+       {
+        "t": "Elle transforme la puissance en chaleur."
+       }
+      ],
+      [
+       {
+        "t": "Jamais d'émission sans antenne adaptée ni charge fictive."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "unerwuenschte_aussendungen_1",
+     "titre": "Les émissions non désirées",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Savoir pourquoi un émetteur doit être filtré."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des fréquences en trop",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme nous l'avons déjà appris à propos de l'émetteur, les mélangeurs comme les amplificateurs produisent des composantes de fréquence indésirables. Si de telles composantes indésirables parviennent à l'antenne, elles sont rayonnées par celle-ci. On parle alors d'"
+          },
+          {
+           "t": "émissions non désirées",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les fréquences de ces émissions non désirées se situent souvent en dehors des bandes radioamateur. Elles peuvent tomber, par exemple, dans des plages de fréquences de la radio aéronautique ou de la radiodiffusion commerciale."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les limiter",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Afin de ne perturber ni les autres services radio ni nos voisins dans leur réception de la radiodiffusion, un émetteur devrait toujours être exploité de façon à ne produire aucune émission non désirée. Cela peut être obtenu, par exemple, au moyen d'un filtre passe-bande qui ne laisse passer que la plage de fréquences souhaitée, tout en bloquant toutes les fréquences supérieures et inférieures."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme les filtres réellement disponibles ne sont pas parfaits, les émissions non désirées ne peuvent pas être totalement évitées par ce moyen. En pratique, les émissions non désirées doivent donc être limitées au "
+          },
+          {
+           "t": "niveau le plus faible possible",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NJ201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une émission non désirée peut gêner d'autres services radio."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le filtre laisse passer la bande utile et bloque le reste."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le niveau des rayonnements non essentiels",
+             "b": true
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La réglementation française ne fixe pas elle-même de valeur : la décision ARCEP n° 2012-1241 renvoie à l'appendice 3 du Règlement des radiocommunications de l'UIT. Il faut donc aller y chercher le chiffre."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cet appendice exprime une atténuation minimale par rapport à la puissance de l'émission fondamentale, en décibels sous la porteuse (dBc) :"
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "43 + 10 × log(P)"
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "où P est la puissance en crête de l'émetteur exprimée en watts, si bien que 10 × log(P) n'est autre que cette puissance exprimée en dBW."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'appendice assortit cette formule d'un plafond, et retient la valeur la moins contraignante des deux. Le plafond est de 50 dBc en dessous de 30 MHz, 70 dBc au-dessus."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un exemple pour fixer les idées. Sur 144 MHz, à la puissance maximale autorisée de 120 W, soit environ 21 dBW, la formule donne 43 + 21 = 64 dBc. C'est cette valeur qui s'applique, puisqu'elle est moins contraignante que le plafond de 70 dBc."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Mélangeurs et amplificateurs créent des fréquences en trop."
+       }
+      ],
+      [
+       {
+        "t": "Un filtre après l'émetteur ne garde que la bande utile."
+       }
+      ],
+      [
+       {
+        "t": "Le niveau restant doit être le plus faible possible."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "unerwuenschte_aussendungen_2",
+     "titre": "Réduire les harmoniques",
+     "niveau": "E",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Choisir le bon filtre à la sortie de l'émetteur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des multiples de la fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les émissions non désirées des émetteurs radio résultent souvent d'"
+          },
+          {
+           "t": "harmoniques",
+           "b": true
+          },
+          {
+           "t": ", c'est-à-dire de multiples entiers de la fréquence fondamentale, ainsi que d'"
+          },
+          {
+           "t": "émissions parasites",
+           "b": true
+          },
+          {
+           "t": ", comme le montre la figure ci-dessous. Nous nous occupons d'abord des harmoniques, car elles peuvent gêner ou perturber d'autres services radio. On parle de perturbation lorsqu'une station radioamateur rayonne des composantes de fréquence non désirées avec une intensité telle que les valeurs limites admissibles sont dépassées. Un exemple typique est l'émission d'une harmonique d'un émetteur-récepteur dans une bande de télévision, comme le montre la figure ci-dessous. Ici, le quadruple de la fréquence fondamentale ("
+          },
+          {
+           "m": "\\mathrm{145{,}9\\ MHz}\\cdot 4 = \\mathrm{583{,}6\\ MHz}"
+          },
+          {
+           "t": ") conduit à une perturbation. Les émissions parasites font l'objet de la leçon suivante."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1008",
+         "legende": [
+          {
+           "t": "Émissions non désirées — harmoniques et émissions parasites"
+          }
+         ],
+         "description": "Spectre : l'émission à f0, deux raies parasites tout près, et des harmoniques décroissantes à 2, 3, 4 et 5 f0."
+        },
+        {
+         "type": "figure",
+         "id": "cours-745",
+         "legende": [
+          {
+           "t": "Perturbation de la réception TNT d'un téléviseur par l'harmonique d'une émission radioamateur"
+          }
+         ],
+         "description": "Un émetteur sur 145,9 MHz et un téléviseur réglé sur le canal 35, de 582 à 590 MHz."
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer au bon endroit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La mesure des émissions non désirées d'un émetteur s'effectue — contrairement à la mesure de la PEP — toujours à la sortie de l'émetteur, en incluant le SWR-mètre éventuellement utilisé, les boîtes d'accord supplémentaires et les filtres passe-bas éventuellement mis en œuvre (cf. figure ci-dessous). On garantit ainsi que seules sont mesurées les émissions non désirées qui peuvent effectivement atteindre l'antenne. L'appareil de mesure le mieux adapté est un analyseur de spectre."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-917",
+         "legende": [
+          {
+           "t": "Mesure des émissions non désirées"
+          }
+         ],
+         "description": "Émetteur-récepteur, ROS-mètre, filtre passe-bas, antenne. La flèche de mesure pointe à la sortie du filtre."
+        },
+        {
+         "type": "question",
+         "id": "EJ209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On mesure ce qui part vers l'antenne : après l'émetteur, le ROS-mètre et le filtre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un signal d'émission idéal, qui n'émet que sur une fréquence souhaitée, devrait être une sinusoïde idéale. Celle-ci ne contient aucune composante de fréquence autre que la fréquence fondamentale."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une sinusoïde pure ne contient que sa fréquence fondamentale."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les formes de signaux qui ne sont pas sinusoïdales, et qui présentent notamment des « angles et arêtes » prononcés, se composent de nombreuses composantes sinusoïdales de fréquences différentes et contiennent beaucoup de composantes harmoniques. En particulier, lorsque des émetteurs sont saturés, des signaux auparavant sinusoïdaux sont souvent déformés ou écrêtés en amplitude. Il en résulte aussi des composantes harmoniques massives. Tout écart par rapport à la forme sinusoïdale idéale est donc à éviter pour des signaux d'émission idéaux."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le filtre d'harmoniques",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la suppression des harmoniques, on utilise habituellement dans le domaine des ondes courtes des "
+          },
+          {
+           "t": "filtres d'harmoniques",
+           "b": true
+          },
+          {
+           "t": ". Leur caractéristique est conçue de telle sorte que les fréquences inférieures à une certaine fréquence de coupure traversent le filtre pratiquement sans atténuation, tandis que les fréquences supérieures à cette limite ne passent pas, ou seulement fortement atténuées. Un "
+          },
+          {
+           "t": "filtre d'harmoniques",
+           "b": true
+          },
+          {
+           "t": " est donc un "
+          },
+          {
+           "t": "filtre passe-bas",
+           "b": true
+          },
+          {
+           "t": ". La réponse en fréquence d'un tel passe-bas est représentée à la figure ci-dessous. La figure ci-dessous montre un filtre passe-bas de construction personnelle, composé de condensateurs et de bobines enroulées sur des tores. Lorsqu'on change de bande sur un émetteur multibande, un filtre d'harmoniques approprié est en règle générale sélectionné en même temps. On entend alors souvent le clic d'un relais qui effectue cette commutation."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-591",
+         "legende": [
+          {
+           "t": "Réponse en fréquence d'un filtre passe-bas"
+          }
+         ],
+         "description": "La puissance reste constante, puis tombe à zéro après la fréquence de coupure."
+        },
+        {
+         "type": "figure",
+         "id": "photo-320",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Filtre passe-bas de construction personnelle"
+          }
+         ],
+         "description": "Une petite plaque avec trois bobines sur tores et des condensateurs."
+        }
+       ]
+      },
+      {
+       "titre": "Choisir le filtre",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "EJ202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est un passe-bas, placé à la sortie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les harmoniques sont au-dessus de la fréquence d'émission : le passe-bas les arrête toutes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même en UHF, les harmoniques sont au-dessus de la fréquence d'émission."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Bobines en série, condensateur vers la masse : c'est un passe-bas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Tout passe jusqu'à 30 MHz, rien au-dessus."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le filtre doit laisser passer toutes les bandes décamétriques et bloquer au-dessus de 30 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un passe-haut laisserait passer les harmoniques."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "figure",
+           "id": "cours-593",
+           "legende": [
+            {
+             "t": "Réponse en fréquence d'un filtre passe-bande"
+            }
+           ],
+           "description": "La puissance n'est forte qu'autour d'une fréquence, et nulle des deux côtés."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une autre possibilité de supprimer les harmoniques est l'emploi d'un filtre passe-bande. Les filtres passe-bande sont fréquemment utilisés dans les émetteurs monobandes ainsi que dans les émetteurs pour les domaines VHF/UHF/SHF. Il faut alors souvent supprimer aussi des composantes de signal qui naissent au sein de l'élaboration du signal d'émission et peuvent également se trouver en dessous de la fréquence d'émission."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'étage final",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme mentionné précédemment, des signaux sinusoïdaux sont essentiels pour éviter les composantes harmoniques. On y parvient notamment en faisant travailler sans distorsion les étages de l'émetteur, en particulier les étages finaux de puissance. Si le point de fonctionnement d'un étage final d'émission est réajusté, il faut ensuite impérativement vérifier sa linéarité et contrôler que l'émission est de qualité et pauvre en harmoniques."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF404",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un nouveau point de fonctionnement change la linéarité, donc les harmoniques."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Harmoniques : multiples entiers de la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Passe-bas à la sortie de l'émetteur."
+       }
+      ],
+      [
+       {
+        "t": "La mesure se fait après le ROS-mètre et le filtre."
+       }
+      ],
+      [
+       {
+        "t": "Après un réglage de l'étage final : contrôler les harmoniques."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "unerwuenschte_aussendungen_2b",
+     "titre": "Les émissions parasites (splatter)",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Ne pas gêner les stations voisines."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Tout près du signal",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des émissions non désirées peuvent aussi apparaître au voisinage immédiat du signal d'émission proprement dit et concernent alors souvent d'autres radioamateurs sur la même bande. De telles perturbations ne peuvent être supprimées par des filtres que difficilement, voire pas du tout, et devraient donc être évitées dès le début de l'élaboration du signal par des mesures appropriées."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1008",
+         "legende": [
+          {
+           "t": "Les émissions parasites entourent le signal"
+          }
+         ],
+         "description": "Spectre : l'émission à f0, deux raies parasites tout près, et des harmoniques décroissantes à 2, 3, 4 et 5 f0."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces "
+          },
+          {
+           "t": "émissions parasites",
+           "b": true
+          },
+          {
+           "t": " — appelées aussi produits parasites et, familièrement, « splatter » — résultent fréquemment d'un réglage trop élevé de l'amplificateur de microphone dans l'émetteur, ce qui élargit involontairement le signal d'émission."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un étage saturé écrête le signal : de nouvelles fréquences apparaissent."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La saturation élargit le signal SSB. Trop peu de BF ne gêne personne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En FM et en numérique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il en va de même pour les procédés de transmission numériques, comme par exemple le Packet Radio. Pour éviter les émissions parasites et les dépassements de la largeur de bande admissible, on peut, en particulier pour les émetteurs FM modulés en AFSK, soit limiter l'excursion, soit réduire le niveau BF."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Moins d'excursion, donc moins de largeur de bande."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une fréquence stable",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La stabilité de l'oscillateur utilisé dans l'émetteur peut elle aussi conduire à des émissions situées en dehors des limites de bande ou perturbant les stations voisines. Cela est possible en particulier avec des appareils anciens de construction personnelle sans oscillateurs stabilisés par quartz. Les émetteurs-récepteurs décamétriques modernes, mais aussi les appareils de construction personnelle et les kits actuels, disposent en règle générale d'oscillateurs de référence très stables."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si la fréquence dérive près d'une limite, l'émission sort de la bande."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Saturation : splatter sur les fréquences voisines."
+       }
+      ],
+      [
+       {
+        "t": "Aucun filtre de sortie ne l'enlève : il faut baisser le niveau."
+       }
+      ],
+      [
+       {
+        "t": "AFSK en FM : réduire la BF ou l'excursion."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "unerwuenschte_aussendungen_3",
+     "titre": "Compter les harmoniques",
+     "niveau": "A",
+     "duree": 12,
+     "objectif": [
+      {
+       "t": "Ne plus confondre harmonique et harmonique supérieure."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un signal écrêté",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les harmoniques supérieures, ou harmoniques, d'un signal apparaissent toujours lorsque se forment des écarts par rapport à la courbe sinusoïdale idéale, et sont toujours des multiples entiers de la fréquence fondamentale, comme le représente la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'un amplificateur est saturé, les crêtes de l'amplitude du signal sinusoïdal sont écrêtées — il apparaît de ce fait des harmoniques supérieures."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les crêtes sont coupées : l'étage sature, et des harmoniques apparaissent."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-868",
+         "legende": [
+          {
+           "t": "La fondamentale (H1), ses harmoniques et les émissions parasites"
+          }
+         ],
+         "description": "Spectre : l'émission à f0 (H1), des raies parasites tout près, et les harmoniques H2, H3 et H4 à 2, 3 et 4 f0."
+        }
+       ]
+      },
+      {
+       "titre": "Deux façons de compter",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque l'on considère les multiples de la fréquence fondamentale d'un signal, nous distinguons les notions d'"
+          },
+          {
+           "t": "harmonique et d'harmonique supérieure",
+           "b": true
+          },
+          {
+           "t": " du signal. Ces deux notions ne se distinguent que par leur définition et leur mode de comptage. La 1re harmonique d'un signal est sa fréquence fondamentale elle-même. La 2e harmonique correspond à la 1re harmonique supérieure d'un signal, la 3e harmonique à la 2e harmonique supérieure d'un signal, et ainsi de suite. Le tableau montre cette relation."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Harmoniques et harmoniques supérieures",
+         "entete": [
+          [
+           {
+            "t": "Fréquence"
+           }
+          ],
+          [
+           {
+            "t": "Harmonique"
+           }
+          ],
+          [
+           {
+            "t": "Harm. supérieure"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "m": "f_0"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "–"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "2 \\cdot f_0"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "3 \\cdot f_0"
+            }
+           ],
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "m": "4 \\cdot f_0"
+            }
+           ],
+           [
+            {
+             "t": "4"
+            }
+           ],
+           [
+            {
+             "t": "3"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "AJ203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La 3e harmonique supérieure est la 4e harmonique : 4 × 7,20 = 28,80 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "3 × 29,5 = 88,5 MHz, dans la bande de 87,5 à 108 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La radiodiffusion FM occupe la bande de 87,5 à 108 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si certaines harmoniques supérieures ou harmoniques d'un signal doivent être supprimées individuellement, cela peut se faire, outre par le filtre d'harmoniques classique (passe-bas), également au moyen de ce qu'on appelle des "
+          },
+          {
+           "t": "circuits bouchons",
+           "b": true
+          },
+          {
+           "t": ". Un circuit bouchon supprime au maximum exactement une fréquence et laisse passer presque sans entrave toutes les autres."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour une seule fréquence, un circuit bouchon accordé sur elle suffit."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Combien de décibels ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On mesure une émission non désirée par rapport à l'émission principale. On l'exprime en "
+          },
+          {
+           "t": "dBc",
+           "b": true
+          },
+          {
+           "t": " : le nombre de décibels par rapport à la porteuse (« c » pour l'anglais « carrier »). Une harmonique à −50 dBc est cent mille fois plus faible, en puissance, que l'émission."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre grandeur s'emploie aussi : la puissance absolue de l'émission non désirée, par exemple en microwatts."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Prenons un émetteur de 100 W, soit 20 dBW, avec la règle vue dans la leçon « Les émissions non désirées ». L'atténuation demandée vaut d'abord 43 + 20 = 63 dB."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "À 14 MHz, le plafond est de 50 dB. On retient la valeur la moins contraignante : 50 dB. Il reste au plus 1 mW."
+           }
+          ],
+          [
+           {
+            "t": "À 145 MHz, le plafond est de 70 dB. On retient 63 dB. Il reste au plus 50 µW."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour contrôler un émetteur, l'appareil adapté est l'"
+          },
+          {
+           "t": "analyseur de spectre",
+           "b": true
+          },
+          {
+           "t": ". Il montre à la fois la porteuse et ses harmoniques, et on lit directement l'écart entre elles. Cette vérification est importante quand on construit soi-même son émetteur."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "1re harmonique : la fondamentale."
+       }
+      ],
+      [
+       {
+        "t": "3e harmonique supérieure = 4e harmonique = 4 fois la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Une seule harmonique à supprimer : un circuit bouchon."
+       }
+      ],
+      [
+       {
+        "t": "dBc : décibels par rapport à la porteuse."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "unerwuenschte_aussendungen_3b",
+     "titre": "Mélanges, micro et alimentation",
+     "niveau": "A",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Trouver l'origine d'une émission non désirée."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Après le mélangeur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les émissions non désirées ne naissent pas seulement des harmoniques supérieures : elles peuvent aussi apparaître dans l'élaboration de la fréquence des émetteurs — par exemple du fait de produits de mélange indésirables, de fluctuations de la tension d'alimentation ou d'une saturation du signal BF."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour supprimer les produits de mélange indésirables — mais aussi les harmoniques supérieures — on emploie fréquemment un filtre passe-bande après les mélangeurs. En effet, dans les émetteurs monobande ainsi que dans les appareils pour les domaines VHF, UHF et SHF, ce sont des passe-bandes qui sont utilisés à la place des passe-bas classiques de réjection des harmoniques. Dans ces appareils radio, il faut souvent supprimer aussi des composantes de signal qui naissent déjà au sein de l'élaboration du signal d'émission et peuvent même se situer en dessous de la fréquence d'émission proprement dite."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les produits indésirables sont au-dessus et au-dessous de la fréquence utile : il faut un passe-bande."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les sous-harmoniques sont au-dessous, les harmoniques au-dessus : il faut couper des deux côtés."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une seule bande à laisser passer : la courbe d'un passe-bande."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un micro trop poussé",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des émissions non désirées peuvent aussi se trouver à proximité immédiate du signal émis. Celles-ci ne sont que difficilement, voire pas du tout, supprimables par l'emploi de filtres et devraient donc être efficacement supprimées, par des mesures appropriées, dès le début de l'élaboration du signal. De telles "
+          },
+          {
+           "t": "émissions parasites",
+           "b": true
+          },
+          {
+           "t": ", également appelées "
+          },
+          {
+           "t": "produits parasites",
+           "b": true
+          },
+          {
+           "t": " (couramment désignées aussi par le terme « splatter »), qui élargissent involontairement le signal émis, naissent fréquemment d'un réglage trop élevé de l'amplificateur de microphone d'un émetteur. Le signal BF s'en trouve distordu, ce qui a pour conséquence des émissions parasites indésirables."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La BF déformée élargit le signal autour de la fréquence d'émission. Ce ne sont pas des harmoniques."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une alimentation mal filtrée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une tension d'alimentation insuffisamment stabilisée des étages finaux d'émission peut elle aussi engendrer des émissions non désirées. Une alimentation mal filtrée ou mal stabilisée (entachée de tension de ronflement) peut par exemple, du côté de la tension d'alimentation, conduire à des émissions AM de l'étage final. Des pénétrations de signaux BF du côté de l'alimentation secteur d'un émetteur peuvent également conduire à des émissions AM correspondantes. Cela se perçoit souvent, dans les émissions CW, comme une porteuse ou une note « ronflante », en particulier sur les émetteurs plus anciens."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ222",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension d'alimentation commande l'amplitude de l'étage final."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ223",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si la tension d'alimentation varie, l'amplitude varie : c'est de l'AM."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Après un mélangeur : un passe-bande."
+       }
+      ],
+      [
+       {
+        "t": "Micro trop fort : splatter autour de la fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Ronflement sur l'alimentation : modulation d'amplitude."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "parasitaere_schwingungen",
+     "titre": "Les oscillations parasites",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Les reconnaître et les supprimer."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les reconnaître",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les oscillations parasites naissent principalement dans les étages amplificateurs de puissance HF, du fait de réactions indésirables (capacités ou couplages inductifs entre éléments), et n'ont normalement aucun rapport avec la fréquence de travail de l'émetteur. Elles se manifestent entre autres par des fluctuations de la puissance de sortie de l'émetteur lorsque celui-ci est accordé (fluctuations de l'affichage TX)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Elles dépendent des capacités et bobines parasites du montage. Les harmoniques, elles, sont des multiples entiers."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des sauts de puissance pendant l'accord trahissent une oscillation qui s'amorce."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les supprimer",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "photo-351",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Perles de ferrite sur les pattes de deux transistors"
+          }
+         ],
+         "description": "Deux transistors de puissance vissés sur un radiateur, avec de petites perles noires enfilées sur leurs pattes."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour supprimer les oscillations parasites, on peut par exemple employer, dans les émetteurs VHF, des perles de ferrite (cf. figure ci-dessus) placées sur l'émetteur du transistor de puissance (aussi près que possible du transistor). Dans les étages finaux décamétriques à large bande, une résistance en parallèle sur le transformateur peut être utilisée pour amortir celui-ci et réduire ainsi la tendance de l'amplificateur à osciller."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La perle se place sur la connexion du transistor, pas sur son boîtier."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Aucun rapport avec la fréquence de travail."
+       }
+      ],
+      [
+       {
+        "t": "Signe : la puissance fluctue pendant l'accord."
+       }
+      ],
+      [
+       {
+        "t": "Remède : une perle de ferrite sur l'émetteur du transistor."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

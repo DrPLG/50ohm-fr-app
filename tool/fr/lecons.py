@@ -19,6 +19,7 @@ Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 from lecons_alimentations import LECONS as ALIMENTATIONS
 from lecons_amplis import LECONS as AMPLIS
 from lecons_composants import LECONS as COMPOSANTS
+from lecons_emetteurs import LECONS as EMETTEURS
 from lecons_filtres import LECONS as FILTRES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
@@ -165,6 +166,19 @@ CHAPITRES = [
                    'vorverstaerker_daempfungsglied', 'snr_rauschzahl',
                    'intermodulation_kreuzmodulation', 'noise_reduction',
                    'rit', 'wasserfall', 'mikrofon'],
+    },
+    {
+        'titre': 'Émetteurs',
+        'icone': 'wifi_tethering',
+        'lecons': ['aufbau_sender', 'trxmodulation', 'vox', 'alc',
+                   'digimod_uebersteuerung', 'transverter_1',
+                   'transverter_2', 'dummy_load_1',
+                   'unerwuenschte_aussendungen_1',
+                   'unerwuenschte_aussendungen_2',
+                   'unerwuenschte_aussendungen_2b',
+                   'unerwuenschte_aussendungen_3',
+                   'unerwuenschte_aussendungen_3b',
+                   'parasitaere_schwingungen'],
     },
 ]
 
@@ -1872,3 +1886,4 @@ LECONS.update(OSCILLATEURS)
 LECONS.update(AMPLIS)
 LECONS.update(MODULATIONS)
 LECONS.update(RECEPTEURS)
+LECONS.update(EMETTEURS)
