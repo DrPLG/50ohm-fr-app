@@ -1,6 +1,7 @@
 """Leçons du cours reprises dans l'application, et leurs adaptations.
 
 Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
+- « section » : fichier d'origine, quand une section donne deux leçons ;
 - « remplacer » : [passage d'origine, nouveau texte]. Le passage doit être
   présent, sinon la construction échoue ;
 - « retirer » : [début, fin, nouveau texte]. Tout ce qui va du début à la fin
@@ -14,7 +15,9 @@ Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 - « ajouter » : étapes propres à l'application (DARCdown).
 """
 
+from lecons_alimentations import LECONS as ALIMENTATIONS
 from lecons_composants import LECONS as COMPOSANTS
+from lecons_semiconducteurs import LECONS as SEMICONDUCTEURS
 
 # Passages d'origine déplacés ou retirés.
 TABLEAU_PETITES_TENSIONS = r'''| l: Désignation | r: Abréviation | X: Valeur |
@@ -89,6 +92,23 @@ CHAPITRES = [
                    'reihenschaltung_spule', 'phase', 'kondensator_2',
                    'spule_2', 'reihe_parallel_gemischt', 'uebertrager_1',
                    'uebertrager_2'],
+    },
+    {
+        'titre': 'Diodes et transistors',
+        'icone': 'change_history',
+        'lecons': ['halbleiter_2', 'diode_1', 'diode_2', 'transistor_1',
+                   'transistor_2', 'transistor_fet',
+                   'integrierte_schaltkreise'],
+    },
+    {
+        'titre': 'Alimentations',
+        'icone': 'battery_charging_full',
+        'lecons': ['batterien_und_akkus', 'akku', 'photovoltaik',
+                   'netzgeraet_1', 'sicherungen', 'gleichrichter_1',
+                   'gleichrichter_2', 'vollweggleichrichter',
+                   'brueckengleichrichter', 'restwelligkeit',
+                   'spannungsstabilisierung', 'spannungswandler',
+                   'schaltnetzteil_1', 'schaltnetzteil_2'],
     },
 ]
 
@@ -1789,3 +1809,5 @@ Dans les questions françaises, l'harmonique de rang 3 est à trois fois la fré
 }
 
 LECONS.update(COMPOSANTS)
+LECONS.update(SEMICONDUCTEURS)
+LECONS.update(ALIMENTATIONS)

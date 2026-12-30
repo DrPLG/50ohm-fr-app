@@ -35,6 +35,8 @@ CORR=[
  ("EJ101"," (Einströmung)",""),("EJ102"," (Einstrahlung)",""),
  ("VA407","International Amateur Radio Union (IARU)","Union internationale des radioamateurs (IARU)"),
  ("AC303","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),
+ ("AC521","= 44 V$","= 44\\,\\textrm{V}$"),("AC521","R_1 = 10 k","R_1 = 10\\,k"),("AC521","R_2 = 1 k","R_2 = 1\\,k"),("AC521","R_3 = 2,2 k","R_3 = 2{,}2\\,k"),("AC521","$ ...","$"),
+ ("AC522","}}$=44","}}$ = 44"),("AC522","R_1$=10","R_1$ = 10"),("AC522","R_3$=2","R_3$ = 2"),("AC522","kOhm ...","kOhm"),
  ("AC304","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),
 ]
 VU=set()
@@ -53,6 +55,11 @@ def unites(s):
             p=re.sub(r"(?<![A-Za-z])(?<!d')([kMm]?)Ohm\b(?! ?\()",r'\1Ω',p)
         m[i]=p
     return '$'.join(m)
+UNITE=r'(?:[kMGmµnp]?(?:V/m|A/m|Hz|Ω|Wh|Ah|V|A|W|F|H|J)|[kcmµ]?m|km/s|[mµn]?s|dB[midW]?|dBµV|%|°|ppm|ohms?|volts?|watts?)'
+def insecables(s):
+    """Espace insécable entre un nombre et son unité, hors formules."""
+    m=s.split('$')
+    return '$'.join(p if i%2 else re.sub(r'(?<=\d) (?='+UNITE+r'(?![\wÀ-ÿ/]))','\u00a0',p) for i,p in enumerate(m))
 def texte(k,s):
     if s is None: return None
     for i,(id_,a,b) in enumerate(CORR):
@@ -60,7 +67,7 @@ def texte(k,s):
     for a,b in MOTS: s=s.replace(a,b)
     s=re.sub(r'^Calcule ','Calculez ',s); s=re.sub(r'  +',' ',s).strip()
     s=re.sub(r' ?\.\.\.(?=$| )','…',s)
-    return unites(s)
+    return insecables(unites(s))
 
 FAM={}; EPR={'R':'Réglementation','T':'Technique'}
 FR=[]; figs={}
@@ -95,7 +102,7 @@ for _,q in FR+DE:
     v=[q.get('picture_'+c) or q['answer_'+c] for c in 'abcd']
     assert len(set(v))==4,(q['number'],v)
     tout=json.dumps(q,ensure_ascii=False)
-    assert not re.search(r'BNetz|Bundes|[ÄäÖöÜß]\w|Ohm\b(?!-)',re.sub('50Ohm|Mögel|Schröder','',tout)),(q['number'],tout[:400])
+    assert not re.search(r"BNetz|Bundes|[ÄäÖöÜß]\w|(?<!d')Ohm\b(?!-| ?\()",re.sub('50Ohm|Mögel|Schröder','',tout)),(q['number'],tout[:400])
     assert tout.count('$')%2==0,q['number']
 
 # --- assemblage : épreuve > famille > leçon
@@ -138,3 +145,8 @@ from collections import Counter
 c1,c2=Counter(f for f,_ in FR),Counter(f for f,_ in DE)
 print(len(FR),'françaises +',len(DE),'traduites =',len(FR)+len(DE),'|',nb,'figures francisées |',len(os.listdir(SVG)),'fichiers de figure')
 print({f:(c1[f],c2[f]) for f in sorted(FAM,key=lambda f:(f[0],cle(f)))})
+
+# --- figures redessinées pour l'application (remplacent celles d'origine)
+FQ=os.path.join(os.path.dirname(os.path.abspath(__file__)),'figures_questions')
+for f in os.listdir(FQ):
+    assert os.path.exists(SVG+f),f; shutil.copy(os.path.join(FQ,f),SVG+f)

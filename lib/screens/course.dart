@@ -147,7 +147,8 @@ class _CoursePageState extends State<CoursePage> {
                 ? 'Reprendre à l’étape ${page + 1} sur ${lesson.pageCount}'
                 : done
                     ? 'Leçon terminée'
-                    : '${lesson.steps.length} étapes, environ '
+                    : '${lesson.steps.length} '
+                        '${lesson.steps.length > 1 ? 'étapes' : 'étape'}, environ '
                         '${lesson.minutes} min'),
             trailing: done
                 ? const Icon(Icons.check_circle, color: Colors.green)

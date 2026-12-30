@@ -8,7 +8,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 RACINE = Path(__file__).resolve().parents[2]
-# Photo -> [(centre x, centre y, largeur effacée, texte)], sur l'original.
+# Photo -> [(centre x, centre y, largeur effacée, texte[, taille])], sur l'original.
 LEGENDES = {
     '11': [],
     '202': [(950, 290, 470, 'À bascule'), (1420, 475, 560, 'À glissière'),
@@ -31,6 +31,26 @@ LEGENDES = {
     '291': [],
     '332': [],
     '333': [],
+    '88': [],
+    '89': [],
+    '90': [],
+    '175': [],
+    '176': [],
+    '177': [],
+    '209': [],
+    '242': [],
+    '243': [],
+    '245': [],
+    '246': [],
+    '277': [],
+    '294': [],
+    '295': [(77, 234, 60, 'grillé', 17)],
+    '296': [],
+    '300': [],
+    '306': [],
+    '308': [],
+    '334': [],
+    '343': [],
 }
 # Hauteur gardée : la fiche technique en allemand est sous l'objet.
 HAUTEURS = {'270': 325, '271': 235}
@@ -45,9 +65,13 @@ def main():
         image = Image.alpha_composite(fond, image).convert('RGB')
         image = image.crop((0, 0, image.width, HAUTEURS.get(numero, image.height)))
         dessin = ImageDraw.Draw(image)
-        for x, y, largeur, texte in legendes:
-            dessin.rectangle((x - largeur // 2, y - 46, x + largeur // 2, y + 46), fill='white')
-            dessin.text((x, y), texte, font=police, fill='black', anchor='mm')
+        for x, y, largeur, texte, *taille in legendes:
+            haut = taille[0] * 46 // 74 if taille else 46
+            gauche = x - largeur // 2
+            fond = image.getpixel((gauche - 2, y)) if taille else 'white'
+            dessin.rectangle((gauche, y - haut, x + largeur // 2, y + haut), fill=fond)
+            dessin.text((x, y), texte, font=police.font_variant(size=taille[0])
+                        if taille else police, fill='black', anchor='mm')
         image.thumbnail((900, 1000))
         image.save(RACINE / f'assets/cours/photo-{numero}.jpg', quality=82, optimize=True)
 

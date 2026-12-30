@@ -24,7 +24,7 @@ PREFIXES = {'pico': 'p', 'nano': 'n', 'micro': 'µ', 'milli': 'm', 'centi': 'c',
 UNITES = {'volt': 'V', 'V': 'V', 'ampere': 'A', 'A': 'A', 'ohm': 'Ω',
           'watt': 'W', 'hertz': 'Hz', 'meter': 'm', 'farad': 'F', 'henry': 'H',
           'second': 's', 'hour': 'h', 'percent': '%', 'dB': 'dB', 'joule': 'J',
-          'coulomb': 'C', 'degree': '°', 'liter': 'L'}
+          'coulomb': 'C', 'degree': '°', 'liter': 'L', 'gram': 'g', 'kelvin': 'K'}
 COULEURS = {'Argent': '#BDBDBD', 'Or': '#C9A227', 'Noir': '#000000', 'Marron': '#7B4A24',
             'Rouge': '#D62828', 'Orange': '#F57C00', 'Jaune': '#FFEB3B', 'Vert': '#2E9E44',
             'Bleu': '#1E5BD6', 'Violet': '#7B2FBE', 'Gris': '#808080', 'Blanc': '#FFFFFF'}
@@ -336,13 +336,14 @@ def questions_connues():
 def construire(ident, traductions, connues, figures):
     lecon = LECONS[ident]
     dossier = traductions / lecon['niveau']
-    texte = (dossier / 'sections' / f'{ident}.md').read_text('utf-8')
+    texte = (dossier / 'sections' / f'{lecon.get("section", ident)}.md').read_text('utf-8')
+    texte = re.sub(r' ?\[index:[^\]]*\]', '', texte)
     texte = re.sub(r'(?ms)^<latexonly>.*?^</latexonly>\n', '', texte)
     texte = re.sub(rf'(?m)^</?(?:{TRANSPARENTES})>\s*$', '', texte)
     texte = re.sub(r'(?m)^%.*\n', '', texte)
     if lecon.get('sans_separateurs'):
         texte = re.sub(r'(?m)^---\s*$', '', texte)
-    titre = lecon.get('titre') or json.loads((dossier / 'titles.json').read_text('utf-8'))['sections'][ident]
+    titre = lecon.get('titre') or json.loads((dossier / 'titles.json').read_text('utf-8'))['sections'][lecon.get('section', ident)]
     for debut, fin, nouveau in lecon.get('retirer', []):
         a = texte.find(debut)
         b = texte.find(fin, a + len(debut)) if fin else len(texte)
@@ -361,6 +362,7 @@ def construire(ident, traductions, connues, figures):
         if texte.count('\n' + debut) != 1:
             raise ValueError(f'{ident} : coupure introuvable : {debut!r}')
         texte = texte.replace('\n' + debut, '\n---\n' + debut)
+    texte = zones_np(texte)
     parties = re.split(r'(?m)^---\s*$', texte)
     if len(parties) != len(lecon['etapes']):
         raise ValueError(f'{ident} : {len(parties)} étapes, {len(lecon["etapes"])} titres')
@@ -387,6 +389,22 @@ def construire(ident, traductions, connues, figures):
     return resultat
 
 
+def zones_np(texte):
+    """« zone n », « diode pn » : lettres capitales, comme dans les questions."""
+    texte = re.sub(r"\b(pn|npn|pnp)\b", lambda m: m[1].upper(), texte)
+    texte = re.sub(r"\b(zones?|dopée?s?) ([np])\b(?!')", lambda m: f'{m[1]} {m[2].upper()}', texte)
+    texte = re.sub(r"\b(zones|dopées) ([NP]) et ([np])\b", lambda m: f'{m[1]} {m[2]} et {m[3].upper()}', texte)
+    texte = texte.replace('entre le n et le p ', 'entre le N et le P ')
+    return texte.replace("électrons libres (n)", "électrons libres (N)").replace("trous (p)", "trous (P)")
+
+
+def sans_fond_blanc(svg):
+    """Retire le rectangle blanc qui couvre tout le dessin (noir en mode sombre)."""
+    return re.sub(r'<path style="\s*stroke:none;fill-rule:nonzero;fill:rgb\(100%,100%,100%\);'
+                  r'fill-opacity:1;" d="M (\S+) (\S+) L \1 0 L (\S+) 0 L \3 \2 Z M \1 \2 "/>',
+                  '', svg, count=1)
+
+
 def main():
     traductions = Path(sys.argv[1]) / 'traductions'
     dessins = Path(sys.argv[2]) / 'contents' / 'drawings'
@@ -403,7 +421,8 @@ def main():
         if ((francaises / f'{numero}.svg').exists()
                 or list(traductions.glob(f'*/dessins/{numero}.tex'))):
             source = francaises / f'{numero}.svg'
-        shutil.copy(source, RACINE / f'assets/svgs/cours-{numero}.svg')
+        (RACINE / f'assets/svgs/cours-{numero}.svg').write_text(
+            sans_fond_blanc(source.read_text('utf-8')), 'utf-8')
     (RACINE / 'assets/cours').mkdir(exist_ok=True)
     (RACINE / 'assets/cours/cours.json').write_text(
         json.dumps({'chapitres': chapitres}, ensure_ascii=False, indent=1) + '\n', 'utf-8')
