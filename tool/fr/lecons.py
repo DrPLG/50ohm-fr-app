@@ -25,6 +25,7 @@ from lecons_filtres import LECONS as FILTRES
 from lecons_lignes import LECONS as LIGNES
 from lecons_mesures import LECONS as MESURES
 from lecons_modulations import LECONS as MODULATIONS
+from lecons_numerique import LECONS as NUMERIQUE
 from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_perturbations import LECONS as PERTURBATIONS
 from lecons_propagation import LECONS as PROPAGATION
@@ -273,6 +274,15 @@ CHAPITRES = [
                    'frequenzgenauigkeit', 'frequenzmessung_2',
                    'analyseur_spectre', 'dummy_load_2', 'sender_messungen_a',
                    'sender_messungen_b', 'sender_messungen_c'],
+    },
+    {
+        'titre': 'Numérique',
+        'icone': 'computer',
+        'lecons': ['digitale_signalverarbeitung_einleitung',
+                   'sampling_quantisierung', 'abtasttheorem',
+                   'anti_alias_rekonstruktionsfilter', 'dac_adc',
+                   'portes_logiques', 'fourier_transformation', 'psk', 'afsk',
+                   'symbolumschaltung_bandbreite', 'digital_voice'],
     },
 ]
 
@@ -1988,3 +1998,4 @@ LECONS.update(PROPAGATION)
 LECONS.update(PERTURBATIONS)
 LECONS.update(SECURITE)
 LECONS.update(MESURES)
+LECONS.update(NUMERIQUE)

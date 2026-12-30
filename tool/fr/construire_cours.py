@@ -26,7 +26,7 @@ UNITES = {'volt': 'V', 'V': 'V', 'ampere': 'A', 'A': 'A', 'ohm': 'Ω',
           'second': 's', 'hour': 'h', 'percent': '%', 'dB': 'dB', 'joule': 'J',
           'coulomb': 'C', 'degree': '°', 'liter': 'L', 'gram': 'g', 'kelvin': 'K',
           'bel': 'B', 'dBm': 'dBm', 'dBW': 'dBW', 'dBu': 'dBu', 'dBuV': 'dBµV',
-          'dBi': 'dBi', 'dBd': 'dBd'}
+          'dBi': 'dBi', 'dBd': 'dBd', 'bit': 'bit'}
 COULEURS = {'Argent': '#BDBDBD', 'Or': '#C9A227', 'Noir': '#000000', 'Marron': '#7B4A24',
             'Rouge': '#D62828', 'Orange': '#F57C00', 'Jaune': '#FFEB3B', 'Vert': '#2E9E44',
             'Bleu': '#1E5BD6', 'Violet': '#7B2FBE', 'Gris': '#808080', 'Blanc': '#FFFFFF'}
