@@ -834,7 +834,7 @@ Quelques repères : PA comme *Pa*ys-Bas, SP avec le P de *P*ologne, et OE comme 
 
 Le tableau se complète avec la Grèce (SV), la Roumanie (YO), la Hongrie (HA), l'Estonie (ES) et l'Ukraine (série EM à EO). L'Arménie utilise EK.
 
-Dans les questions suivantes, cherchez d'abord le préfixe que vous connaissez le mieux. Il élimine souvent plusieurs réponses.
+Les questions traduites emploient aussi le mot *indicateur* pour préfixe. Cherchez d'abord le préfixe que vous connaissez le mieux. Il élimine souvent plusieurs réponses.
 
 [question:BD310]
 

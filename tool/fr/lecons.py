@@ -28,6 +28,7 @@ from lecons_mesures import LECONS as MESURES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_numerique import LECONS as NUMERIQUE
 from lecons_reglementation import LECONS as REGLEMENTATION
+from lecons_trafic import LECONS as TRAFIC
 from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_perturbations import LECONS as PERTURBATIONS
 from lecons_propagation import LECONS as PROPAGATION
@@ -314,6 +315,14 @@ CHAPITRES = [
         'icone': 'tune',
         'lecons': ['bandes_regions', 'bandes_statuts', 'bandes_hf',
                    'bandes_vhf', 'bandes_puissances', 'bandes_largeur'],
+    },
+    {
+        'titre': 'Trafic',
+        'icone': 'record_voice_over',
+        'lecons': ['traf_alphabet', 'traf_epeler', 'traf_epeler_indicatif',
+                   'traf_q_principe', 'traf_q_frequence', 'traf_q_liaison',
+                   'traf_q_notes', 'traf_liaison', 'traf_report',
+                   'traf_relais', 'traf_detresse'],
     },
 ]
 
@@ -2032,5 +2041,6 @@ LECONS.update(MESURES)
 LECONS.update(NUMERIQUE)
 LECONS.update(COMPLEMENTS)
 LECONS.update(REGLEMENTATION)
+LECONS.update(TRAFIC)
 for _lecon, _etapes in AJOUTS.items():
     LECONS[_lecon]['ajouter'] = LECONS[_lecon].get('ajouter', []) + _etapes

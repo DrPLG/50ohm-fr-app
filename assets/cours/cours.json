@@ -82753,7 +82753,14 @@
          "type": "texte",
          "contenu": [
           {
-           "t": "Dans les questions suivantes, cherchez d'abord le préfixe que vous connaissez le mieux. Il élimine souvent plusieurs réponses."
+           "t": "Les questions traduites emploient aussi le mot "
+          },
+          {
+           "t": "indicateur",
+           "b": true
+          },
+          {
+           "t": " pour préfixe. Cherchez d'abord le préfixe que vous connaissez le mieux. Il élimine souvent plusieurs réponses."
           }
          ]
         },
@@ -84752,6 +84759,2946 @@
       [
        {
         "t": "HAREC : toutes les classes d'émission."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Trafic",
+   "icone": "record_voice_over",
+   "lecons": [
+    {
+     "id": "traf_alphabet",
+     "titre": "L'alphabet international",
+     "niveau": "N",
+     "duree": 12,
+     "objectif": [
+      {
+       "t": "Connaître le mot de code de chaque lettre."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Pourquoi épeler ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À la radio, « B », « D », « P » et « T » se ressemblent beaucoup. Le bruit et les accents n'arrangent rien. On remplace donc chaque lettre par un mot."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La table internationale d'épellation est la même dans le monde entier. Elle figure au programme de l'examen français."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Quelques mots s'écrivent d'une façon inattendue : "
+          },
+          {
+           "t": "Alfa",
+           "b": true
+          },
+          {
+           "t": " avec un f, "
+          },
+          {
+           "t": "Juliett",
+           "b": true
+          },
+          {
+           "t": " avec deux t, "
+          },
+          {
+           "t": "Uniform",
+           "b": true
+          },
+          {
+           "t": " sans e final. Ces mots sont anglais, ou écrits pour être lus de la même façon par tous."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'épellation « Anatole, Berthe, Célestin » existe en français. Elle ne fait pas partie de la table internationale. Un correspondant étranger ne la comprendrait pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De A à M",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "De A à M",
+         "entete": [
+          [
+           {
+            "t": "Lettre"
+           }
+          ],
+          [
+           {
+            "t": "Mot"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "A"
+            }
+           ],
+           [
+            {
+             "t": "Alfa"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "B"
+            }
+           ],
+           [
+            {
+             "t": "Bravo"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "C"
+            }
+           ],
+           [
+            {
+             "t": "Charlie"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "D"
+            }
+           ],
+           [
+            {
+             "t": "Delta"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "E"
+            }
+           ],
+           [
+            {
+             "t": "Echo"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "F"
+            }
+           ],
+           [
+            {
+             "t": "Foxtrot"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "G"
+            }
+           ],
+           [
+            {
+             "t": "Golf"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "H"
+            }
+           ],
+           [
+            {
+             "t": "Hotel"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "I"
+            }
+           ],
+           [
+            {
+             "t": "India"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "J"
+            }
+           ],
+           [
+            {
+             "t": "Juliett"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "K"
+            }
+           ],
+           [
+            {
+             "t": "Kilo"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "L"
+            }
+           ],
+           [
+            {
+             "t": "Lima"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "M"
+            }
+           ],
+           [
+            {
+             "t": "Mike"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-002"
+        },
+        {
+         "type": "question",
+         "id": "R9-003"
+        },
+        {
+         "type": "question",
+         "id": "R9-004"
+        },
+        {
+         "type": "question",
+         "id": "R9-005"
+        },
+        {
+         "type": "question",
+         "id": "R9-006"
+        },
+        {
+         "type": "question",
+         "id": "R9-007"
+        }
+       ]
+      },
+      {
+       "titre": "De N à Z",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "De N à Z",
+         "entete": [
+          [
+           {
+            "t": "Lettre"
+           }
+          ],
+          [
+           {
+            "t": "Mot"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "N"
+            }
+           ],
+           [
+            {
+             "t": "November"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "O"
+            }
+           ],
+           [
+            {
+             "t": "Oscar"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "P"
+            }
+           ],
+           [
+            {
+             "t": "Papa"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Q"
+            }
+           ],
+           [
+            {
+             "t": "Quebec"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "R"
+            }
+           ],
+           [
+            {
+             "t": "Romeo"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "S"
+            }
+           ],
+           [
+            {
+             "t": "Sierra"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "T"
+            }
+           ],
+           [
+            {
+             "t": "Tango"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "U"
+            }
+           ],
+           [
+            {
+             "t": "Uniform"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "V"
+            }
+           ],
+           [
+            {
+             "t": "Victor"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "W"
+            }
+           ],
+           [
+            {
+             "t": "Whiskey"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "X"
+            }
+           ],
+           [
+            {
+             "t": "X-ray"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Y"
+            }
+           ],
+           [
+            {
+             "t": "Yankee"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "Z"
+            }
+           ],
+           [
+            {
+             "t": "Zulu"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-008"
+        },
+        {
+         "type": "question",
+         "id": "R9-009"
+        },
+        {
+         "type": "question",
+         "id": "R9-010"
+        },
+        {
+         "type": "question",
+         "id": "R9-011"
+        },
+        {
+         "type": "question",
+         "id": "R9-012"
+        },
+        {
+         "type": "question",
+         "id": "R9-013"
+        },
+        {
+         "type": "question",
+         "id": "R9-014"
+        }
+       ]
+      },
+      {
+       "titre": "Du mot à la lettre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En réception, il faut faire le chemin inverse. Le plus simple : retenez la première lettre du mot."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-015"
+        },
+        {
+         "type": "question",
+         "id": "R9-016"
+        },
+        {
+         "type": "question",
+         "id": "R9-029"
+        },
+        {
+         "type": "question",
+         "id": "R9-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf."
+       }
+      ],
+      [
+       {
+        "t": "Hotel, India, Juliett, Kilo, Lima, Mike, November."
+       }
+      ],
+      [
+       {
+        "t": "Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform."
+       }
+      ],
+      [
+       {
+        "t": "Victor, Whiskey, X-ray, Yankee, Zulu."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_epeler",
+     "titre": "Épeler et comprendre",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Passer d'une abréviation à son épellation, et inversement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Comprendre une épellation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Votre correspondant dit « Charlie Quebec ». Notez la première lettre de chaque mot : C et Q. "
+          },
+          {
+           "t": "CQ",
+           "b": true
+          },
+          {
+           "t": " est l'appel général, adressé à toutes les stations."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Certaines abréviations de ces questions reviennent ailleurs dans le cours : MUF, la plus haute fréquence utilisable, et TOS, le taux d'ondes stationnaires."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-018"
+        },
+        {
+         "type": "question",
+         "id": "R9-017"
+        },
+        {
+         "type": "question",
+         "id": "R9-019"
+        },
+        {
+         "type": "question",
+         "id": "R9-020"
+        }
+       ]
+      },
+      {
+       "titre": "Épeler soi-même",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans l'autre sens, méfiez-vous des mots qui sonnent juste, mais qui ne sont pas dans la table : Radio, Watt, Paris, London, Yokohama. Une seule erreur suffit à rendre une réponse fausse."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-001"
+        },
+        {
+         "type": "question",
+         "id": "R9-021"
+        },
+        {
+         "type": "question",
+         "id": "R9-022"
+        },
+        {
+         "type": "question",
+         "id": "R9-023"
+        },
+        {
+         "type": "question",
+         "id": "R9-024"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Première lettre du mot : la lettre cherchée."
+       }
+      ],
+      [
+       {
+        "t": "Un seul mot hors de la table rend l'épellation fausse."
+       }
+      ],
+      [
+       {
+        "t": "CQ : appel général à toutes les stations."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_epeler_indicatif",
+     "titre": "Épeler un indicatif",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Donner et comprendre un indicatif épelé."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les indicatifs français",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un indicatif, les lettres s'épellent et les chiffres se disent normalement. F4DKE se dit « Foxtrot quatre Delta Kilo Echo »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-025"
+        },
+        {
+         "type": "question",
+         "id": "R9-026"
+        },
+        {
+         "type": "question",
+         "id": "R9-027"
+        },
+        {
+         "type": "question",
+         "id": "R9-028"
+        }
+       ]
+      },
+      {
+       "titre": "Des indicatifs allemands",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les questions traduites du catalogue allemand utilisent des indicatifs allemands. La méthode est la même. Cherchez le mot qui n'est pas dans la table : il élimine la réponse."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La barre de fraction se dit « Stroke », un mot anglais. En français, on dit aussi « barre »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "D : Delta. K : Kilo. C : Charlie. « Kilowatt » et « Caesar » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "W : Whiskey. P : Papa. « William » et « Paris » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L : Lima. F : Foxtrot. O : Oscar. « London », « Florida » et « Oslo » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Y : Yankee. B : Bravo. Z : Zulu. « Ypsilon », « Baker » et « Zebra » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "M : Mike. E : Echo. A : Alfa. X : X-ray. « Madagascar », « Ecuador » et « Amerika » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "D : Delta. U : Uniform. Q : Quebec. « Denmark », « Uruguay » et « Queen » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "S : Sierra. T : Tango. V : Victor. « Santiago », « Texas » et « Vulcano » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "X : X-ray. J : Juliett. Z : Zulu. « Xavier », « Japan » et « Zebra » ne sont pas dans la table."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "N : November. R : Romeo. O : Oscar. La fin de l'indicatif indique une station portable."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BA110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "I : India. G : Golf. H : Hotel. R : Romeo. Le préfixe du pays visité précède l'indicatif."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Les lettres s'épellent, les chiffres se disent normalement."
+       }
+      ],
+      [
+       {
+        "t": "F4DKE : Foxtrot quatre Delta Kilo Echo."
+       }
+      ],
+      [
+       {
+        "t": "La barre de fraction se dit « barre », ou « Stroke » en anglais."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_q_principe",
+     "titre": "Le code Q : les bases",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Comprendre le principe du code Q et les abréviations sur la puissance."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une phrase en trois lettres",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "code Q",
+           "b": true
+          },
+          {
+           "t": " remplace des phrases entières par trois lettres, dont la première est toujours un Q. Il a été créé pour la télégraphie. Il se comprend dans toutes les langues."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sa signification officielle est liée au Règlement des radiocommunications de l'UIT. Un extrait du code Q figure au programme de l'examen français."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En phonie, les radioamateurs l'emploient aussi dans leurs phrases : « je suis QRV » veut dire « je suis prêt »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "VA407",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le code Q relève du Règlement des radiocommunications de l'UIT, et non des associations ou des organismes de normalisation."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Question ou réponse ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La même abréviation sert à demander et à répondre. "
+          },
+          {
+           "t": "Le point d'interrogation fait la différence.",
+           "b": true
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "QRV ? : êtes-vous prêt ?"
+           }
+          ],
+          [
+           {
+            "t": "QRV : je suis prêt."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-026"
+        },
+        {
+         "type": "question",
+         "id": "R1-011"
+        }
+       ]
+      },
+      {
+       "titre": "Puissance, début et fin",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Puissance, début et fin",
+         "entete": [
+          [
+           {
+            "t": "Code"
+           }
+          ],
+          [
+           {
+            "t": "Signification"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "QRO"
+            }
+           ],
+           [
+            {
+             "t": "augmentez la puissance"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRP"
+            }
+           ],
+           [
+            {
+             "t": "diminuez la puissance"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRT"
+            }
+           ],
+           [
+            {
+             "t": "cessez la transmission"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRV"
+            }
+           ],
+           [
+            {
+             "t": "je suis prêt"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les retenir : QR"
+          },
+          {
+           "t": "O",
+           "b": true
+          },
+          {
+           "t": " avec le O de « oser plus fort », QR"
+          },
+          {
+           "t": "P",
+           "b": true
+          },
+          {
+           "t": " avec le P de « petit », QR"
+          },
+          {
+           "t": "T",
+           "b": true
+          },
+          {
+           "t": " avec le T de « terminé »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les messages, "
+          },
+          {
+           "t": "PSE",
+           "b": true
+          },
+          {
+           "t": " est l'abréviation du mot anglais "
+          },
+          {
+           "t": "please",
+           "b": true
+          },
+          {
+           "t": ", s'il vous plaît."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-008"
+        },
+        {
+         "type": "question",
+         "id": "R1-001"
+        },
+        {
+         "type": "question",
+         "id": "R1-028"
+        },
+        {
+         "type": "question",
+         "id": "BB205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PSE : s'il vous plaît. QRP : diminuez la puissance."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-009"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Avec un point d'interrogation : une question. Sans : une réponse ou une demande."
+       }
+      ],
+      [
+       {
+        "t": "QRO : plus de puissance. QRP : moins de puissance."
+       }
+      ],
+      [
+       {
+        "t": "QRT : arrêt de la transmission. QRV : je suis prêt."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_q_frequence",
+     "titre": "Le code Q : fréquence et brouillage",
+     "niveau": "N",
+     "duree": 12,
+     "objectif": [
+      {
+       "t": "Employer les abréviations qui décrivent la fréquence et la qualité de la liaison."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La fréquence",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "La fréquence",
+         "entete": [
+          [
+           {
+            "t": "Code"
+           }
+          ],
+          [
+           {
+            "t": "Signification"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "QRG"
+            }
+           ],
+           [
+            {
+             "t": "fréquence exacte"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRH"
+            }
+           ],
+           [
+            {
+             "t": "la fréquence varie"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QSY"
+            }
+           ],
+           [
+            {
+             "t": "changez de fréquence"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sans autre précision, la fréquence est en kilohertz. « QRG 7050 » veut donc dire 7 050 kHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur une fréquence d'appel comme 145,500 MHz, on ne reste pas pour discuter. On propose vite un QSY."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-003"
+        },
+        {
+         "type": "question",
+         "id": "R1-027"
+        },
+        {
+         "type": "question",
+         "id": "R1-004"
+        },
+        {
+         "type": "question",
+         "id": "R1-018"
+        },
+        {
+         "type": "question",
+         "id": "BB206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PSE : s'il vous plaît. QSY : changez de fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BE107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "145,500 MHz est la fréquence d'appel en FM. On y prend contact, puis on propose un changement de fréquence : QSY."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une fréquence occupée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "QRL",
+           "b": true
+          },
+          {
+           "t": " veut dire « je suis occupé ». Avant d'appeler en télégraphie, on envoie souvent « QRL ? » pour savoir si la fréquence est libre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-005"
+        },
+        {
+         "type": "question",
+         "id": "R1-029"
+        }
+       ]
+      },
+      {
+       "titre": "QRM ou QRN ?",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "La qualité de la liaison",
+         "entete": [
+          [
+           {
+            "t": "Code"
+           }
+          ],
+          [
+           {
+            "t": "Signification"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "QRM"
+            }
+           ],
+           [
+            {
+             "t": "brouillage par une station"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRN"
+            }
+           ],
+           [
+            {
+             "t": "parasites atmosphériques"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QSB"
+            }
+           ],
+           [
+            {
+             "t": "la force des signaux varie"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les retenir : QR"
+          },
+          {
+           "t": "N",
+           "b": true
+          },
+          {
+           "t": " avec le N de « naturel », comme l'orage. QR"
+          },
+          {
+           "t": "M",
+           "b": true
+          },
+          {
+           "t": " avec le M de « monde » : il y a du monde sur la fréquence. QS"
+          },
+          {
+           "t": "B",
+           "b": true
+          },
+          {
+           "t": " avec le B de « balancer » : le signal monte et descend."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-006"
+        },
+        {
+         "type": "question",
+         "id": "R1-007"
+        },
+        {
+         "type": "question",
+         "id": "R1-030"
+        },
+        {
+         "type": "question",
+         "id": "R1-014"
+        },
+        {
+         "type": "question",
+         "id": "BB201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "QRM : je suis brouillé. QRN : parasites atmosphériques. « QSB ? » porte un point d'interrogation : c'est une question sur la variation de vos propres signaux."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "QRG : fréquence exacte. QRH : fréquence qui varie. QSY : changement de fréquence."
+       }
+      ],
+      [
+       {
+        "t": "QRL : je suis occupé."
+       }
+      ],
+      [
+       {
+        "t": "QRM : brouillage par une autre station."
+       }
+      ],
+      [
+       {
+        "t": "QRN : parasites atmosphériques."
+       }
+      ],
+      [
+       {
+        "t": "QSB : force des signaux qui varie."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_q_liaison",
+     "titre": "Le code Q : la liaison",
+     "niveau": "N",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Employer les abréviations utiles du début à la fin d'une liaison."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Qui, où, quand ?",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Qui, où, quand",
+         "entete": [
+          [
+           {
+            "t": "Code"
+           }
+          ],
+          [
+           {
+            "t": "Signification"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "QRA"
+            }
+           ],
+           [
+            {
+             "t": "nom de la station"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QTH"
+            }
+           ],
+           [
+            {
+             "t": "position de la station"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QTR"
+            }
+           ],
+           [
+            {
+             "t": "heure exacte"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRX"
+            }
+           ],
+           [
+            {
+             "t": "je vous rappellerai à…"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRZ ?"
+            }
+           ],
+           [
+            {
+             "t": "par qui suis-je appelé ?"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "QTR",
+           "b": true
+          },
+          {
+           "t": " et "
+          },
+          {
+           "t": "QRX",
+           "b": true
+          },
+          {
+           "t": " parlent tous deux d'une heure. QTR donne l'heure qu'il est. QRX fixe un rendez-vous."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-002"
+        },
+        {
+         "type": "question",
+         "id": "R1-019"
+        },
+        {
+         "type": "question",
+         "id": "R1-020"
+        },
+        {
+         "type": "question",
+         "id": "R1-012"
+        },
+        {
+         "type": "question",
+         "id": "R1-013"
+        },
+        {
+         "type": "question",
+         "id": "BE115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« QRZ ? » demande : par qui suis-je appelé ? Quand beaucoup de stations appellent en même temps (un pile-up), l'opérateur invite ainsi la suivante."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Messages et confirmation",
+       "blocs": [
+        {
+         "type": "tableau",
+         "legende": "Messages et confirmation",
+         "entete": [
+          [
+           {
+            "t": "Code"
+           }
+          ],
+          [
+           {
+            "t": "Signification"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "QSL"
+            }
+           ],
+           [
+            {
+             "t": "je donne accusé de réception"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QSO"
+            }
+           ],
+           [
+            {
+             "t": "je peux communiquer avec…"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QSP"
+            }
+           ],
+           [
+            {
+             "t": "je peux retransmettre à…"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRU"
+            }
+           ],
+           [
+            {
+             "t": "je n'ai rien pour vous"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux de ces abréviations sont devenues des mots courants. Un "
+          },
+          {
+           "t": "QSO",
+           "b": true
+          },
+          {
+           "t": " est une liaison entre radioamateurs. Une "
+          },
+          {
+           "t": "carte QSL",
+           "b": true
+          },
+          {
+           "t": " confirme cette liaison par écrit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-015"
+        },
+        {
+         "type": "question",
+         "id": "R1-016"
+        },
+        {
+         "type": "question",
+         "id": "R1-017"
+        },
+        {
+         "type": "question",
+         "id": "R1-010"
+        }
+       ]
+      },
+      {
+       "titre": "Trois à la fois",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces questions demandent trois abréviations d'un coup. Commencez par celle que vous connaissez le mieux et éliminez les réponses fausses. Regardez bien les points d'interrogation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BB202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« QRO ? » : dois-je augmenter ma puissance ? « QSO ? » : pouvez-vous communiquer directement avec… ? « QRX ? » : quand me rappellerez-vous ?"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BB203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "QRT : cessez la transmission. « QRZ ? » : par qui suis-je appelé ? « QSL ? » : pouvez-vous accuser réception ?"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BB204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "QRV : je suis prêt. « QRM ? » : êtes-vous brouillé ? QTH : ma position est…"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "QRA : nom. QTH : position. QTR : heure exacte."
+       }
+      ],
+      [
+       {
+        "t": "QRX : heure de rappel. QRZ ? : par qui suis-je appelé ?"
+       }
+      ],
+      [
+       {
+        "t": "QSL : accusé de réception. QSO : liaison directe."
+       }
+      ],
+      [
+       {
+        "t": "QSP : je peux retransmettre. QRU : je n'ai rien pour vous."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_q_notes",
+     "titre": "Le code Q : les notes de 1 à 5",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Ajouter un chiffre de 1 à 5 à une abréviation du code Q."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La note monte avec la grandeur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le code officiel, quatre abréviations peuvent être suivies d'une note de 1 à 5 :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les notes de 1 à 5",
+         "entete": [
+          [
+           {
+            "t": "Code"
+           }
+          ],
+          [
+           {
+            "t": "Mesure"
+           }
+          ],
+          [
+           {
+            "t": "1"
+           }
+          ],
+          [
+           {
+            "t": "5"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "QRK"
+            }
+           ],
+           [
+            {
+             "t": "intelligibilité"
+            }
+           ],
+           [
+            {
+             "t": "mauvaise"
+            }
+           ],
+           [
+            {
+             "t": "excellente"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QSA"
+            }
+           ],
+           [
+            {
+             "t": "force"
+            }
+           ],
+           [
+            {
+             "t": "très faible"
+            }
+           ],
+           [
+            {
+             "t": "très bonne"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRM"
+            }
+           ],
+           [
+            {
+             "t": "brouillage"
+            }
+           ],
+           [
+            {
+             "t": "aucun"
+            }
+           ],
+           [
+            {
+             "t": "très fort"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "QRN"
+            }
+           ],
+           [
+            {
+             "t": "parasites"
+            }
+           ],
+           [
+            {
+             "t": "aucun"
+            }
+           ],
+           [
+            {
+             "t": "très forts"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La note 5 n'est pas toujours une bonne nouvelle. QRK 5 et QSA 5 décrivent une liaison excellente. QRM 5 et QRN 5 décrivent une liaison presque impossible."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "QRK : la compréhension. QSA : la force, avec le S comme "
+            },
+            {
+             "t": "signal",
+             "b": true
+            },
+            {
+             "t": "."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "S'entraîner pour l'examen français",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "R1-021"
+        },
+        {
+         "type": "question",
+         "id": "R1-022"
+        },
+        {
+         "type": "question",
+         "id": "R1-025"
+        },
+        {
+         "type": "question",
+         "id": "R1-023"
+        },
+        {
+         "type": "question",
+         "id": "R1-024"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "QRK : intelligibilité, de 1 à 5."
+       }
+      ],
+      [
+       {
+        "t": "QSA : force des signaux, de 1 à 5."
+       }
+      ],
+      [
+       {
+        "t": "QRM 1 : aucun brouillage. QRM 5 : très fort brouillage."
+       }
+      ],
+      [
+       {
+        "t": "QRN 5 : très forts parasites."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_liaison",
+     "titre": "Une première liaison",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir comment se déroule une liaison en phonie."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Avant de parler",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une liaison suit presque toujours le même plan. Avant de lancer un appel :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "vérifiez que la fréquence est dans la bande autorisée ;"
+           }
+          ],
+          [
+           {
+            "t": "écoutez un moment ;"
+           }
+          ],
+          [
+           {
+            "t": "demandez si la fréquence est libre, et attendez une réponse."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Parlez calmement. Laissez une seconde de silence avant de répondre : une autre station peut ainsi s'annoncer."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un exemple",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "F4ABC lance un appel général. F4XYZ lui répond. Les indicatifs sont inventés pour l'exemple."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "« CQ CQ CQ, ici Foxtrot quatre Alfa Bravo Charlie, appel général, à l'écoute. »"
+           }
+          ],
+          [
+           {
+            "t": "« F4ABC, ici Foxtrot quatre X-ray Yankee Zulu, à vous. »"
+           }
+          ],
+          [
+           {
+            "t": "« F4XYZ de F4ABC, bonjour. Je vous reçois 59. Mon prénom est Camille, mon QTH est Lyon. À vous. »"
+           }
+          ],
+          [
+           {
+            "t": "« F4ABC de F4XYZ, bonjour Camille. Vous êtes aussi 59, à Nantes. Mon prénom est Sacha. À vous. »"
+           }
+          ],
+          [
+           {
+            "t": "« F4XYZ de F4ABC, merci pour cette liaison, 73 et à bientôt. »"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "73",
+           "b": true
+          },
+          {
+           "t": " veut dire « amitiés ». C'est la formule de fin habituelle. "
+          },
+          {
+           "t": "59",
+           "b": true
+          },
+          {
+           "t": " est un rapport d'écoute. La leçon suivante l'explique."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Après la liaison",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Notez la liaison dans votre journal de bord : date, heure, indicatifs, fréquence, classe d'émission et lieu d'émission. En général, on note l'heure en temps universel (UTC), le même pour tous."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si vous le souhaitez, vous pouvez confirmer la liaison par une carte QSL, sur papier ou en ligne. Ce n'est pas obligatoire."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En France, le service de cartes QSL est assuré par le REF, le Réseau des Émetteurs Français, pour ses membres."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Écouter, demander si la fréquence est libre, puis appeler."
+       }
+      ],
+      [
+       {
+        "t": "CQ, les deux indicatifs, le report, le prénom et la ville."
+       }
+      ],
+      [
+       {
+        "t": "73 : amitiés."
+       }
+      ],
+      [
+       {
+        "t": "Noter la liaison dans le journal de bord."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_report",
+     "titre": "Donner un rapport d'écoute",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Lire un S-mètre et donner un rapport d'écoute."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois chiffres",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Votre correspondant veut savoir comment vous le recevez. Vous lui donnez un "
+          },
+          {
+           "t": "rapport d'écoute",
+           "b": true
+          },
+          {
+           "t": ", ou "
+          },
+          {
+           "t": "report",
+           "b": true
+          },
+          {
+           "t": ". Les radioamateurs utilisent le système "
+          },
+          {
+           "t": "RST",
+           "b": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Le système RST",
+         "entete": [
+          [
+           {
+            "t": "Lettre"
+           }
+          ],
+          [
+           {
+            "t": "Mesure"
+           }
+          ],
+          [
+           {
+            "t": "Échelle"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "R"
+            }
+           ],
+           [
+            {
+             "t": "lisibilité"
+            }
+           ],
+           [
+            {
+             "t": "1 à 5"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "S"
+            }
+           ],
+           [
+            {
+             "t": "force du signal"
+            }
+           ],
+           [
+            {
+             "t": "1 à 9"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "T"
+            }
+           ],
+           [
+            {
+             "t": "tonalité"
+            }
+           ],
+           [
+            {
+             "t": "1 à 9"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le T ne sert qu'en télégraphie. En phonie, on ne donne donc que deux chiffres. Le meilleur rapport courant est "
+          },
+          {
+           "t": "59",
+           "b": true
+          },
+          {
+           "t": " : parfaitement lisible, signal fort."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "59 : parfaitement lisible, signal fort."
+           }
+          ],
+          [
+           {
+            "t": "53 : parfaitement lisible, signal faible."
+           }
+          ],
+          [
+           {
+            "t": "33 : lisible avec difficulté, signal faible."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ne confondez pas avec QSA et QRK, les notes du code Q officiel. Elles vont toutes les deux de 1 à 5."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le S-mètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La lisibilité s'apprécie à l'oreille. La force du signal, elle, se lit sur le "
+          },
+          {
+           "t": "S-mètre",
+           "b": true
+          },
+          {
+           "t": " du récepteur. Il est gradué de S1 à S9. Au-delà, il indique les décibels au-dessus de S9, par exemple S9 + 20 dB."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En réception, le S-mètre affiche le niveau du signal reçu. Il n'indique ni la puissance d'émission, ni le volume du haut-parleur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le repère 2 désigne une barre graduée de 1 à 9, puis en décibels au-dessus de 9. C'est la graduation typique d'un S-mètre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "S comme signal : le S-mètre indique la force du signal reçu."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "R : lisibilité, de 1 à 5. S : force, de 1 à 9. T : tonalité, en télégraphie."
+       }
+      ],
+      [
+       {
+        "t": "59 : parfaitement lisible et fort."
+       }
+      ],
+      [
+       {
+        "t": "Le S-mètre affiche le niveau de réception."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_relais",
+     "titre": "Les relais",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Comprendre à quoi sert un relais et comment on l'utilise."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Passer par-dessus la montagne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En VHF et en UHF, une montagne suffit à bloquer une liaison. Un "
+          },
+          {
+           "t": "relais",
+           "b": true
+          },
+          {
+           "t": " placé au sommet résout le problème. Il reçoit votre signal et le réémet aussitôt."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-648",
+         "legende": [
+          {
+           "t": "Un relais au sommet relie deux stations séparées par une montagne"
+          }
+         ],
+         "description": "Une montagne avec une antenne au sommet. De chaque côté, une personne émet vers le sommet avec une radio portative."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un relais est une station automatique. En France, la première lettre de son suffixe est un Z, comme dans F1ZAB. Il transmet régulièrement son indicatif."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Deux fréquences",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un relais reçoit et émet en même temps. Il utilise donc deux fréquences :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "la fréquence d'"
+           },
+           {
+            "t": "entrée",
+            "b": true
+           },
+           {
+            "t": ", sur laquelle vous émettez ;"
+           }
+          ],
+          [
+           {
+            "t": "la fréquence de "
+           },
+           {
+            "t": "sortie",
+            "b": true
+           },
+           {
+            "t": ", sur laquelle vous écoutez."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'écart entre les deux s'appelle le "
+          },
+          {
+           "t": "décalage",
+           "b": true
+          },
+          {
+           "t": ", ou "
+          },
+          {
+           "t": "shift",
+           "b": true
+          },
+          {
+           "t": " en anglais. Sur la bande des 2 m, il vaut en général 600 kHz. Vous le réglez une fois, et votre émetteur-récepteur change de fréquence tout seul quand vous parlez."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Beaucoup de relais demandent aussi une tonalité grave, trop faible pour gêner l'écoute. On l'appelle "
+          },
+          {
+           "t": "CTCSS",
+           "b": true
+          },
+          {
+           "t": ". Sans elle, le relais ne se déclenche pas."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un relais est partagé. Laissez un court silence entre deux passages, pour qu'une autre station puisse intervenir."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La voix sur un relais",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les relais analogiques transmettent la voix en "
+          },
+          {
+           "t": "FM",
+           "b": true
+          },
+          {
+           "t": ". D'autres relais utilisent la voix numérique : "
+          },
+          {
+           "t": "DMR",
+           "b": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "D-STAR",
+           "b": true
+          },
+          {
+           "t": ", par exemple."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les relais analogiques VHF et UHF transmettent la voix en FM. Le DMR est un mode numérique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La FM est analogique ; le DMR et le D-STAR sont numériques. Les trois transmettent la voix. La CW, le FT8 et le RTTY n'en transmettent pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En FM, un récepteur suit le signal le plus fort. Si deux stations arrivent sur le relais avec la même force et en même temps, aucune ne l'emporte. On n'entend plus qu'un mélange illisible."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NE310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux signaux ont la même force : aucun ne prend le dessus. Ils se perturbent et deviennent illisibles."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un relais reçoit un signal et le réémet aussitôt sur une autre fréquence."
+       }
+      ],
+      [
+       {
+        "t": "On émet sur l'entrée, on écoute la sortie."
+       }
+      ],
+      [
+       {
+        "t": "Voix : FM, DMR ou D-STAR."
+       }
+      ],
+      [
+       {
+        "t": "Deux stations de même force en même temps : illisibles."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "traf_detresse",
+     "titre": "Entendre un appel de détresse",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Reconnaître un appel de détresse et savoir réagir."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les signaux",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signal de détresse annonce un danger "
+          },
+          {
+           "t": "grave et immédiat",
+           "b": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "en téléphonie : "
+           },
+           {
+            "t": "MAYDAY",
+            "b": true
+           },
+           {
+            "t": ", répété trois fois ;"
+           }
+          ],
+          [
+           {
+            "t": "en télégraphie : "
+           },
+           {
+            "t": "SOS",
+            "b": true
+           },
+           {
+            "t": ", trois points, trois traits, trois points, envoyés d'un seul bloc."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "PAN PAN",
+           "b": true
+          },
+          {
+           "t": " annonce un message d'urgence, sans danger immédiat pour la vie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ces signaux ne servent jamais à un essai ou à une plaisanterie."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-028"
+        },
+        {
+         "type": "question",
+         "id": "R10-029"
+        },
+        {
+         "type": "question",
+         "id": "BF101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Mayday en téléphonie et SOS en télégraphie sont les deux signaux de détresse internationaux."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Écouter et noter",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vous entendez un appel de détresse ? "
+          },
+          {
+           "t": "Cessez d'émettre et écoutez.",
+           "b": true
+          },
+          {
+           "t": " La liaison en cours, quelle qu'elle soit, passe après."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Notez tout ce que vous comprenez : l'heure, la fréquence, qui appelle, où, quel danger, combien de personnes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-030"
+        },
+        {
+         "type": "question",
+         "id": "BF104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On écoute d'abord et on note. Émettre tout de suite pourrait couvrir le message."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si un service de secours répond, ne transmettez plus rien. Restez à l'écoute."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BF105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les secours ont répondu : toute émission de votre part pourrait les gêner."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Aider",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Personne ne répond ? Alors c'est à vous d'agir :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "répondez à la station en détresse ;"
+           }
+          ],
+          [
+           {
+            "t": "prévenez les secours par téléphone : 112, ou 196 pour une urgence en mer ;"
+           }
+          ],
+          [
+           {
+            "t": "restez joignable et transmettez les informations jusqu'à l'arrivée des secours."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BF106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Vous êtes peut-être la seule personne à avoir entendu l'appel. Répondez, puis prévenez les secours."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "BF107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les secours peuvent avoir besoin de précisions. Vous restez le lien avec la station en détresse."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les radioamateurs dans les secours",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le service d'amateur n'est pas un service de secours. Mais ses opérateurs savent établir une liaison quand les réseaux habituels ne marchent plus."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "france",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans chaque département, une ADRASEC réunit des radioamateurs bénévoles au service de la sécurité civile. Leur fédération est la FNRASEC. Ils participent par exemple à la recherche de balises de détresse, à la demande des autorités."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "MAYDAY en téléphonie, SOS en télégraphie."
+       }
+      ],
+      [
+       {
+        "t": "Cesser d'émettre, écouter, noter."
+       }
+      ],
+      [
+       {
+        "t": "Si les secours répondent : ne rien transmettre."
+       }
+      ],
+      [
+       {
+        "t": "Si personne ne répond : répondre, prévenir le 112 ou le 196 en mer, rester joignable."
        }
       ]
      ]
