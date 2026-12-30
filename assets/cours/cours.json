@@ -40285,6 +40285,4367 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Récepteurs",
+   "icone": "radio",
+   "lecons": [
+    {
+     "id": "aufbau_empfaenger",
+     "titre": "Les étages d'un récepteur",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Suivre le signal de l'antenne au haut-parleur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un schéma-bloc",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voyons d'abord comment est constitué un récepteur. Dans la figure ci-dessous, nous ne descendons pas, par souci de simplification, au niveau des composants individuels : nous considérons des blocs remplissant chacun une fonction déterminée. Cette représentation s'appelle un schéma-bloc. Elle sert, en électrotechnique, à présenter des appareils complexes sous forme d'une vue d'ensemble simplifiée. On omet pour cela les détails qui ne sont pas nécessaires à la compréhension de l'appareil dans son ensemble."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-736",
+         "legende": [
+          {
+           "t": "Schéma-bloc d'un récepteur simple"
+          }
+         ],
+         "description": "De gauche à droite : 1 antenne, 2 filtre passe-bande, 3 amplificateur, 4 démodulateur à diode, 5 amplificateur, 6 haut-parleur."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le récepteur représenté ici est appelé récepteur à amplification directe. Ce nom vient du fait que la fréquence du signal capté par l'antenne n'est pas modifiée jusqu'au démodulateur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De bloc en bloc",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Examinons en détail, de gauche à droite, les différents blocs du récepteur :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Antenne : l'antenne capte une multitude d'ondes radio et les transmet sous forme d'oscillations électriques."
+           }
+          ],
+          [
+           {
+            "t": "Filtre passe-bande : pour extraire le signal souhaité, un filtre passe-bande suit l'antenne. Il ne laisse passer que la plage de fréquences désirée et bloque toutes les autres fréquences indésirables."
+           }
+          ],
+          [
+           {
+            "t": "Amplificateur HF : vient ensuite un amplificateur qui amplifie le signal ainsi filtré. Il s'agit ici d'un amplificateur haute fréquence (amplificateur HF), car le signal présente une fréquence élevée, par exemple 144,3 MHz."
+           }
+          ],
+          [
+           {
+            "t": "Démodulateur : le signal amplifié est ensuite traité par le démodulateur. La démodulation est l'opération inverse de la modulation. Alors que la modulation consiste à moduler un signal (par exemple un signal vocal) sur une porteuse haute fréquence, la démodulation fait exactement l'inverse : le signal d'origine est récupéré à partir de la porteuse haute fréquence modulée. On retrouve alors, par exemple, le signal vocal qui a été prononcé dans le microphone du côté de l'émetteur. On parle aussi de signal basse fréquence, en abrégé signal BF, car il présente des fréquences relativement basses — pour un signal vocal, par exemple, des fréquences inférieures à 20 kHz."
+           }
+          ],
+          [
+           {
+            "t": "Amplificateur BF : le signal démodulé est ensuite amplifié. Il s'agit cette fois d'un amplificateur basse fréquence (amplificateur BF) destiné à amplifier le signal pour le haut-parleur. Le symbole de l'amplificateur BF est le même que celui de l'amplificateur haute fréquence."
+           }
+          ],
+          [
+           {
+            "t": "Haut-parleur : le signal est enfin converti par le haut-parleur d'une oscillation électrique en une onde sonore, et redevient ainsi audible."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur le symbole du "
+            },
+            {
+             "t": "filtre passe-bande",
+             "b": true
+            },
+            {
+             "t": ", les deux ondes barrées symbolisent le blocage des fréquences situées au-dessus et au-dessous de la plage de fréquences souhaitée. L'onde du milieu signifie que la plage de fréquences souhaitée est laissée passer."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le "
+            },
+            {
+             "t": "démodulateur",
+             "b": true
+            },
+            {
+             "t": " est représenté par le symbole de la diode, qui est le composant essentiel de nombreux démodulateurs."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal va de l'antenne au haut-parleur, à travers un démodulateur."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La sensibilité",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Selon sa constitution exacte, un récepteur présente des propriétés différentes. Une propriété importante est la sensibilité. Elle désigne la capacité du récepteur à recevoir des signaux faibles. Plus un récepteur est sensible, plus il peut recevoir des signaux faibles."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sensible veut dire capable de recevoir un signal faible."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'amplificateur HF placé à l'entrée relève les signaux faibles venus de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-015"
+        },
+        {
+         "type": "question",
+         "id": "T8-004"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Antenne, filtre, ampli HF, démodulateur, ampli BF, haut-parleur."
+       }
+      ],
+      [
+       {
+        "t": "Démoduler, c'est retrouver le signal BF dans la porteuse."
+       }
+      ],
+      [
+       {
+        "t": "Sensibilité : capacité à recevoir des signaux faibles."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "detektorempfänger",
+     "titre": "Le récepteur à détecteur",
+     "niveau": "E",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Reconnaître le plus simple des récepteurs."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une diode et un casque",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'un des premiers récepteurs, et des plus simples, pour la réception de la radiodiffusion (AM) était le récepteur à détecteur (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-193",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Récepteur à détecteur"
+          }
+         ],
+         "description": "Un boîtier noir avec une bobine en nid d'abeille, un détecteur et un bouton d'accord."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le récepteur à détecteur, un circuit oscillant parallèle, composé d'une bobine et d'un condensateur accordable, est mis en oscillation par un signal de radiodiffusion reçu par l'antenne (cf. figure ci-dessous). La condition pour cela est que le circuit oscillant soit accordé sur la fréquence d'un émetteur de radiodiffusion. Au moyen d'une diode de redressement (le détecteur), la modulation AM contenue dans le signal reçu est redressée (cf. figure ci-dessous). Le signal démodulé peut ensuite être rendu directement audible au moyen d'un casque à haute impédance (cf. figure ci-dessous). Cela est possible parce que le casque est inerte et ne peut pas suivre les impulsions de courant individuelles. Il agit quasiment comme un filtre passe-bas et reconstitue ainsi l'enveloppe, ce qui correspond à la basse fréquence recherchée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-799",
+         "legende": [
+          {
+           "t": "Schéma d'un récepteur à détecteur simple"
+          }
+         ],
+         "description": "L'antenne, un circuit oscillant parallèle accordable, une diode et un casque de 2,7 kilo-ohms."
+        },
+        {
+         "type": "figure",
+         "id": "cours-800",
+         "legende": [
+          {
+           "t": "Signal à l'antenne"
+          }
+         ],
+         "description": "Une porteuse modulée en amplitude, au-dessus et au-dessous de zéro."
+        },
+        {
+         "type": "figure",
+         "id": "cours-801",
+         "legende": [
+          {
+           "t": "Signal redressé à la diode"
+          }
+         ],
+         "description": "Le même signal après la diode : seule la moitié positive reste."
+        },
+        {
+         "type": "figure",
+         "id": "cours-802",
+         "legende": [
+          {
+           "t": "Signal BF audible"
+          }
+         ],
+         "description": "Une courbe en dents de scie qui suit les crêtes du signal."
+        }
+       ]
+      },
+      {
+       "titre": "Les limites",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un récepteur à détecteur ne dispose pas de pile : il tire son énergie directement du signal reçu. C'est pourquoi les récepteurs à détecteur sont normalement utilisables pour la réception d'émetteurs de radiodiffusion puissants dans la zone locale, et seulement de façon limitée pour la réception lointaine d'émetteurs éloignés."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec un récepteur à détecteur, le casque doit être à haute impédance, afin de ne pas trop amortir le circuit oscillant et de ne pas trop dégrader la sélectivité et les performances de réception du récepteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un circuit accordé, une diode et un casque, sans aucune alimentation."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un récepteur dont la fréquence n'est jamais changée avant le détecteur est un récepteur "
+          },
+          {
+           "t": "à amplification directe",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-021"
+        },
+        {
+         "type": "question",
+         "id": "T9-017"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Circuit accordé, diode, casque à haute impédance."
+       }
+      ],
+      [
+       {
+        "t": "Il n'a pas de pile : l'énergie vient du signal."
+       }
+      ],
+      [
+       {
+        "t": "Il ne convient qu'aux émetteurs AM puissants et proches."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ueberlagerungsempfaenger_einfachsuper_1",
+     "titre": "Le récepteur superhétérodyne",
+     "niveau": "E",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Comprendre la fréquence intermédiaire et calculer l'oscillateur local."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le défaut de l'amplification directe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le récepteur à détecteur est un récepteur à amplification directe. Dans le récepteur à amplification directe, comme le montre la figure ci-dessous, le signal est simplement démodulé après réception et, le cas échéant, amplification. Ce concept de récepteur présente toutefois l'inconvénient d'une mauvaise sélectivité : il sépare mal les stations voisines. Pour l'améliorer, on pourrait combiner plusieurs filtres dans le bloc de filtrage d'entrée (2) afin d'augmenter la sélectivité. Mais il faudrait alors, à chaque changement de fréquence de réception, réajuster tous ces filtres, ce qui est très laborieux. C'est pour cette raison qu'a été développé le "
+          },
+          {
+           "t": "récepteur à changement de fréquence",
+           "b": true
+          },
+          {
+           "t": " (cf. figure ci-dessous), également appelé "
+          },
+          {
+           "t": "superhétérodyne",
+           "b": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "superhet",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-736",
+         "legende": [
+          {
+           "t": "Récepteur à amplification directe"
+          }
+         ],
+         "description": "Antenne, filtre passe-bande, amplificateur, démodulateur à diode, amplificateur et haut-parleur."
+        },
+        {
+         "type": "figure",
+         "id": "cours-803",
+         "legende": [
+          {
+           "t": "Récepteur superhétérodyne avec amplificateurs"
+          }
+         ],
+         "description": "Antenne, ampli HF, mélangeur avec VFO, ampli FI, second mélangeur avec BFO, ampli BF et haut-parleur."
+        }
+       ]
+      },
+      {
+       "titre": "Une fréquence fixe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'idée du récepteur superhétérodyne est aussi simple que géniale. Au lieu de filtres accordables, on utilise un oscillateur variable (VFO, Variable Frequency Oscillator), aussi appelé "
+          },
+          {
+           "t": "oscillateur local",
+           "b": true
+          },
+          {
+           "t": ", à l'aide duquel le signal reçu est d'abord transposé sur une fréquence fixe, appelée fréquence intermédiaire "
+          },
+          {
+           "m": "f_\\text{FI}"
+          },
+          {
+           "t": " (en abrégé FI). Pour cette fréquence intermédiaire fixe, on peut réaliser des filtres très sélectifs et de grande qualité. La figure ci-dessous illustre ce principe."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-913",
+         "legende": [
+          {
+           "t": "Récepteur superhétérodyne avec filtres"
+          }
+         ],
+         "description": "Même suite avec les filtres : 3 à 30 MHz à l'entrée, 455 kHz en FI. Le VFO va de 3,455 à 30,455 MHz."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le filtre d'entrée ne laisse d'abord passer que la plage de fréquences souhaitée, par exemple la gamme des ondes courtes. Ensuite, un mélangeur transpose le signal d'entrée, avec la fréquence du VFO, sur la fréquence intermédiaire constante, par exemple 455 kHz. Dans l'exemple concret, le VFO peut être réglé entre 3,455 MHz et 30,455 MHz pour pouvoir transposer vers le bas l'ensemble de la gamme des ondes courtes. L'avantage décisif du récepteur superhétérodyne par rapport au récepteur à amplification directe réside précisément dans cette fréquence intermédiaire constante : le filtrage du signal peut être optimisé pour une fréquence fixe, ce qui permet d'atteindre une très haute sélectivité."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De bons filtres",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme les filtres n'ont pas besoin d'être accordables, ils peuvent être optimisés de manière ciblée en termes de largeur de bande et de raideur des flancs, par exemple en utilisant des filtres à quartz, céramiques ou numériques. On peut ainsi utiliser, par exemple pour la transmission de la parole (SSB), des filtres d'une largeur de bande d'environ 2,4 kHz et, pour la télégraphie (CW), des filtres à bande étroite d'environ 300 Hz. Des filtres adaptés peuvent également être utilisés pour d'autres procédés de transmission comme l'AM, la FM ou les modes numériques."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Grâce à ce concept, le récepteur superhétérodyne atteint une sélectivité nettement supérieure à celle du récepteur à amplification directe. Un autre avantage est que tous les étages suivants travaillent toujours avec la même fréquence intermédiaire et n'ont donc pas non plus besoin d'être accordables, ce qui simplifie la construction et améliore la qualité de réception."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des filtres fixes sont bien plus étroits que des filtres accordables."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-030"
+        },
+        {
+         "type": "question",
+         "id": "T9-005"
+        },
+        {
+         "type": "question",
+         "id": "T9-006"
+        },
+        {
+         "type": "question",
+         "id": "T9-029"
+        }
+       ]
+      },
+      {
+       "titre": "Calculer l'oscillateur local",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'oscillateur local peut se trouver au-dessus ou au-dessous du signal reçu. L'écart est toujours égal à la FI :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{o} = f_\\text{e} + f_\\text{FI}"
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{o} = f_\\text{e} - f_\\text{FI}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : pour recevoir 14 MHz avec une FI de 9 MHz, l'oscillateur doit être à 23 MHz ou à 5 MHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-021"
+        },
+        {
+         "type": "question",
+         "id": "T9-022"
+        }
+       ]
+      },
+      {
+       "titre": "La conversion directe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les récepteurs superhétérodynes peuvent travailler avec une ou plusieurs fréquences intermédiaires. Dans le cas le plus simple, il s'agit d'un récepteur à conversion directe, dans lequel la fréquence intermédiaire est la fréquence BF recherchée. À cette fin, la fréquence de l'oscillateur doit être très proche de la fréquence de réception."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La différence des deux fréquences doit donner directement la BF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le superhétérodyne a aussi un défaut : la "
+          },
+          {
+           "t": "fréquence image",
+           "b": true
+          },
+          {
+           "t": ". Une leçon lui est consacrée."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'inventeur du récepteur superhétérodyne ne peut pas être désigné avec certitude. Cela tient notamment au fait que son développement se situe à l'époque de la Première Guerre mondiale, durant laquelle toutes les parties belligérantes travaillaient intensivement à l'amélioration de la radiotechnique. Vers 1918, plusieurs chercheurs se sont penchés indépendamment les uns des autres sur ce principe de fonctionnement, parmi lesquels Edwin Armstrong aux États-Unis, Lucien Lévy en France et Walter Schottky en Allemagne."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le terme hétérodyne, ou superhétérodyne, est un néologisme. Il se compose du latin super (« au-dessus ») ainsi que des mots grecs hetero (« différent ») et dynamis (« force » ou « action »). Ce nom décrit le principe de fonctionnement fondamental du récepteur à changement de fréquence : le mélange de deux signaux de fréquences différentes pour produire une nouvelle fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le mélangeur transpose le signal sur une FI fixe."
+       }
+      ],
+      [
+       {
+        "t": "L'amplificateur FI apporte le gain et la sélectivité."
+       }
+      ],
+      [
+       {
+        "t": "Oscillateur local : signal reçu plus ou moins la FI."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mischer_2",
+     "titre": "Le mélangeur du récepteur",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir pourquoi un mélangeur est non linéaire et pourquoi on le préfère équilibré."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un composant non linéaire",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-804",
+         "legende": [
+          {
+           "t": "Résistance linéaire et diode non linéaire"
+          }
+         ],
+         "description": "Courant selon la tension : une droite pour la résistance, une courbe qui monte brusquement vers 0,6 volt pour la diode."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les composants et les modules peuvent se comporter de façon "
+          },
+          {
+           "t": "linéaire",
+           "b": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "non linéaire",
+           "b": true
+          },
+          {
+           "t": ". Dans un composant linéaire, la grandeur de sortie suit la grandeur d'entrée selon une relation fixe. Une résistance idéale possède par exemple une caractéristique linéaire. La caractéristique d'une diode est en revanche non linéaire (voir figure ci-dessus)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-002"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un comportement purement linéaire ne suffit pas à un processus de mélange. Lorsque plusieurs signaux sont transmis par un montage linéaire, ils peuvent certes être amplifiés, atténués ou additionnés entre eux, mais ils ne s'influencent pas mutuellement. Il n'apparaît de ce fait aucune composante de fréquence nouvelle."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour qu'un mélange puisse avoir lieu, les signaux d'entrée doivent être combinés entre eux. Cela peut se produire par exemple grâce à la caractéristique non linéaire d'une diode ou d'un transistor. Une autre possibilité fréquemment employée consiste à allumer et éteindre rapidement le signal d'entrée, ou à en inverser la polarité, à l'aide du signal de l'oscillateur. Une telle commutation n'est pas non plus un processus linéaire et fait que les deux signaux sont combinés entre eux."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est précisément cette propriété qui est exploitée de façon délibérée dans un mélangeur. C'est pourquoi les étages mélangeurs travaillent avec des composants non linéaires, ou avec des montages dans lesquels des transistors ou des diodes sont commutés par le signal de l'oscillateur. En pratique, il se forme cependant aussi de nombreux produits de mélange indésirables d'ordre supérieur, qu'il faut supprimer de façon ciblée par des mesures techniques telles que le filtrage."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un étage linéaire ne crée aucune fréquence nouvelle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-003"
+        }
+       ]
+      },
+      {
+       "titre": "Le mélangeur équilibré",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le but d'un mélangeur est que seuls les produits de mélange souhaités apparaissent idéalement à sa sortie, et que les produits de mélange indésirables ainsi que les signaux d'entrée y soient supprimés au maximum."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On atteint le mieux ce but à l'aide de ce qu'on appelle un mélangeur équilibré. Celui-ci est constitué de 4 diodes ou transistors montés en anneau. Grâce à sa structure ainsi symétrique, les signaux d'entrée sont supprimés au maximum dans la sortie. D'autres formes de mélangeurs, comme par ex. le mélangeur à double diode, le mélangeur à double transistor ainsi que le mélangeur additif à diode, laissent toujours passer aussi vers la sortie, du fait de leur structure dissymétrique, l'un des signaux d'entrée."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Fonctionnement d'un mélangeur en anneau :"
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'oscillateur local ("
+            },
+            {
+             "m": "U_2"
+            },
+            {
+             "t": " sur le schéma) rend toujours conductrices deux diodes opposées pendant une alternance, tandis que les deux autres diodes sont bloquées. À l'alternance suivante de l'oscillateur local, la situation s'inverse exactement. Pour cela, l'amplitude de l'oscillateur local ("
+            },
+            {
+             "m": "U_2"
+            },
+            {
+             "t": ") doit être suffisamment élevée pour que les diodes puissent être suffisamment commandées pendant les alternances positives et négatives."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'anneau de diodes travaille ainsi comme un inverseur de polarité pour le signal présent à l'entrée ("
+            },
+            {
+             "m": "U_1"
+            },
+            {
+             "t": "). Pour obtenir un bon résultat de mélange du point de vue des produits de mélange indésirables et de la suppression du signal d'entrée, l'amplitude de ce dernier doit être nettement plus faible que celle de l'oscillateur local. Les valeurs optimales sont atteintes avec les mélangeurs en anneau dits « high level », dont le niveau d'entrée de l'oscillateur local peut atteindre 10 mW."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-805",
+           "legende": [
+            {
+             "t": "Mélangeur équilibré, ou mélangeur en anneau"
+            }
+           ],
+           "description": "Deux transformateurs reliés par quatre diodes en anneau. L'oscillateur est branché entre les points milieux."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sachez distinguer le mélangeur en anneau du montage d'un redresseur à diodes, qui lui ressemble beaucoup : dans le mélangeur en anneau, les diodes sont montées les unes derrière les autres en anneau (la cathode de chacune est reliée à l'anode de la diode suivante). Dans le redresseur, en revanche, ce sont toujours 2 cathodes et 2 anodes qui sont reliées entre elles."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le mélangeur équilibré, que l'on appelle aussi mélangeur en anneau ou modulateur en anneau, est le mieux adapté pour supprimer les signaux de sortie indésirables."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sa symétrie supprime les signaux d'entrée à la sortie."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En anneau et équilibré : c'est le montage le plus symétrique."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Pour mélanger, il faut un composant non linéaire ou une commutation."
+       }
+      ],
+      [
+       {
+        "t": "Le mélangeur équilibré en anneau supprime le mieux les signaux indésirables."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "spiegelfrequenzen",
+     "titre": "La fréquence image",
+     "niveau": "A",
+     "duree": 18,
+     "objectif": [
+      {
+       "t": "Calculer une fréquence image et savoir comment l'éliminer."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux fréquences pour une FI",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par nature, le processus de mélange qui a lieu dans un récepteur superhétérodyne (cf. figure ci-dessous) fait toujours apparaître, avec la fréquence d'oscillateur du récepteur, deux fréquences de réception possibles :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{FI} = \\left|f_\\text{e} \\pm f_\\text{o}\\right|"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme nous voulons, dans le récepteur superhétérodyne, abaisser le signal par mélange vers une fréquence intermédiaire plus basse, c'est ici en particulier la fréquence différence qui est intéressante :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\text{FI} = \\left|f_\\text{e} - f_\\text{o}\\right|"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La valeur absolue est ici déterminante — pour une fréquence d'oscillateur "
+          },
+          {
+           "m": "f_\\text{o}"
+          },
+          {
+           "t": " et une fréquence intermédiaire "
+          },
+          {
+           "m": "f_\\text{FI}"
+          },
+          {
+           "t": " fixées, il existe deux fréquences de réception possibles qui produisent toutes deux la même fréquence intermédiaire. L'une est la fréquence de réception souhaitée, l'autre est appelée "
+          },
+          {
+           "t": "fréquence image",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-807",
+         "legende": [
+          {
+           "t": "Deux fréquences reçues donnent la même fréquence intermédiaire"
+          }
+         ],
+         "description": "Les fréquences fe1 et fe2 entrent dans un mélangeur avec fo. Il en sort la FI."
+        }
+       ]
+      },
+      {
+       "titre": "Un exemple",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-806",
+         "legende": [
+          {
+           "t": "L'oscillateur est à égale distance des deux fréquences reçues"
+          }
+         ],
+         "description": "Sur un axe : la FI à 0,455 MHz, fe1 à 3,5 MHz, fo à 3,955 MHz et fe2 à 4,410 MHz."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple — supposons que notre oscillateur oscille, comme le montre la figure ci-dessus, sur la fréquence "
+          },
+          {
+           "m": "f_\\text{o}=\\mathrm{3{,}955\\ MHz}"
+          },
+          {
+           "t": ". La fréquence intermédiaire "
+          },
+          {
+           "m": "f_\\text{FI}"
+          },
+          {
+           "t": " doit valoir 0,455 MHz. En raison de la valeur absolue dans notre formule, il existe maintenant deux possibilités quant aux fréquences de réception que l'on peut entendre, à savoir "
+          },
+          {
+           "m": "f_\\text{e1} = \\mathrm{3{,}500\\ MHz}"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "f_\\text{e2} = \\mathrm{4{,}410\\ MHz}"
+          },
+          {
+           "t": ". Pour ces deux valeurs, la formule donne la fréquence intermédiaire "
+          },
+          {
+           "m": "f_\\text{FI}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si "
+          },
+          {
+           "m": "f_\\text{e1}"
+          },
+          {
+           "t": " est la fréquence de réception souhaitée, alors "
+          },
+          {
+           "m": "f_\\text{e2}"
+          },
+          {
+           "t": " est appelée la "
+          },
+          {
+           "t": "fréquence image",
+           "b": true
+          },
+          {
+           "t": " de "
+          },
+          {
+           "m": "f_\\text{e1}"
+          },
+          {
+           "t": ". Si "
+          },
+          {
+           "m": "f_\\text{e2}"
+          },
+          {
+           "t": " est la fréquence de réception souhaitée, alors "
+          },
+          {
+           "m": "f_\\text{e1}"
+          },
+          {
+           "t": " est appelée la "
+          },
+          {
+           "t": "fréquence image",
+           "b": true
+          },
+          {
+           "t": " de "
+          },
+          {
+           "m": "f_\\text{e2}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'écart entre la fréquence de réception souhaitée et la fréquence image vaut ici toujours le double de la fréquence intermédiaire (FI), comme on peut aisément le voir sur la figure ci-dessus."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Au-dessus ou au-dessous",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'oscillateur oscille "
+          },
+          {
+           "t": "au-dessus",
+           "b": true
+          },
+          {
+           "t": " de la fréquence de réception ("
+          },
+          {
+           "m": "f_\\text{e} < f_\\text{o}"
+          },
+          {
+           "t": "), alors la fréquence image se trouve elle aussi "
+          },
+          {
+           "t": "au-dessus",
+           "b": true
+          },
+          {
+           "t": " de la fréquence de réception, au double de la FI ("
+          },
+          {
+           "m": "f_\\text{image} = f_\\text{e} + 2\\cdot f_\\text{FI}"
+          },
+          {
+           "t": ")."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si l'oscillateur se trouve en revanche "
+          },
+          {
+           "t": "en dessous",
+           "b": true
+          },
+          {
+           "t": " de la fréquence de réception ("
+          },
+          {
+           "m": "f_\\text{e} > f_\\text{o}"
+          },
+          {
+           "t": "), alors la fréquence image se trouve elle aussi "
+          },
+          {
+           "t": "en dessous",
+           "b": true
+          },
+          {
+           "t": " de la fréquence de réception, au double de la FI ("
+          },
+          {
+           "m": "f_\\text{image} = f_\\text{e} - 2\\cdot f_\\text{FI}"
+          },
+          {
+           "t": ")."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En résumé, l'image est toujours du même côté que l'oscillateur, deux fois plus loin."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La FI entre le signal et l'oscillateur, puis encore la FI entre l'oscillateur et l'image."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal et l'image sont de part et d'autre de l'oscillateur, chacun à une FI de lui."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "FI : 145,6 − 134,9 = 10,7 MHz. Image : 134,9 − 10,7 = 124,2 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "FI : 39 − 28,3 = 10,7 MHz. Image : 39 + 10,7 = 49,7 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "FI : 24,94 − 14,24 = 10,7 MHz. Image : 24,94 + 10,7 = 35,64 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "28,5 + 2 × 10,7 = 49,9 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-018"
+        },
+        {
+         "type": "question",
+         "id": "T9-019"
+        }
+       ]
+      },
+      {
+       "titre": "Éliminer l'image",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-808",
+         "legende": [
+          {
+           "t": "Filtre passe-bande supplémentaire pour la réjection de la fréquence image"
+          }
+         ],
+         "description": "Un filtre passe-bande placé avant le mélangeur ne laisse passer que fe1."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si elle est insuffisamment supprimée, la fréquence image peut provoquer des perturbations de réception, car les signaux qui se trouvent sur la fréquence image sont eux aussi transposés sur la même fréquence intermédiaire et peuvent de ce fait devenir audibles dans le récepteur. Pour éviter cela, la fréquence de réception souhaitée est sélectionnée par un filtre passe-bande dès avant le mélangeur, comme le montre la figure ci-dessus. La fréquence image doit alors être supprimée le plus fortement possible."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une réjection efficace de la fréquence image, un écart aussi grand que possible entre la fréquence de réception souhaitée et la fréquence image est avantageux. Cet écart devient plus grand lorsqu'une fréquence intermédiaire plus élevée est choisie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En effet, à mesure que la FI augmente, les deux fréquences de réception possibles "
+          },
+          {
+           "m": "f_\\text{e1}"
+          },
+          {
+           "t": " et "
+          },
+          {
+           "m": "f_\\text{e2}"
+          },
+          {
+           "t": " s'écartent l'une de l'autre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus cet écart de fréquence est grand, plus le passe-bande placé en amont peut facilement laisser passer la fréquence de réception souhaitée tout en atténuant fortement la fréquence image. Avec un écart très faible, le filtre devrait au contraire posséder des flancs nettement plus raides, ou encore une sélectivité plus élevée. Les exigences envers la présélection du récepteur en seraient sensiblement accrues."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec une FI de 50 MHz, l'image est 100 MHz plus loin que le signal."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'écart entre le signal et l'image vaut deux fois la FI."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'image s'éloigne : le filtre d'entrée l'élimine plus facilement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La présélection est le filtre placé avant le mélangeur. Après lui, il est trop tard : l'image est déjà sur la FI."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Écart entre le signal et son image : deux fois la FI."
+       }
+      ],
+      [
+       {
+        "t": "L'image est du même côté que l'oscillateur."
+       }
+      ],
+      [
+       {
+        "t": "On la supprime avant le mélangeur ; une FI élevée facilite le filtrage."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "doppelueberlagerungsempfaenger_doppelsuper",
+     "titre": "Le double changement de fréquence",
+     "niveau": "A",
+     "duree": 20,
+     "objectif": [
+      {
+       "t": "Reconnaître les étages d'un double superhétérodyne et calculer ses oscillateurs."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux fréquences intermédiaires",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Contrairement au superhétérodyne simple, le récepteur à double changement de fréquence, ou "
+          },
+          {
+           "t": "double superhétérodyne",
+           "b": true
+          },
+          {
+           "t": ", utilise deux fréquences intermédiaires, comme le montre la figure ci-dessous."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-810",
+         "legende": [
+          {
+           "t": "Schéma fonctionnel d'un double superhétérodyne"
+          }
+         ],
+         "description": "Ampli HF, premier mélangeur, première FI, second mélangeur, seconde FI, détecteur de produit, ampli BF. L'AGC agit sur les amplis HF et FI."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'emploi d'une première FI élevée permet une bonne réjection de la fréquence image. Les deux points de réception possibles sont ainsi très éloignés l'un de l'autre, et la suppression du point de réception indésirable (fréquence image) est facilement réalisable par des filtres d'entrée placés avant le premier mélangeur. L'emploi d'une 2e FI basse permet, dans un deuxième temps, d'obtenir une sélectivité élevée du récepteur, car aux basses fréquences les filtres à facteur de qualité élevé et à flancs raides sont techniquement très bien réalisables. Dans un récepteur décamétrique, la première FI et la plus haute fréquence de réception souhaitée devraient également être aussi éloignées que possible l'une de l'autre, selon le concept de récepteur, afin d'éviter une réception directe de la FI par l'antenne. La 1re FI devrait donc valoir plus du double de la fréquence de réception maximale."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une extension du concept de double superhétérodyne serait le triple superhétérodyne, dans lequel une 3e FI basse est formée. Cela peut être utile pour des procédés de démodulation particuliers ou pour la réalisation de procédés de réjection des perturbations (filtre notch). Le calcul des fréquences intermédiaires et des fréquences d'oscillateur s'effectue ici de la même manière que pour le double superhétérodyne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "FI élevée : l'image est loin du signal."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Aux basses fréquences, les filtres étroits sont plus faciles à réaliser."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-020"
+        }
+       ]
+      },
+      {
+       "titre": "Le filtre roofing",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Après le premier mélangeur, on peut employer un filtre très étroit accordé sur la 1re FI, afin d'améliorer la tenue aux forts signaux.  Ce filtre est appelé "
+          },
+          {
+           "t": "filtre roofing",
+           "b": true
+          },
+          {
+           "t": ". La largeur de bande du filtre roofing doit ici être au moins aussi grande que la plus grande largeur de bande nécessaire aux modes de fonctionnement prévus."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "D'abord une FI élevée contre l'image, puis une FI basse pour la sélectivité."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF116",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un filtre plus étroit couperait le mode le plus large."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les étages, de l'antenne au son",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le double superhétérodyne se compose des blocs fonctionnels suivants :"
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Partie HF avec présélection"
+           }
+          ],
+          [
+           {
+            "t": "Premier mélangeur avec VFO pour former la première FI. La fréquence du VFO peut ici se situer aussi bien au-dessus qu'en dessous de la fréquence de réception souhaitée (décalée chaque fois de la 1re FI)"
+           }
+          ],
+          [
+           {
+            "t": "Premier amplificateur FI avec filtre (filtre roofing)"
+           }
+          ],
+          [
+           {
+            "t": "Deuxième mélangeur avec CO (oscillateur à quartz) pour former la deuxième FI. La fréquence du CO peut ici se situer aussi bien au-dessus qu'en dessous de la 1re FI (décalée chaque fois de la 2e FI)"
+           }
+          ],
+          [
+           {
+            "t": "Deuxième amplificateur FI avec filtre (filtre FI selon le type de modulation ou le mode de fonctionnement, le plus souvent commutable)."
+           }
+          ],
+          [
+           {
+            "t": "Détecteur de produit ou démodulateur (selon le mode de fonctionnement), le cas échéant avec BFO. Cet étage sert aussi à produire une tension de régulation pour la commande de la sensibilité d'entrée de la chaîne de réception (AGC)"
+           }
+          ],
+          [
+           {
+            "t": "Amplificateur BF avec sortie haut-parleur ou prise casque"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "X et Y sont suivis d'une FI : ce sont des mélangeurs. Z reçoit le BFO et donne la BF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF117",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "X est variable : c'est le VFO. Y porte un quartz : c'est le CO. Z alimente le détecteur : c'est le BFO."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-008"
+        }
+       ]
+      },
+      {
+       "titre": "Calculer les oscillateurs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour calculer les fréquences d'oscillateur nécessaires en fonction d'une fréquence de réception souhaitée, il faut bien se représenter que les fréquences d'oscillateur peuvent se situer chaque fois au-dessus ou en dessous de la fréquence d'entrée souhaitée du mélangeur. Il existe donc, pour chaque étage mélangeur, deux solutions possibles."
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Fréquence d'oscillateur = fréquence d'entrée + fréquence de sortie"
+           }
+          ],
+          [
+           {
+            "t": "Fréquence d'oscillateur = fréquence d'entrée - fréquence de sortie"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : on reçoit 14 MHz avec des FI de 9 MHz et 455 kHz. Le VFO peut être à 23 MHz ou à 5 MHz. Le CO peut être à 9,455 MHz ou à 8,545 MHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-dessous : de 50 − 30 = 20 à 50 − 3 = 47 MHz. Au-dessus : de 50 + 3 = 53 à 50 + 30 = 80 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF120",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "50 − 3,65 = 46,35 MHz. 50 − 9 = 41 MHz. 9 + 0,455 = 9,455 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF118",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "VFO : 21,1 + 9 = 30,1 MHz. CO : 9 − 0,46 = 8,54 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF119",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "VFO : 28 + 10,7 = 38,7 MHz. CO : 10,7 + 0,46 = 11,16 MHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Première FI élevée : bonne réjection de l'image."
+       }
+      ],
+      [
+       {
+        "t": "Seconde FI basse : bonne sélectivité."
+       }
+      ],
+      [
+       {
+        "t": "Fréquence d'oscillateur : entrée du mélangeur plus ou moins sa sortie."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "trennschaerfe_2",
+     "titre": "La sélectivité",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Choisir la largeur d'un filtre selon le mode reçu."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Séparer deux stations",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "sélectivité",
+           "b": true
+          },
+          {
+           "t": " d'un récepteur est sa capacité à séparer le signal souhaité des signaux de fréquences voisines."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Elle demande une faible largeur de bande : dans l'idéal, tout juste celle du signal à recevoir."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un filtre étroit rejette les stations voisines."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-014"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ne la confondez pas avec la "
+          },
+          {
+           "t": "sensibilité",
+           "b": true
+          },
+          {
+           "t": ", qui est la capacité à recevoir des signaux faibles."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le rôle de la FI",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un superhétérodyne, ce sont les filtres de l'amplificateur FI qui fixent la sélectivité. Leur fréquence ne change jamais : on peut donc les rendre très étroits."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est là que se trouvent les filtres les plus étroits."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le filtre d'entrée laisse passer toute une bande. Seul le filtre FI isole une station."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-013"
+        }
+       ]
+      },
+      {
+       "titre": "Une largeur par mode",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La largeur de bande du filtre FI doit toujours être adaptée au type de modulation à recevoir. Pour la réception des signaux vocaux SSB, on utilise par exemple une largeur de bande de filtre d'environ 2,7 kHz. Les signaux CW ainsi que la RTTY peuvent être reçus avec des largeurs de bande de filtre de 500 Hz, afin qu'ils se distinguent bien des autres signaux voisins. Les signaux FM nécessitent une largeur de bande nettement plus grande, d'environ 12 kHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un filtre à peine plus large que le signal."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une division vaut 1 kHz : le filtre est large d'un peu moins de 3 kHz."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Quel filtre choisir ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les filtres, leurs largeurs de bande ainsi que leur raideur de flanc peuvent être réalisés techniquement selon différents concepts. Les filtres aux flancs les plus raides et à la bande la plus étroite sont les filtres à quartz, suivis des filtres céramiques. Les filtres LC ont des largeurs de bande plus grandes et des flancs moins raides ; les filtres RC ne sont normalement pas utilisés dans la partie HF des récepteurs."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le quartz a le facteur de qualité le plus élevé."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sélectivité : capacité à séparer des signaux voisins."
+       }
+      ],
+      [
+       {
+        "t": "Elle dépend surtout des filtres FI."
+       }
+      ],
+      [
+       {
+        "t": "SSB : 2,7 kHz. CW et RTTY : 500 Hz. FM : 12 kHz."
+       }
+      ],
+      [
+       {
+        "t": "Les filtres à quartz ont les flancs les plus raides."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "demodulator",
+     "titre": "Démoduler l'AM",
+     "niveau": "A",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Reconnaître un démodulateur d'enveloppe."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Retrouver le signal",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Contrairement à la modulation, qui a lieu du côté de l'émetteur, la démodulation des signaux dans le récepteur fait qu'un signal modulé est par exemple reconverti en BF et devient ainsi audible, ou qu'une suite de bits est restituée dans le cas d'une transmission numérique."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Selon le type de modulation utilisé du côté de l'émetteur, une démodulation correspondante doit avoir lieu du côté du récepteur. Il existe pour cela différents concepts de montage qui permettent la démodulation. Cette leçon et les deux suivantes traitent des signaux analogiques."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le démodulateur d'enveloppe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La forme la plus simple de démodulation est celle de la modulation d'amplitude (AM). Les signaux AM peuvent être démodulés au moyen de ce qu'on appelle un démodulateur d'enveloppe, comme le montre la figure ci-dessous. Le signal haute fréquence est pour cela d'abord sélectionné selon la fréquence de réception souhaitée, par exemple au moyen d'un circuit oscillant accordé, puis redressé par une diode. Un condensateur placé après la diode se charge à la valeur de crête instantanée du signal et se décharge en même temps, à travers une résistance montée en parallèle sur lui, avec une constante de temps appropriée. Cette constante de temps est nettement supérieure à la période du signal HF, mais nettement inférieure à la période du signal BF."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-141",
+         "legende": [
+          {
+           "t": "Démodulateur d'enveloppe pour la démodulation des signaux AM"
+          }
+         ],
+         "description": "Un transformateur FI accordé, une diode, un condensateur et une résistance en parallèle. La BF sort par un condensateur."
+        },
+        {
+         "type": "question",
+         "id": "AD501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une diode, un condensateur et une résistance en parallèle : le montage suit l'enveloppe."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-004"
+        }
+       ]
+      },
+      {
+       "titre": "Lisser la BF",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au point de connexion X de la figure ci-dessous apparaît à chaque fois la tension de crête redressée du signal HF, qui décroît légèrement entre les crêtes du signal HF selon la constante de temps de la résistance montée en parallèle sur le condensateur. L'enveloppe du signal correspond ainsi à la BF modulée, laquelle est, en raison de la constante de temps du condensateur, superposée à un signal en dents de scie (fréquence porteuse), et correspond au signal de la figure ci-dessous. Dans les étages de traitement BF suivants (non représentés), les restes de cette fréquence porteuse sont ensuite filtrés, de sorte qu'il ne subsiste que la BF pure comme signal de sortie (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-607",
+         "legende": [
+          {
+           "t": "Démodulateur d'enveloppe pour la démodulation des signaux AM, avec représentation du signal d'entrée FI présent à l'entrée du démodulateur"
+          }
+         ],
+         "description": "Le signal FI modulé en amplitude, et le même montage avec le point X après la diode."
+        },
+        {
+         "type": "figure",
+         "id": "cours-146",
+         "legende": [
+          {
+           "t": "Signal démodulé au point X du démodulateur d'enveloppe"
+          }
+         ],
+         "description": "Au point X, une courbe en dents de scie qui suit les crêtes."
+        },
+        {
+         "type": "figure",
+         "id": "cours-147",
+         "legende": [
+          {
+           "t": "Signal filtré à la sortie du démodulateur d'enveloppe"
+          }
+         ],
+         "description": "Après filtrage, une sinusoïde lisse."
+        },
+        {
+         "type": "question",
+         "id": "AD502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le condensateur se charge à chaque crête et se décharge un peu entre deux : d'où les dents de scie."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Démodulateur d'enveloppe : diode, condensateur, résistance."
+       }
+      ],
+      [
+       {
+        "t": "Il convient aux signaux AM."
+       }
+      ],
+      [
+       {
+        "t": "Un filtre retire ensuite les restes de porteuse."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "demodulator_fm",
+     "titre": "Démoduler la FM",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Connaître le rôle du limiteur et du discriminateur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Limiter",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-828",
+         "legende": [
+          {
+           "t": "L'amplificateur limiteur"
+          }
+         ],
+         "description": "Un signal faible est amplifié, puis ses crêtes sont coupées à une hauteur fixe."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En FM, l'information est dans la fréquence. Les variations d'amplitude ne sont que des parasites : on cherche à les supprimer."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est le rôle de l'"
+          },
+          {
+           "t": "amplificateur limiteur",
+           "b": true
+          },
+          {
+           "t": ", placé dans la partie FI. Il amplifie fortement le signal, puis coupe ses crêtes à une hauteur fixe. La fréquence, elle, ne change pas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF226",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les parasites modifient surtout l'amplitude : le limiteur les efface."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-001"
+        },
+        {
+         "type": "question",
+         "id": "T9-002"
+        }
+       ]
+      },
+      {
+       "titre": "Le discriminateur",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-841",
+         "legende": [
+          {
+           "t": "Circuit oscillant utilisé comme discriminateur à flanc"
+          }
+         ],
+         "description": "Une courbe de résonance. La FI est sur le flanc gauche : un écart de fréquence donne un écart de tension."
+        },
+        {
+         "type": "figure",
+         "id": "cours-149",
+         "legende": [
+          {
+           "t": "Discriminateur à flanc FM"
+          }
+         ],
+         "description": "Un circuit oscillant décalé par rapport à la FI de 10,7 MHz, suivi d'une diode, d'un condensateur et d'une résistance."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "discriminateur",
+           "b": true
+          },
+          {
+           "t": " transforme les variations de fréquence en variations de tension."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un montage très semblable au démodulateur d'enveloppe convient. Partant de la fréquence intermédiaire du récepteur FM, le signal parvient, comme le montre la figure ci-dessus, dans un circuit oscillant dont la fréquence de résonance "
+          },
+          {
+           "m": "f_\\text{res}"
+          },
+          {
+           "t": " est accordée légèrement au-dessus ou en dessous de la fréquence intermédiaire "
+          },
+          {
+           "m": "f_\\text{FI}"
+          },
+          {
+           "t": ". Le signal FM à démoduler se situe de ce fait sur le flanc du circuit oscillant, et celui-ci convertit les variations de fréquence de la FM en variations d'amplitude. Au moyen du démodulateur AM placé en aval, le signal FM, désormais converti en signal AM, est alors démodulé et rendu audible. Ce montage, présenté à la figure ci-dessus, est appelé discriminateur à flanc."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD504",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le circuit oscillant n'est pas accordé sur la FI : le signal est sur son flanc."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-020"
+        },
+        {
+         "type": "question",
+         "id": "T9-003"
+        },
+        {
+         "type": "question",
+         "id": "T9-014"
+        }
+       ]
+      },
+      {
+       "titre": "La PLL",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les signaux modulés en FM peuvent également être démodulés au moyen d'une PLL (Phase Locked Loop), cf. figure ci-dessous. Dans une PLL, un oscillateur commandé en tension (VCO) est couplé, par une boucle de régulation de phase, à un signal d'entrée dont il suit la fréquence. Lorsque la fréquence du signal d'entrée varie (modulation FM), la tension de régulation du VCO suit la modulation FM. Cette tension de régulation correspond alors exactement à la modulation du signal FM, et donc à la BF modulée, et peut être prélevée sur la PLL pour la suite du traitement."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-77",
+         "legende": [
+          {
+           "t": "PLL pour la démodulation des signaux FM"
+          }
+         ],
+         "description": "Un comparateur de phase, un filtre passe-bas et un VCO en boucle. La sortie est prise sur la tension de commande."
+        },
+        {
+         "type": "question",
+         "id": "AD505",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On reconnaît le comparateur de phase, le filtre et le VCO d'une PLL. La BF est la tension de commande."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le limiteur supprime les variations d'amplitude."
+       }
+      ],
+      [
+       {
+        "t": "Le discriminateur transforme la fréquence en tension."
+       }
+      ],
+      [
+       {
+        "t": "Une PLL peut aussi démoduler la FM."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "demodulator_ssb",
+     "titre": "Démoduler la BLU et la CW",
+     "niveau": "A",
+     "duree": 17,
+     "objectif": [
+      {
+       "t": "Comprendre le rôle de l'oscillateur de battement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Remplacer la porteuse",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En BLU, la porteuse n'est pas émise. Le récepteur doit donc la remplacer. C'est le rôle de l'"
+          },
+          {
+           "t": "oscillateur de battement",
+           "b": true
+          },
+          {
+           "t": ", en anglais Beat Frequency Oscillator ou "
+          },
+          {
+           "t": "BFO",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-838",
+         "legende": [
+          {
+           "t": "Le BFO dans un récepteur superhétérodyne"
+          }
+         ],
+         "description": "Un récepteur superhétérodyne. Le BFO, en couleur, est relié au second mélangeur."
+        },
+        {
+         "type": "question",
+         "id": "EF209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La BLU et la CW arrivent sans porteuse utilisable : le BFO la fournit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-007"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le BFO doit être très stable. Sinon, il faudrait sans cesse corriger l'accord. On choisit donc un oscillateur à quartz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le quartz est le plus stable."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le détecteur de produit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour démoduler les signaux modulés en SSB, on utilise ce qu'on appelle un détecteur de produit. Celui-ci est pour l'essentiel un mélangeur en anneau qui utilise comme signaux d'entrée la FI du récepteur ainsi qu'un BFO. Par le mélange (produit) de ces deux signaux d'entrée naît, comme l'un des produits de mélange, le signal BF souhaité (signal SSB), qui peut être prélevé à la sortie pour la suite du traitement. Pour une intelligibilité optimale de la BF démodulée, le BFO doit être accordé sur la fréquence de la porteuse supprimée du signal SSB."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "figure",
+           "id": "cours-153",
+           "legende": [
+            {
+             "t": "Détecteur de produit pour la démodulation des signaux SSB"
+            }
+           ],
+           "description": "Quatre diodes entre deux transformateurs. L'un reçoit la FI, l'autre le BFO. La BF sort du point milieu."
+          },
+          {
+           "type": "figure",
+           "id": "cours-1125",
+           "legende": [
+            {
+             "t": "Exemple de tensions au détecteur de produit"
+            }
+           ],
+           "description": "Trois courbes : le BFO en créneaux, le signal FI qui change de signe à chaque créneau, et la BF retrouvée."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le fonctionnement s'explique de façon simplifiée avec un mélangeur commutant. Le signal du BFO fait basculer le mélangeur en anneau entre deux états. De façon simplifiée, on peut donc se représenter le BFO comme un signal qui commute entre les valeurs +1 et -1, comme le représente la courbe supérieure de la figure ci-dessus."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal FI est de ce fait tantôt transmis inchangé, tantôt inversé en polarité. Dans la représentation simplifiée, le signal FI peut donc être considéré comme le produit du signal BF par le signal de commutation du BFO :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "u_\\mathrm{FI}(t)=u_\\mathrm{BF}(t)\\cdot s_\\mathrm{BFO}(t)"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans le détecteur de produit, ce signal est de nouveau multiplié par le signal du BFO :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "u_\\mathrm{FI}(t)\\cdot s_\\mathrm{BFO}(t)=u_\\mathrm{BF}(t)\\cdot s_\\mathrm{BFO}(t)\\cdot s_\\mathrm{BFO}(t)"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Comme le signal de commutation simplifié du BFO ne prend que les valeurs +1 et -1, on a :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "s_\\mathrm{BFO}^2(t)=1"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il subsiste donc, comme composante basse fréquence, le signal BF d'origine :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "u_\\mathrm{BF}(t)=u_\\mathrm{FI}(t)\\cdot s_\\mathrm{BFO}(t)"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Outre le signal BF souhaité, le processus de mélange fait naître d'autres produits de mélange haute fréquence. Ceux-ci sont supprimés à la sortie du détecteur de produit par un filtre passe-bas."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour que le signal BF d'origine soit restitué à la bonne hauteur de son, la fréquence du BFO doit être réglée en accord avec la fréquence de la porteuse supprimée du signal SSB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD506",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un anneau de diodes reçoit la FI et le BFO : c'est un mélangeur qui donne la BF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-001"
+        }
+       ]
+      },
+      {
+       "titre": "Entendre la télégraphie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En télégraphie, l'émetteur n'envoie qu'une porteuse découpée. Seule, elle ne produit aucun son."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le BFO est donc décalé d'environ 800 Hz par rapport à la dernière FI. La différence des deux fréquences donne une note agréable à entendre. La plupart des opérateurs préfèrent une note de 600 à 900 Hz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La différence est la note entendue, vers 800 Hz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-008"
+        },
+        {
+         "type": "question",
+         "id": "T9-015"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le BFO remplace la porteuse absente."
+       }
+      ],
+      [
+       {
+        "t": "Le détecteur de produit mélange la FI et le BFO."
+       }
+      ],
+      [
+       {
+        "t": "En CW, le BFO est décalé d'environ 800 Hz."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "agc_1",
+     "titre": "La commande automatique de gain",
+     "niveau": "E",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Comprendre comment le volume reste constant."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un volume constant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La commande automatique de gain ("
+          },
+          {
+           "t": "CAG",
+           "b": true
+          },
+          {
+           "t": ", en anglais Automatic Gain Control ou "
+          },
+          {
+           "t": "AGC",
+           "b": true
+          },
+          {
+           "t": ") veille, dans les récepteurs, à ce que le signal de sortie BF (volume de réception) reste à peu près constant même lorsque le signal d'entrée HF au récepteur fluctue (par exemple à cause du fading), et à ce que les variations de volume soient réduites. Pour cela, le niveau de réception est mesuré à la sortie de la chaîne de réception et le gain HF est régulé en conséquence, de sorte que le volume de réception après démodulation peut ainsi être maîtrisé. L'AGC ne doit pas être confondue avec l'ALC (Automatic-Level-Control), qui se trouve dans la chaîne d'émission."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1055",
+         "legende": [
+          {
+           "t": "AGC dans un récepteur superhétérodyne"
+          }
+         ],
+         "description": "Un récepteur superhétérodyne. Une ligne AGC part du second mélangeur et agit sur les amplis HF et FI."
+        },
+        {
+         "type": "question",
+         "id": "T8-005"
+        },
+        {
+         "type": "question",
+         "id": "EF212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "AGC : Automatic Gain Control."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Elle mesure le signal reçu et corrige le gain."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Lente ou rapide",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Selon l'équipement du récepteur, l'AGC peut être ajustée en ce qui concerne son comportement de réponse (temps d'attaque, temps de retombée). Les désignations usuelles sont AGC Slow, AGC Normal, AGC Fast, qui esquissent le comportement temporel de la régulation. Le réglage AGC-Slow ou Normal est normalement judicieux pour le trafic en SSB. En télégraphie (CW), le réglage AGC-Fast ou Normal est normalement judicieux, afin que des signaux forts ne puissent pas masquer des signaux faibles et que la régulation suive rapidement. Pour les procédés de transmission numériques, il peut être judicieux, le cas échéant, de désactiver l'AGC."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur certains récepteurs, l'AGC peut aussi être complètement désactivée. Une commande du gain HF est alors possible, par exemple manuellement, en agissant sur le réglage RF-Gain. Ceci n'est toutefois judicieux que pour des applications particulières (par exemple saturation de l'étage d'entrée HF due à des signaux forts), ainsi que, le cas échéant, pour les procédés de transmission numériques."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La tension de régulation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une diode redresse une partie du signal FI. Une résistance et un condensateur lissent le résultat. On obtient une tension continue, d'autant plus grande que le signal est fort."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-142",
+         "legende": [
+          {
+           "t": "Tension de régulation de l'AGC, au point X"
+          }
+         ],
+         "description": "Un transformateur FI, une diode, puis une résistance et un condensateur qui lissent la tension au point X."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette "
+          },
+          {
+           "t": "tension de régulation",
+           "b": true
+          },
+          {
+           "t": " commande le gain des étages HF et FI. Un signal plus fort réduit donc le gain. C'est une boucle fermée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF224",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Signal fort, gain réduit. Signal faible, gain augmenté."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AD503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Après la diode, la résistance et le condensateur chimique lissent la tension. La BF sort, elle, par le condensateur du haut."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La CAG garde un volume à peu près constant."
+       }
+      ],
+      [
+       {
+        "t": "Signal fort : gain réduit."
+       }
+      ],
+      [
+       {
+        "t": "Ne la confondez pas avec l'ALC, qui agit dans l'émetteur."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "squelch",
+     "titre": "Le silencieux (squelch)",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Régler le silencieux d'un récepteur FM."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Supprimer le bruit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'on écoute une fréquence sur laquelle aucune station n'émet, on entend du bruit. En FM, ce bruit est particulièrement fort et peut donc être très gênant. C'est pourquoi presque tous les récepteurs FM disposent d'un "
+          },
+          {
+           "t": "silencieux",
+           "b": true
+          },
+          {
+           "t": ", qui permet de supprimer ce bruit. On utilise le plus souvent pour cette fonction le terme anglais "
+          },
+          {
+           "t": "squelch",
+           "b": true
+          },
+          {
+           "t": " (abréviation : SQL)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-737",
+         "legende": [
+          {
+           "t": "Tout ce qui est sous le seuil est coupé : le bruit, mais aussi le signal faible"
+          }
+         ],
+         "description": "Tension selon le temps : un signal fort dépasse le seuil du squelch, le bruit et un signal faible restent dessous."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour que le silencieux fonctionne correctement, il doit être réglé, à l'aide des boutons rotatifs ou des touches prévus à cet effet, de façon que le bruit disparaisse tout juste pendant les pauses d'émission. S'il est réglé trop faiblement, on entend du bruit. Mais si le silencieux est réglé trop fort, les signaux faibles sont eux aussi supprimés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Squelch est le nom anglais du silencieux."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-006"
+        }
+       ]
+      },
+      {
+       "titre": "Comment ça marche",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le silencieux exploite le fait que le bruit a toujours une amplitude plus petite que les porteuses haute fréquence que l'on peut recevoir utilement. En effet, si l'amplitude de la porteuse haute fréquence était plus faible que le bruit, la démodulation ne serait plus possible. Le silencieux fonctionne donc de la manière suivante : ce n'est que lorsqu'une certaine amplitude est dépassée que le signal démodulé est transmis au haut-parleur. Sinon, celui-ci reste muet."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il existe aussi des silencieux pour les signaux modulés en AM et en SSB. Ceux-ci fonctionnent toutefois techniquement autrement que pour les signaux modulés en fréquence. Au final, ils produisent cependant le même résultat."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le silencieux analyse soit le signal FI (sa force), soit le signal BF (son rapport signal sur bruit)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF225",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il lui faut un signal déjà sélectionné, en FI ou en BF."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Il coupe le son en l'absence de signal."
+       }
+      ],
+      [
+       {
+        "t": "Réglez-le juste assez pour faire taire le bruit."
+       }
+      ],
+      [
+       {
+        "t": "Trop fort, il cache les stations faibles."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s_meter",
+     "titre": "Le S-mètre",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Passer des échelons S aux décibels."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une échelle de force",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "S-mètre",
+           "b": true
+          },
+          {
+           "t": " peut être à aiguille (figure ci-dessous) ou à l'écran (figure ci-dessous). Il sert à afficher la force du signal HF présent à l'entrée du récepteur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'échelle d'un S-mètre va habituellement de S1 à S9. Une variation d'un échelon S correspond ici à 6 dB. Les signaux plus forts, au-delà de S9, ne sont plus indiqués en échelons S supplémentaires, mais en décibels au-dessus de S9, par exemple sous la forme « S9 + 20 dB »."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme l'échelle en décibels est logarithmique, une augmentation de 6 dB correspond à un doublement de la tension d'entrée, ou encore à un quadruplement de la puissance d'entrée. Inversement, une diminution de 6 dB correspond à une division par deux de la tension, ou à une division par quatre de la puissance."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-578",
+         "legende": [
+          {
+           "t": "Le numéro 2 désigne le S-mètre numérique d'un émetteur-récepteur"
+          }
+         ],
+         "description": "Un afficheur sur 144,315 MHz. Le S-mètre, numéro 2, est une barre graduée de 1 à 9 puis plus 20 et plus 40."
+        },
+        {
+         "type": "figure",
+         "id": "cours-420",
+         "legende": [
+          {
+           "t": "S-mètre analogique d'un émetteur-récepteur"
+          }
+         ],
+         "description": "Un cadran à aiguille gradué de S1 à S9, puis jusqu'à plus 60 dB."
+        },
+        {
+         "type": "question",
+         "id": "T8-007"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : de S6 à S9 plus 10 dB, il y a 3 × 6 + 10 = 28 dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois échelons de 6 dB : 18 dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Compter les échelons",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "AF101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Puissance multipliée par 4 : 6 dB, soit un échelon."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De S7 à S9 : 12 dB. Avec 8 dB de plus : 20 dB, soit un facteur 100."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Puissance multipliée par 10 : 10 dB. Un échelon prend 6 dB, il en reste 4."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Puissance multipliée par 4 : 6 dB, soit un échelon."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les tensions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le domaine décamétrique jusqu'à 30 MHz, une valeur S de S9 correspond exactement à 50 µV sur 50 Ω."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au-dessus de 30 MHz, une valeur S de S9 correspond exactement à 5 µV sur 50 Ω."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les S-mètres des appareils décamétriques n'affichent le plus souvent de façon à peu près fiable que les valeurs autour de S9, car ils ne sont souvent étalonnés que sur cette seule valeur. Les petites valeurs S en particulier ne sont affichées que de façon très imprécise. La caractéristique logarithmique d'un S-mètre n'est souvent qu'insuffisamment interpolée. Une valeur S de S0 n'existe pas ici par définition, car il y a toujours un bruit de fond ou un bruit propre du récepteur. Si le S-mètre n'affiche aucune valeur dans la partie basse, c'est que le signal reçu est très faible, mais il n'a jamais la valeur S0. Celle-ci ne devrait donc pas non plus être transmise."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AA114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "20 dB jusqu'à S9, puis 6 dB jusqu'à S8."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un échelon de moins : tension divisée par 2."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un échelon S vaut 6 dB : tension × 2, puissance × 4."
+       }
+      ],
+      [
+       {
+        "t": "Au-dessus de S9, on compte en décibels."
+       }
+      ],
+      [
+       {
+        "t": "S9 vaut 50 µV en HF et 5 µV en VHF, sur 50 Ω."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "vorverstaerker_daempfungsglied",
+     "titre": "Atténuer ou préamplifier",
+     "niveau": "E",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Savoir quand réduire et quand renforcer le signal d'entrée."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trop de signal",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les récepteurs pour ondes courtes peuvent être rapidement saturés par des signaux forts, en particulier dans l'étage d'entrée du récepteur, y compris le 1er mélangeur. Cela se manifeste par une restitution déformée et inintelligible du signal souhaité."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour éviter cela, on peut, sur les émetteurs-récepteurs, enclencher ce qu'on appelle des atténuateurs (également appelés "
+          },
+          {
+           "t": "Attenuator",
+           "b": true
+          },
+          {
+           "t": "). Ceux-ci atténuent les signaux d'entrée d'une valeur prédéfinie, de sorte que l'entrée du récepteur n'est plus saturée. L'influence de signaux forts non désirés sur des signaux utiles plus faibles est fortement réduite par l'atténuateur. La figure ci-dessous montre un atténuateur externe. La figure ci-dessous montre les symboles de bloc des atténuateurs. Il en existe une variante dite en T et une variante en "
+          },
+          {
+           "m": "\\pi"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-199",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Un atténuateur"
+          }
+         ],
+         "description": "Un atténuateur de puissance : un bloc métallique à ailettes avec une prise coaxiale."
+        },
+        {
+         "type": "figure",
+         "id": "cours-1054",
+         "legende": [
+          {
+           "t": "Symboles d'un atténuateur en π (a) et en T (b)"
+          }
+         ],
+         "description": "Deux carrés sur une ligne, l'un marqué d'un pi, l'autre d'un T."
+        },
+        {
+         "type": "question",
+         "id": "EF217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il affaiblit tous les signaux avant l'entrée."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pas assez de signal",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est l'inverse pour les signaux dans les gammes de fréquences plus élevées (VHF et au-delà). Ici, les signaux sont souvent déjà atténués par la ligne d'antenne menant à l'appareil et devraient donc, le cas échéant, être amplifiés par un "
+          },
+          {
+           "t": "préamplificateur",
+           "b": true
+          },
+          {
+           "t": ", qui devrait se trouver le plus près possible de l'antenne de réception/d'émission. Les pertes de câble sont ainsi compensées par le préamplificateur. Le préamplificateur doit pouvoir être coupé en émission (commande par le PTT) et, le cas échéant, être désactivable en réception, afin que des signaux locaux puissants ne puissent pas saturer le récepteur."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-839",
+         "legende": [
+          {
+           "t": "Préamplificateur dans un récepteur superhétérodyne"
+          }
+         ],
+         "description": "Un récepteur superhétérodyne. L'amplificateur HF, en couleur, est le premier étage."
+        },
+        {
+         "type": "question",
+         "id": "EF218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le câble affaiblit le signal et ajoute du bruit : il faut amplifier avant lui."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Récepteur saturé : insérer un atténuateur."
+       }
+      ],
+      [
+       {
+        "t": "Préamplificateur VHF ou UHF : le plus près possible de l'antenne."
+       }
+      ],
+      [
+       {
+        "t": "Il doit être coupé pendant l'émission."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "snr_rauschzahl",
+     "titre": "Signal et bruit",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Comprendre le rapport signal sur bruit et le facteur de bruit."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le rapport signal sur bruit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rapport signal sur bruit (SNR, Signal-to-Noise Ratio) est défini comme le rapport du signal utile au signal de bruit (noise), comme le représente la figure ci-dessous. Plus le SNR d'un signal reçu est élevé, plus le signal utile se détache du bruit pour une largeur de bande donnée."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1097",
+         "legende": [
+          {
+           "t": "Rapport signal sur bruit (SNR)"
+          }
+         ],
+         "description": "Tension selon le temps. Le SNR est l'écart entre la hauteur du signal et celle du bruit."
+        },
+        {
+         "type": "question",
+         "id": "AF227",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "S pour signal, N pour noise, le bruit."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le facteur de bruit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le facteur de bruit est fréquemment indiqué pour les préamplificateurs HF. Il décrit la dégradation du SNR lors du passage d'un signal à travers ce module. Le facteur de bruit est ici déterminé comme le rapport de la valeur du SNR entrant à la valeur du SNR sortant. Le facteur de bruit est habituellement représenté, par passage au logarithme, en décibels (dB). Un facteur de bruit de 2 en notation linéaire correspond, en représentation logarithmique, à 3 dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF228",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Tout amplificateur ajoute du bruit : le rapport baisse, ici de 1,8 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF229",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un facteur 2 vaut 3 dB."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En français, on réserve parfois « facteur de bruit » à la valeur linéaire (2) et « figure de bruit » à la valeur en décibels (3 dB). Les questions emploient « facteur de bruit » dans les deux cas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "SNR élevé : le signal ressort bien du bruit."
+       }
+      ],
+      [
+       {
+        "t": "Un amplificateur dégrade toujours un peu le SNR."
+       }
+      ],
+      [
+       {
+        "t": "Facteur de bruit : 2 correspond à 3 dB."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "intermodulation_kreuzmodulation",
+     "titre": "Quand les signaux sont trop forts",
+     "niveau": "A",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Distinguer intermodulation et transmodulation, et y remédier."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux défauts",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un récepteur à l'entrée duquel sont présents deux signaux HF forts, des perturbations peuvent être causées par intermodulation ou par transmodulation. Dans le cas de l'intermodulation, cet effet se manifeste par la création de fréquences supplémentaires indésirables, du fait du comportement non linéaire de l'étage du récepteur (fonctionnement dans la zone limite non linéaire), de façon analogue à ce qui se passe dans un mélangeur. Celles-ci peuvent se superposer aux signaux de réception souhaités et les perturber. Dans le cas de la transmodulation, cet effet se manifeste par le fait que le signal de réception souhaité est influencé par la modulation d'un signal AM voisin en fréquence et de forte amplitude. La modulation de l'émetteur voisin devient de ce fait audible dans le signal reçu et le perturbe."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un étage non linéaire se comporte comme un mélangeur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La modulation du signal fort passe sur le signal utile."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF222",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un signal voisin très fort provoque intermodulation et transmodulation."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus les signaux sont forts, plus l'étage sort de sa zone linéaire."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un circuit d'absorption",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour supprimer un signal indésirable fort dès avant l'entrée du récepteur, un circuit d'absorption accordé sur la fréquence exacte du signal perturbateur, placé devant l'entrée du récepteur, peut par exemple apporter une solution."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF223",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un circuit série vers la masse court-circuite la fréquence gênante."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le point d'interception",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La tenue aux forts signaux d'un récepteur peut être décrite par ce qu'on appelle le point d'interception d'ordre 3 (IP3). Il est une mesure du point auquel les produits de mélange indésirables du 3e ordre atteignent la valeur d'amplitude du signal d'entrée. Plus l'IP3 d'un récepteur est élevé, plus les signaux que celui-ci peut encore traiter sans perturbation sont importants."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Nous considérons dans cet approfondissement l'IP3 en tant que grandeur caractéristique de la tenue aux forts signaux d'un récepteur. De manière générale, les produits de mélange naissent des non-linéarités dans les amplificateurs, les mélangeurs ou d'autres étages du récepteur. Avec deux signaux d'entrée "
+            },
+            {
+             "m": "f_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "f_2"
+            },
+            {
+             "t": ", il peut apparaître des produits d'intermodulation de la forme"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "f_\\text{mix} = \\left| m \\cdot f_1 \\pm n \\cdot f_2 \\right|"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'ordre d'un tel produit de mélange résulte de la somme des coefficients :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "\\text{Ordre} = m+n"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les produits d'intermodulation du 3e ordre sont particulièrement critiques, car ils se situent souvent de nouveau à proximité des signaux d'entrée d'origine. Ils peuvent de ce fait tomber dans la plage de réception souhaitée et ne sont alors que difficilement, voire pas du tout, éliminables par les filtres placés en aval."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La figure ci-dessous représente l'intermodulation de deux signaux "
+            },
+            {
+             "m": "f_1"
+            },
+            {
+             "t": " et "
+            },
+            {
+             "m": "f_2"
+            },
+            {
+             "t": ". Les produits d'intermodulation du 3e ordre y sont particulièrement mis en évidence, avec la mention (3) :"
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1095",
+           "legende": [
+            {
+             "t": "Intermodulation de deux signaux, à 10 et 11 MHz"
+            }
+           ],
+           "description": "Raies à 10 et 11 MHz. Les produits d'ordre 3 à 9 et 12 MHz sont tout près ; les autres sont loin."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un point important : ces produits d'intermodulation ne sont pas reçus de l'extérieur, ils naissent dans le récepteur même, du fait de son comportement non linéaire. Un test à deux tons permet d'examiner la linéarité d'un récepteur. On y injecte pour cela deux signaux d'entrée définis. Si, à côté de ces deux signaux fondamentaux, des produits d'intermodulation du 3e ordre apparaissent en plus dans le spectre, par exemple dans le diagramme en chute d'eau, c'est là un indice de comportement non linéaire."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La figure ci-dessous montre un test à deux tons avec balayage en puissance, dans lequel les produits d'intermodulation du 3e ordre deviennent nettement visibles."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-1096",
+           "legende": [
+            {
+             "t": "Test à deux tons avec balayage en puissance"
+            }
+           ],
+           "description": "Puissance de sortie selon l'entrée : les droites du signal et de l'ordre 3 se croisent au point IP3, au-dessus de la saturation."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si l'on porte la puissance de sortie en fonction de la puissance d'entrée, les signaux fondamentaux croissent dans la zone linéaire avec une pente de "
+            },
+            {
+             "m": "1{:}1"
+            },
+            {
+             "t": ". Les produits d'intermodulation du 3e ordre croissent en revanche avec une pente de "
+            },
+            {
+             "m": "3{:}1"
+            },
+            {
+             "t": ". En prolongeant les parties linéaires de ces deux courbes, on obtient un point d'intersection théorique. Ce point est appelé IP3, c'est-à-dire point d'interception du 3e ordre."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'IP3 décrit ainsi le point extrapolé auquel les produits d'intermodulation du 3e ordre atteindraient par le calcul la même puissance de sortie que les signaux fondamentaux. En pratique, ce point n'est généralement pas atteint, car le récepteur entre auparavant en compression ou en saturation."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus l'IP3 d'un récepteur est élevé, meilleure est sa tenue aux forts signaux. Un IP3 élevé signifie que même de forts signaux voisins peuvent être traités sans que des produits d'intermodulation gênants n'apparaissent dans la plage de réception souhaitée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF221",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus l'IP3 est élevé, mieux le récepteur supporte les signaux forts."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'atténuateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour réduire l'apparition de produits de mélange indésirables à l'entrée du récepteur du fait de signaux forts, on peut placer en amont, à l'entrée du récepteur, un atténuateur commutable. Les produits d'intermodulation ainsi que la transmodulation dans le récepteur s'en trouvent réduits. Le signal utile n'est ici réduit que du facteur de l'atténuateur — les produits de mélange gênants sont en revanche affaiblis, en raison des lois mathématiques du processus de mélange, du facteur 3 (3e ordre) en dB. Par exemple, un atténuateur de 10 dB ne réduit le signal utile que de 10 dB, tandis que les produits de mélange indésirables sont déjà atténués de 30 dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AF220",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec 10 dB d'atténuation, les produits d'ordre 3 baissent de 30 dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Intermodulation : deux signaux forts en créent de nouveaux."
+       }
+      ],
+      [
+       {
+        "t": "Transmodulation : la modulation d'un signal fort passe sur un autre."
+       }
+      ],
+      [
+       {
+        "t": "Remède : un atténuateur à l'entrée."
+       }
+      ],
+      [
+       {
+        "t": "IP3 élevé : bonne tenue aux signaux forts."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "noise_reduction",
+     "titre": "Réduire le bruit et les parasites",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Choisir entre NR, NB et filtre notch."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le bruit et les impulsions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le signal reçu par un émetteur-récepteur est dégradé, par exemple, par du bruit ou par des parasites impulsifs. Ceux-ci peuvent avoir les causes les plus diverses. Un signal reçu faible peut être noyé dans des composantes de bruit, ou bien le signal contient par exemple des parasites dus aux étincelles d'allumage de véhicules, aux émissions d'alimentations à découpage ou de machines en tout genre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les récepteurs modernes disposent de systèmes appropriés capables de reconnaître et de supprimer les composantes de bruit dans le signal reçu. Cette fonction s'appelle "
+          },
+          {
+           "t": "Noise Reduction (NR)",
+           "b": true
+          },
+          {
+           "t": " (réduction du bruit). Lorsqu'elle est réalisée de manière numérique, on l'appelle aussi Digital Noise Reduction (DNR). La réduction numérique du bruit a l'avantage de pouvoir différencier activement le signal utile du bruit, pour autant que le signal utile ne disparaisse pas trop profondément dans le bruit. Une réduction efficace du bruit est ainsi possible."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-326",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Touche DNR sur le poste décamétrique FT-710"
+          }
+         ],
+         "description": "Une main règle un poste FT-710. La touche DNR est entourée."
+        },
+        {
+         "type": "question",
+         "id": "EF213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Noise Reduction veut dire réduction du bruit."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les parasites impulsifs peuvent être éliminés du signal reçu au moyen d'un éliminateur de parasites, le "
+          },
+          {
+           "t": "Noise Blanker (NB)",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le noise blanker coupe le récepteur pendant la très courte durée de l'impulsion."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le filtre notch",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "filtre notch",
+           "b": true
+          },
+          {
+           "t": ", ou filtre réjecteur, est très étroit. Il supprime une seule fréquence du signal reçu. Il élimine par exemple une porteuse gênante, en laissant le reste presque intact."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il ne retire qu'une plage très étroite."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-242",
+         "legende": [
+          {
+           "t": "Réponse en fréquence d'un filtre notch"
+          }
+         ],
+         "description": "Le gain selon la fréquence : une courbe en V, très basse à une seule fréquence."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "« Notch » veut dire encoche : c'est la forme de sa courbe."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EF216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Tout passe, sauf une encoche."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il peut agir sur la BF ou sur la FI. En FI, il est plus efficace contre les signaux forts, car il les empêche aussi d'agir sur la CAG."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sur les appareils modernes, le filtre est souvent numérique. La fonction Auto-Notch trouve et supprime seule une porteuse fixe."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "NR : réduit le bruit continu."
+       }
+      ],
+      [
+       {
+        "t": "NB (noise blanker) : supprime les parasites impulsifs."
+       }
+      ],
+      [
+       {
+        "t": "Notch : supprime une fréquence précise."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "rit",
+     "titre": "Le RIT",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Corriger la réception sans changer l'émission."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Décaler la réception",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur un émetteur-récepteur, on peut décaler légèrement la fréquence de réception par rapport à la fréquence d'émission au moyen du "
+          },
+          {
+           "t": "RIT",
+           "b": true
+          },
+          {
+           "t": " (Receiver Incremental Tuning). Cette fonction est principalement utilisée en phonie avec modulation SSB, lorsque la voix de la station correspondante sonne trop haut ou trop bas parce que sa fréquence d'émission est légèrement trop haute ou trop basse. En corrigeant cela avec le RIT, on peut entendre clairement l'autre station sans dérégler sa propre fréquence d'émission. Chez certains fabricants de matériel radio, le RIT est d'ailleurs aussi appelé « Clarifier » ou « CLAR RX »."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si l'on utilise la bande latérale supérieure (USB) et que la voix reçue sonne trop haut, il faut augmenter la fréquence de réception. Si elle sonne trop bas, il faut la diminuer. En revanche, si l'on utilise la bande latérale inférieure (LSB), dans laquelle les fréquences vocales sont inversées, c'est exactement le contraire : si la voix est trop haute, il faut abaisser la fréquence de réception ; si la voix est trop basse, il faut augmenter la fréquence de réception."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NF111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le RIT ne change que la fréquence de réception."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Pourquoi ce réglage ?",
+       "blocs": [
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pourquoi vouloir décaler légèrement la fréquence de réception par rapport à la fréquence d'émission ? Il devrait pourtant suffire que les deux stations règlent la même fréquence pour émettre et recevoir. Mais en pratique, la fréquence d'émission réelle d'un émetteur-récepteur s'écarte malheureusement légèrement de la fréquence affichée."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si, pour corriger cela, on modifiait à la fois la fréquence de réception et la fréquence d'émission, la station correspondante nous recevrait de nouveau sur une fréquence légèrement décalée et modifierait à son tour sa fréquence. Cela se poursuivrait indéfiniment et l'on « dériverait à travers la bande ». En utilisant le RIT, en revanche, le réglage ne doit, dans le meilleur des cas, être effectué qu'une seule fois pour une station donnée."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Comme déjà mentionné à propos de la modulation, de légers écarts de fréquence passent pratiquement inaperçus en AM ou en FM. Ces types de modulation disposent en effet, contrairement à la SSB, d'une porteuse qui peut être utilisée pour la démodulation."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le RIT décale la réception, pas l'émission."
+       }
+      ],
+      [
+       {
+        "t": "Il sert surtout en BLU, quand la voix est trop aiguë ou trop grave."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "wasserfall",
+     "titre": "Lire un spectre et une chute d'eau",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Repérer les stations sur l'écran du récepteur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Voir la bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence se règle sur le poste avec un bouton ou des touches. Le récepteur ne fait entendre que les stations qui émettent sur la fréquence réglée. Les stations qui émettent sur des fréquences plus hautes ou plus basses ne sont pas audibles. Pour découvrir si une station émet quelque part, il faut « balayer lentement la bande » en écoutant attentivement."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les postes modernes offrent, en plus de l'affichage de la fréquence, la représentation du « spectre d'amplitude » et du « diagramme en chute d'eau » (waterfall). On peut ainsi voir d'un coup d'œil si d'autres stations émettent au-dessus ou en dessous de la fréquence réglée, et avec quelle force. Ces deux affichages représentent une plage de fréquences sur l'axe horizontal. Sur les illustrations, il s'agit d'une portion de la bande des 2 m. Au milieu de cet axe se trouve la fréquence réglée, sur laquelle on voit ici justement un signal de réception puissant."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-95",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Écran d'un ICOM IC-9700 avec affichage de la fréquence, spectre d'amplitude et diagramme en chute d'eau. Une station puissante est reçue."
+          }
+         ],
+         "description": "Un écran affiche 144.315.00, un spectre avec une forte crête au centre et, dessous, une chute d'eau avec une trace claire."
+        }
+       ]
+      },
+      {
+       "titre": "Le spectre d'amplitude",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur le "
+          },
+          {
+           "t": "spectre d'amplitude",
+           "b": true
+          },
+          {
+           "t": " (figure ci-dessous), l'amplitude affichée au-dessus de l'axe est d'autant plus haute que le signal est fort. Si des stations sont actives, on les repère immédiatement dans le spectre d'amplitude."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-135",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Écran d'un ICOM IC-9700. Le spectre d'amplitude est mis en évidence"
+          }
+         ],
+         "description": "Le même écran, avec seulement le spectre en évidence."
+        }
+       ]
+      },
+      {
+       "titre": "La chute d'eau",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "diagramme en chute d'eau",
+           "b": true
+          },
+          {
+           "t": " (figure ci-dessous) montre en revanche, sur l'axe vertical, l'évolution temporelle des amplitudes des signaux sous forme de teinte et/ou de luminosité. Comme cette représentation défile lentement de haut en bas — telle une chute d'eau —, on distingue bien quand une émission commence et quand elle se termine. Plus la chute d'eau est colorée et lumineuse, plus le signal est fort."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-136",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Écran d'un ICOM IC-9700. La chute d'eau est mise en évidence"
+          }
+         ],
+         "description": "Le même écran, avec seulement la chute d'eau en évidence."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il ne faut pas confondre le spectre d'amplitude avec l'oscillogramme. Le spectre d'amplitude montre sur l'axe horizontal, de gauche à droite, les amplitudes pour différentes fréquences : on peut donc voir la part des différentes fréquences dans le signal total. Sur l'oscillogramme, en revanche, les amplitudes sont montrées à différents instants : de gauche à droite, on voit l'évolution dans le temps."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NI401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Oscillogramme : le temps sur l'axe horizontal. Spectre : la fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Spectre : fréquence en largeur, force en hauteur."
+       }
+      ],
+      [
+       {
+        "t": "Chute d'eau : fréquence en largeur, temps en hauteur, force en couleur."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mikrofon",
+     "titre": "Le microphone et le haut-parleur",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir comment le son devient un signal, et inversement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Du son au signal",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le son est une vibration de l'air. Un "
+          },
+          {
+           "t": "microphone",
+           "b": true
+          },
+          {
+           "t": " transforme ces vibrations en un signal électrique. C'est un signal BF, très faible : quelques millivolts. Il faut donc l'amplifier avant de l'envoyer au modulateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-022"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux types de microphones sont courants :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "le "
+           },
+           {
+            "t": "microphone dynamique",
+            "b": true
+           },
+           {
+            "t": " : une membrane porte une petite bobine, placée dans le champ d'un aimant. Quand la membrane vibre, la bobine bouge et une tension est induite. Il n'a pas besoin d'alimentation."
+           }
+          ],
+          [
+           {
+            "t": "le "
+           },
+           {
+            "t": "microphone à électret",
+            "b": true
+           },
+           {
+            "t": " : la membrane est l'une des armatures d'un condensateur chargé en permanence. Quand elle vibre, la capacité change. Un petit transistor, logé dans la capsule, amplifie ce signal. Il faut donc l'alimenter."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-024"
+        }
+       ]
+      },
+      {
+       "titre": "Du signal au son",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "haut-parleur",
+           "b": true
+          },
+          {
+           "t": " fait le travail inverse. Le courant BF traverse une bobine placée dans le champ d'un aimant. Une force s'exerce sur la bobine, qui entraîne la membrane. La membrane fait vibrer l'air."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le haut-parleur électrodynamique et le microphone dynamique ont donc la même constitution. Certains portatifs et interphones utilisent d'ailleurs un seul et même composant pour les deux fonctions."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-023"
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'impédance d'un haut-parleur est faible : 4 à 8 Ω le plus souvent. L'amplificateur BF doit pouvoir fournir le courant nécessaire."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Microphone : son vers signal BF."
+       }
+      ],
+      [
+       {
+        "t": "Le microphone à électret doit être alimenté."
+       }
+      ],
+      [
+       {
+        "t": "Haut-parleur : une bobine dans le champ d'un aimant entraîne la membrane."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

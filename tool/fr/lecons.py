@@ -22,6 +22,7 @@ from lecons_composants import LECONS as COMPOSANTS
 from lecons_filtres import LECONS as FILTRES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
+from lecons_recepteurs import LECONS as RECEPTEURS
 from lecons_semiconducteurs import LECONS as SEMICONDUCTEURS
 
 # Passages d'origine déplacés ou retirés.
@@ -151,6 +152,19 @@ CHAPITRES = [
                    'ssb_3', 'fm', 'fm_2', 'fm_3', 'pm', 'bandbreite',
                    'ask_fsk_afsk', 'mischer', 'modulatoren',
                    'modulatoren_ssb', 'modulatoren_fm'],
+    },
+    {
+        'titre': 'Récepteurs',
+        'icone': 'radio',
+        'lecons': ['aufbau_empfaenger', 'detektorempfänger',
+                   'ueberlagerungsempfaenger_einfachsuper_1', 'mischer_2',
+                   'spiegelfrequenzen',
+                   'doppelueberlagerungsempfaenger_doppelsuper',
+                   'trennschaerfe_2', 'demodulator', 'demodulator_fm',
+                   'demodulator_ssb', 'agc_1', 'squelch', 's_meter',
+                   'vorverstaerker_daempfungsglied', 'snr_rauschzahl',
+                   'intermodulation_kreuzmodulation', 'noise_reduction',
+                   'rit', 'wasserfall', 'mikrofon'],
     },
 ]
 
@@ -1857,3 +1871,4 @@ LECONS.update(FILTRES)
 LECONS.update(OSCILLATEURS)
 LECONS.update(AMPLIS)
 LECONS.update(MODULATIONS)
+LECONS.update(RECEPTEURS)
