@@ -1,0 +1,45 @@
+# Prépa Radioamateur (nom provisoire)
+
+Application de préparation à l'examen radioamateur français (ANFR). C'est une
+adaptation de [50ohm-pocket](https://github.com/DARC-e-V/50ohm-pocket),
+l'application du DARC e. V., sous licence GNU GPL version 3 (`COPYING`).
+Les sources et licences des questions sont dans `NOTICE.md`.
+
+**Version d'essai.** L'APK est dans les
+[versions publiées](https://github.com/DrPLG/50ohm-fr-app/releases/latest).
+Le nom est provisoire et toutes les questions n'ont pas encore été relues.
+Application non officielle : elle n'est éditée ni par l'ANFR ni par le DARC.
+
+## Ce qui change par rapport à 50ohm-pocket
+
+- 1 884 questions : 600 écrites pour l'examen français et 1 284 questions
+  allemandes traduites (50ohm-fr), choisies selon le programme français.
+- Rangement par épreuve (réglementation, technique) et par famille (20).
+- Examen blanc au format ANFR : 20 questions par épreuve, 2 par famille,
+  15 et 30 minutes, 10/20 à chaque épreuve.
+- Explication et source après chaque réponse, recherche dans le texte.
+- Écrans en français. Vidéos, aides PDF et liens d'adhésion allemands retirés.
+
+## Signaler une erreur
+
+Ouvrez une « issue » en indiquant le numéro de la question, par exemple
+`T5-003` ou `EB103`.
+
+## Construire
+
+Flutter 3.47.0 : `flutter pub get`, `flutter test`, `flutter build apk`.
+
+## Mettre à jour les questions
+
+Dans `tool/fr/` :
+
+```bash
+node importer_banque.mjs <banque/questions.json> <banque/outils/bank.html> banque_app.json
+python3 construire_questions.py banque_app.json <50ohm-fr> <50ohm-pocket d'origine>
+```
+
+`carte.py` range chaque question allemande dans une famille française ou
+l'écarte ; `figures.py` traduit les légendes des schémas. Ces scripts recréent
+`assets/questions` et `assets/svgs`.
+
+Licences des bibliothèques : `dart run dart_pubspec_licenses:generate`.

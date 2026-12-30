@@ -1,0 +1,100 @@
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
+const _pngFigures = {'NE209_q', 'NF101_q', 'NF102_q', 'NF103_q', 'NG302_q'};
+
+/// Code des couleurs des résistances : une inversion fausserait les couleurs.
+bool figureNeedsTrueColours(String id) => id.startsWith('T2-');
+
+const _invert = ColorFilter.matrix(<double>[
+  -1, 0, 0, 0, 255, //
+  0, -1, 0, 0, 255, //
+  0, 0, -1, 0, 255, //
+  0, 0, 0, 1, 0, //
+]);
+
+class QuestionFigure extends StatefulWidget {
+  const QuestionFigure({
+    super.key,
+    required this.id,
+    this.label = 'Schéma',
+    this.useDarkForeground = false,
+    this.naturalWidth,
+  });
+
+  final String id;
+  final String label;
+
+  /// Vrai sur un fond clair imposé (réponse corrigée), même en mode sombre.
+  final bool useDarkForeground;
+
+  /// Largeur d'origine d'un schéma français. S'il faut trop le réduire pour
+  /// l'écran, il reste lisible et défile horizontalement.
+  final double? naturalWidth;
+
+  @override
+  State<QuestionFigure> createState() => _QuestionFigureState();
+}
+
+class _QuestionFigureState extends State<QuestionFigure> {
+  final _scroll = ScrollController();
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final id = widget.id;
+    final trueColours = figureNeedsTrueColours(id);
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final screen = MediaQuery.sizeOf(context).width;
+    return LayoutBuilder(builder: (context, constraints) {
+      final available =
+          constraints.hasBoundedWidth ? constraints.maxWidth : screen * 0.8;
+      final natural = widget.naturalWidth;
+      final scrolls = natural != null && available / natural < 0.72;
+      final width = scrolls ? natural * 0.8 : min(available, 500.0);
+      Widget image = _pngFigures.contains(id)
+          ? Image.asset('assets/svgs/$id.png', width: width)
+          : SvgPicture.asset('assets/svgs/$id.svg', width: width);
+      if (dark && trueColours) {
+        image = ColoredBox(
+          color: Colors.white,
+          child: Padding(padding: const EdgeInsets.all(4), child: image),
+        );
+      } else if (dark && !widget.useDarkForeground) {
+        image = ColorFiltered(colorFilter: _invert, child: image);
+      }
+      return Semantics(
+        label: widget.label,
+        image: true,
+        child: ExcludeSemantics(
+          child: scrolls
+              ? Scrollbar(
+                  controller: _scroll,
+                  thumbVisibility: true,
+                  child: SingleChildScrollView(
+                    controller: _scroll,
+                    scrollDirection: Axis.horizontal,
+                    padding: const EdgeInsets.only(bottom: 14),
+                    child: image,
+                  ),
+                )
+              : Center(
+                  child: InteractiveViewer(
+                    boundaryMargin: const EdgeInsets.all(20),
+                    maxScale: 3,
+                    panEnabled: false,
+                    child: image,
+                  ),
+                ),
+        ),
+      );
+    });
+  }
+}
