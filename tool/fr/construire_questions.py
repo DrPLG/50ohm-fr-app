@@ -50,7 +50,7 @@ def unites(s):
             p=re.sub(r'(?<![A-Za-z\\])([kMm]?)Ohm\b',lambda x:(r'\,\text{'+x[1]+'}' if x[1] else r'\,')+r'\Omega',p)
         else:
             p=re.sub(r'\\(kilo|milli|k|m)?Ohm\b',lambda x:{'kilo':'k','milli':'m','k':'k','m':'m',None:''}[x[1]]+'Ω',p)
-            p=re.sub(r'(?<![A-Za-z])([kMm]?)Ohm\b',r'\1Ω',p)
+            p=re.sub(r"(?<![A-Za-z])(?<!d')([kMm]?)Ohm\b(?! ?\()",r'\1Ω',p)
         m[i]=p
     return '$'.join(m)
 def texte(k,s):

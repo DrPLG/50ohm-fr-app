@@ -60,7 +60,11 @@ class _LessonPageState extends State<LessonPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text(lesson.title),
+        title: Text(lesson.title,
+            maxLines: 2,
+            style: lesson.title.length > 20
+                ? const TextStyle(fontSize: 17, height: 1.15)
+                : null),
         actions: [
           Center(
             child: Padding(

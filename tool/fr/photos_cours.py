@@ -22,7 +22,18 @@ LEGENDES = {
     '292': [],
     '205': [(787, 888, 200, 'CMS'), (975, 686, 200, 'Verte'),
             (1188, 533, 180, 'Jaune'), (1482, 238, 160, 'Rouge')],
+    '206': [],
+    '207': [],
+    '239': [],
+    '262': [],
+    '270': [],
+    '271': [],
+    '291': [],
+    '332': [],
+    '333': [],
 }
+# Hauteur gardée : la fiche technique en allemand est sous l'objet.
+HAUTEURS = {'270': 325, '271': 235}
 
 
 def main():
@@ -32,6 +43,7 @@ def main():
         image = Image.open(source).convert('RGBA')
         fond = Image.new('RGBA', image.size, 'white')
         image = Image.alpha_composite(fond, image).convert('RGB')
+        image = image.crop((0, 0, image.width, HAUTEURS.get(numero, image.height)))
         dessin = ImageDraw.Draw(image)
         for x, y, largeur, texte in legendes:
             dessin.rectangle((x - largeur // 2, y - 46, x + largeur // 2, y + 46), fill='white')

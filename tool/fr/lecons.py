@@ -3,6 +3,8 @@
 Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 - « remplacer » : [passage d'origine, nouveau texte]. Le passage doit être
   présent, sinon la construction échoue ;
+- « retirer » : [début, fin, nouveau texte]. Tout ce qui va du début à la fin
+  (non comprise ; '' = jusqu'au bout) est remplacé ;
 - « partout » : [mot, remplacement] sur tout le texte, avant le reste ;
 - « couper » : débuts de paragraphe où commence une nouvelle étape, en plus des
   séparations « --- » d'origine ;
@@ -11,6 +13,8 @@ Le texte vient de 50ohm-fr. Tout ce qui s'en écarte est écrit ici :
 - « pastilles » : une pastille devant les noms de couleur des tableaux ;
 - « ajouter » : étapes propres à l'application (DARCdown).
 """
+
+from lecons_composants import LECONS as COMPOSANTS
 
 # Passages d'origine déplacés ou retirés.
 TABLEAU_PETITES_TENSIONS = r'''| l: Désignation | r: Abréviation | X: Valeur |
@@ -76,6 +80,15 @@ CHAPITRES = [
                    'spitze_effektiv_wert', 'wechselstrom_leistung',
                    'nicht_sinus_signale', 'funkwellen', 'wellenlaenge',
                    'wellenlaenge_2', 'frequenzspektrum'],
+    },
+    {
+        'titre': 'Condensateurs, bobines et transformateurs',
+        'icone': 'memory',
+        'lecons': ['e_feld', 'h_feld', 'em_feld', 'kondensator_1',
+                   'reihe_parallel_kondensator', 'spule_1',
+                   'reihenschaltung_spule', 'phase', 'kondensator_2',
+                   'spule_2', 'reihe_parallel_gemischt', 'uebertrager_1',
+                   'uebertrager_2'],
     },
 ]
 
@@ -1774,3 +1787,5 @@ Dans les questions françaises, l'harmonique de rang 3 est à trois fois la fré
         ],
     },
 }
+
+LECONS.update(COMPOSANTS)

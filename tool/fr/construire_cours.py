@@ -56,6 +56,8 @@ def unite(texte):
         mot = m.group(1) or m.group(2)
         if mot == 'per':
             sortie += '/'
+        elif mot == 'squared':
+            sortie += '²'
         elif mot in PREFIXES:
             sortie += PREFIXES[mot]
         elif mot in UNITES:
@@ -80,7 +82,7 @@ def formule(source):
     """('i', lettre) pour une grandeur seule, ('t', texte) pour des valeurs simples,
     sinon ('m', tex)."""
     valeur = {
-        'qty': lambda n, u: nombre(n) + NBSP + unite(u),
+        'qty': lambda n, u: nombre(n) + ('' if unite(u) == '°' else NBSP) + unite(u),
         'unit': unite,
         'num': nombre,
     }
@@ -341,6 +343,12 @@ def construire(ident, traductions, connues, figures):
     if lecon.get('sans_separateurs'):
         texte = re.sub(r'(?m)^---\s*$', '', texte)
     titre = lecon.get('titre') or json.loads((dossier / 'titles.json').read_text('utf-8'))['sections'][ident]
+    for debut, fin, nouveau in lecon.get('retirer', []):
+        a = texte.find(debut)
+        b = texte.find(fin, a + len(debut)) if fin else len(texte)
+        if texte.count(debut) != 1 or b < 0:
+            raise ValueError(f'{ident} : passage à retirer introuvable : {debut[:50]!r}')
+        texte = texte[:a] + nouveau + texte[b:]
     for avant, apres in lecon.get('partout', []):
         if avant not in texte:
             raise ValueError(f'{ident} : introuvable : {avant!r}')
