@@ -53050,6 +53050,2653 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Rayonnement et puissance",
+   "icone": "leak_add",
+   "lecons": [
+    {
+     "id": "polarisation",
+     "titre": "La polarisation",
+     "niveau": "N",
+     "duree": 3,
+     "objectif": [
+      {
+       "t": "Reconnaître une antenne à polarisation verticale ou horizontale."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Verticale ou horizontale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne peut être polarisée verticalement (première figure) ou horizontalement (deuxième figure). Pour la plupart des formes d'antennes, on le reconnaît à ce que les éléments de l'antenne sont orientés verticalement ou horizontalement."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-51",
+         "legende": [
+          {
+           "t": "Antenne à polarisation verticale"
+          }
+         ],
+         "description": "Une antenne Yagi-Uda sur un pylône. Tous ses éléments sont verticaux."
+        },
+        {
+         "type": "figure",
+         "id": "cours-326",
+         "legende": [
+          {
+           "t": "Antenne à polarisation horizontale"
+          }
+         ],
+         "description": "Une antenne Yagi-Uda sur un pylône. Tous ses éléments sont horizontaux."
+        }
+       ]
+      },
+      {
+       "titre": "La même des deux côtés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En trafic sur VHF, UHF et fréquences supérieures, deux stations devraient toujours exploiter leurs antennes dans la même polarisation. Si des polarisations différentes sont utilisées (par exemple une station en horizontal, l'autre en vertical), la liaison est nettement moins bonne."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Grâce à des formes d'antennes particulières, on peut produire des ondes radio tournantes. On les dit « à polarisation circulaire ». Selon le sens de rotation, on distingue les ondes à polarisation « circulaire gauche » et « circulaire droite »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NB304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Retenez horizontale, verticale, circulaire gauche et circulaire droite. Il faut la même polarisation des deux côtés."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La polarisation se lit en général sur la direction des éléments de l'antenne."
+       }
+      ],
+      [
+       {
+        "t": "Il existe des polarisations horizontale, verticale, circulaire gauche et circulaire droite."
+       }
+      ],
+      [
+       {
+        "t": "Les deux stations doivent employer la même."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "polarisation_2",
+     "titre": "Polarisation et champ électrique",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Trouver la polarisation d'une onde à partir de son champ électrique."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Lire la polarisation d'une antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne peut être polarisée verticalement ou horizontalement. Pour la plupart des antennes, on le reconnaît à ses éléments : ils sont perpendiculaires au sol (verticalement) ou parallèles au sol (horizontalement)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les éléments d'antenne de cette antenne sont parallèles au sol. Ils correspondent à la composante de champ électrique. Il s'agit donc d'une antenne polarisée horizontalement."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les éléments d'antenne de cette antenne sont perpendiculaires au sol. Ils correspondent à la composante de champ électrique. Il s'agit donc d'une antenne polarisée verticalement."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le champ électrique décide",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le fait que la direction de polarisation coïncide souvent avec la disposition géométrique des éléments d'antenne tient à ce que l'on utilise le plus souvent des antennes dont la disposition des conducteurs coïncide géométriquement avec la direction du champ électrique. L'indication « horizontale » ou « verticale » se rapporte en effet, par convention, à l'orientation du champ électrique et non à l'orientation de la composante magnétique du champ."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour un dipôle ou une Yagi-Uda, la polarisation se lit sur la direction des fils, car c'est dans cette direction que se forme le champ électrique. "
+            },
+            {
+             "t": "Pour une boucle, il faut se méfier.",
+             "b": true
+            },
+            {
+             "t": " Une petite boucle magnétique posée à plat polarise horizontalement. Dressée, elle polarise verticalement. Mais pour un cadre onde entière dressé, par exemple une Delta-Loop, tout dépend de la position du point d'alimentation : la polarisation peut être horizontale ou verticale."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG222",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On regarde le champ électrique, par rapport à la surface de la Terre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le plan de référence de la polarisation est, pour les stations radio terrestres, toujours la surface de la Terre. C'est l'orientation du champ électrique qui est déterminante pour l'indication de la polarisation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EB305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est toujours le champ électrique E qui donne la polarisation."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le vecteur de Poynting cité dans la question est un vecteur perpendiculaire à la fois à la composante de champ électrique et à la composante de champ magnétique, et qui pointe donc dans la direction de propagation. Mais c'est l'orientation de la "
+          },
+          {
+           "t": "composante de champ électrique",
+           "b": true
+          },
+          {
+           "t": " qui est déterminante pour établir la polarisation."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une onde horizontale",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "EB306",
+         "corrige": [
+          {
+           "type": "figure",
+           "id": "cours-886",
+           "legende": [
+            {
+             "t": "Polarisation horizontale"
+            }
+           ],
+           "description": "Le champ électrique E oscille parallèlement au sol, le champ magnétique H verticalement. S montre la direction de propagation."
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La composante de champ électrique est parallèle au sol, il s'agit donc d'une polarisation horizontale. Au passage : la flèche de direction « S » pointe dans la direction de propagation ; il s'agit du vecteur de Poynting."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une onde verticale",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "EB307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ici, la composante de champ magnétique est parallèle à la surface de la Terre. La composante de champ électrique lui est perpendiculaire, il s'agit donc d'une polarisation verticale."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-936",
+           "legende": [
+            {
+             "t": "Polarisation verticale"
+            }
+           ],
+           "description": "Le champ électrique E oscille verticalement, le champ magnétique H parallèlement au sol. S montre la direction de propagation."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La polarisation circulaire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les exemples précédents, les composantes de champ électrique et magnétique étaient "
+          },
+          {
+           "t": "temporellement",
+           "b": true
+          },
+          {
+           "t": " en phase (leurs oscillations sinusoïdales ont leurs passages par zéro au même moment). Elles n'en restent pas moins "
+          },
+          {
+           "t": "spatialement",
+           "b": true
+          },
+          {
+           "t": " perpendiculaires l'une à l'autre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Mais nous pouvons aussi produire la composante de champ électrique de telle sorte que son orientation dans l'espace change au cours du temps, par exemple en utilisant deux dipôles perpendiculaires l'un à l'autre. Si ces dipôles sont éloignés d'un quart de longueur d'onde l'un de l'autre dans la direction de propagation et alimentés en phase, la composante de champ électrique rayonnée tourne circulairement dans l'espace au cours du temps. Nous pouvons aussi utiliser deux dipôles perpendiculaires l'un à l'autre qui se trouvent dans le même plan. Si nous alimentons ces dipôles avec deux signaux sinusoïdaux décalés de 90° l'un par rapport à l'autre dans le temps, on obtient la même image. La composante de champ magnétique reste toujours et à tout instant perpendiculaire à la composante électrique, elle tourne donc également dans l'espace. Ces ondes sont dites à "
+          },
+          {
+           "t": "polarisation circulaire",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-935",
+         "legende": [
+          {
+           "t": "Polarisation circulaire"
+          }
+         ],
+         "description": "Les flèches du champ électrique E et du champ magnétique H tournent autour de la direction de propagation S, en restant perpendiculaires entre elles."
+        },
+        {
+         "type": "question",
+         "id": "EB308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le champ électrique tourne au fil du temps : la polarisation est circulaire."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La polarisation est celle du "
+       },
+       {
+        "t": "champ électrique",
+        "b": true
+       },
+       {
+        "t": ", par rapport au sol."
+       }
+      ],
+      [
+       {
+        "t": "Champ E parallèle au sol : horizontale. Perpendiculaire : verticale."
+       }
+      ],
+      [
+       {
+        "t": "Champ E qui tourne : circulaire."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "polarisation_3",
+     "titre": "Quelle polarisation choisir",
+     "niveau": "A",
+     "duree": 2,
+     "objectif": [
+      {
+       "t": "Savoir où l'on emploie la polarisation circulaire."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Selon la bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La polarisation circulaire (cf. figure ci-dessous) n'est en règle générale employée qu'à partir des fréquences de la bande VHF ou sur des fréquences encore plus élevées, car la réalisation d'antennes décamétriques à polarisation circulaire est peu pratique. C'est pourquoi on utilise en règle générale, sur les ondes décamétriques, une polarisation horizontale ou verticale."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-935",
+         "legende": [
+          {
+           "t": "Polarisation circulaire"
+          }
+         ],
+         "description": "Les flèches du champ électrique E et du champ magnétique H tournent autour de la direction de propagation S, en restant perpendiculaires entre elles."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La polarisation circulaire est utilisée avant tout dans le domaine des "
+            },
+            {
+             "t": "communications par satellite ou spatiales",
+             "b": true
+            },
+            {
+             "t": ", car une rotation mécanique de l'antenne autour de l'axe de propagation n'y joue aucun rôle. Un satellite peut ainsi fonctionner sans pertes de polarisation, indépendamment de sa rotation instantanée dans l'espace."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une antenne décamétrique à polarisation circulaire serait trop encombrante."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Ondes décamétriques : horizontale ou verticale."
+       }
+      ],
+      [
+       {
+        "t": "Circulaire : à partir de la VHF, surtout avec les satellites."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennengewinn",
+     "titre": "Le gain d'une antenne",
+     "niveau": "E",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Passer d'un gain en dBd à un gain en dBi."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une antenne de référence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les gains d'antenne s'indiquent avec les suffixes dBd et dBi. Dans ce cas, la valeur en décibels ne se rapporte pas à une puissance ou à une tension, mais à un radiateur de référence déterminé. Sont usuels le dBi, rapporté au radiateur sphérique isotrope, ainsi que le dBd, rapporté au dipôle demi-onde."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "radiateur isotrope",
+           "b": true
+          },
+          {
+           "t": " (cf. figure ci-dessous) est une antenne imaginaire, hypothétique, qui rayonne avec la même intensité dans toutes les directions. Si une antenne réellement existante présente une directivité, le rayonnement est plus fort dans certaines directions et plus faible dans d'autres qu'il ne le serait pour le radiateur isotrope hypothétique."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-751",
+         "legende": [
+          {
+           "t": "Radiateur isotrope au centre d'une sphère, produisant la même puissance rayonnée en tous les points de la surface de la sphère"
+          }
+         ],
+         "description": "Un point, le radiateur isotrope, au centre d'une demi-sphère. Un petit carré de la surface est éclairé depuis le centre."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le gain dans une direction (par exemple la direction principale de rayonnement, qui est la direction du gain d'antenne maximal) par rapport à un radiateur isotrope peut s'indiquer en décibels dB. Au lieu de dB, on écrit dBi pour indiquer clairement que l'on se rapporte au radiateur isotrope."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-030"
+        },
+        {
+         "type": "question",
+         "id": "EG220",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le « i » de dBi est celui d'« isotrope »."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-020"
+        }
+       ]
+      },
+      {
+       "titre": "Le gain du dipôle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Même un simple dipôle demi-onde a un gain, car il rayonne, perpendiculairement au conducteur, 2,15 dB plus fort que ne le ferait un radiateur isotrope. Un dipôle demi-onde a en conséquence un gain de 2,15 dBi."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On s'intéresse parfois au gain qui dépasse le gain d'un dipôle demi-onde, c'est-à-dire au gain rapporté à un dipôle demi-onde. On l'indique en dBd, le « d » signifiant dipôle. Un dipôle demi-onde a en conséquence un gain de 0 dBd. Les antennes qui présentent plus de gain qu'un dipôle demi-onde ont un gain supérieur à 0 dBd et les antennes de gain inférieur à celui d'un dipôle demi-onde, en conséquence, moins de 0 dBd."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "De dBd à dBi",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comparons encore une fois le gain d'un dipôle demi-onde indiqué en dBi et indiqué en dBd : le dipôle demi-onde a, dans la direction principale de rayonnement, un gain de 2,15 dBi, car il rayonne 2,15 dB plus fort que le radiateur isotrope. Indiqué en dBd, cela fait toutefois 0 dBd. L'indication en dBi est toujours supérieure de 2,15 dB à l'indication en dBd."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g_i = g_d + 2{,}15\\,\\textrm{dB}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG221",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De dBd à dBi, on ajoute 2,15 : 5 + 2,15 = 7,15 dBi."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-021"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "dBi : par rapport au radiateur isotrope, qui est théorique."
+       }
+      ],
+      [
+       {
+        "t": "dBd : par rapport au dipôle demi-onde."
+       }
+      ],
+      [
+       {
+        "t": "Gain en dBi = gain en dBd + 2,15."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "halbwertsbreite",
+     "titre": "L'angle d'ouverture",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Lire la largeur à mi-puissance sur un diagramme."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Plus de gain, moins de largeur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne ne crée pas d'énergie. Plus le gain d'une antenne dans une direction est élevé, plus le gain dans les autres directions doit être faible au total. Les antennes à gain élevé ont en conséquence souvent un faible angle d'ouverture, c'est-à-dire que le gain d'antenne chute parfois nettement dès que l'on s'écarte de quelques degrés de la direction principale de rayonnement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-015"
+        }
+       ]
+      },
+      {
+       "titre": "La largeur à mi-puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par "
+          },
+          {
+           "t": "angle d'ouverture",
+           "b": true
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "t": "largeur à mi-puissance",
+           "b": true
+          },
+          {
+           "t": ", nous entendons l'angle à l'intérieur duquel le gain ne chute pas de plus de 3 dB, c'est-à-dire pas en dessous de la moitié de la puissance rayonnée, ou de "
+          },
+          {
+           "m": "\\frac{1}{\\sqrt{2}} \\approx 0{,}707"
+          },
+          {
+           "t": " fois l'intensité de champ maximale (c'est-à-dire l'intensité de champ dans la direction principale de rayonnement)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-266",
+         "legende": [
+          {
+           "t": "Largeur à mi-puissance d'une antenne directive"
+          }
+         ],
+         "description": "Diagramme d'une antenne directive avec un grand lobe vers la droite. L'échelle va jusqu'à 1. Les points a, b, c et d y sont marqués, de 1 à 0,5. Des angles sont indiqués de 320° à 40°."
+        },
+        {
+         "type": "question",
+         "id": "AG219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La moitié de la puissance correspond à 0,707 fois l'intensité de champ. Attention : « la moitié de l'intensité de champ » serait un quart de la puissance."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La lire sur un diagramme",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur le diagramme, l'échelle donne l'intensité de champ relative : 1 au maximum. La limite est donc à 0,707. On trace un arc de cercle à cette valeur. Il coupe le lobe en deux points. L'angle entre ces deux points, vu de l'antenne, est la largeur à mi-puissance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG220",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le point c est à 0,7 environ sur l'échelle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG221",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À 0,7, le cercle coupe le lobe à environ 27° de chaque côté de l'axe. L'angle total est donc d'environ 55°. Le piège : 27° n'est que la moitié."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Plus de gain : un lobe plus étroit."
+       }
+      ],
+      [
+       {
+        "t": "Largeur à mi-puissance : là où le gain baisse de 3 dB au plus."
+       }
+      ],
+      [
+       {
+        "t": "Cela fait la moitié de la puissance, ou 0,707 fois l'intensité de champ."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "vor_rueck_verhaeltnis",
+     "titre": "Le rapport avant/arrière",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer un rapport avant/arrière en décibels."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Vers l'avant et vers l'arrière",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne directive émet et reçoit dans une certaine mesure aussi vers l'arrière, ce qui est en règle générale indésirable. Alors que le gain d'antenne n'indique que le gain dans la direction principale de rayonnement par rapport au dipôle ou à un radiateur sphérique isotrope, le "
+          },
+          {
+           "t": "rapport avant/arrière",
+           "b": true
+          },
+          {
+           "t": " détermine dans quelle mesure l'antenne émet et reçoit mieux dans la direction principale de rayonnement que vers l'arrière (cf. figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1106",
+         "legende": [
+          {
+           "t": "Rapport avant/arrière d'une antenne directive"
+          }
+         ],
+         "description": "Deux diagrammes superposés. Celui du dipôle : deux cercles de largeur PD. Celui de l'antenne directive : un grand lobe vers l'avant, PV, et un petit vers l'arrière, PR."
+        },
+        {
+         "type": "question",
+         "id": "AG214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'avant ("
+            },
+            {
+             "m": "P_{\\textrm{V}}"
+            },
+            {
+             "t": ") comparé à l'arrière ("
+            },
+            {
+             "m": "P_{\\textrm{R}}"
+            },
+            {
+             "t": "), pour la même antenne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De la même façon, une antenne directive peut être comparée à un dipôle : le gain d'antenne de l'antenne directive par rapport au dipôle est défini comme le rapport de "
+          },
+          {
+           "m": "P_\\mathrm{V}"
+          },
+          {
+           "t": " à "
+          },
+          {
+           "m": "P_\\mathrm{D}"
+          },
+          {
+           "t": ". Sur les figures, V désigne l'avant ("
+          },
+          {
+           "t": "vorwärts",
+           "b": true
+          },
+          {
+           "t": " en allemand), R l'arrière ("
+          },
+          {
+           "t": "rückwärts",
+           "b": true
+          },
+          {
+           "t": ") et D le dipôle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'avant de l'antenne directive ("
+            },
+            {
+             "m": "P_{\\textrm{V}}"
+            },
+            {
+             "t": ") comparé au dipôle ("
+            },
+            {
+             "m": "P_{\\textrm{D}}"
+            },
+            {
+             "t": ")."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En décibels, avec des puissances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rapport avant/arrière est souvent indiqué en décibels. Avec des puissances, on calcule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g = 10 \\cdot \\log_{10}\\left(\\frac{P_{\\textrm{V}}}{P_{\\textrm{R}}}\\right)"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'avant est en b : 15 W / 0,6 W = 25. En décibels : 10 · log(25) ≈ 14 dB. Le piège : 25 est un facteur, pas des décibels."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Vers l'arrière, il reste 10 − 20 = −10 dB, soit un dixième de la puissance : 100 W / 10 = 10 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Vers l'arrière, il reste 15 − 25 = −10 dB, soit un dixième de la puissance : 6 W / 10 = 0,6 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En décibels, avec des champs",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un mesureur de champ donne des intensités de champ, en V/m. La puissance varie comme le carré du champ. Il faut alors multiplier le logarithme par "
+          },
+          {
+           "t": "20",
+           "b": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "g = 20 \\cdot \\log_{10}\\left(\\frac{E_1}{E_2}\\right)"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Gain : 20 · log(300 / 128) ≈ 7,4 dBd. Rapport avant/arrière : 20 · log(300 / 20) ≈ 23,5 dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Rapport avant/arrière : puissance vers l'avant sur puissance vers l'arrière."
+       }
+      ],
+      [
+       {
+        "t": "Avec des puissances : 10 · log. Avec des champs : 20 · log."
+       }
+      ],
+      [
+       {
+        "t": "Vers l'arrière, le gain est le gain avant moins ce rapport."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "effektive_strahlungsleistung_erp_1",
+     "titre": "La puissance apparente rayonnée (PAR)",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Calculer la PAR et savoir à quoi elle sert en France."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La direction principale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le dipôle est la forme fondamentale de toutes les antennes. Le dipôle demi-onde rayonne les ondes radio perpendiculairement à la direction du fil. D'autres formes d'antennes peuvent, selon leur construction, rayonner préférentiellement dans une ou plusieurs directions, et d'autant moins dans les autres :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Une antenne ground-plane rayonne de façon presque uniforme dans toutes les directions de l'horizon, mais pas vers le haut ni vers le bas."
+           }
+          ],
+          [
+           {
+            "t": "Sur une antenne Yagi-Uda, les ondes radio sont concentrées vers l'avant en un faisceau, comme avec une lampe de poche, et réduites dans toutes les autres directions."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les limites qui protègent les personnes des champs électromagnétiques doivent être respectées dans chaque direction. Si elles le sont, à une certaine distance, dans la direction où l'antenne rayonne le plus fort, elles le seront aussi partout ailleurs à la même distance. C'est pourquoi la direction du rayonnement le plus fort nous intéresse particulièrement. On l'appelle la "
+          },
+          {
+           "t": "direction principale de rayonnement",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le facteur de gain",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La force avec laquelle une antenne rayonne dans sa direction principale s'exprime par le "
+          },
+          {
+           "t": "facteur de gain",
+           "b": true
+          },
+          {
+           "t": " rapporté au dipôle demi-onde. Il indique combien une antenne rayonne mieux, dans sa direction principale, qu'un dipôle demi-onde. Un facteur de gain de 2 par rapport au dipôle demi-onde signifie par exemple qu'une antenne rayonne dans sa direction principale deux fois plus fort qu'un dipôle demi-onde dans la sienne."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au lieu du facteur de gain, on indique souvent le gain en décibels. Un facteur de 2 correspond à 3 dB."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La PAR",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour indiquer combien une antenne concrète rayonne dans sa direction principale quand on y injecte une certaine puissance d'émission, on multiplie la puissance d'émission par le facteur de gain rapporté au dipôle demi-onde. On obtient alors la "
+          },
+          {
+           "t": "puissance apparente rayonnée",
+           "b": true
+          },
+          {
+           "t": ", abrégée "
+          },
+          {
+           "t": "PAR",
+           "b": true
+          },
+          {
+           "t": ". En anglais, on dit ERP, pour « effective radiated power ». Si nous injectons par exemple une puissance de 5 W dans une antenne au facteur de gain de 2 par rapport au dipôle demi-onde, la puissance rayonnée est de 10 W PAR."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut aussi se représenter la PAR ainsi : c'est la puissance qu'il faudrait injecter dans un dipôle demi-onde pour qu'il rayonne, dans sa direction principale, aussi fort que l'antenne considérée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes directives peuvent avoir des facteurs de gain bien plus grands. Une antenne Yagi-Uda de 9 éléments peut par exemple facilement atteindre un facteur de gain de 10 ou plus par rapport au dipôle demi-onde. Si l'on injecte par exemple 100 W dans une telle antenne, la puissance rayonnée atteint déjà 1 000 W PAR ou plus !"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG401",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La PAR se rapporte au dipôle demi-onde. La PIRE, elle, se rapporte à l'antenne isotrope."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La déclaration en France",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La PAR a une grande importance en France. C'est elle qui fixe le "
+          },
+          {
+           "t": "seuil de déclaration",
+           "b": true
+          },
+          {
+           "t": " des stations : au-delà de 5 W de PAR, une station doit être déclarée à l'ANFR."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un radioamateur doit donc savoir calculer sa PAR. Ce n'est pas pour vérifier un droit d'émettre, mais pour savoir s'il doit faire cette déclaration."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-021"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "PAR = puissance reçue par l'antenne × facteur de gain par rapport au dipôle demi-onde."
+       }
+      ],
+      [
+       {
+        "t": "On la calcule dans la direction principale de rayonnement."
+       }
+      ],
+      [
+       {
+        "t": "Au-delà de 5 W de PAR, la station doit être déclarée à l'ANFR."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "aequivalente_isotrope_strahlungsleistung_eirp_1",
+     "titre": "La puissance isotrope (PIRE)",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Distinguer la PIRE de la PAR."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'antenne isotrope",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Souvent, la puissance rayonnée n'est cependant pas rapportée au dipôle demi-onde, mais à un "
+          },
+          {
+           "t": "radiateur sphérique",
+           "b": true
+          },
+          {
+           "t": ", appelé dans le langage technique "
+          },
+          {
+           "t": "antenne isotrope",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'antenne isotrope est une antenne qui n'existe qu'en théorie. Elle est infiniment petite, plus petite qu'une tête d'épingle. Les ondes radio en sont théoriquement rayonnées dans toutes les directions avec la même force. L'antenne isotrope n'a donc pas de direction principale de rayonnement."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-751",
+         "legende": [
+          {
+           "t": "Antenne isotrope au centre d'une sphère, produisant la même puissance rayonnée en tout point de la surface de la sphère"
+          }
+         ],
+         "description": "Un point, le radiateur isotrope, au centre d'une demi-sphère. Un petit carré de la surface est éclairé depuis le centre."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Quand la puissance rayonnée est rapportée à l'antenne isotrope, on parle de « puissance isotrope rayonnée équivalente ». Elle s'abrège "
+          },
+          {
+           "t": "PIRE",
+           "b": true
+          },
+          {
+           "t": ". En anglais, on dit EIRP, pour « equivalent isotropic radiated power »."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le calcul de la PIRE",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le calcul de la PIRE suit le même principe que celui de la PAR : si une antenne a un facteur de gain de 3 rapporté à l'antenne isotrope, elle rayonne dans sa direction principale trois fois plus fort qu'une antenne isotrope dans n'importe quelle direction. Si l'on injecte 5 W de puissance d'émission dans une antenne au facteur de gain de 3 par rapport à l'antenne isotrope, sa puissance rayonnée est de 15 W PIRE."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un dipôle demi-onde a un facteur de gain de 1,64 par rapport à l'antenne isotrope. Cette valeur permet aussi de convertir entre le facteur de gain rapporté au dipôle demi-onde et celui rapporté à l'antenne isotrope. Si une antenne a un facteur de gain de 2 par rapport au dipôle demi-onde, elle a un facteur de gain de "
+            },
+            {
+             "m": "2 \\cdot 1{,}64 = 3{,}28"
+            },
+            {
+             "t": " par rapport au radiateur sphérique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NG402",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le « I » de PIRE est celui d'« isotrope »."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les limites en France",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, la limite de puissance porte presque toujours sur la "
+          },
+          {
+           "t": "puissance en crête à la sortie de l'émetteur",
+           "b": true
+          },
+          {
+           "t": ". Le gain de l'antenne n'entre pas dans le calcul."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-023"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Trois bandes font exception. La limite y est une PIRE, et le gain de l'antenne compte donc directement :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Les trois bandes limitées en PIRE",
+         "entete": [
+          [
+           {
+            "t": "Bande"
+           }
+          ],
+          [
+           {
+            "t": "PIRE maximale"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "135,7 à 137,8 kHz"
+            }
+           ],
+           [
+            {
+             "t": "1 W"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "472 à 479 kHz"
+            }
+           ],
+           [
+            {
+             "t": "1 W"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "5 351,5 à 5 366,5 kHz"
+            }
+           ],
+           [
+            {
+             "t": "15 W"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-024"
+        },
+        {
+         "type": "question",
+         "id": "R7-025"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "PIRE : puissance rayonnée, rapportée à l'antenne isotrope."
+       }
+      ],
+      [
+       {
+        "t": "Par rapport à l'isotrope, le dipôle demi-onde a un facteur de gain de 1,64."
+       }
+      ],
+      [
+       {
+        "t": "En France, trois bandes sont limitées en PIRE. Ailleurs, la limite porte sur la puissance de crête de l'émetteur."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "aequivalente_isotrope_strahlungsleistung_eirp_2",
+     "titre": "Calculer une PIRE",
+     "niveau": "E",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Calculer une PIRE à partir d'un gain en dBi."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Retirer les pertes, ajouter le gain",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le radiateur isotrope n'est pas une antenne réelle. C'est un modèle, qui rayonne l'énergie uniformément dans toutes les directions de l'espace."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "puissance isotrope rayonnée équivalente (PIRE)",
+           "b": true
+          },
+          {
+           "t": " compare la puissance rayonnée d'une antenne réelle à celle de ce radiateur. Seule compte l'énergie qui arrive effectivement à l'antenne. Le câble en perd une partie, qu'il faut retirer. Le gain de l'antenne, lui, fait partie du calcul :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_{\\textrm{PIRE}} = (P_{\\textrm{émetteur}} - P_{\\textrm{pertes}}) \\cdot G_{\\textrm{antenne}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La PIRE est donc le produit de la puissance fournie directement à l'antenne par son gain dans une direction, rapporté au radiateur isotrope."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Puissance reçue par l'antenne, multipliée par le gain rapporté au radiateur isotrope."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, faites attention aux signes. Les pertes sont "
+          },
+          {
+           "t": "soustraites",
+           "b": true
+          },
+          {
+           "t": " de la puissance d'émission, puis le résultat est "
+          },
+          {
+           "t": "multiplié",
+           "b": true
+          },
+          {
+           "t": " par le facteur de gain. Comme on cherche la PIRE, la référence est le radiateur isotrope."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On soustrait les pertes, puis on multiplie par le facteur de gain."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Additionner les décibels",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il est commode de calculer avec des valeurs en décibels, car les gains s'additionnent et les atténuations se soustraient. La figure ci-dessous montre une station avec plusieurs éléments :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "-2\\,\\textrm{dB} + 6\\,\\textrm{dB} - 3\\,\\textrm{dB} + 2\\,\\textrm{dB} = 3\\,\\textrm{dB}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le gain total est de 3 dB, ce qui correspond à un facteur de puissance de 2."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-439",
+         "legende": [
+          {
+           "t": "Gains et atténuations dans une station radio"
+          }
+         ],
+         "description": "Un émetteur, un câble qui atténue de 2 dB, un amplificateur de 6 dB, un deuxième câble qui atténue de 3 dB, puis une antenne de 2 dB de gain."
+        }
+       ]
+      },
+      {
+       "titre": "La formule et le calcul de tête",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour trouver la PIRE, on peut appliquer une formule ou, avec un peu d'entraînement, tout faire de tête. La formule est :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_{\\textrm{PIRE}} = P_{\\textrm{émetteur}} \\cdot 10^{\\frac{g_i - a}{10}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici, "
+          },
+          {
+           "m": "g_i"
+          },
+          {
+           "t": " est le gain de l'antenne en dBi et "
+          },
+          {
+           "t": "a",
+           "i": true
+          },
+          {
+           "t": " l'atténuation en dB, due au câble et aux appareils d'adaptation."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Cette formule vient de celle du gain :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "g_i - a = 10 \\cdot \\log_{10}\\left(\\frac{P_{\\textrm{PIRE}}}{P_{\\textrm{émetteur}}}\\right)"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On divise par 10, puis on applique 10 puissance à chaque membre pour éliminer le logarithme. Il reste à multiplier par la puissance de l'émetteur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De tête, on "
+          },
+          {
+           "t": "décompose",
+           "b": true
+          },
+          {
+           "t": " les décibels. Les valeurs du tableau suffisent presque toujours."
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Quelques facteurs de puissance à connaître",
+         "entete": [
+          [
+           {
+            "t": "dB"
+           }
+          ],
+          [
+           {
+            "t": "Facteur de puissance"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "0"
+            }
+           ],
+           [
+            {
+             "t": "1"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "1"
+            }
+           ],
+           [
+            {
+             "t": "1,26"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2,15"
+            }
+           ],
+           [
+            {
+             "t": "1,64"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "3"
+            }
+           ],
+           [
+            {
+             "t": "2"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "6"
+            }
+           ],
+           [
+            {
+             "t": "4"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "10"
+            }
+           ],
+           [
+            {
+             "t": "10"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "20"
+            }
+           ],
+           [
+            {
+             "t": "100"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "À vous de calculer",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, il n'y a pas de pertes, donc "
+          },
+          {
+           "m": "a = 0"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "26 dB = 20 dB + 6 dB, soit un facteur 100 × 4 = 400. 250 mW × 400 = 100 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La deuxième question se traite de la même façon."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG504",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "36 dB = 10 + 20 + 6, soit un facteur 10 × 100 × 4 = 4 000. 5 W × 4 000 = 20 000 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici, le câble retire 1 dB :"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG505",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "11 dB − 1 dB = 10 dB, soit un facteur 10. 100 W × 10 = 1 000 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-023"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "PIRE = (puissance de l'émetteur − pertes) × facteur de gain isotrope."
+       }
+      ],
+      [
+       {
+        "t": "En décibels, on ajoute les gains et on retire les atténuations."
+       }
+      ],
+      [
+       {
+        "t": "Repères : 3 dB = × 2, 6 dB = × 4, 10 dB = × 10, 20 dB = × 100."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "eirp_dipole",
+     "titre": "PIRE et gain par rapport au dipôle",
+     "niveau": "E",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Calculer une PIRE à partir d'un gain donné par rapport au dipôle."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Ajouter 2,15 dB",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le gain d'une antenne est parfois donné par rapport au dipôle demi-onde, en dBd. Pour trouver la PIRE, il faut alors ajouter les 2,15 dB du dipôle :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_{\\textrm{PIRE}} = P_{\\textrm{émetteur}} \\cdot 10^{\\frac{g_d - a + 2{,}15}{10}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En facteur, 2,15 dB correspondent à 1,64. D'où le lien entre les deux puissances rayonnées :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_{\\textrm{PIRE}} = 1{,}64 \\cdot P_{\\textrm{PAR}}"
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne est un dipôle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les deux questions suivantes, l'antenne "
+          },
+          {
+           "t": "est",
+           "b": true
+          },
+          {
+           "t": " un dipôle : son gain est de 2,15 dBi."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG506",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le gain du dipôle (2,15 dBi) compense exactement les pertes du câble (2,15 dB). La PIRE reste de 75 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG507",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le câble retire 10 dB : il reste 10 W à l'antenne. Le dipôle multiplie par 1,64 : 16,4 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne est directive",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ici, le gain est donné "
+          },
+          {
+           "t": "par rapport au dipôle",
+           "b": true
+          },
+          {
+           "t": ". Additionnez les décibels, sans oublier les 2,15 dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG508",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "−2 + 5 + 2,15 = 3 + 2,15 dB. 5 W × 2 × 1,64 = 16,4 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG509",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "−1 + 11 + 2,15 = 10 + 2,15 dB. 0,6 W × 10 × 1,64 ≈ 9,8 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une antenne qui a 0 dB de gain par rapport au dipôle rayonne comme un dipôle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EG510",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "−1,5 + 0 + 2,15 = 0,65 dB. C'est moins que 1 dB, donc moins d'un facteur 1,26 : entre 8,5 W et 10,7 W. Seule la réponse 9,9 W convient."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Respecter une limite",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On peut aussi faire le calcul dans l'autre sens. Dans la bande des 60 m, la limite française est de 15 W de PIRE. Quelle puissance peut-on envoyer dans un dipôle demi-onde, en négligeant les pertes du câble ?"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On divise la PIRE par le facteur de gain du dipôle :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P = \\frac{15\\,\\textrm{W}}{1{,}64} \\approx 9{,}1\\,\\textrm{W}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec 9 W au plus à l'antenne, on reste sous la limite. Si le câble perd un peu de puissance, l'émetteur peut fournir un peu plus."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Gain donné par rapport au dipôle : ajoutez 2,15 dB pour trouver la PIRE."
+       }
+      ],
+      [
+       {
+        "t": "PIRE = 1,64 × PAR."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "effektive_strahlungsleistung_erp_2",
+     "titre": "Calculer une PAR",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Calculer une PAR à partir de la puissance de l'émetteur."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La puissance et le gain",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "puissance apparente rayonnée",
+           "b": true
+          },
+          {
+           "t": " (PAR) ne se rapporte pas au radiateur isotrope, comme la PIRE, mais à un dipôle demi-onde. Pour le calcul, seule compte la puissance qui parvient réellement au point d'alimentation de l'antenne. Les pertes dans la ligne d'alimentation, dues par exemple à l'atténuation du câble, doivent donc être retranchées de la puissance de sortie de l'émetteur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance apparente rayonnée résulte de la puissance fournie à l'antenne et du gain d'antenne dans la direction considérée :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_{\\textrm{PAR}} = P_{\\textrm{Ant}} \\cdot G_{\\textrm{d}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "où "
+          },
+          {
+           "m": "G_\\mathrm{d}"
+          },
+          {
+           "t": " est le gain d'antenne rapporté à un dipôle demi-onde, exprimé comme facteur linéaire."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG501",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La PAR se rapporte au dipôle demi-onde. Avec le radiateur isotrope, ce serait la PIRE."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La puissance à l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance au point d'alimentation de l'antenne se détermine à partir de la puissance de sortie de l'émetteur et de l'atténuation de la ligne d'alimentation. Pour cela, l'atténuation est convertie en un facteur d'atténuation linéaire "
+          },
+          {
+           "t": "D",
+           "i": true
+          },
+          {
+           "t": ". Pour une atténuation de 10 dB par exemple, ce facteur vaut 0,1, de sorte qu'un dixième seulement de la puissance de l'émetteur parvient à l'antenne :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_{\\textrm{Ant}} = D \\cdot P_{\\textrm{émetteur}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est seulement cette puissance réellement fournie qui est ensuite multipliée par le gain d'antenne pour calculer la PAR."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On retire les pertes du câble, sous la forme d'un facteur D inférieur à 1."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le calcul complet",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la question suivante, il faut absolument faire attention aux signes des opérations. Les pertes sont soustraites de la puissance d'émission, puis le résultat est multiplié par le facteur de gain. Comme c'est la PAR qui doit être calculée, la référence doit être prise par rapport à un dipôle demi-onde."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG502",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On soustrait les pertes, puis on multiplie par le facteur de gain. La référence est le dipôle demi-onde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La question suivante porte sur la bande des 630 m. Un dipôle demi-onde pour cette fréquence aurait une longueur d'environ 315 m et n'est donc guère réalisable pour la plupart des radioamateurs. En pratique, on a donc le plus souvent recours à des antennes fortement raccourcies, dont le rendement est nettement plus faible que celui d'un dipôle demi-onde non raccourci. Un gain d'antenne de −20 dBd est donc tout à fait plausible. Comme le câble coaxial utilisé est court, son atténuation peut être négligée dans cette gamme de fréquences."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AG503",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "−20 dB correspondent à un facteur 0,01 : 50 W × 0,01 = 0,5 W."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-022"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "PAR = puissance à l'antenne × facteur de gain par rapport au dipôle."
+       }
+      ],
+      [
+       {
+        "t": "La puissance à l'antenne est celle de l'émetteur, moins les pertes du câble."
+       }
+      ],
+      [
+       {
+        "t": "−10 dB : facteur 0,1. −20 dB : facteur 0,01."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "nahfeld",
+     "titre": "Champ proche et champ lointain",
+     "niveau": "A",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Distinguer les trois zones autour d'une antenne."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trois zones autour de l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le champ électromagnétique d'une antenne se divise, comme le montre la figure ci-dessous, en un "
+          },
+          {
+           "t": "champ proche",
+           "b": true
+          },
+          {
+           "t": " situé dans l'environnement immédiat de l'antenne et un "
+          },
+          {
+           "t": "champ lointain",
+           "b": true
+          },
+          {
+           "t": " plus éloigné. Le champ proche se subdivise en outre en "
+          },
+          {
+           "t": "champ proche réactif",
+           "b": true
+          },
+          {
+           "t": " et "
+          },
+          {
+           "t": "champ proche rayonnant",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1113",
+         "legende": [
+          {
+           "t": "Définitions des distances pour le champ proche et le champ lointain (dessin sans échelle)"
+          }
+         ],
+         "description": "À partir de l'antenne : champ proche réactif jusqu'à λ/2π, champ proche rayonnant de λ/2π à 4 λ, puis champ lointain."
+        }
+       ]
+      },
+      {
+       "titre": "Le champ proche réactif",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le champ proche réactif s'étend, selon la définition retenue ici, jusqu'à une distance de"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d \\le \\dfrac{\\lambda}{2 \\cdot \\pi}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "de l'antenne, où "
+          },
+          {
+           "m": "\\lambda"
+          },
+          {
+           "t": " désigne la longueur d'onde. Au-delà commence le champ proche rayonnant. La distance de cette limite dépend donc de la longueur d'onde. Pour une longueur d'onde de 20 m par exemple, il vient :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d = \\frac{\\mathrm{20\\ m}}{2 \\cdot \\pi} \\approx \\mathrm{3{,}18\\ m}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans cet exemple, le champ proche réactif s'étend donc jusqu'à une distance d'environ 3,18 m de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le champ proche réactif d'une antenne, l'intensité de champ électrique et l'intensité de champ magnétique ne présentent entre elles aucune relation de phase constante. On ne peut donc pas déduire simplement l'une de l'autre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Près de l'antenne, E et H n'ont pas de relation de phase constante. Connaître l'un ne donne pas l'autre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre les deux champs d'une petite antenne dipôle. Tout près de l'antenne, le champ électrique domine nettement. Plus loin, les deux courbes se rejoignent. Pour une petite boucle magnétique, c'est exactement l'inverse : le champ magnétique domine près de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1114",
+         "legende": [
+          {
+           "t": "Champs électrique et magnétique autour d'un petit dipôle. Chaque graduation vaut dix fois la précédente."
+          }
+         ],
+         "description": "Deux courbes en fonction de la distance. Jusqu'à λ/2π, le champ électrique, en 1/d³, est au-dessus du champ magnétique, en 1/d². Ensuite les courbes se confondent et descendent en 1/d."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le champ proche réactif en particulier, de fortes intensités de champ locales peuvent apparaître, en raison des contributions électriques ou magnétiques élevées qui décroissent rapidement avec la distance. Cette zone est qualifiée de "
+          },
+          {
+           "t": "réactive",
+           "b": true
+          },
+          {
+           "t": " parce qu'une grande partie de l'énergie du champ n'est pas rayonnée, mais oscille entre l'antenne et le champ. Exactement comme dans un condensateur (champ électrique) ou une bobine (champ magnétique), l'énergie emmagasinée dans le champ proche réactif n'est pas consommée mais restituée à l'antenne avec un déphasage. Ce va-et-vient entre le champ et l'antenne correspond à la partie réactive de l'impédance d'antenne, tandis que seule la partie active (résistance de rayonnement) décrit la puissance effectivement rayonnée."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Plus loin de l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le "
+          },
+          {
+           "t": "champ proche rayonnant",
+           "b": true
+          },
+          {
+           "t": ", dans la zone"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\frac{\\lambda}{2\\pi} < d < 4\\,\\lambda"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "les contributions rayonnées passent progressivement au premier plan. Le rapport entre intensité de champ électrique et intensité de champ magnétique se rapproche de plus en plus de celui du champ lointain. L'antenne ne commence toutefois pas à rayonner seulement dans cette zone, elle rayonne par principe dès le départ ; ce sont seulement les contributions réactives du champ qui perdent de leur importance à mesure que la distance augmente. Pour bien des considérations simplifiées, le champ proche rayonnant peut déjà être traité comme le champ lointain."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "champ lointain",
+           "b": true
+          },
+          {
+           "t": " commence, selon la définition retenue ici, à une distance de"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d \\ge 4\\,\\lambda"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "de l'antenne. Dans cette zone, l'intensité de champ électrique et l'intensité de champ magnétique décroissent chacune proportionnellement à "
+          },
+          {
+           "m": "\\frac{1}{d}"
+          },
+          {
+           "t": ". En outre, les deux composantes du champ sont dans un rapport fixe l'une par rapport à l'autre et présentent une relation de phase constante."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'impédance d'onde",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rapport des modules de l'intensité de champ électrique et de l'intensité de champ magnétique est appelé "
+          },
+          {
+           "t": "impédance d'onde",
+           "b": true
+          },
+          {
+           "t": " :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_\\mathrm{F}(d)=\\left|\\frac{E(d)}{H(d)}\\right|"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre comment l'impédance d'onde varie à mesure que l'on s'éloigne de l'antenne. Dans le champ proche réactif, elle dépend fortement de la forme de l'antenne, de la direction considérée et de la distance. Elle peut y être nettement plus grande ou nettement plus petite que l'impédance d'onde de l'espace libre."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le champ proche rayonnant, le rapport de l'intensité de champ électrique à l'intensité de champ magnétique se rapproche progressivement de la valeur de l'espace libre. Dans le champ lointain, elle est enfin constante et vaut approximativement :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_0 = \\sqrt{\\dfrac{\\mu_0}{\\varepsilon_0}} \\approx 120\\pi\\,\\Omega \\approx \\mathrm{377\\ \\Omega }"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'impédance d'onde de l'espace libre relie entre elles les grandeurs de champ électrique et magnétique. Elle mesure l'importance de l'intensité de champ électrique par rapport à l'intensité de champ magnétique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le rapport de E à H est l'impédance d'onde. Dans l'espace libre, elle vaut environ 377 Ω."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Résumons :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Le champ lointain d'une source de rayonnement est la région dans laquelle les vecteurs de l'intensité de champ électrique (E), de l'intensité de champ magnétique (H) ainsi que la direction de propagation sont perpendiculaires entre eux et ne présentent aucune différence de phase. De plus, l'impédance d'onde doit correspondre à celle de l'espace libre."
+           }
+          ],
+          [
+           {
+            "t": "La limite entre champ lointain et champ proche dépend en premier lieu de la longueur d'onde. Toutefois, le type d'antenne utilisé et son environnement jouent bel et bien un rôle. Pour les antennes filaires majoritairement utilisées en radioamateur (par ex. les dipôles), le champ lointain se forme à une distance d'environ "
+           },
+           {
+            "m": "4\\,\\lambda"
+           },
+           {
+            "t": "."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1116",
+         "legende": [
+          {
+           "t": "Évolution de l'impédance d'onde sur les zones de champ proche et de champ lointain. Chaque graduation vaut dix fois la précédente."
+          }
+         ],
+         "description": "Impédance d'onde en fonction de la distance. Près de l'antenne, elle est très grande pour un dipôle et très petite pour une boucle magnétique. Au loin, les deux courbes se rejoignent à 377 Ω."
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Champ proche réactif : jusqu'à λ/2π. Champ lointain : à partir de 4 λ environ."
+       }
+      ],
+      [
+       {
+        "t": "Dans le champ proche réactif, E et H n'ont pas de relation de phase constante."
+       }
+      ],
+      [
+       {
+        "t": "Dans le champ lointain, le rapport de E à H est constant, environ 377 Ω. Les deux champs diminuent en 1/d."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

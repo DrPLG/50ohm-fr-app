@@ -39,10 +39,16 @@ CORR=[
  ("AC522","}}$=44","}}$ = 44"),("AC522","R_1$=10","R_1$ = 10"),("AC522","R_3$=2","R_3$ = 2"),("AC522","kOhm ...","kOhm"),
  ("AE301","Comment la fréquence d'un signal de modulation sinusoïdal influence-t-elle la porteuse HF en modulation de fréquence ?","En modulation de fréquence, sur quoi la fréquence d'un signal de modulation sinusoïdal agit-elle ?"),
  ("AE301","Sur la fréquence à laquelle la porteuse HF change.","Sur le nombre de variations de la fréquence de la porteuse par seconde."),
+ ("NG401","La puissance apparente rayonnée ERP (Effective Radiated Power) est","La puissance apparente rayonnée (PAR) est"),
+ ("NG402","La puissance isotrope rayonnée équivalente EIRP (Equivalent Isotropic Radiated Power) est","La puissance isotrope rayonnée équivalente (PIRE) est"),
+ ("AG502","l'ERP (Effective Radiated Power)","la PAR"),("AG501","(ERP) est …","(PAR) est…"),
+ ("AK104","d'atténuation$ D$","d'atténuation $D$"),
+ ("AG218","entre un beam","entre une antenne directive"),("AG218","beam vers","antenne directive vers"),("AG218","pour le beam","pour l'antenne directive"),
  ("AC304","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),
 ]
 VU=set()
-MOTS=[('Oszillator','Oscillator'),('Samples/s','échantillons/s'),('samples par seconde','échantillons par seconde'),
+MOTS=[('\\textrm{Sender}','\\textrm{émetteur}'),('\\textrm{Verluste}','\\textrm{pertes}'),('\\textrm{Antenne}','\\textrm{antenne}'),("l'EIRP",'la PIRE'),('EIRP','PIRE'),
+ ('Oszillator','Oscillator'),('Samples/s','échantillons/s'),('samples par seconde','échantillons par seconde'),
  ('Dynamic Compressor','Compresseur de dynamique'),('Noise Blanker','Suppresseur de parasites (noise blanker)'),('Notchfilter','Filtre notch'),
  ('ondes ultra-courtes (OUC)','ondes métriques'),(', Short Wave (SW) ou ondes courtes (OC)',' ou ondes courtes (décamétriques)'),('ondes moyennes (OM)','ondes moyennes (hectométriques)')]
 def unites(s):
@@ -67,6 +73,7 @@ def texte(k,s):
     for i,(id_,a,b) in enumerate(CORR):
         if id_==k and a in s: s=s.replace(a,b); VU.add(i)
     for a,b in MOTS: s=s.replace(a,b)
+    s=re.sub(r'\bERP\b','PAR',s)  # sigles français : PIRE et PAR
     s=re.sub(r'^Calcule ','Calculez ',s); s=re.sub(r'  +',' ',s).strip()
     s=re.sub(r' ?\.\.\.(?=$| )','…',s)
     # « λ/2 » en une seule formule, sans blanc ni coupure ; angles sans espace.

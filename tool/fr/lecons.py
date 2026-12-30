@@ -24,6 +24,7 @@ from lecons_emetteurs import LECONS as EMETTEURS
 from lecons_filtres import LECONS as FILTRES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
+from lecons_rayonnement import LECONS as RAYONNEMENT
 from lecons_recepteurs import LECONS as RECEPTEURS
 from lecons_semiconducteurs import LECONS as SEMICONDUCTEURS
 
@@ -196,6 +197,18 @@ CHAPITRES = [
                    'yagi_uda_2', 'yagi_uda_3', 'parabolspiegel_1',
                    'parbolspiegel_2', 'antennenformen_choix', 'standortwahl',
                    'nvis'],
+    },
+    {
+        'titre': 'Rayonnement et puissance',
+        'icone': 'leak_add',
+        'lecons': ['polarisation', 'polarisation_2', 'polarisation_3',
+                   'antennengewinn', 'halbwertsbreite',
+                   'vor_rueck_verhaeltnis',
+                   'effektive_strahlungsleistung_erp_1',
+                   'aequivalente_isotrope_strahlungsleistung_eirp_1',
+                   'aequivalente_isotrope_strahlungsleistung_eirp_2',
+                   'eirp_dipole', 'effektive_strahlungsleistung_erp_2',
+                   'nahfeld'],
     },
 ]
 
@@ -1905,3 +1918,4 @@ LECONS.update(MODULATIONS)
 LECONS.update(RECEPTEURS)
 LECONS.update(EMETTEURS)
 LECONS.update(ANTENNES)
+LECONS.update(RAYONNEMENT)
