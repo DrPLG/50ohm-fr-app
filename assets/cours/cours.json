@@ -64072,7 +64072,7 @@
            "t": "Carte centrée sur Sydney"
           }
          ],
-         "description": "Carte du monde ronde, centrée sur Sydney. Paris y est vers 320°, près du bord."
+         "description": "Carte du monde ronde, centrée sur Sydney. Paris y est vers 312°, près du bord."
         }
        ]
       },
@@ -65136,6 +65136,4662 @@
       [
        {
         "t": "Aircraft-scatter : réflexion sur un avion, pour une liaison brève."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Perturbations",
+   "icone": "report_problem",
+   "lecons": [
+    {
+     "id": "elektromagnetische_vertraeglichkeit",
+     "titre": "La compatibilité électromagnétique",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Comprendre ce qu'est la CEM, et les deux mesures de base : blinder et mettre à la terre."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des perturbations sans antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les perturbations ne viennent pas seulement de l'antenne. L'émetteur-récepteur lui-même, ou ses câbles d'alimentation et de raccordement, peuvent également rayonner des oscillations haute fréquence sous forme d'ondes radio. Il peut aussi arriver que des oscillations électriques pénètrent dans le réseau électrique. De ce fait, même si l'antenne est éloignée, des appareils électroniques situés à proximité d'un émetteur-récepteur, ou raccordés au réseau électrique dans le voisinage, peuvent être perturbés."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En principe, tout type d'appareil électronique peut ainsi être perturbé. Les conséquences possibles sont par exemple :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "des bruits provenant de haut-parleurs"
+           }
+          ],
+          [
+           {
+            "t": "une panne temporaire de l'accès Internet ou du Wi-Fi"
+           }
+          ],
+          [
+           {
+            "t": "des difficultés de réception de la radio ou de la télévision"
+           }
+          ],
+          [
+           {
+            "t": "des erreurs dans la commande de chauffages"
+           }
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Ne pas perturber, ne pas être perturbé",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "compatibilité électromagnétique",
+           "b": true
+          },
+          {
+           "t": " (CEM) a deux côtés. D'une part, un appareil ne doit pas produire des perturbations si fortes que d'autres appareils ne puissent plus fonctionner. D'autre part, il doit présenter une certaine "
+          },
+          {
+           "t": "immunité",
+           "b": true
+          },
+          {
+           "t": " : il doit rester insensible aux perturbations auxquelles on peut s'attendre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-016"
+        }
+       ]
+      },
+      {
+       "titre": "Blinder et mettre à la terre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Parmi les mesures les plus importantes pour assurer la compatibilité électromagnétique figurent le "
+          },
+          {
+           "t": "blindage",
+           "b": true
+          },
+          {
+           "t": " et la "
+          },
+          {
+           "t": "mise à la terre",
+           "b": true
+          },
+          {
+           "t": " de tous les appareils et parties d'appareils dans lesquels apparaissent des oscillations haute fréquence. Ces mesures peuvent agir dans les deux sens : d'une part, elles protègent contre les perturbations causées par d'autres appareils et, d'autre part, elles peuvent éviter que d'autres appareils soient perturbés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le blindage retient la haute fréquence dans l'étage, et empêche celle des autres d'y entrer."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NJ101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un boîtier en plastique n'arrête pas la haute fréquence. Le métal, si."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-020"
+        },
+        {
+         "type": "question",
+         "id": "NK102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une conduite d'eau n'est pas une prise de terre. Et une liaison de terre doit rester en place : on l'améliore, on ne la supprime pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un métal conducteur relié à la masse arrête bien les champs électriques et la haute fréquence. Un champ magnétique à basse fréquence, par exemple celui d'un transformateur, traverse en revanche l'aluminium ou le cuivre. Il faut alors un matériau "
+          },
+          {
+           "t": "ferromagnétique",
+           "b": true
+          },
+          {
+           "t": ", comme l'acier ou le mu-métal."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-022"
+        }
+       ]
+      },
+      {
+       "titre": "Les règles en France",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un décret transpose en France les règles européennes de compatibilité électromagnétique (décret n° 2015-1084). Il ne s'applique pas aux équipements utilisés par les radioamateurs, sauf s'ils sont vendus sur le marché. Un émetteur construit par vous-même, un kit que vous assemblez ou un appareil du commerce que vous modifiez n'ont donc pas à suivre cette procédure."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette exception porte sur le matériel, et non sur ses effets. Vos émissions doivent rester propres, et vous ne devez pas brouiller les autres."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, c'est l'"
+          },
+          {
+           "t": "Agence nationale des fréquences",
+           "b": true
+          },
+          {
+           "t": " (ANFR) qui s'occupe des brouillages."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "CEM : fonctionner sans perturber les autres ni être perturbé."
+       }
+      ],
+      [
+       {
+        "t": "Deux mesures de base : le blindage et la mise à la terre."
+       }
+      ],
+      [
+       {
+        "t": "En France, l'ANFR s'occupe des brouillages."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "stoerungen_vermeiden",
+     "titre": "Quand un voisin se plaint",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir réagir à une plainte, et qui doit corriger quoi."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "D'où vient la perturbation ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Malgré toutes les mesures visant à éviter les émissions non désirées et à assurer la compatibilité électromagnétique, des appareils électroniques peuvent être perturbés. Les perturbations peuvent avoir trois causes :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "des composantes de fréquence indésirables insuffisamment supprimées"
+           }
+          ],
+          [
+           {
+            "t": "des appareils insuffisamment blindés ou insuffisamment mis à la terre"
+           }
+          ],
+          [
+           {
+            "t": "les émissions désirées elles-mêmes"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il y a perturbation lorsque la station radioamateur rayonne des composantes de fréquence indésirables dans une mesure telle que les valeurs limites sont dépassées et provoquent une perturbation. Un exemple serait l'émission d'une harmonique d'un émetteur-récepteur ondes courtes dans la bande de radiodiffusion FM. Sur la figure, c'est l'harmonique 4 de 145,9 MHz, soit 583,6 MHz, qui tombe dans un canal de télévision."
+            }
+           ]
+          },
+          {
+           "type": "figure",
+           "id": "cours-745",
+           "legende": [
+            {
+             "t": "Perturbation de la réception d'un téléviseur par l'harmonique d'une émission radioamateur"
+            }
+           ],
+           "description": "Un émetteur sur 145,9 MHz. À côté, l'antenne d'un téléviseur réglé sur le canal 35, de 582 à 590 MHz."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Proposer son aide",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les perturbations peuvent naturellement occasionner des désagréments pour les personnes concernées. Si les problèmes ne surviennent que dans son propre foyer, on peut peut-être encore s'en accommoder. Mais s'il se produit des perturbations sur des appareils de voisins, cela devient plus délicat."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si nous apprenons l'existence d'un tel problème dans notre entourage, nous devrions toujours envisager qu'il puisse être lié à notre installation radioamateur. C'est pourquoi, dans de tels cas, un radioamateur devrait proposer de vérifier s'il en est la cause."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NJ102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On propose de vérifier, sans se déclarer coupable et sans accuser l'appareil du voisin."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trois chemins possibles",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La haute fréquence peut pénétrer dans l'appareil par trois chemins, seuls ou combinés :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "rayonnement capté par une antenne de réception"
+           }
+          ],
+          [
+           {
+            "t": "rayonnement direct dans des appareils électriques"
+           }
+          ],
+          [
+           {
+            "t": "pénétration par les câbles de raccordement"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-744",
+         "legende": [
+          {
+           "t": "Rayonnement capté par l'antenne de réception"
+          }
+         ],
+         "description": "Un émetteur sur 21 MHz. L'onde atteint l'antenne d'un téléviseur qui reçoit de 470 à 690 MHz."
+        },
+        {
+         "type": "figure",
+         "id": "cours-746",
+         "legende": [
+          {
+           "t": "Rayonnement direct dans un appareil"
+          }
+         ],
+         "description": "Un émetteur sur 145 MHz. L'onde atteint directement un téléviseur, sans antenne."
+        },
+        {
+         "type": "figure",
+         "id": "cours-747",
+         "legende": [
+          {
+           "t": "Pénétration par les câbles de raccordement"
+          }
+         ],
+         "description": "Un émetteur. L'onde atteint un haut-parleur relié par un câble à un téléviseur."
+        }
+       ]
+      },
+      {
+       "titre": "Qui doit agir ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On recherche d'abord la cause, et l'on vérifie si l'on peut résoudre le problème soi-même. Pour préserver la paix du voisinage, il peut être judicieux de réduire sa puissance pendant ce temps. Trois cas sont possibles :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Votre station n'est pas en ordre.",
+            "b": true
+           },
+           {
+            "t": " Elle rayonne par exemple une harmonique trop forte. C'est à vous de corriger."
+           }
+          ],
+          [
+           {
+            "t": "Votre station est en ordre, mais l'appareil du voisin est trop sensible.",
+            "b": true
+           },
+           {
+            "t": " Son immunité est insuffisante. Le problème vient de l'appareil."
+           }
+          ],
+          [
+           {
+            "t": "Les deux sont en ordre.",
+            "b": true
+           },
+           {
+            "t": " Le champ est simplement très fort à cet endroit. Il faut chercher une solution ensemble."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si vous ne trouvez pas de solution, l'ANFR peut examiner la situation. Une association de radioamateurs peut aussi vous aider à trouver la cause."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un voisin se plaint : proposez poliment de vérifier."
+       }
+      ],
+      [
+       {
+        "t": "Trois chemins : l'antenne, le boîtier, les câbles."
+       }
+      ],
+      [
+       {
+        "t": "Une station propre peut gêner un appareil trop sensible."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "stoerungen_1a",
+     "titre": "Rayonnement, conduction, saturation",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Nommer la façon dont un appareil est perturbé."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Par le boîtier ou par les câbles",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un émetteur, surtout s'il est puissant, peut influencer les appareils électroniques du voisinage. La haute fréquence y entre de deux manières :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Il y a "
+           },
+           {
+            "t": "pénétration par rayonnement",
+            "b": true
+           },
+           {
+            "t": " lorsque la haute fréquence parvient directement dans l'électronique d'un appareil, par l'antenne de réception (première figure) ou à cause d'un boîtier insuffisamment blindé (deuxième figure), et y provoque des influences."
+           }
+          ],
+          [
+           {
+            "t": "Il y a "
+           },
+           {
+            "t": "pénétration par conduction",
+            "b": true
+           },
+           {
+            "t": " lorsque la haute fréquence parvient dans un appareil par des lignes ou des câbles, par exemple par le cordon secteur, la ligne d'antenne, les câbles de haut-parleurs, etc. (troisième figure)"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-744",
+         "legende": [
+          {
+           "t": "Pénétration par rayonnement via l'antenne de réception"
+          }
+         ],
+         "description": "Un émetteur sur 21 MHz. L'onde atteint l'antenne d'un téléviseur qui reçoit de 470 à 690 MHz."
+        },
+        {
+         "type": "figure",
+         "id": "cours-746",
+         "legende": [
+          {
+           "t": "Rayonnement direct dans un appareil"
+          }
+         ],
+         "description": "Un émetteur sur 145 MHz. L'onde atteint directement un téléviseur, sans antenne."
+        },
+        {
+         "type": "figure",
+         "id": "cours-747",
+         "legende": [
+          {
+           "t": "Pénétration par conduction via les câbles de raccordement"
+          }
+         ],
+         "description": "Un émetteur. L'onde atteint un haut-parleur relié par un câble à un téléviseur."
+        },
+        {
+         "type": "question",
+         "id": "EJ102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Rayonnement : l'onde traverse le boîtier mal blindé. Par les câbles, on parle de conduction."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Conduction : la haute fréquence suit les lignes et les câbles."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La saturation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Même lors d'une exploitation conforme aux règles d'un émetteur, des influences sur la réception d'autres fréquences peuvent apparaître chez des récepteurs du voisinage immédiat. Du fait des puissances d'émission élevées des stations radioamateur et de l'emploi d'antennes à gain élevé, des intensités de champ très élevées peuvent apparaître localement et dans la zone de rayonnement des antennes. Celles-ci peuvent saturer des récepteurs et leurs étages de réception, ce qui peut conduire à une diminution de la sensibilité du récepteur, voire au blocage complet de la réception. Cela peut par exemple avoir pour conséquence que des commandes de portes de garage ne fonctionnent plus comme d'habitude. Souvent, des luminaires à LED commandés par des capteurs capacitifs sont également influencés par des émissions. On parle alors de "
+          },
+          {
+           "t": "saturation",
+           "b": true
+          },
+          {
+           "t": " ou d'"
+          },
+          {
+           "t": "influence perturbatrice",
+           "b": true
+          },
+          {
+           "t": " d'appareils."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec un gain élevé et l'antenne pointée droit dessus, le champ est très fort : le récepteur sature."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un récepteur saturé devient sourd aux signaux faibles."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Seul le signal utile est émis : il n'y a pas d'émission non désirée. C'est le récepteur qui ne supporte pas la force du signal."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Seule la lampe à LED contient de l'électronique. Les trois autres appareils n'en ont pas."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Par le boîtier ou l'antenne : pénétration par rayonnement."
+       }
+      ],
+      [
+       {
+        "t": "Par les câbles : pénétration par conduction."
+       }
+      ],
+      [
+       {
+        "t": "Un récepteur saturé perd en sensibilité, ou se bloque."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "stoerungen_1b",
+     "titre": "Chercher la cause",
+     "niveau": "E",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Procéder dans l'ordre, et reconnaître l'intermodulation et la détection."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le journal de trafic",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Souvent, des influences perturbatrices dans le voisinage sont mises en relation avec l'exploitation d'une station radioamateur. Pour établir un éventuel lien avec les émissions de la station radioamateur, l'exploitation, et le cas échéant la tenue, d'un journal de trafic (log) des émissions et liaisons effectuées est très utile. On peut aussi, le cas échéant, montrer ainsi que la station n'est pas en cause."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ122",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si la gêne apparaît aussi quand vous n'émettez pas, la cause est ailleurs."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le radioamateur devrait apporter son aide dans le voisinage de manière coopérative et orientée vers la solution, et proposer aussi des remèdes. Les problèmes se résolvent souvent plus facilement par le dialogue direct qu'en faisant intervenir les autorités. Ce n'est que lorsque tous les efforts ont échoué que l'ANFR peut être priée d'examiner la situation. Cela devrait toutefois vraiment être l'ultime moyen de résoudre le problème."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ124",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On a tout essayé : on s'adresse à l'ANFR, qui s'occupe des brouillages."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La puissance nécessaire, pas plus",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour que des influences perturbatrices sur des appareils soient évitées, un radioamateur ne devrait utiliser pour ses émissions que la "
+          },
+          {
+           "t": "puissance d'émission nécessaire à une communication satisfaisante",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Moins de puissance, moins de risques de gêner."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La règle est la même à toute heure : la puissance nécessaire, pas plus."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'intermodulation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si plusieurs signaux reçus puissants apparaissent simultanément dans une installation de réception (par exemple par la réception d'un émetteur TV local et d'une station radioamateur puissante dans le voisinage), des harmoniques non désirées et leurs produits de mélange peuvent naître dans le récepteur par saturation de ses étages de réception. C'est ce qu'on appelle l'"
+          },
+          {
+           "t": "intermodulation",
+           "b": true
+          },
+          {
+           "t": ". L'intermodulation provoque des "
+          },
+          {
+           "t": "signaux fantômes",
+           "b": true
+          },
+          {
+           "t": ", qui n'apparaissent qu'en présence des signaux impliqués."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le calcul est simple. Deux signaux sur "
+          },
+          {
+           "t": "f",
+           "b": true
+          },
+          {
+           "t": "₁ et "
+          },
+          {
+           "t": "f",
+           "b": true
+          },
+          {
+           "t": "₂ donnent des produits du troisième ordre sur 2 "
+          },
+          {
+           "t": "f",
+           "b": true
+          },
+          {
+           "t": "₁ − "
+          },
+          {
+           "t": "f",
+           "b": true
+          },
+          {
+           "t": "₂ et 2 "
+          },
+          {
+           "t": "f",
+           "b": true
+          },
+          {
+           "t": "₂ − "
+          },
+          {
+           "t": "f",
+           "b": true
+          },
+          {
+           "t": "₁. Ce sont les plus gênants, car ils tombent tout près des deux signaux. Exemple : 7,05 MHz et 7,08 MHz donnent 7,02 MHz et 7,11 MHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ120",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut deux signaux pour créer le signal fantôme. Si l'un des deux s'arrête, le fantôme disparaît."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-019"
+        }
+       ]
+      },
+      {
+       "titre": "Des sons dans la chaîne hi-fi",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Même dans une chaîne stéréo éteinte, des signaux HF puissants peuvent, par redressement dans l'étage final BF sur des composants non linéaires comme les transistors, provoquer des bruits audibles dans les haut-parleurs. Les contacts corrodés entre métaux (oxydes métalliques) ont eux aussi la propriété de pouvoir produire des effets de redressement par leurs non-linéarités. De ce fait, lors des émissions de la station radioamateur, des produits de mélange indésirables peuvent naître du côté émission ou du côté réception et conduire à une influence perturbatrice de la réception de la télévision et de la radiodiffusion."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'étage final est relié aux câbles des haut-parleurs, qui servent d'antenne. Ses transistors redressent la haute fréquence, même sans alimentation."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-017"
+        },
+        {
+         "type": "question",
+         "id": "EJ121",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un contact corrodé se comporte comme une diode : il mélange les signaux forts."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Première vérification : la gêne coïncide-t-elle avec vos émissions ?"
+       }
+      ],
+      [
+       {
+        "t": "Intermodulation du troisième ordre : 2 f₁ − f₂ et 2 f₂ − f₁."
+       }
+      ],
+      [
+       {
+        "t": "Un transistor ou un contact corrodé peut redresser la haute fréquence."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "stoerungen_1c",
+     "titre": "Blinder, filtrer, bloquer",
+     "niveau": "E",
+     "duree": 15,
+     "objectif": [
+      {
+       "t": "Choisir le bon remède selon le chemin de la perturbation."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un boîtier fermé",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Toutes les influences perturbatrices ne peuvent pas être corrigées par des mesures du côté émission. Souvent, l'appareil influencé lui-même n'est pas adapté à son lieu d'utilisation, ne satisfait pas aux prescriptions légales en vigueur, ou bien ses câbles et blindages ne sont pas suffisamment dimensionnés contre les pénétrations par rayonnement ou par conduction de haute fréquence. Dans de tels cas, il convient de proposer aux personnes concernées des mesures permettant de résoudre les problèmes."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une mesure possible consiste à blinder les modules HF, autant que possible par un boîtier métallique fermé."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une tôle d'un seul côté ou du plastique laissent passer la haute fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Loin du réseau électrique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si une antenne d'émission décamétrique se trouve à proximité et parallèlement à une ligne de courant alternatif 230 V, des courants haute fréquence peuvent être couplés dans le réseau électrique. Pour maintenir aussi faibles que possible les influences dans sa propre maison, il est recommandé d'utiliser pour les antennes d'émission une ligne de terre HF séparée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux fils parallèles et proches forment un couplage, comme dans un transformateur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la même raison, on tend une antenne filaire à angle droit des lignes électriques et des maisons voisines, et non le long de celles-ci."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "À angle droit de la rangée de maisons, le fil s'éloigne des voisins et de leurs câbles."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le conducteur de protection fait le tour de la maison : il distribuerait la haute fréquence partout."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le bon filtre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une autre possibilité est l'"
+          },
+          {
+           "t": "installation de filtres dans les câbles d'alimentation des appareils",
+           "b": true
+          },
+          {
+           "t": " ainsi que de "
+          },
+          {
+           "t": "bloqueurs de courants de gaine",
+           "b": true
+          },
+          {
+           "t": " sur les câbles."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les filtres, en particulier, peuvent être installés du côté de l'appareil influencé (téléviseur, récepteur de radio) dans le chemin de réception. Ainsi, par exemple, l'intensité de champ d'un émetteur radioamateur décamétrique (par exemple dans la plage de 3 à 30 MHz) peut influencer la réception TV (par exemple 470 à 690 MHz). L'installation d'un filtre passe-haut permet de réduire nettement l'influence du signal d'émission radioamateur : les composantes de fréquence situées en dehors de la plage de réception TV, donc ici les ondes courtes, sont supprimées, de sorte que les étages de réception de l'appareil ne peuvent plus être saturés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ116",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La télévision est au-dessus de 470 MHz, le perturbateur à 28 MHz. On laisse passer le haut."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ117",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut un filtre passe-haut : il laisse passer la télévision et arrête les ondes courtes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-021"
+        }
+       ]
+      },
+      {
+       "titre": "Les courants de gaine",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Souvent, le signal d'émission d'une station radioamateur située à proximité d'autres appareils est couplé dans des récepteurs ou appareils perturbés par le blindage de câbles coaxiaux ou de câbles de raccordement. Si des influences se produisent de cette façon, il convient d'installer sur les câbles menant à l'appareil influencé ce qu'on appelle un "
+          },
+          {
+           "t": "bloqueur de courants de gaine",
+           "b": true
+          },
+          {
+           "t": ". Un bloqueur de courants de gaine bloque les "
+          },
+          {
+           "t": "courants de mode commun",
+           "b": true
+          },
+          {
+           "t": " qui circulent le long du câble. Comme bloqueurs de courants de gaine, on utilise typiquement des tores ou des ferrites à clipser. Une autre possibilité pour éviter les influences sur les lignes de commande d'installations et d'appareils électriques est l'utilisation de câbles de commande blindés (par exemple pour les interphones de porte, les lignes téléphoniques, etc.)"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ118",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Elle bloque le courant qui circule à l'extérieur du câble. Le signal utile, à l'intérieur, passe."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ119",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal arrive par le blindage du câble. Un filtre passe-bas sur l'émetteur ne retient pas les 144 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un câble blindé ne sert plus d'antenne."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La haute fréquence entre par les câbles des haut-parleurs : ce sont eux qu'il faut blinder."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-018"
+        }
+       ]
+      },
+      {
+       "titre": "Une meilleure antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De mauvaises conditions de réception du côté de l'appareil influencé (par exemple une antenne de télévision d'intérieur) peuvent aussi conduire plus facilement à des influences sur la réception. Une contre-mesure possible serait l'utilisation d'une antenne extérieure, le cas échéant avec des préfiltres appropriés."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EJ123",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une antenne extérieure reçoit la télévision plus fort, et elle est plus loin des appareils."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Télévision gênée par les ondes courtes : filtre passe-haut à l'entrée d'antenne."
+       }
+      ],
+      [
+       {
+        "t": "Courants de gaine : ferrites ou tores sur les câbles."
+       }
+      ],
+      [
+       {
+        "t": "Une antenne filaire se tend loin du réseau électrique, et non parallèle à lui."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "stoerungen_2a",
+     "titre": "Filtrer le secteur et la télévision",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Placer le bon filtre au bon endroit."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le blindage du récepteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un signal très fort peut entrer directement dans un appareil, à travers son boîtier, jusque dans l'un de ses étages."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le signal n'est pas passé par l'antenne : il est entré directement dans l'étage FI."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque des perturbations de réception apparaissent sur des récepteurs numériques de construction personnelle, une cause possible peut en être un mauvais blindage du récepteur. Il est alors indiqué de monter le circuit imprimé du récepteur dans un boîtier métallique relié à la terre. Sur les récepteurs SDR en particulier, ou sur les réalisations personnelles en technique SDR, un bon blindage est absolument nécessaire pour éviter les pénétrations par rayonnement. Inversement, les rayonnements indésirables de ces appareils s'en trouvent également réduits."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Seul un boîtier métallique relié à la terre fait blindage."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le filtre secteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si des perturbations pénètrent par conduction par la ligne d'alimentation secteur, il est indiqué d'installer un filtre secteur sous la forme d'un filtre passe-bas (photo et schéma ci-dessous). Ces filtres s'achètent tout faits. N'en construisez pas vous-même : ils sont reliés au secteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-022"
+        },
+        {
+         "type": "question",
+         "id": "AJ116",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans antenne, la gêne continue : elle n'entre donc pas par l'antenne, mais sans doute par le secteur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ117",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On filtre le chemin par lequel la perturbation arrive."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ118",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un filtre secteur est un passe-bas : des bobines en série, des condensateurs en parallèle."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-244",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Filtre secteur"
+          }
+         ],
+         "description": "Un filtre secteur : petit boîtier métallique avec une prise d'un côté et trois fils de l'autre."
+        },
+        {
+         "type": "figure",
+         "id": "cours-367",
+         "legende": [
+          {
+           "t": "Schéma d'un filtre secteur"
+          }
+         ],
+         "description": "Schéma : condensateur C1 entre L et N, deux bobines couplées en série dans L et N, puis deux condensateurs C2 et C3 vers la terre."
+        }
+       ]
+      },
+      {
+       "titre": "Les modulations les plus gênantes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les différents procédés de transmission ont, du fait de leur caractéristique de modulation, des effets différents en matière d'influence perturbatrice sur les appareils et les câbles. Les types de modulation CW et SSB en particulier (dans lesquels l'amplitude varie rapidement) conduisent souvent à des influences perturbatrices dans les câbles de haut-parleur, suivies d'un redressement de la HF sur les jonctions base-émetteur dans la partie BF des amplificateurs. La jonction base-émetteur se comporte ici comme une diode et redresse la HF. La BF ainsi démodulée devient de ce fait audible dans les haut-parleurs."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En SSB et en CW, l'amplitude varie. Une fois redressée, elle donne un signal audible. En FM, elle est constante."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La jonction base-émetteur est une diode : elle redresse."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le filtre du téléviseur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour protéger les récepteurs TNT des signaux forts d'un émetteur radioamateur VHF/UHF situé à proximité immédiate, il convient de monter un filtre passe-haut dans le câble d'antenne du récepteur TNT. Cela n'est toutefois efficace qu'avec des antennes de réception passives. Les préamplificateurs d'antenne TV non sélectifs en particulier sont rapidement saturés par les signaux d'émission voisins, car ils amplifient une large plage de fréquences. Avec des antennes de réception actives, un filtre passe-haut doit être monté en amont du préamplificateur d'antenne de l'antenne. Lors du montage de filtres, il faut aussi tenir compte de l'atténuation d'insertion des filtres dans leur bande passante. Celle-ci devrait être aussi faible que possible et ne pas dépasser 2 à 3 dB, afin de laisser passer le plus librement possible le signal de réception souhaité."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La télévision est au-dessus, le perturbateur à 144 MHz au-dessous : filtre passe-haut."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans sa bande passante, un filtre doit perdre le moins possible."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un amplificateur non sélectif amplifie tout, y compris le signal voisin très fort : il sature."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La gêne reste sans antenne : pensez au secteur, donc au filtre secteur."
+       }
+      ],
+      [
+       {
+        "t": "SSB et CW gênent le plus les amplificateurs audio."
+       }
+      ],
+      [
+       {
+        "t": "Le filtre du téléviseur se place avant le préamplificateur, et perd 2 dB à 3 dB au plus."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "stoerungen_2b",
+     "titre": "Soigner l'émetteur",
+     "niveau": "A",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Réduire les perturbations à la source."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un filtre après l'émetteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "D'une manière générale, il est judicieux d'installer, après un émetteur décamétrique puissant, un filtre passe-bas de fréquence de coupure comprise entre 30 et 40 MHz. L'emploi d'une boîte d'accord d'antenne en configuration passe-bas (filtre en Pi ou LC) permet également d'obtenir un effet passe-bas, qui supprime efficacement les émissions d'harmoniques supérieures."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une boîte d'accord en passe-bas et un filtre affaiblissent les harmoniques."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-001"
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les harmoniques sont l'exemple le plus courant des "
+          },
+          {
+           "t": "rayonnements non essentiels",
+           "b": true
+          },
+          {
+           "t": " : des émissions inutiles, en dehors de la bande nécessaire."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-023"
+        }
+       ]
+      },
+      {
+       "titre": "Radio et télévision numériques",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les signaux d'émission puissants d'une station radioamateur peuvent provoquer, sur les récepteurs DAB, TV et FM, des perturbations de réception, des bruits parasites ou des coupures, artefacts et silences (en particulier sur les récepteurs numériques tels que DAB et TNT). Ces perturbations sont souvent provoquées par la saturation de l'entrée du récepteur du fait de fortes intensités de signal au lieu de réception, et conduisent à une diminution de la sensibilité du récepteur ou à la saturation de son étage d'entrée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'émetteur VHF et la radio numérique sont proches en fréquence : l'entrée du récepteur sature."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Côté antenne, on laisse passer ce qui est au-dessus des ondes courtes. Côté câbles, une ferrite bloque les courants de gaine."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En numérique, on n'entend pas la modulation perturbatrice. Le son se coupe ou se dégrade."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une puissance de 1,8 kW dirigée vers l'antenne du voisin : l'étage d'entrée sature."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La puissance minimale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour éviter les problèmes précités, le radioamateur ne devrait travailler qu'avec la puissance d'émission minimale nécessaire à une communication satisfaisante."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La puissance nécessaire, pas plus."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Écouler la haute fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour découpler les perturbations HF dans les montages et les appareils, on utilise souvent des condensateurs de découplage. Ceux-ci doivent avoir la propriété d'écouler la HF vers la masse aussi efficacement que possible. Les condensateurs céramiques en particulier s'y prêtent très bien. Les condensateurs électrolytiques et les condensateurs à film plastique sont inadaptés, car ils possèdent, du fait de leur structure bobinée, une inductance propre élevée. Sur les condensateurs au tantale, on monte souvent un condensateur céramique en parallèle, du fait des meilleures propriétés d'écoulement HF de ce dernier, car les premiers ne conviennent seuls que pour les fréquences HF moyennes jusqu'à environ 30 MHz, tandis que les condensateurs céramiques peuvent découpler des fréquences bien plus élevées. Pour écouler efficacement les perturbations HF, il faut disposer d'une mise à la terre efficace, à basse impédance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ119",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Leur structure en couches a très peu d'inductance. Un condensateur bobiné se comporte comme une bobine à haute fréquence."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une faible impédance laisse la haute fréquence s'écouler vers la terre."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les selfs de choc",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans les lignes d'alimentation des étages HF, on emploie souvent des selfs de choc haute fréquence. Celles-ci représentent une impédance série pour la haute fréquence et bloquent efficacement les pénétrations par conduction de haute fréquence dans les étages, ainsi que les retours de HF dans l'alimentation des étages. Du fait de leur structure bobinée, ces selfs de choc possèdent aussi des capacités propres, de sorte qu'elles forment, en liaison avec leur inductance, des points de résonance indésirables (circuits oscillants). Il peut de ce fait apparaître dans les étages HF des "
+          },
+          {
+           "t": "résonances secondaires",
+           "b": true
+          },
+          {
+           "t": " indésirables, provoquées par les "
+          },
+          {
+           "t": "résonances propres",
+           "b": true
+          },
+          {
+           "t": " des selfs de choc HF. Les résonances secondaires peuvent influencer négativement la caractéristique des étages HF. Il peut en résulter des effets de contre-réaction indésirables, en particulier dans les amplificateurs, ainsi que des creux dans la caractéristique de puissance des étages HF."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AJ214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une self de choc a aussi une capacité propre : ensemble, elles forment un circuit oscillant."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Après un émetteur d'ondes courtes : filtre passe-bas, coupure entre 30 MHz et 40 MHz."
+       }
+      ],
+      [
+       {
+        "t": "Pour découpler la haute fréquence : condensateur céramique."
+       }
+      ],
+      [
+       {
+        "t": "Terre HF : une faible impédance."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Sécurité",
+   "icone": "security",
+   "lecons": [
+    {
+     "id": "securite_electrique",
+     "titre": "L'électricité à la station",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Connaître les protections d'une installation électrique."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les tensions dangereuses",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est le courant qui traverse le corps qui est dangereux. Plus la tension est élevée, plus ce courant est fort. L'humidité augmente aussi le danger, car une peau mouillée conduit mieux."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On considère qu'une tension est sans danger au-dessous de 50 V en milieu sec, et de 24 V en milieu humide. Le secteur, à 230 V, est donc toujours dangereux. Une "
+          },
+          {
+           "t": "électrisation",
+           "b": true
+          },
+          {
+           "t": " est le passage d'un courant dans le corps. Quand elle est mortelle, on parle d'"
+          },
+          {
+           "t": "électrocution",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-024"
+        }
+       ]
+      },
+      {
+       "titre": "Les couleurs des fils",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans une installation électrique, chaque fil a sa couleur :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "le "
+           },
+           {
+            "t": "neutre",
+            "b": true
+           },
+           {
+            "t": " est bleu ;"
+           }
+          ],
+          [
+           {
+            "t": "le fil de "
+           },
+           {
+            "t": "terre",
+            "b": true
+           },
+           {
+            "t": " est jaune et vert, et cette couleur lui est réservée ;"
+           }
+          ],
+          [
+           {
+            "t": "la "
+           },
+           {
+            "t": "phase",
+            "b": true
+           },
+           {
+            "t": " est souvent rouge, marron ou noire."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-026"
+        }
+       ]
+      },
+      {
+       "titre": "La terre et le disjoncteur différentiel",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les parties métalliques des appareils sont reliées à la "
+          },
+          {
+           "t": "terre",
+           "b": true
+          },
+          {
+           "t": ". Si un fil de phase touche le boîtier à cause d'un défaut, le courant s'écoule vers la terre, et une protection coupe l'alimentation."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette protection est le "
+          },
+          {
+           "t": "disjoncteur différentiel",
+           "b": true
+          },
+          {
+           "t": ". Il compare le courant qui entre et le courant qui sort. S'ils sont différents, c'est qu'une partie du courant fuit vers la terre, peut-être à travers une personne. Il coupe alors aussitôt."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-029"
+        },
+        {
+         "type": "question",
+         "id": "R5-025"
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "N'utilisez jamais une conduite de gaz, d'eau ou de chauffage comme prise de terre."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-030"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Sans danger au-dessous de 50 V en milieu sec, 24 V en milieu humide."
+       }
+      ],
+      [
+       {
+        "t": "Neutre bleu, terre jaune et vert."
+       }
+      ],
+      [
+       {
+        "t": "Le disjoncteur différentiel coupe en cas de fuite vers la terre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "elektrische_geaete_oeffnen_1",
+     "titre": "Ouvrir un appareil",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Savoir que le danger reste après la coupure."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les condensateurs restent chargés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les radioamateurs ont le droit d'ouvrir et de modifier des appareils. Pour sa propre protection, il y a plusieurs points à observer. Cela commence par débrancher l'appareil du secteur. Mais le danger d'un choc électrique n'est pas écarté pour autant !"
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les travaux sur le côté secteur 230 V d'un appareil ne doivent par principe être effectués que par un électricien qualifié !"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous devons prêter une attention particulière aux condensateurs de l'alimentation. Ils stockent de l'énergie, sous forme de charges électriques, même après avoir été séparés de la tension d'alimentation. La durée dépend de la qualité des composants utilisés et du circuit externe."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans toutes les alimentations à découpage, une tension très élevée est présente sur une partie des condensateurs, et donc aussi sur d'autres composants du circuit. En cas de contact, il y a danger de mort. Cela vaut aussi pendant un certain temps après la déconnexion du réseau électrique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un condensateur garde sa charge après la coupure. Un transformateur, non."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "D'abord débrancher l'appareil du secteur."
+       }
+      ],
+      [
+       {
+        "t": "Les condensateurs de l'alimentation restent chargés : danger de mort."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "elektrische_geaete_oeffnen_2",
+     "titre": "Décharger les condensateurs",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Décharger un condensateur sans danger."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Lentement, par une résistance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Réparer ses propres appareils est pour de nombreux radioamateurs une affaire d'honneur. Il ne faut cependant pas, dans l'ardeur de l'action, oublier sa propre sécurité ni aggraver les dommages existants."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Toute réparation commence par la recherche de la panne. Bien entendu, l'appareil est d'abord débranché du secteur. Il peut ensuite être ouvert. On n'est toutefois pas encore à l'abri d'un choc électrique. Les condensateurs de l'alimentation restent chargés même sans alimentation secteur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Précisément avec les alimentations à découpage aujourd'hui courantes pour les étages finaux à transistors, la tension présente sur certaines bornes de condensateurs est plus élevée que la tension nominale du secteur. Avec les étages finaux à tubes, la tension est encore nettement plus élevée ! C'est un danger mortel !"
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sans intervention supplémentaire, la charge ne s'écoulerait que peu à peu. Par sécurité, nous pouvons décharger les condensateurs. Les court-circuiter simplement n'est pas une bonne idée. Avec cette manière de procéder, une décharge électrique mortelle est tout à fait possible. Dans le cas le moins grave, les forts courants de court-circuit peuvent détruire les condensateurs et d'autres composants et provoquer un incendie."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec une résistance de forte valeur ohmique et isolée, la décharge se fait lentement et sûrement. La puissance admissible de la résistance doit être adaptée à la capacité du condensateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-027"
+        },
+        {
+         "type": "question",
+         "id": "AK201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La résistance limite le courant. Un court-circuit donnerait un courant énorme, et deux minutes d'attente ne suffisent pas toujours."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour être vraiment du côté de la sécurité, on peut porter des gants isolants d'une classe de protection suffisante. Il va de soi que l'on n'utilise que de l'outillage isolé."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Jamais de court-circuit pour décharger un condensateur."
+       }
+      ],
+      [
+       {
+        "t": "On emploie une résistance de forte valeur, isolée et assez puissante."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schutzerdung_1",
+     "titre": "Relier les masses entre elles",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Éviter une tension entre deux objets métalliques."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La liaison équipotentielle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tous les objets électriquement conducteurs de notre station peuvent présenter des potentiels indésirables provenant de sources propres ou étrangères. Cela peut avoir de nombreuses causes, par exemple une charge électrostatique, un éclair ou un défaut d'une installation électrique quelconque qui se répercute sur notre environnement."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En reliant entre elles toutes les parties électriquement conductrices, les différences de potentiel possibles sont compensées. Avec les câbles coaxiaux, la protection est assez simple à réaliser. On relie entre eux les blindages de tous les câbles coaxiaux et on les raccorde en plus à la borne principale de mise à la terre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des blindages reliés entre eux et à la terre sont tous au même potentiel : on peut les toucher sans danger."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "On relie entre elles toutes les parties conductrices."
+       }
+      ],
+      [
+       {
+        "t": "Les blindages des câbles coaxiaux vont à la borne principale de terre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "schutzerdung_2",
+     "titre": "Un boîtier « chaud »",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Comprendre comment un fil de terre peut amener de la haute tension."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une liaison à basse impédance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans chaque foyer, dans chaque station radioamateur, il existe une multitude d'objets conducteurs de l'électricité. Ce peut être des conducteurs de terre, des conduites d'eau, des tuyaux de chauffage, des câbles coaxiaux, des boîtiers métalliques, etc. En raison de défauts d'installations électriques, d'erreurs lors de travaux sur une installation électrique, de charges électrostatiques, de coups de foudre, etc., les conducteurs peuvent porter des potentiels de façon inattendue. Entre les différents conducteurs, cela conduit à des différences de potentiel. En cas de contact, on est éventuellement exposé à des tensions dangereuses. Un remède est possible en reliant entre elles toutes les parties conductrices d'une pièce ou d'une zone. On réalise ainsi une liaison équipotentielle et l'on "
+          },
+          {
+           "t": "protège les personnes",
+           "b": true
+          },
+          {
+           "t": " d'un choc électrique. Les liaisons doivent être "
+          },
+          {
+           "t": "à basse impédance",
+           "b": true
+          },
+          {
+           "t": " afin d'éviter à coup sûr les différences de potentiel."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Sans différence de potentiel entre deux boîtiers, on peut les toucher tous les deux sans danger."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Quand le fil de terre résonne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous mettons à la terre les appareils de notre station afin d'évacuer sûrement les potentiels étrangers. Des surprises désagréables sont malgré tout possibles. La haute fréquence se cherche toujours ses propres chemins dès que la possibilité existe."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si le boîtier de l'émetteur est relié par une ligne séparée à la barre de liaison équipotentielle de la cave, la longueur de la ligne peut, sur certaines bandes radioamateurs, valoir λ/4 de la longueur d'onde émise ou un multiple impair de celle-ci. La ligne de mise à la terre est alors en résonance avec la fréquence d'émission."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme l'extrémité de la ligne est mise à la terre, aucun ventre de tension ne peut s'y former. Il se forme donc au début, c'est-à-dire là où la ligne de mise à la terre est raccordée à l'émetteur. C'est pourquoi une tension élevée est présente sur le boîtier, en fonction de la puissance d'émission. En cas de contact, on subit un choc électrique ou des brûlures."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les radioamateurs disent que le boîtier est « chaud ». On recule brusquement, comme on recule brusquement lorsqu'on touche une plaque de cuisson brûlante."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un fil d'un quart d'onde relié à la terre a un ventre de tension à l'autre bout : le boîtier de l'émetteur."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Que fait-on lorsqu'une ligne de mise à la terre séparée est en résonance avec la fréquence d'émission ? On peut modifier la longueur de la ligne de sorte qu'aucune résonance n'apparaisse avec l'une des bandes radioamateurs. Le cas échéant, une ligne de mise à la terre existante doit être rallongée."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La liaison équipotentielle protège les personnes. Elle doit avoir une basse impédance."
+       }
+      ],
+      [
+       {
+        "t": "Fil de terre de λ/4, ou d'un multiple impair : le boîtier devient « chaud »."
+       }
+      ],
+      [
+       {
+        "t": "Remède : changer la longueur du fil de terre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennen_energieleitungen",
+     "titre": "Installer une antenne",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Éviter les lignes électriques et les chutes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les lignes aériennes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Tandis qu'en ville, l'alimentation électrique des immeubles et des maisons chemine invisiblement dans le sol, on trouve parfois encore, en zone rurale, des lignes ouvertes, dites lignes aériennes. Celles-ci aboutissent au pignon de la maison ou à un support de toiture (figure ci-dessous) et amènent ainsi l'énergie électrique du réseau. Il existe aussi parfois, à proximité des maisons, des lignes aériennes pouvant porter des tensions bien plus élevées, comme les lignes à haute tension."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-82",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Support de toiture"
+          }
+         ],
+         "description": "Un toit de tuiles avec un mât métallique. Une dizaine de câbles électriques y arrivent par des isolateurs."
+        }
+       ]
+      },
+      {
+       "titre": "Garder ses distances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les antennes doivent toujours être éloignées des lignes électriques aériennes. Elles ne doivent en aucun cas toucher de telles lignes, sous peine de voir des tensions dangereusement élevées pénétrer dans l'installation radio."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Si une antenne touche une ligne d'alimentation en énergie, il existe un danger immédiat d'électrocution mortelle !"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ce n'est pas seulement lors du montage des antennes qu'une distance suffisante aux lignes aériennes doit être respectée. Il faut aussi absolument éviter que des fils ou des parties de l'antenne ne se détachent, par exemple lors d'une tempête, et n'entrent en contact avec de telles lignes ou ne tombent sur des personnes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Il faut penser à la chute : même cassée par une tempête, l'antenne ne doit toucher aucune ligne électrique."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Travailler en hauteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le travail en hauteur est un autre danger. Sur un pylône ou sur un toit, on porte un "
+          },
+          {
+           "t": "harnais de sécurité",
+           "b": true
+          },
+          {
+           "t": " attaché par une "
+          },
+          {
+           "t": "longe",
+           "b": true
+          },
+          {
+           "t": ". Les personnes restées au pied portent un casque, car un outil peut tomber. On ne monte jamais seul, ni par vent fort, ni quand un orage menace, et l'émetteur est arrêté."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-023"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une antenne ne doit jamais pouvoir toucher une ligne électrique, même en tombant."
+       }
+      ],
+      [
+       {
+        "t": "Sur un pylône : harnais et longe. En bas : casque."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "blitzerdung",
+     "titre": "La foudre",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Protéger la station et le bâtiment."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un impact proche suffit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les installations d'antennes n'augmentent en règle générale pas la probabilité qu'un éclair frappe, mais s'il frappe, une antenne exposée en sera sans doute la cible. C'est pourquoi les installations d'antennes situées sur ou contre des bâtiments doivent être mises à la terre, respectivement intégrées dans un système de protection contre la foudre existant."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Souvent, un éclair ne tombe qu'à proximité de notre station. C'est moins grave qu'un impact direct, mais cela suffit aussi à causer de gros dégâts (cf. figure ci-dessous). C'est pourquoi la protection contre la foudre est un sujet important pour nous, radioamateurs."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-191",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Condensateur complètement détruit par surtension dans une alimentation. La cause était un impact de foudre à proximité de la station. Ici, la surtension est arrivée par le réseau électrique."
+          }
+         ],
+         "description": "Une carte électronique verte. À l'emplacement C65, entouré de rouge, il ne reste que deux pastilles brûlées à la place du condensateur."
+        }
+       ]
+      },
+      {
+       "titre": "Protéger la station",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comment pouvons-nous protéger nos appareils contre les surtensions dues à la foudre ? Il existe des parafoudres intermédiaires pour câbles coaxiaux, qui dérivent les surtensions au moyen d'un tube à décharge de gaz, ou bien on peut mettre directement à la terre la ligne d'antenne après le trafic radio. Dans les deux cas, il faut un conducteur de mise à la terre massif, et non en fils fins, d'une section suffisante. Toute mise à la terre de bâtiment existante peut être utilisée."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les travaux sur un système de protection contre la foudre ne devraient être effectués que par des spécialistes de la protection contre la foudre disposant d'une formation appropriée ! De même, le raccordement de la liaison équipotentielle et de la mise à la terre ne devrait être entrepris que si l'on sait exactement ce que l'on fait. En cas de doute, il faut se faire aider par un radioamateur plus expérimenté ou par un électricien qualifié."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le plus sûr reste de tout arrêter à temps. Dès qu'un orage approche, on cesse d'émettre et l'on débranche les câbles d'antenne et le secteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-028"
+        }
+       ]
+      },
+      {
+       "titre": "La protection du bâtiment",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une installation de protection contre la foudre doit protéger le bâtiment en cas d'impacts de foudre. Pour que la protection soit conservée, il faut savoir ce que l'on fait. Les modifications doivent donc être effectuées par des spécialistes. Si une liaison avec une installation de protection contre la foudre existante doit être établie, cela doit être prévu dans le "
+          },
+          {
+           "t": "concept de protection contre la foudre",
+           "b": true
+          },
+          {
+           "t": " établi par un "
+          },
+          {
+           "t": "spécialiste de la protection contre la foudre",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une mauvaise liaison peut amener la foudre dans le bâtiment. C'est au spécialiste de la prévoir."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La foudre fait des dégâts même sans impact direct."
+       }
+      ],
+      [
+       {
+        "t": "Orage en approche : cessez d'émettre et débranchez les antennes."
+       }
+      ],
+      [
+       {
+        "t": "Seul un spécialiste modifie la protection contre la foudre d'un bâtiment."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "statische_aufladung",
+     "titre": "Les charges statiques",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Éviter qu'une antenne se charge toute seule."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La pluie et la grêle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Même sans éclairs ni tonnerre, des tensions indésirables peuvent apparaître sur les antennes. La cause en est souvent des charges statiques, qui peuvent être provoquées par exemple par la pluie ou la grêle. Cela peut tout à fait constituer un danger pour les appareils et les personnes. Dans le cas bénin, cela ne provoque que des parasites de crépitement à la réception."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Chaque goutte ou chaque grêlon apporte un peu de charge. Sans liaison à la terre, la tension monte."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les charges statiques peuvent être efficacement empêchées par des résistances d'écoulement entre les conducteurs de la descente d'antenne et la mise à la terre de la station radioamateur. Les résistances doivent être à haute impédance (par exemple 100 kΩ) pour ne pas nuire au fonctionnement de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une forte résistance laisse passer les charges lentes, mais ne court-circuite pas la haute fréquence."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une antenne isolée se charge sous la pluie ou la grêle."
+       }
+      ],
+      [
+       {
+        "t": "Remède : des résistances d'environ 100 kΩ vers la terre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennen_beruehrung_1",
+     "titre": "Ne pas toucher une antenne",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Connaître le danger des tensions à haute fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des tensions élevées",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les tensions alternatives élevées sont dangereuses ; cela vaut évidemment aussi pour les tensions alternatives haute fréquence élevées. Elles peuvent provoquer des troubles du rythme cardiaque, des "
+          },
+          {
+           "t": "brûlures et d'autres blessures",
+           "b": true
+          },
+          {
+           "t": ". En principe, tout cela peut entraîner la mort. On ne touche pas une antenne d'émission en fonctionnement !"
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "danger",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même dans les cas bénins, le contact provoquera un sursaut ou une crispation. La conséquence peut être par exemple une chute de l'échelle. Ce serait un accident secondaire, c'est-à-dire un accident provoqué par la surprise."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'effet de peau ne protège pas : la haute fréquence brûle."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "On ne touche pas une antenne en émission : risque de brûlures et de chute."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "antennen_beruehrung_2",
+     "titre": "Où la tension est la plus forte",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Situer les ventres de tension d'une antenne."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les ventres de tension",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lors de l'émission, des tensions élevées apparaissent sur chaque antenne. Ces tensions ne sont pas réparties uniformément. Sur le dipôle classique, des ventres de tension se forment aux deux extrémités, d'où émane un risque de blessure considérable, même pour de faibles puissances d'émission de quelques watts."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'endroit où se forment les ventres de tension dépend de l'antenne. Sur une antenne à plusieurs bandes, il peut y en avoir aussi au milieu du fil."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On ne touche pas une antenne d'émission en service !"
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Aux extrémités d'un dipôle, quelques watts donnent déjà plusieurs dizaines de volts, ou plus."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-851",
+         "legende": [
+          {
+           "t": "Comme sur le dipôle classique, des ventres de tension se forment aux deux extrémités de l'antenne demi-onde alimentée en extrémité. Un contact y est particulièrement dangereux"
+          }
+         ],
+         "description": "Un fil d'une demi-onde alimenté à un bout par un adaptateur. La tension est maximale aux deux extrémités et nulle au milieu."
+        },
+        {
+         "type": "figure",
+         "id": "cours-852",
+         "legende": [
+          {
+           "t": "Une antenne demi-onde alimentée en extrémité pour la bande des 80 m, utilisée sur 20 m : des ventres de tension se forment aussi au milieu du fil"
+          }
+         ],
+         "description": "Le même fil sur 20 m : il mesure deux longueurs d'onde. La tension est maximale aux extrémités et en trois points du fil."
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La tension est toujours maximale aux extrémités d'un dipôle."
+       }
+      ],
+      [
+       {
+        "t": "Le danger existe dès quelques watts."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "einbau_kfz",
+     "titre": "Un poste dans la voiture",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Installer un poste et son antenne sans danger."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Prévoir le montage",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Avec l'installation d'une station radioamateur dans un véhicule, conduire devient tout de suite plus agréable. La route reste toutefois la priorité : ne tenez pas d'appareil en main en conduisant, et arrêtez-vous pour les réglages."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-75",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Installation de la façade de commande d'un poste VHF/UHF dans la console centrale d'une voiture"
+          }
+         ],
+         "description": "Un petit poste VHF et UHF fixé sous l'écran central d'une voiture."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'installation d'appareils et d'antennes dans la voiture doit être soigneusement planifiée et exécutée. Lors du raccordement de l'alimentation du poste, du montage de l'antenne et du cheminement des câbles dans le véhicule, il faut respecter les prescriptions du constructeur."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'antenne et ses câbles",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour qu'une antenne mobile rayonne bien ses signaux, elle devrait être montée aussi centrée que possible sur le toit métallique du véhicule. Le toit forme alors le contrepoids, comme la terre pour une antenne Marconi. Dans le cas le plus simple, on utilise une "
+          },
+          {
+           "t": "antenne à embase magnétique",
+           "b": true
+          },
+          {
+           "t": ". Il existe aussi souvent des prescriptions du constructeur sur les emplacements de montage de l'antenne."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-64",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Antenne à embase magnétique sur le toit d'un véhicule"
+          }
+         ],
+         "description": "Une antenne fouet à embase magnétique, posée au milieu du toit d'une voiture."
+        },
+        {
+         "type": "question",
+         "id": "NK310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au milieu du toit, le métal forme un bon contrepoids dans toutes les directions."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si les câbles d'antenne d'une installation mobile cheminent parallèlement et très près d'autres câbles du véhicule, le signal d'émission peut perturber l'électronique de bord. Les câbles d'antenne devraient donc être aussi courts que possible et posés à la plus grande distance possible des autres câbles du véhicule. Croiser d'autres câbles, en revanche, est souvent sans gravité."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux câbles parallèles et proches sont couplés. L'éloignement réduit ce couplage."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le fusible",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La tension du réseau de bord d'un véhicule paraît d'abord inoffensive : toucher du 12 V ou du 24 V ne peut pas provoquer d'électrocution. Mais il faut aussi songer qu'une batterie de véhicule peut fournir des courants très élevés. En cas de court-circuit, un arc électrique, un feu de câble, voire un incendie du véhicule peuvent vite survenir."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-76",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Câble d'alimentation avec porte-fusible"
+          }
+         ],
+         "description": "Un câble rouge et noir avec deux porte-fusibles ouverts. L'un contient un fusible de 20 ampères."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un "
+            },
+            {
+             "t": "arc électrique",
+             "b": true
+            },
+            {
+             "t": " est une décharge électrique, donc un passage de courant, à travers l'air normalement isolant, accompagnée de températures élevées et d'une lumière très vive. Il peut en résulter des incendies et des lésions oculaires."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un fusible de la bonne valeur doit toujours être monté dans le câble d'alimentation du poste mobile ! La figure ci-dessus montre un porte-fusible usuel avec son fusible. Sur les appareils de qualité, des fusibles sont montés dans les deux câbles : un pour le pôle plus et un pour le pôle moins. La protection est ainsi meilleure qu'avec un seul fusible dans l'alimentation du pôle plus."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La tension est faible, mais la batterie peut fournir des centaines d'ampères."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Antenne au milieu du toit, câbles loin de ceux du véhicule."
+       }
+      ],
+      [
+       {
+        "t": "Un fusible près de la batterie, dans le câble d'alimentation."
+       }
+      ],
+      [
+       {
+        "t": "12 V ne donnent pas de choc, mais peuvent mettre le feu."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "personenschutzabstand",
+     "titre": "Les champs et les personnes",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir pourquoi et comment on protège les personnes des champs d'une antenne."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Pourquoi se protéger ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les ondes radio rayonnées par les antennes appartiennent aux ondes électromagnétiques. Toute onde électromagnétique se compose de champs électriques et magnétiques qui se propagent. On parle globalement de "
+          },
+          {
+           "t": "champs électromagnétiques",
+           "b": true
+          },
+          {
+           "t": ". Ceux-ci peuvent aussi avoir un effet sur les personnes qui s'y trouvent."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les champs produits, en particulier aux puissances d'émission élevées, peuvent nuire au corps humain ou perturber les dispositifs médicaux actifs, par exemple les stimulateurs cardiaques ou les pompes à insuline automatiques. Pour qu'aucune mise en danger de personnes ne puisse résulter des installations radioamateur, chaque radioamateur doit s'y connaître en matière de protection des personnes dans les champs électromagnétiques."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NK201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est une question de santé : un champ trop fort peut nuire au corps humain."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Mesurer un champ",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le "
+          },
+          {
+           "t": "champ électrique",
+           "b": true
+          },
+          {
+           "t": " s'exprime en volts par mètre, et le "
+          },
+          {
+           "t": "champ magnétique",
+           "b": true
+          },
+          {
+           "t": " en ampères par mètre. Plus on s'éloigne de l'antenne, plus ils sont faibles."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-020"
+        },
+        {
+         "type": "question",
+         "id": "T6-021"
+        }
+       ]
+      },
+      {
+       "titre": "Les règles en France",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En France, le décret n° 2002-775 du 3 mai 2002 fixe des "
+          },
+          {
+           "t": "valeurs limites",
+           "b": true
+          },
+          {
+           "t": " pour l'exposition du public. Elles viennent d'une recommandation européenne. L'exploitant d'une station doit les respecter, et cela vaut aussi pour un radioamateur."
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Ces limites s'appliquent partout où le public peut se trouver."
+           }
+          ],
+          [
+           {
+            "t": "Si plusieurs émetteurs rayonnent au même endroit, c'est leur effet total qui compte."
+           }
+          ],
+          [
+           {
+            "t": "Vous n'avez pas de dossier de calcul à envoyer avant d'émettre. Mais vous devez pouvoir justifier que votre station respecte les limites, si l'administration le demande."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ne confondez pas avec la déclaration de la station. Une station de plus de 5 W de PAR doit être déclarée à l'ANFR. Dans le formulaire, vous vous engagez à respecter ces valeurs limites."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Réduire l'exposition",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Trois moyens simples réduisent l'exposition : éloigner l'antenne des lieux occupés, réduire la puissance, émettre moins longtemps. Le premier est souvent le plus simple : une antenne haute et dégagée expose moins les personnes, et elle porte plus loin."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-021"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Des champs trop forts peuvent nuire au corps et gêner un stimulateur cardiaque."
+       }
+      ],
+      [
+       {
+        "t": "En France, le décret n° 2002-775 fixe les limites pour le public."
+       }
+      ],
+      [
+       {
+        "t": "Le plus simple : éloigner l'antenne des lieux occupés."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "personenschutzabstand_grenzwerte",
+     "titre": "Les valeurs limites",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Connaître la limite de 28 V/m et savoir pourquoi elle change avec la fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'absorption par le corps",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'effet des champs à haute fréquence sur le corps est connu :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Le corps absorbe les champs électromagnétiques à haute fréquence."
+           }
+          ],
+          [
+           {
+            "t": "Cette absorption dépend de l'intensité et de la fréquence des champs."
+           }
+          ],
+          [
+           {
+            "t": "Les champs forts échauffent les tissus. C'est cet effet thermique qui est déterminant pour la santé."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le point important est ici le deuxième : l'énergie absorbée par le corps humain dépend de la fréquence. Les limites changent donc elles aussi avec la fréquence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le corps n'absorbe pas toutes les fréquences de la même façon. La limite est plus sévère là où il absorbe le mieux."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Les limites françaises",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Voici les limites françaises du champ électrique pour le public, avec la fréquence "
+          },
+          {
+           "t": "f",
+           "b": true
+          },
+          {
+           "t": " en mégahertz :"
+          }
+         ]
+        },
+        {
+         "type": "tableau",
+         "legende": "Limites d'exposition du public, en volts par mètre",
+         "entete": [
+          [
+           {
+            "t": "Fréquences"
+           }
+          ],
+          [
+           {
+            "t": "Champ électrique"
+           }
+          ]
+         ],
+         "lignes": [
+          [
+           [
+            {
+             "t": "1 à 10 MHz"
+            }
+           ],
+           [
+            {
+             "t": "87 / √f"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "10 à 400 MHz"
+            }
+           ],
+           [
+            {
+             "t": "28 V/m"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "400 à 2 000 MHz"
+            }
+           ],
+           [
+            {
+             "t": "1,375 × √f"
+            }
+           ]
+          ],
+          [
+           [
+            {
+             "t": "2 à 300 GHz"
+            }
+           ],
+           [
+            {
+             "t": "61 V/m"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-979",
+         "legende": [
+          {
+           "t": "Limite du champ électrique selon la fréquence. Les bandes radioamateurs sont en gris"
+          }
+         ],
+         "description": "Limite selon la fréquence : 87 V/m jusqu'à 1 MHz, puis une baisse jusqu'à 28 V/m à 10 MHz, un palier jusqu'à 400 MHz, une remontée jusqu'à 61 V/m à 2 000 MHz."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La limite la plus basse, "
+          },
+          {
+           "t": "28 V/m",
+           "b": true
+          },
+          {
+           "t": ", vaut de 10 MHz à 400 MHz : elle concerne un grand nombre de bandes radioamateurs. Le corps absorbe le mieux ces fréquences."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'échauffement du corps demande du temps. On compare donc à la limite une moyenne du champ sur 6 minutes, et non la valeur d'un instant."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-015"
+        },
+        {
+         "type": "encart",
+         "genre": "attention",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un stimulateur cardiaque ou une pompe à insuline peut réagir à un champ très bref. Pour ces appareils, c'est la valeur instantanée la plus forte qui compte, et non la moyenne."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Calculer une limite",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au-dessous de 10 MHz et entre 400 MHz et 2 000 MHz, la limite se calcule. Exemple pour 3,6 MHz : la racine de 3,6 est environ 1,9, et 87 / 1,9 ≈ 46 V/m."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple pour 435 MHz : la racine de 435 est environ 20,9, et 1,375 × 20,9 ≈ 28,7 V/m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-020"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Limite pour le public de 10 MHz à 400 MHz : 28 V/m."
+       }
+      ],
+      [
+       {
+        "t": "Au-dessus de 2 GHz : 61 V/m."
+       }
+      ],
+      [
+       {
+        "t": "La limite dépend de la fréquence, car l'absorption par le corps en dépend."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "naeherungsformel_1",
+     "titre": "Calculer la distance de sécurité",
+     "niveau": "E",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Trouver à quelle distance d'une antenne le champ passe sous la limite."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La formule",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En champ lointain, une formule approchée donne le champ électrique "
+          },
+          {
+           "t": "E",
+           "b": true
+          },
+          {
+           "t": " à la distance "
+          },
+          {
+           "t": "d",
+           "b": true
+          },
+          {
+           "t": " de l'antenne :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "E = \\frac{\\sqrt{\\mathrm{30\\ \\Omega } \\cdot P_\\text{PIRE}}}{d}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On la retourne pour trouver la "
+          },
+          {
+           "t": "distance de sécurité",
+           "b": true
+          },
+          {
+           "t": ", celle où le champ atteint la limite :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d = \\frac{\\sqrt{\\mathrm{30\\ \\Omega } \\cdot P_\\text{PIRE}}}{E}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance est la "
+          },
+          {
+           "t": "PIRE",
+           "b": true
+          },
+          {
+           "t": ", en watts. Le champ est en volts par mètre, et la distance en mètres."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : la PIRE est de 200 W et la limite de 28 V/m. On calcule 30 × 200 = 6 000, dont la racine est environ 77,5. La distance de sécurité est de 77,5 / 28 ≈ 2,8 m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-016"
+        },
+        {
+         "type": "question",
+         "id": "R10-017"
+        }
+       ]
+      },
+      {
+       "titre": "Doubler la distance, quadrupler la puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La formule montre comment le champ varie :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Le champ est divisé par 2 quand la distance double."
+           }
+          ],
+          [
+           {
+            "t": "Le champ est multiplié par 2 quand la PIRE est multipliée par 4, à cause de la racine carrée."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-018"
+        },
+        {
+         "type": "question",
+         "id": "R10-019"
+        }
+       ]
+      },
+      {
+       "titre": "Pas trop près",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La formule n'est valable qu'à une certaine distance de l'antenne :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d > \\frac{\\lambda}{2\\pi}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus près, dans le "
+          },
+          {
+           "t": "champ proche réactif",
+           "b": true
+          },
+          {
+           "t": ", le champ électrique et le champ magnétique peuvent être localement très forts. La formule ne les prévoit pas. Il faut alors des mesures, des simulations ou des calculs de champ proche."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour 3,5 MHz, la longueur d'onde est de 85,7 m. La formule n'est valable qu'au-delà de 85,7 / (2 × 3,14) ≈ 13,6 m."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Entre cette limite et le champ lointain, on se trouve dans le "
+            },
+            {
+             "t": "champ proche rayonnant",
+             "b": true
+            },
+            {
+             "t": ". La formule y donne en général un champ un peu trop fort, donc une distance un peu trop grande : on est du côté sûr. Il y a deux exceptions, les antennes magnétiques et les antennes très courtes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "m": "\\frac{\\lambda}{2\\pi} \\approx \\mathrm{13{,}6\\ m}"
+            },
+            {
+             "t": " pour 3,5 MHz. Les 3,65 m calculés sont bien plus près : la formule n'est pas valable."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On divise la longueur d'onde par 2π ≈ 6,28. 160 / 6,28 ≈ 25,5 m et 80 / 6,28 ≈ 12,7 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un calcul complet",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour un calcul complet, on procède en trois temps."
+          }
+         ]
+        },
+        {
+         "type": "numeros",
+         "elements": [
+          [
+           {
+            "t": "Calculer la PIRE : la puissance, le gain, les pertes du câble, et 2,15 dB si le gain est en dBd."
+           }
+          ],
+          [
+           {
+            "t": "Calculer la distance avec la formule."
+           }
+          ],
+          [
+           {
+            "t": "Vérifier que cette distance est plus grande que λ / (2π)."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple sur la bande des 20 m : 50 W, une antenne de 5 dBd et un câble qui perd 2 dB. Le gain total est de 5 − 2 = 3 dB, soit un facteur 2. Les 2,15 dB donnent un facteur 1,64. La PIRE est de 50 × 2 × 1,64 = 164 W."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La distance de sécurité est de √(30 × 164) / 28 ≈ 70,1 / 28 ≈ 2,5 m. Or λ / (2π) = 20 / 6,28 ≈ 3,2 m. La distance trouvée est plus petite : la formule n'est pas valable ici. Il faudrait une autre méthode. Pour rester prudent, on tient les personnes au moins à 3,2 m, car la formule est valable à cette distance et y donne un champ inférieur à 28 V/m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "7,5 − 1,5 = 6 dB, soit un facteur 4. PIRE : 100 × 4 × 1,64 = 656 W. Distance : √(30 × 656) / 28 ≈ 140,3 / 28 ≈ 5,0 m. C'est plus que 10 / 6,28 ≈ 1,6 m : la formule est valable."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "m": "d = \\frac{\\sqrt{30 \\cdot P_\\text{PIRE}}}{E}"
+       },
+       {
+        "t": ", avec 28 V/m de 10 MHz à 400 MHz."
+       }
+      ],
+      [
+       {
+        "t": "Distance doublée : champ divisé par 2."
+       }
+      ],
+      [
+       {
+        "t": "La formule n'est valable qu'au-delà de λ / (2π)."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "personenschutzabstand_2",
+     "titre": "D'où mesurer la distance ?",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Savoir à partir de quel point compter la distance de sécurité."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Toute l'antenne compte",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La distance de sécurité sépare l'antenne de la zone où les limites doivent être respectées. Il faut aussi tenir compte du champ des autres émetteurs fixes du voisinage."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Point important : cette distance ne se compte pas à partir d'un seul point, mais à partir de toute la structure de l'antenne. Pour chaque point de l'antenne, on vérifie que les limites sont respectées au-delà de la distance calculée."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un dipôle pour la bande des 80 m mesure environ 40 m. Ses extrémités peuvent donc être tout près d'un jardin voisin, alors que le mât qui porte le centre en est loin."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Chaque point de l'antenne rayonne. On compte la distance à partir du point le plus proche des personnes."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La distance de sécurité se compte à partir de chaque point de l'antenne."
+       }
+      ],
+      [
+       {
+        "t": "Pensez aux extrémités d'une antenne filaire."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "strahlengang_aufenthalt",
+     "titre": "Devant une antenne parabolique",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Comprendre pourquoi quelques watts suffisent à créer un danger."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une puissance concentrée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les micro-ondes, on utilise fréquemment en radioamateurisme des antennes paraboliques ou des antennes hélices. Ces deux antennes ont en commun de permettre d'obtenir un très grand gain d'antenne. De quelques watts, voire de quelques milliwatts, on obtient des puissances rayonnées considérables. Avec les antennes paraboliques, un gain de 20 dB est relativement facile à atteindre. Une puissance d'émission de 1 W devient ainsi une puissance rayonnée de 100 W. Si le réflecteur a un gain de 30 dB, cela fait même 1 000 W. Les champs électromagnétiques dans le lobe de rayonnement sont d'autant plus forts."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les champs électromagnétiques haute fréquence agissent sur le corps humain de manière essentiellement thermique, c'est-à-dire par l'échauffement des tissus. Les régions du corps dont l'évacuation de chaleur est limitée, comme les yeux, le cerveau ou les testicules, y sont particulièrement sensibles. C'est pourquoi des mesures de protection appropriées sont par principe nécessaires pour tous."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La présence dans le faisceau direct d'une antenne d'émission, en particulier pour les micro-ondes, est dangereuse. Elle est absolument à éviter."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Voici la formule du gain d'une antenne parabolique :"
+            }
+           ]
+          },
+          {
+           "type": "formule",
+           "lignes": [
+            "g_\\text{i} = 10 \\cdot \\log_{10} \\left[\\left(\\frac{\\pi\\cdot d}{\\lambda}\\right) ^2 \\cdot\\eta~\\right] \\mathrm{dB}"
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La longueur d'onde entre dans le calcul. Elle figure au dénominateur, c'est-à-dire que plus la longueur d'onde est petite, plus le gain est grand."
+            }
+           ]
+          },
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les liaisons dans le réseau Hamnet se font entre 5 650 MHz et 5 850 MHz ("
+            },
+            {
+             "m": "\\lambda = \\mathrm{5{,}2\\ cm}"
+            },
+            {
+             "t": " au milieu de la bande). Avec un réflecteur d'un diamètre de 0,80 m déjà, on obtient un gain d'environ 33 dB (pour "
+            },
+            {
+             "m": "\\eta=1"
+            },
+            {
+             "t": "). Pour un gain comparable dans la bande des 70 cm, il faudrait un diamètre de 10 m. On ne pourrait pas installer n'importe où d'aussi grandes antennes paraboliques. Avec les micro-ondes, l'antenne est petite, et l'on sous-estime donc facilement le danger."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EK201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'antenne concentre la puissance en un faisceau étroit. Même avec quelques watts, le champ y est très fort."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-022"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une parabole de 30 dB transforme 1 W en 1 000 W rayonnés."
+       }
+      ],
+      [
+       {
+        "t": "Les yeux et le cerveau évacuent mal la chaleur."
+       }
+      ],
+      [
+       {
+        "t": "On ne se tient jamais devant une antenne parabolique en émission."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "naeherungsformel_2",
+     "titre": "D'où vient la formule ?",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Connaître les limites de la formule approchée."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'impédance du vide",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vous connaissez déjà la formule approchée qui donne la distance de sécurité :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d = \\frac{\\sqrt{\\mathrm{30\\ \\Omega }\\cdot P_{\\textrm{PIRE}}}}{E}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette formule peut s'appliquer à de nombreuses formes d'antennes lorsque la condition"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d > \\frac{\\lambda}{2\\pi}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "est remplie, c'est-à-dire lorsque nous nous trouvons en dehors du champ proche réactif. Nous allons voir maintenant d'où viennent cette restriction et la valeur de 30 Ω qui apparaît dans la formule."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sous sa forme générale, la formule approchée s'écrit :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d = \\frac{\\sqrt{\\frac{Z_0}{4\\pi}\\cdot P_{\\textrm{PIRE}}}}{E}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "où "
+          },
+          {
+           "m": "Z_0"
+          },
+          {
+           "t": " désigne l'impédance d'onde de l'espace libre. Elle se rapproche, à mesure que l'on s'éloigne de l'antenne, de la valeur du champ lointain"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "Z_0 \\approx 120\\pi\\ \\Omega \\approx \\mathrm{377\\ \\Omega }"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "(voir figure ci-dessous). En reportant cette valeur dans l'expression "
+          },
+          {
+           "m": "\\frac{Z_0}{4\\pi}"
+          },
+          {
+           "t": ", nous obtenons :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\frac{Z_0}{4\\pi} \\approx \\frac{120\\pi\\ \\Omega}{4\\pi} = \\mathrm{30\\ \\Omega }"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Nous retrouvons ainsi la formule approchée. On comprend du même coup pourquoi elle ne doit pas être utilisée dans le champ proche réactif : l'impédance d'onde n'y est pas constante, mais dépend fortement de la distance, de la forme de l'antenne et de la direction considérée. Pour des calculs dans le champ proche réactif, c'est-à-dire pour des distances "
+          },
+          {
+           "m": "d \\le \\frac{\\lambda}{2\\pi}"
+          },
+          {
+           "t": ", il faut donc en règle générale recourir à des calculs plus détaillés, à des simulations numériques ou à des mesures."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1116",
+         "legende": [
+          {
+           "t": "Évolution de l'impédance d'onde sur les zones de champ proche et de champ lointain (échelle logarithmique)."
+          }
+         ],
+         "description": "Impédance d'onde selon la distance. Près de l'antenne, elle est très élevée pour un dipôle et très faible pour une boucle. Loin de l'antenne, les courbes se rejoignent à 377 ohms."
+        }
+       ]
+      },
+      {
+       "titre": "Quand ne pas s'y fier",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque la formule approchée du champ lointain est appliquée à une antenne dipôle dès le champ proche rayonnant, on obtient en règle générale une distance de sécurité plus grande que celle réellement nécessaire. L'impédance d'onde y est inférieure à 377 Ω, alors que la formule approchée calcule avec la valeur, plus élevée, du champ lointain. Le résultat est donc conservateur et se situe du côté de la sécurité."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il n'en va toutefois pas de même pour les antennes magnétiques et pour les antennes électriquement très courtes. La figure de l'étape 1 montre par exemple que l'impédance d'onde d'une antenne cadre magnétique peut, dans le champ proche rayonnant, dépasser nettement 377 Ω. La formule approchée du champ lointain donnerait dans ce cas une distance de sécurité trop faible. Pour de telles antennes, il faut donc employer d'autres procédés, par exemple des programmes spécialisés de calcul en champ proche (simulations) ou des mesures."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La condition porte sur la distance et sur la taille de l'antenne, et non sur sa polarisation."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Les 30 Ω viennent de l'impédance du vide : 377 Ω / (4π)."
+       }
+      ],
+      [
+       {
+        "t": "Formule valable au-delà de λ / (2π), avec la plupart des antennes."
+       }
+      ],
+      [
+       {
+        "t": "Antenne très courte ou boucle magnétique : mesurer ou simuler."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "personenschutzabstand_3",
+     "titre": "S'entraîner : la distance de sécurité",
+     "niveau": "A",
+     "duree": 20,
+     "objectif": [
+      {
+       "t": "Enchaîner PIRE et distance sans se tromper."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La méthode",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans ces exercices, la distance trouvée est toujours plus grande que λ / (2π) : la formule est donc valable. La puissance se calcule ainsi, avec le gain "
+          },
+          {
+           "t": "g",
+           "b": true
+          },
+          {
+           "t": " en dBd et les pertes "
+          },
+          {
+           "t": "a",
+           "b": true
+          },
+          {
+           "t": " en dB :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_\\text{PIRE} = P \\cdot 10^{\\frac{g - a + 2{,}15}{10}}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Puis on calcule la distance :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d = \\frac{\\sqrt{\\mathrm{30\\ \\Omega } \\cdot P_\\text{PIRE}}}{E}"
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Un dipôle a un gain de 0 dBd. Il ne reste alors que les 2,15 dB, soit un facteur 1,64, et les pertes du câble."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec un dipôle",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "AK106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PIRE : 100 × 1,64 = 164 W. Distance : √(30 × 164) / 28 ≈ 70,1 / 28 ≈ 2,50 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "2,15 − 0,5 = 1,65 dB, soit un facteur 1,46. PIRE : 300 × 1,46 ≈ 439 W. Distance : √(30 × 439) / 28 ≈ 4,10 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK109",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Même facteur : 700 × 1,46 ≈ 1 024 W. Distance : √(30 × 1 024) / 28 ≈ 6,26 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec une antenne directive",
+       "blocs": [
+        {
+         "type": "question",
+         "id": "AK110",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "11,5 − 1,5 + 2,15 = 12,15 dB, soit un facteur 16,4. PIRE : 75 × 16,4 = 1 230 W. Distance : √(30 × 1 230) / 28 ≈ 6,86 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK111",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "10,5 − 1,5 + 2,15 = 11,15 dB, soit un facteur 13. PIRE : 100 × 13 ≈ 1 303 W. Distance : √(30 × 1 303) / 28 ≈ 7,1 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Avec une parabole",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La bande des 13 cm se trouve au-dessus de 2 GHz. La limite y est donc de 61 V/m, et non de 28 V/m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK112",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "18 − 2 + 2,15 = 18,15 dB, soit un facteur 65,3. PIRE : 40 × 65,3 ≈ 2 613 W. Distance, avec 61 V/m : √(30 × 2 613) / 61 ≈ 4,6 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les questions précisent le mode, RTTY ou FM, car la limite porte sur la puissance moyenne. Dans ces deux modes, l'émetteur fournit sa pleine puissance sans interruption : la puissance moyenne est égale à la puissance de crête."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "D'abord la PIRE, avec le gain, les pertes et les 2,15 dB."
+       }
+      ],
+      [
+       {
+        "t": "Ensuite la distance, avec 28 V/m de 10 MHz à 400 MHz."
+       }
+      ],
+      [
+       {
+        "t": "Au-dessus de 2 GHz, la limite est de 61 V/m."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "personenschutzabstand_3b",
+     "titre": "S'entraîner : puissance et champ",
+     "niveau": "A",
+     "duree": 12,
+     "objectif": [
+      {
+       "t": "Retourner la formule pour trouver la puissance ou le champ."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La puissance maximale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Souvent, la distance est fixée par les lieux et ne peut pas changer. C'est alors la puissance qu'il faut adapter. On retourne la formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "P_\\text{PIRE} = \\frac{E^2 \\cdot d^2}{\\mathrm{30\\ \\Omega }}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On divise ensuite la PIRE par le facteur de gain de l'antenne pour trouver la puissance de l'émetteur."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : la distance disponible est de 3 m, la limite de 28 V/m, et l'antenne est un dipôle. La PIRE maximale est de 28² × 3² / 30 = 784 × 9 / 30 ≈ 235 W. L'émetteur peut donc fournir 235 / 1,64 ≈ 143 W."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PIRE maximale : 28² × 5² / 30 ≈ 653 W. Le gain est de 6 dBd, soit un facteur 4 × 1,64 = 6,56. Puissance : 653 / 6,56 ≈ 100 W."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le champ à une distance donnée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour trouver le champ à une distance connue, on emploie la première forme de la formule :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "E = \\frac{\\sqrt{\\mathrm{30\\ \\Omega } \\cdot P_\\text{PIRE}}}{d}"
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK113",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "12,15 dBi = 10 dB + 2,15 dB, soit un facteur 16,4. PIRE : 250 × 16,4 = 4 100 W. Champ : √(30 × 4 100) / 30 ≈ 11,7 V/m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK114",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "PIRE : 10 × 1,64 = 16,4 W. Champ : √(30 × 16,4) / 10 ≈ 2,2 V/m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK115",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La puissance est une PAR : on multiplie par 1,64 pour avoir la PIRE, 164 W. Champ : √(30 × 164) / 100 ≈ 0,7 V/m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "PIRE maximale = E² × d² / 30."
+       }
+      ],
+      [
+       {
+        "t": "Puissance de l'émetteur = PIRE / facteur de gain."
+       }
+      ],
+      [
+       {
+        "t": "PIRE = 1,64 × PAR."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "personenschutzabstand_richtantennen",
+     "titre": "Sous une antenne directive",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Tenir compte de la direction du rayonnement."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Moins de puissance vers le bas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le calcul des distances de sécurité, l'atténuation angulaire des antennes directives joue un rôle important. La plus grande puissance rayonnée est émise au centre du lobe de rayonnement. Dans les autres directions, elle est plus faible. Si l'antenne est suffisamment haute, elle rayonne en grande partie au-dessus des personnes. On appelle "
+          },
+          {
+           "t": "zone non contrôlable",
+           "b": true
+          },
+          {
+           "t": " un lieu où des personnes peuvent passer sans que vous puissiez l'empêcher. Les limites doivent y être respectées."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-950",
+         "legende": [
+          {
+           "t": "À 40° sous l'axe du lobe principal, la puissance rayonnée est inférieure de 6 dB"
+          }
+         ],
+         "description": "Une antenne directive sur un mât et son lobe vers la droite. Une personne se tient au sol, à 40° sous l'axe du lobe, là où la courbe est à −6 dB."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur la figure ci-dessus, une zone non contrôlable, dans laquelle des personnes peuvent se trouver, est représentée à l'angle critique de 40° sous l'antenne. La puissance rayonnée y est inférieure de 6 dB à celle du centre du diagramme de rayonnement. La conséquence directe est que la distance de sécurité peut y être d'autant plus faible."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "6 dB correspondent à un facteur de 0,25 ou "
+          },
+          {
+           "m": "\\frac{1}{4}"
+          },
+          {
+           "t": " ."
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d = \\frac{\\sqrt{\\mathrm{30\\ \\Omega } \\cdot P_\\text{PIRE}}}{E}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La puissance rayonnée "
+          },
+          {
+           "m": "P_\\textrm{PIRE}"
+          },
+          {
+           "t": " n'est pas connue. Nous savons toutefois que, dans ce calcul, nous ne devons prendre en compte qu'un quart de la puissance rayonnée par rapport à la puissance rayonnée maximale."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la formule, la puissance est sous une racine carrée. La racine de 1/4 est 1/2."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Si la puissance rayonnée est réduite à "
+          },
+          {
+           "m": "\\frac{1}{4}"
+          },
+          {
+           "t": ", la distance de sécurité de 20 m est divisée par deux. Elle diminue à 10 m dans l'exemple concret."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AK105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "6 dB de moins : la puissance est divisée par 4, et la distance par √4 = 2. 20 / 2 = 10 m."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Vers le bas, une antenne directive rayonne moins."
+       }
+      ],
+      [
+       {
+        "t": "6 dB de moins : puissance divisée par 4, distance de sécurité divisée par 2."
        }
       ]
      ]

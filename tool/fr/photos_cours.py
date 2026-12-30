@@ -87,6 +87,12 @@ LEGENDES = {
            (2625, 1058, 260, 'PE plein'), (2492, 178, 370, 'Fiche PL')],
     '217': [],
     '331': [],
+    '64': [],
+    '75': [],
+    '76': [],
+    '82': [],
+    '191': [],
+    '244': [],
 }
 # Hauteur gardée : la fiche technique en allemand est sous l'objet.
 HAUTEURS = {'270': 325, '271': 235}

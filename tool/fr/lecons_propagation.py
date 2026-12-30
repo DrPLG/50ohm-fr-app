@@ -823,7 +823,7 @@ LECONS = {
                     "à 360°. Une flèche verte va vers Sydney par l'est, une "
                     "flèche orange part à l'opposé.",
             '1001': "Carte du monde ronde, centrée sur Sydney. Paris y est "
-                    "vers 320°, près du bord.",
+                    "vers 312°, près du bord.",
         },
         'essentiel': [
             "Le chemin le plus court sur une sphère suit un grand cercle.",

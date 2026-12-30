@@ -25,9 +25,11 @@ from lecons_filtres import LECONS as FILTRES
 from lecons_lignes import LECONS as LIGNES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
+from lecons_perturbations import LECONS as PERTURBATIONS
 from lecons_propagation import LECONS as PROPAGATION
 from lecons_rayonnement import LECONS as RAYONNEMENT
 from lecons_recepteurs import LECONS as RECEPTEURS
+from lecons_securite import LECONS as SECURITE
 from lecons_semiconducteurs import LECONS as SEMICONDUCTEURS
 
 # Passages d'origine déplacés ou retirés.
@@ -237,6 +239,28 @@ CHAPITRES = [
                    'troposphaere', 'troposphaere_2', 'troposphaere_3',
                    'sporadic_e_1', 'sporadic_e_2', 'sporadic_e_3',
                    'aurora_1', 'aurora_2', 'scatter'],
+    },
+    {
+        'titre': 'Perturbations',
+        'icone': 'report_problem',
+        'lecons': ['elektromagnetische_vertraeglichkeit',
+                   'stoerungen_vermeiden', 'stoerungen_1a', 'stoerungen_1b',
+                   'stoerungen_1c', 'stoerungen_2a', 'stoerungen_2b'],
+    },
+    {
+        'titre': 'Sécurité',
+        'icone': 'security',
+        'lecons': ['securite_electrique', 'elektrische_geaete_oeffnen_1',
+                   'elektrische_geaete_oeffnen_2', 'schutzerdung_1',
+                   'schutzerdung_2', 'antennen_energieleitungen',
+                   'blitzerdung', 'statische_aufladung',
+                   'antennen_beruehrung_1', 'antennen_beruehrung_2',
+                   'einbau_kfz', 'personenschutzabstand',
+                   'personenschutzabstand_grenzwerte', 'naeherungsformel_1',
+                   'personenschutzabstand_2', 'strahlengang_aufenthalt',
+                   'naeherungsformel_2', 'personenschutzabstand_3',
+                   'personenschutzabstand_3b',
+                   'personenschutzabstand_richtantennen'],
     },
 ]
 
@@ -1949,3 +1973,5 @@ LECONS.update(ANTENNES)
 LECONS.update(RAYONNEMENT)
 LECONS.update(LIGNES)
 LECONS.update(PROPAGATION)
+LECONS.update(PERTURBATIONS)
+LECONS.update(SECURITE)
