@@ -43,6 +43,7 @@ CORR=[
  ("NG402","La puissance isotrope rayonnée équivalente EIRP (Equivalent Isotropic Radiated Power) est","La puissance isotrope rayonnée équivalente (PIRE) est"),
  ("AG502","l'ERP (Effective Radiated Power)","la PAR"),("AG501","(ERP) est …","(PAR) est…"),
  ("AK104","d'atténuation$ D$","d'atténuation $D$"),
+ ("EH217","un radioamateur en Allemagne","un radioamateur en France"),
  ("EG405","la mesure du courant lors du SWR","mesurer le courant pendant la mesure du ROS"),
  ("AG218","entre un beam","entre une antenne directive"),("AG218","beam vers","antenne directive vers"),("AG218","pour le beam","pour l'antenne directive"),
  ("AC304","Dans ce circuit,","Dans ce circuit, où n est le rapport de transformation,"),

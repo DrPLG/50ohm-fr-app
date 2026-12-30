@@ -85,6 +85,8 @@ LEGENDES = {
     '66': [(550, 168, 420, 'PE mousse', 64), (550, 245, 440, 'Blindage plein', 64),
            (1064, 751, 260, 'PE plein'), (2239, 522, 260, 'PE plein'),
            (2625, 1058, 260, 'PE plein'), (2492, 178, 370, 'Fiche PL')],
+    '217': [],
+    '331': [],
 }
 # Hauteur gardée : la fiche technique en allemand est sous l'objet.
 HAUTEURS = {'270': 325, '271': 235}

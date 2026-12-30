@@ -1,0 +1,13 @@
+% Author: Prof. Dr. Matthias Jung, DL9MJ
+% Year: 2024
+% Espacement revu et texte traduit pour l'application française
+\begin{tikzpicture}[scale=2.4]
+    \draw[ultra thick] (115:3) arc (115:65:3);
+    \draw(110:3) node[antenna, scale=0.3, rotate=+20](){};
+    \def\f{0.24}
+    \draw[DARCblue,   very thick, -Triangle] (110:3+1*\f) arc (110:71:3+1*\f);
+    \node[anchor=west, font=\small] at (70.5:3+1*\f) {Ondes longues : 1000 km};
+    \draw[DARCgreen,  very thick, -Triangle] (110:3+2*\f) arc (110:100:3+2*\f) node[anchor=west, font=\small]{Ondes moyennes et 160 m : 200 km};
+    \draw[DARCorange, very thick, -Triangle] (110:3+3*\f) arc (110:103:3+3*\f) node[anchor=west, font=\small]{80 m : 100 km};
+    \draw[DARCred,    very thick, -Triangle] (110:3+4*\f) arc (110:106.5:3+4*\f) node[anchor=west, font=\small]{10 m : 20 km};
+\end{tikzpicture}

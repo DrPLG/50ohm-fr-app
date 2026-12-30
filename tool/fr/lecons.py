@@ -25,6 +25,7 @@ from lecons_filtres import LECONS as FILTRES
 from lecons_lignes import LECONS as LIGNES
 from lecons_modulations import LECONS as MODULATIONS
 from lecons_oscillateurs import LECONS as OSCILLATEURS
+from lecons_propagation import LECONS as PROPAGATION
 from lecons_rayonnement import LECONS as RAYONNEMENT
 from lecons_recepteurs import LECONS as RECEPTEURS
 from lecons_semiconducteurs import LECONS as SEMICONDUCTEURS
@@ -223,6 +224,19 @@ CHAPITRES = [
                    'impedanztransformation', 'boite_accord',
                    'mantelwellen_1', 'mantelwellen_2', 'balun_de_tension',
                    'umwegleitung'],
+    },
+    {
+        'titre': 'Propagation',
+        'icone': 'public',
+        'lecons': ['funkhorizont', 'ionosphaere', 'ionosphaere_2',
+                   'ionosphaere_3', 'bodenwelle', 'sprungdistanz_1',
+                   'sprungdistanz_2', 'tote_zone_1', 'tote_zone_2',
+                   'muf_luf_1', 'muf_luf_2', 'moegel_dellinger_effekt',
+                   'greyline', 'fading', 'mehrwegeausbreitung',
+                   'langer_kurzer_weg_1', 'langer_kurzer_weg_2',
+                   'troposphaere', 'troposphaere_2', 'troposphaere_3',
+                   'sporadic_e_1', 'sporadic_e_2', 'sporadic_e_3',
+                   'aurora_1', 'aurora_2', 'scatter'],
     },
 ]
 
@@ -1934,3 +1948,4 @@ LECONS.update(EMETTEURS)
 LECONS.update(ANTENNES)
 LECONS.update(RAYONNEMENT)
 LECONS.update(LIGNES)
+LECONS.update(PROPAGATION)

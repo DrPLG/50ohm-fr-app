@@ -61105,6 +61105,4042 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Propagation",
+   "icone": "public",
+   "lecons": [
+    {
+     "id": "funkhorizont",
+     "titre": "L'horizon radio",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Savoir quel chemin prend une onde selon sa fréquence, et jusqu'où porte la VHF."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les chemins des ondes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Selon leur fréquence, les ondes radio n'empruntent pas les mêmes chemins autour de la Terre :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "l'horizon radio, un peu plus loin que l'horizon visible (VHF, UHF et au-delà) ;"
+           }
+          ],
+          [
+           {
+            "t": "les portées exceptionnelles dues à la météo, dans la troposphère (VHF, UHF et au-delà) ;"
+           }
+          ],
+          [
+           {
+            "t": "les portées exceptionnelles dues à la couche E sporadique (VHF) ;"
+           }
+          ],
+          [
+           {
+            "t": "l'onde d'espace, renvoyée par l'ionosphère (ondes courtes)."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-731",
+         "legende": [
+          {
+           "t": "Troposphère, régions de l'ionosphère et couche E sporadique"
+          }
+         ],
+         "description": "Couches au-dessus de la Terre : troposphère jusqu'à 10 km environ, région D de 50 à 90 km, région E de 90 à 130 km avec une zone Sporadic-E, régions F1 et F2 de 130 à 400 km."
+        }
+       ]
+      },
+      {
+       "titre": "Un peu plus loin que l'horizon",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les ondes radio des domaines VHF et UHF se comportent de façon semblable à la lumière. La lumière porte au maximum jusqu'à l'horizon géographique (visible). Les ondes radio gagnent environ 15 % de portée supplémentaire, car elles suivent un peu la courbure de la Terre. On parle alors de l'"
+          },
+          {
+           "t": "horizon radio",
+           "b": true
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-484",
+         "legende": [
+          {
+           "t": "Une colline placée entre l'émetteur S et une station gêne la liaison"
+          }
+         ],
+         "description": "Un relief avec un émetteur S sur un sommet et quatre stations E1 à E4. Des lignes droites relient S aux stations."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour une liaison radio fiable dans les domaines VHF et UHF, et tout particulièrement sur des fréquences encore plus élevées, une liaison à vue est le plus souvent nécessaire. Les bâtiments élevés ou les montagnes peuvent dégrader la liaison radio. Plus l'antenne est haute, plus la portée est grande. On atteint mieux les stations lointaines depuis une montagne élevée que depuis une vallée ou le centre-ville."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NH301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'horizon radio est un peu plus loin que l'horizon visible : environ 15 % de plus."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NH303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En VHF, il faut une vue dégagée. E3 est sur une hauteur, en vue directe. Une colline cache les trois autres."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NH302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus l'antenne est haute, plus l'horizon est loin."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-013"
+        }
+       ]
+      },
+      {
+       "titre": "Calculer la distance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La distance de l'horizon radio dépend de la hauteur de l'antenne. Au-dessus d'un sol plat, on emploie la formule suivante, avec "
+          },
+          {
+           "t": "d",
+           "b": true
+          },
+          {
+           "t": " en kilomètres et "
+          },
+          {
+           "t": "h",
+           "b": true
+          },
+          {
+           "t": " en mètres :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "d = 4{,}1 \\cdot \\sqrt{h}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : pour une antenne à 9 m, la racine de 9 est 3, et l'horizon radio est à 4,1 × 3 ≈ 12 km. La distance augmente avec la racine de la hauteur : pour porter deux fois plus loin, il faut une antenne quatre fois plus haute."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-014"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En VHF et en UHF, l'horizon radio est environ 15 % plus loin que l'horizon visible."
+       }
+      ],
+      [
+       {
+        "t": "Une antenne plus haute porte plus loin."
+       }
+      ],
+      [
+       {
+        "t": "d = 4,1 × √h, avec d en km et h en m."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ionosphaere",
+     "titre": "L'ionosphère",
+     "niveau": "N",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Comprendre comment les ondes courtes font le tour de la Terre."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le miroir des ondes courtes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la partie supérieure de l'atmosphère terrestre se trouve l'"
+          },
+          {
+           "t": "ionosphère",
+           "b": true
+          },
+          {
+           "t": ". Elle exerce une grande influence sur la propagation des ondes radio dans le domaine des ondes courtes."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rayonnement du Soleil produit dans l'ionosphère des particules électriquement chargées. Les ondes électromagnétiques sont réfractées sur ces particules chargées et ainsi renvoyées vers la Terre (figure ci-dessous). De grandes portées peuvent ainsi être atteintes dans le domaine des ondes courtes, rendant possibles des liaisons radio mondiales. Les ondes radio réfractées sur l'ionosphère sont appelées "
+          },
+          {
+           "t": "onde d'espace",
+           "b": true
+          },
+          {
+           "t": ", par opposition à l'"
+          },
+          {
+           "t": "onde de sol",
+           "b": true
+          },
+          {
+           "t": ", qui suit la courbure de la Terre mais ne porte généralement pas aussi loin que l'onde d'espace."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-732",
+         "legende": [
+          {
+           "t": "Réfraction sur l'ionosphère"
+          }
+         ],
+         "description": "Une onde d'espace part de l'émetteur, est renvoyée par l'ionosphère, touche le sol, repart et atteint le récepteur. L'onde de sol s'arrête vite."
+        },
+        {
+         "type": "question",
+         "id": "NH101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Magnétosphère, hémisphère et hydrosphère sont d'autres choses : le champ magnétique, une moitié de la Terre et l'eau."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NH102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le Soleil arrache des électrons aux atomes. Ce sont ces charges qui dévient les ondes."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le cycle solaire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les conditions de propagation sont soumises à des variations quotidiennes et saisonnières. Le cycle solaire de onze ans exerce une influence essentielle sur la propagation des ondes courtes. Au sommet du cycle apparaissent particulièrement beaucoup de taches solaires (figure ci-dessous). Le Soleil éjecte alors particulièrement beaucoup de rayonnement électromagnétique et de matière, et influence fortement l'ionosphère et donc les conditions radio."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-729",
+         "legende": [
+          {
+           "t": "Le nombre de taches solaires, qui varie au fil du cycle solaire de onze ans"
+          }
+         ],
+         "description": "Nombre de taches solaires depuis 1750. Un pic revient tous les onze ans environ."
+        },
+        {
+         "type": "question",
+         "id": "NH201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Tous les onze ans environ, le Soleil est très actif et les ondes courtes portent plus loin."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "L'ionosphère contient des particules chargées, produites par le Soleil."
+       }
+      ],
+      [
+       {
+        "t": "Elle dévie les ondes courtes vers la Terre : c'est l'onde d'espace."
+       }
+      ],
+      [
+       {
+        "t": "L'activité du Soleil suit un cycle d'environ onze ans."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ionosphaere_2",
+     "titre": "Les régions D, E et F",
+     "niveau": "E",
+     "duree": 14,
+     "objectif": [
+      {
+       "t": "Connaître le rôle de chaque région de l'ionosphère."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'ionisation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rayonnement venant du Soleil arrache des électrons aux atomes et molécules d'oxygène et d'azote de la haute atmosphère ("
+          },
+          {
+           "t": "ionisation",
+           "b": true
+          },
+          {
+           "t": "). Ces électrons libres sont mis en oscillation par les ondes radio de fréquence appropriée ; cela conduit finalement à ce que ces ondes soient réfractées en direction de la surface terrestre. Comme on le voit sur la figure ci-dessous, le changement de direction des ondes radio causé par la réfraction donne l'impression qu'elles sont réfléchies."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des couches d'air électriquement chargées dévient l'onde : c'est la réfraction."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "C'est ce processus qui confère en particulier aux ondes courtes leurs capacités uniques. La densité de ces électrons libres détermine quelles fréquences peuvent encore être réfractées : plus la densité est élevée, plus la fréquence l'est aussi. Pour les bandes hautes des ondes courtes, il nous faut donc une forte ionisation, et par conséquent un niveau élevé du rayonnement solaire nécessaire. C'est pourquoi, en particulier pendant le maximum des taches solaires, la bande des 10 m (28,0 à 29,7 MHz) est particulièrement bien utilisable de jour, même avec une faible puissance d'émission."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-865",
+         "legende": [
+          {
+           "t": "Réfraction sur des couches de l'ionosphère"
+          }
+         ],
+         "description": "L'onde monte, se courbe dans la région F et redescend. En pointillés, la réflexion apparente, plus haute. Au sol, l'onde de sol puis la zone de silence."
+        },
+        {
+         "type": "question",
+         "id": "EH219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au maximum solaire, l'ionosphère renvoie les fréquences élevées. Les bandes de 80 m et de 160 m sont absorbées de jour par la région D."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "D'un autre côté, ces électrons libres veulent aussitôt se recombiner avec les restes d'atomes pour reformer des atomes neutres ("
+          },
+          {
+           "t": "recombinaison",
+           "b": true
+          },
+          {
+           "t": ") et perdent ainsi leur effet réfractant. Comme, en plein soleil, ionisation puis recombinaison se succèdent en permanence, un équilibre entre ces deux processus s'établit à certaines altitudes. Ces zones sont appelées "
+          },
+          {
+           "t": "régions",
+           "b": true
+          },
+          {
+           "t": ", ou souvent « couches »."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Trois régions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour le domaine des ondes courtes, trois régions de l'ionosphère sont particulièrement importantes : les régions D, E et F, représentées sur la figure ci-dessous. Il faut savoir que les régions F de l'ionosphère, particulièrement importantes pour la propagation lointaine des ondes courtes (DX), se situent à une altitude d'environ 130 à 450 kilomètres."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les liaisons lointaines passent par les régions F, les plus hautes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-874",
+         "legende": [
+          {
+           "t": "Les régions selon la saison et l'heure de la journée"
+          }
+         ],
+         "description": "Jour d'été : D, E, F1 et F2, avec F2 entre 300 et 450 km. Jour d'hiver : D, E et une seule région F. Nuit : seulement la région F."
+        }
+       ]
+      },
+      {
+       "titre": "La région D : elle absorbe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La plus basse des trois est la "
+          },
+          {
+           "t": "région D",
+           "b": true
+          },
+          {
+           "t": ", à environ 50 à 90 km d'altitude. Ici, cependant, la densité du gaz est encore si élevée que les électrons mis en oscillation entrent rapidement en collision avec d'autres particules. L'onde radio perd ainsi de l'énergie. La région D "
+          },
+          {
+           "t": "atténue",
+           "b": true
+          },
+          {
+           "t": " donc ces ondes, jusqu'à leur extinction complète. Cet effet diminue quand la fréquence augmente et n'est plus significatif au-dessus d'environ 10 MHz."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque, après le coucher du Soleil, plus aucun rayonnement solaire n'arrive, les électrons se recombinent immédiatement et la région D se dissout pratiquement. C'est pourquoi les bandes basses des ondes courtes, par exemple 80 m ou 160 m (tout comme les ondes longues et moyennes), sont largement désertes de jour : les ondes radio ne peuvent alors se propager que par l'onde de sol, l'onde d'espace étant pour ainsi dire avalée par la région D."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La région D, la plus basse, absorbe les fréquences les plus basses."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La région D n'existe que de jour. Elle absorbe surtout les bandes de 80 m et de 160 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-004"
+        }
+       ]
+      },
+      {
+       "titre": "La région E",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De 90 à 130 km d'altitude vient ensuite la "
+          },
+          {
+           "t": "région E",
+           "b": true
+          },
+          {
+           "t": ". Dans des circonstances normales, elle réfracte les ondes radio à incidence oblique jusqu'à environ 10 MHz ; un saut permet alors de franchir un peu plus de 2 000 km. La région E se dissout elle aussi en quelques minutes après le coucher du Soleil."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans cette région se rencontre, aux latitudes tempérées et surtout durant les mois d'été, un phénomène particulier : la "
+          },
+          {
+           "t": "couche E sporadique",
+           "b": true
+          },
+          {
+           "t": " (en abrégé "
+          },
+          {
+           "t": "Es",
+           "b": true
+          },
+          {
+           "t": "). Elle se compose de zones généralement de petite étendue mais très fortement ionisées et est capable de réfracter des ondes radio de fréquence beaucoup plus élevée, jusqu'à la bande des 2 m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est la couche E sporadique, fréquente en été."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La région F : la plus utile",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Au-dessus se trouve enfin la "
+          },
+          {
+           "t": "région F",
+           "b": true
+          },
+          {
+           "t": ", qui se scinde de jour en une région F1 et, au-dessus d'elle, une région F2. Cette dernière peut s'étendre jusqu'à une altitude de 450 km et est la plus importante pour la propagation des ondes courtes. D'une part, sa plus grande altitude permet de franchir en un seul saut des distances allant jusqu'à 4 000 km. D'autre part, la faible densité du gaz à ces altitudes fait qu'il faut très longtemps avant qu'un électron libre retrouve un ion avec lequel se recombiner en un atome ou une molécule neutre. Il y a donc toujours là suffisamment d'électrons libres pour réfracter les ondes courtes. Leur nombre, et donc leur densité, diminue toutefois quand le rayonnement solaire décroît, et avec lui la fréquence encore tout juste réfractée vers la Terre. Les bandes hautes se ferment donc les premières."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus la région est haute, plus le saut est long. F2 est la plus haute."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La région E n'existant plus la nuit, tout le trafic radio à longue distance passe alors par la région F."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La nuit, les régions D et E ont disparu. Il reste la région F2."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-003"
+        },
+        {
+         "type": "question",
+         "id": "T1-005"
+        }
+       ]
+      },
+      {
+       "titre": "Le maximum solaire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ionisation nécessite un rayonnement dans l'ultraviolet extrême ainsi que dans le domaine des rayons X. L'intensité de ce rayonnement, produit par le Soleil, obéit à plusieurs cycles. Le plus important d'entre eux est le cycle solaire d'environ onze ans."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le cycle dure en moyenne onze ans."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pendant le maximum d'activité, l'activité solaire atteint un niveau particulièrement élevé et conduit à une ionisation prononcée de la région F. Toutes les bandes hautes des ondes courtes, et parfois même la bande des 6 m, peuvent alors être utilisées pour des liaisons DX, tandis que pendant le minimum d'activité, les bandes de fréquences au-dessus de la bande des 20 m (par exemple 10 m) sont le plus souvent inutilisables."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus de taches solaires, plus de rayonnement, donc plus d'ionisation dans la région F."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Région D : seulement de jour. Elle absorbe les bandes basses."
+       }
+      ],
+      [
+       {
+        "t": "Région E : sauts jusqu'à 2 000 km environ, et couche E sporadique en été."
+       }
+      ],
+      [
+       {
+        "t": "Région F2 : la plus haute, sauts jusqu'à 4 000 km, présente jour et nuit."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "ionosphaere_3",
+     "titre": "Altitudes, bandes et flux solaire",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Retenir l'altitude des régions et choisir une bande selon l'heure."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les altitudes à retenir",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le rayonnement ultraviolet du Soleil ionise les molécules de l'ionosphère."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH101",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ioniser, c'est arracher des électrons. Il faut un rayonnement énergique : l'ultraviolet, pas l'infrarouge."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre ces altitudes importantes qu'il faut bien se graver en mémoire. Il faut aussi tenir compte de la dépendance à l'heure de la journée et à la saison."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH103",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De bas en haut : D de 50 à 90 km, E de 90 à 130 km, F1 de 130 à 200 km, F2 de 250 à 450 km."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH104",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De bas en haut : D, puis E de 90 à 130 km."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH105",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "F1 est juste au-dessus de E : de 130 à 200 km."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH106",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "F2 est la plus haute : de 250 à 450 km."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH108",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En été vers midi, le Soleil chauffe et dilate la haute atmosphère : la région F2 monte."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-874",
+         "legende": [
+          {
+           "t": "Altitudes possibles des régions en fonction de la saison et de l'heure de la journée"
+          }
+         ],
+         "description": "Jour d'été : D, E, F1 et F2, avec F2 entre 300 et 450 km. Jour d'hiver : D, E et une seule région F. Nuit : seulement la région F."
+        }
+       ]
+      },
+      {
+       "titre": "Quelle bande, à quelle heure ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette dépendance à l'heure de la journée a une grande incidence sur la propagation de nos ondes radio. Au maximum des taches solaires, la bande des 10 m fonctionne bien même en journée. Au minimum des taches solaires en revanche, la bande des 10 m est à peine utilisable de jour. C'est pourquoi, à cette période, on se rabat souvent en journée sur la bande des 20 m pour les liaisons lointaines."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au minimum solaire, la bande des 10 m est souvent fermée, et les bandes de 80 m et de 160 m sont absorbées de jour. Reste la bande des 20 m."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une bande qui fonctionne en fait presque toujours bien et de manière fiable est la bande des 40 m. Elle montre une performance très fiable, par exemple pour les liaisons d'un bout à l'autre de la France."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De jour, en raison de la couche D fortement ionisée, les bandes des 80 et des 160 m sont à peine utilisables, mais dès que le Soleil se couche, ces bandes permettent elles aussi une communication fiable. Avec la bande des 40 m, des portées encore plus grandes sont possibles, car la propagation s'effectue alors exclusivement via la couche F2, plus haute, et non plus à travers la couche F1, plus basse. Cette dernière conduit, du fait de sa moindre altitude, à des distances de saut plus courtes et est donc le plus souvent indésirable."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La nuit, la MUF baisse mais la région D disparaît : les bandes basses s'ouvrent."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Une éruption, une région gênante",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La région F1 est donc plutôt gênante. La région D l'est encore plus lors d'une forte éruption solaire : elle absorbe alors toutes les ondes courtes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH107",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "F1 est plus basse que F2. Si elle renvoie l'onde, le saut est plus court."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH221",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La région D, très ionisée, absorbe les ondes courtes."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le flux solaire",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour mesurer l'activité solaire, il existe deux méthodes répandues : le comptage des taches solaires (pour lequel nous disposons de valeurs fiables depuis le milieu du XVIIIe siècle) et la mesure du flux solaire, le rayonnement du Soleil sur 2,8 GHz (longueur d'onde de 10,7 cm), effectuée depuis le milieu du XXe siècle. Les deux indications sont fortement corrélées. Le flux solaire est moins erratique et va d'environ 65 au minimum d'activité à plus de 300 lors de très forts maxima. Des valeurs de flux supérieures à 100 conduisent à un degré d'ionisation fortement accru dans l'ionosphère et à une propagation lointaine considérablement améliorée sur les bandes hautes des ondes courtes."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-988",
+         "legende": [
+          {
+           "t": "Flux solaire et nombre de taches solaires de 2005 à 2025"
+          }
+         ],
+         "description": "Nombre de taches solaires et flux solaire de 2005 à 2025. Les deux courbes montent et descendent ensemble. Le flux ne descend pas au-dessous de 65 environ."
+        },
+        {
+         "type": "question",
+         "id": "AH102",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le flux se mesure à 2,8 GHz, donc dans le domaine des gigahertz. Au-dessus de 100, les bandes hautes s'ouvrent."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La polarisation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un autre aspect qui joue un rôle dans la réfraction sur les régions citées est la polarisation. La polarisation d'une onde électromagnétique se modifie lors de la propagation par onde d'espace, en particulier par la rotation de Faraday, les phénomènes de réflexion dans l'ionosphère et les effets de trajets multiples. Il en résulte que la polarisation reçue ne correspond souvent plus à celle émise à l'origine."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH219",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans l'ionosphère, la polarisation tourne d'une façon imprévisible, et non d'un angle fixe de 90°."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "D : 50 à 90 km. E : 90 à 130 km. F1 : 130 à 200 km. F2 : 250 à 450 km."
+       }
+      ],
+      [
+       {
+        "t": "De nuit, 160 m, 80 m et 40 m. De jour, plutôt les bandes hautes."
+       }
+      ],
+      [
+       {
+        "t": "Un flux solaire au-dessus de 100 annonce de bonnes conditions sur les bandes hautes."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "bodenwelle",
+     "titre": "L'onde de sol",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir quand l'onde de sol porte loin."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Elle suit la courbure de la Terre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "On distingue trois façons d'aller de l'émetteur au récepteur :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "onde directe : propagation en ligne droite de l'émetteur au récepteur (par exemple en visibilité directe)"
+           }
+          ],
+          [
+           {
+            "t": "onde d'espace : propagation par réfraction sur des zones à électrons libres de l'ionosphère"
+           }
+          ],
+          [
+           {
+            "t": "onde de sol : propagation le long de la surface terrestre"
+           }
+          ]
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'onde de sol interagit avec le sol terrestre et est ainsi capable de cheminer parallèlement à la surface de la Terre, c'est-à-dire de suivre la courbure terrestre. Cela fonctionne d'autant mieux que la fréquence est basse et que le sol est conducteur ; l'onde doit en outre être polarisée verticalement. Autrement dit, l'onde de sol suit la courbure de la Terre et porte au-delà de l'horizon géographique. Elle est plus fortement atténuée dans les domaines de fréquences élevés que dans les domaines de fréquences basses."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux points à vérifier : elle porte au-delà de l'horizon, et les fréquences élevées sont plus affaiblies."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La portée selon la bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ce mode de propagation est donc surtout important en ondes longues et moyennes, où la portée de l'onde de sol atteint plusieurs centaines de kilomètres : chaque émetteur que l'on y entend de jour est reçu par l'onde de sol. Vers les fréquences plus élevées, elle porte certes toujours au-delà de l'horizon géographique, mais sa portée diminue rapidement, si bien qu'en ondes courtes elle ne conserve une certaine importance que sur les bandes basses, par exemple sur 160 m."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-866",
+         "legende": [
+          {
+           "t": "Portée de l'onde de sol selon la bande"
+          }
+         ],
+         "description": "Portée de l'onde de sol : ondes longues environ 1 000 km, ondes moyennes et 160 m environ 200 km, 80 m environ 100 km, 10 m environ 20 km."
+        },
+        {
+         "type": "question",
+         "id": "EH211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "De jour, la région D absorbe l'onde d'espace sur 160 m. Il ne reste que l'onde de sol."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-015"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "L'onde de sol suit la courbure de la Terre."
+       }
+      ],
+      [
+       {
+        "t": "Plus la fréquence est basse, plus elle porte loin."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sprungdistanz_1",
+     "titre": "Le saut",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Savoir de quoi dépend la longueur d'un saut."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un aller-retour vers l'ionosphère",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un "
+          },
+          {
+           "t": "saut",
+           "b": true
+          },
+          {
+           "t": ", ou "
+          },
+          {
+           "t": "bond",
+           "b": true
+          },
+          {
+           "t": " (en anglais « hop »), est le trajet de l'onde d'espace d'un signal radio depuis l'antenne d'émission jusqu'à son retour à la surface terrestre, une réfraction sur l'ionosphère ayant eu lieu entre les deux. La distance ainsi franchie se détermine de façon purement géométrique et dépend de l'altitude à laquelle se trouve la région réfractante et de l'angle (par rapport à la surface terrestre) sous lequel le signal est rayonné par l'antenne d'émission. Plus cet angle est rasant et plus la région réfractante est haute, plus la distance de saut est grande."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est de la géométrie : un angle rasant donne un long saut. La puissance et le gain n'y changent rien."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-012"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un saut va du sol à l'ionosphère et revient au sol."
+       }
+      ],
+      [
+       {
+        "t": "Angle rasant et région haute : saut long."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sprungdistanz_2",
+     "titre": "La longueur des sauts",
+     "niveau": "A",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Retenir les distances maximales et ce qui les fait varier."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "L'angle de rayonnement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La distance de saut dépend de l'angle de rayonnement. L'angle de rayonnement d'un dipôle dépend de sa hauteur au-dessus du sol. Plus il est monté haut, plus l'angle de rayonnement est rasant ; plus il est bas, plus l'angle est élevé. Avec la région E, on peut compter sur 2 000 km au plus, avec la région F2 sur jusqu'à 4 000 km. La figure ci-dessous montre la distance de saut par réfraction dans la région F2 en fonction de l'angle."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-872",
+         "legende": [
+          {
+           "t": "Distance de saut par réfraction sur la région F2 en fonction de l'angle"
+          }
+         ],
+         "description": "Distance de saut par la région F2 : 4 000 km pour un angle de 0°, 2 300 km environ à 10°, 1 000 km à 30°, zéro à 90°."
+        },
+        {
+         "type": "question",
+         "id": "AH213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La région F2 est la plus haute : 4 000 km. Pour la région E, c'est environ la moitié."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un exemple sur 40 m",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre un exemple concret avec une simulation de la distance de saut en fonction de l'angle de rayonnement dans la bande des 40 m en janvier 2025. La propagation est toutefois influencée par d'autres facteurs, comme l'altitude de la région ionisée, le nombre de taches solaires, la saison et l'heure de la journée, les différentes configurations des couches ainsi que la fréquence utilisée avec ses propriétés de réfraction. Important : la puissance rayonnée n'a là-dessus strictement aucune influence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH212",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Une puissance plus forte rend le signal plus fort, mais il suit le même chemin."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-994",
+         "legende": [
+          {
+           "t": "Simulation de la distance de saut en fonction de l'angle de rayonnement dans la bande des 40 m, en janvier 2025"
+          }
+         ],
+         "description": "Trajets sur 40 m pour des angles de 10° à 80°. Plus l'angle est petit, plus l'onde retombe loin, jusqu'à 1 000 km environ."
+        }
+       ]
+      },
+      {
+       "titre": "Le jour, la nuit, les saisons",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre la simulation de la distance de saut en fonction de la saison ainsi que du jour et de la nuit dans la bande des 80 m pour un angle de rayonnement de 45°. On reconnaît nettement que, dans la bande des 80 m, la propagation fonctionne nettement mieux de nuit que de jour, aussi bien en été qu'en hiver. La nuit, des distances de saut sensiblement plus grandes sont possibles via la région F2."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De jour, la région E influence plus fortement la propagation. En été, cet effet est plus prononcé, car l'ensoleillement plus intense produit une ionisation plus forte. En hiver, l'ionisation est moindre, ce qui rend de jour des portées tendanciellement plus grandes possibles. Dans les deux cas, la puissance du signal est cependant nettement atténuée de jour par la région D."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-996",
+         "legende": [
+          {
+           "t": "Simulation de la distance de saut en fonction de la saison ainsi que du jour et de la nuit dans la bande des 80 m pour un angle de rayonnement de 45° ; s'y ajoute l'atténuation de la couche D en journée"
+          }
+         ],
+         "description": "Trajets sur 80 m à 45°. De nuit, l'onde monte à près de 300 km et retombe à environ 600 km. De jour, elle est renvoyée vers 100 km et s'éteint."
+        }
+       ]
+      },
+      {
+       "titre": "La fréquence",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre une autre simulation de la distance de saut en fonction de la fréquence pour un angle de rayonnement de 45°, en hiver et de jour. Il en ressort clairement que des distances de saut plus grandes deviennent possibles à mesure que la fréquence augmente."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-995",
+         "legende": [
+          {
+           "t": "Simulation de la distance de saut en fonction de la fréquence pour un angle de rayonnement de 45°, en janvier 2025"
+          }
+         ],
+         "description": "Trajets à 45° en hiver, de jour. Sur 3,5 MHz, l'onde retombe à 300 km, sur 7 MHz à 400 km, sur 14 MHz à 600 km environ."
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un saut au plus : environ 4 000 km par la région F2, 2 000 km par la région E."
+       }
+      ],
+      [
+       {
+        "t": "Une antenne haute rayonne plus près de l'horizon."
+       }
+      ],
+      [
+       {
+        "t": "La puissance ne change pas la distance de saut."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "tote_zone_1",
+     "titre": "La zone de silence",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Comprendre pourquoi une station proche peut rester inaudible."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trop loin et trop près",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur les bandes d'ondes courtes, on n'entend souvent qu'une seule des deux stations d'une liaison. L'autre se trouve dans la "
+          },
+          {
+           "t": "zone de silence",
+           "b": true
+          },
+          {
+           "t": ". On peut alors croire, à tort, que la fréquence est libre."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-741",
+         "legende": [
+          {
+           "t": "La zone de silence, trop éloignée pour l'onde de sol et trop proche pour l'onde d'espace."
+          }
+         ],
+         "description": "L'onde de sol s'arrête près de l'émetteur. L'onde d'espace ne touche le sol que beaucoup plus loin. Entre les deux, la zone de silence."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Par zone de silence, on entend la zone qui n'est plus atteinte par l'onde de sol et qui n'est pas encore atteinte par l'onde d'espace (figure ci-dessus)."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un anneau autour de l'émetteur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus précisément, il se forme autour de l'émetteur une zone annulaire qui n'est plus atteinte par l'onde de sol et pas encore par l'onde d'espace de l'émetteur. La figure ci-dessous montre une simulation du rapport signal sur bruit (SNR). Pour comprendre la zone de silence, il suffit de se représenter qu'aucune transmission n'est possible dans la zone bleue et qu'il existe une forte probabilité d'être reçu dans la zone rouge."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-992",
+         "legende": [
+          {
+           "t": "Simulation d'un émetteur de 100 W sur la bande des 20 m, placé en Allemagne, en août 2025 à 7 h UTC. L'échelle donne le rapport signal sur bruit en décibels"
+          }
+         ],
+         "description": "Carte de l'Europe et de l'Atlantique. Un anneau rouge entoure l'émetteur. Au milieu de l'anneau, une zone bleue sans réception."
+        },
+        {
+         "type": "question",
+         "id": "EH201",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'onde de sol s'est déjà éteinte, et l'onde d'espace passe au-dessus."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-006"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La zone de silence est trop loin pour l'onde de sol et trop près pour l'onde d'espace."
+       }
+      ],
+      [
+       {
+        "t": "Une fréquence silencieuse n'est pas forcément libre : demandez avant d'émettre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "tote_zone_2",
+     "titre": "L'étendue de la zone de silence",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir quand la zone de silence s'agrandit."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La fréquence et l'angle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux règles sont à retenir :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "Plus la fréquence est élevée, plus le rayon de la zone de silence est grand (première figure) ;"
+           }
+          ],
+          [
+           {
+            "t": "Plus le rayonnement est rasant, plus le rayon de la zone de silence est grand (seconde figure)."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-995",
+         "legende": [
+          {
+           "t": "Simulation de l'étendue de la zone de silence pour un angle de rayonnement de 45° en fonction de la fréquence, en janvier 2025"
+          }
+         ],
+         "description": "Trajets à 45° en hiver, de jour. Sur 3,5 MHz, l'onde retombe à 300 km, sur 7 MHz à 400 km, sur 14 MHz à 600 km environ."
+        },
+        {
+         "type": "figure",
+         "id": "cours-994",
+         "legende": [
+          {
+           "t": "Simulation de l'étendue de la zone de silence en fonction de l'angle de rayonnement dans la bande des 40 m, en janvier 2025"
+          }
+         ],
+         "description": "Trajets sur 40 m pour des angles de 10° à 80°. Plus l'angle est petit, plus l'onde retombe loin."
+        }
+       ]
+      },
+      {
+       "titre": "Une fréquence faussement libre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Justement sur les bandes hautes, on croit vite à tort qu'une fréquence est inoccupée, parce que l'on ne reçoit qu'une seule des stations en liaison, ou aucune."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "60 km, c'est trop loin pour l'onde de sol sur 20 m, et trop près pour l'onde d'espace. La station A, à 1 500 km, reçoit l'onde d'espace."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Fréquence plus élevée : zone de silence plus grande."
+       }
+      ],
+      [
+       {
+        "t": "Rayonnement plus rasant : zone de silence plus grande."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "muf_luf_1",
+     "titre": "La MUF et la LUF",
+     "niveau": "E",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Savoir entre quelles limites choisir une fréquence."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La fréquence la plus élevée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour établir une liaison radio entre deux lieux par l'onde d'espace, il faut choisir une fréquence que l'ionosphère réfracte de manière fiable vers la Terre. En règle générale, cela ne concerne pas une seule fréquence, mais toute une plage de fréquences. On choisit alors souvent la bande radioamateur la plus haute à l'intérieur de cette plage."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cette plage de fréquences est limitée vers le haut par la "
+          },
+          {
+           "t": "MUF",
+           "b": true
+          },
+          {
+           "t": " (« maximum usable frequency »), c'est-à-dire la fréquence la plus élevée que l'ionosphère peut encore tout juste réfracter vers la Terre pour la distance entre l'émetteur et le récepteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "MUF : la fréquence maximale utilisable."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-001"
+        }
+       ]
+      },
+      {
+       "titre": "L'effet du Soleil",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La MUF dépend de la densité des électrons libres dans la région réfractante (ici : la région F2) ainsi que de l'angle d'incidence de l'onde radio dans l'ionosphère. La figure ci-dessous montre la prévision de la MUF pour une journée d'été de juillet 2025. On y voit clairement que la MUF dépend de l'heure de la journée : de jour, l'ionisation plus forte conduit à une MUF plus élevée ; la nuit, l'ionisation diminue et la MUF baisse en conséquence. La seconde figure montre un autre exemple. La MUF s'y situe à environ 7,5 MHz. Cela signifie que les fréquences 3,5 MHz et 7 MHz sont encore réfractées vers la Terre, tandis que les fréquences au-dessus de 7,5 MHz sont déviées vers l'espace. C'est aussi la raison pour laquelle nous communiquons avec la station spatiale ISS sur la bande des 2 m : avec 145,800 MHz, nous sommes nettement au-dessus d'une MUF typique."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-991",
+         "legende": [
+          {
+           "t": "Prévision de la MUF et de la LUF en juillet 2025"
+          }
+         ],
+         "description": "MUF en rouge et LUF en bleu sur 24 heures. La MUF monte jusqu'à 32 MHz environ vers 17 h. Entre 7 h et 11 h, la LUF est au-dessus de la MUF."
+        },
+        {
+         "type": "figure",
+         "id": "cours-997",
+         "legende": [
+          {
+           "t": "Simulation des distances de saut pour différentes fréquences et une MUF d'environ 7,5 MHz, une nuit d'août 2024, avec un angle de rayonnement de 45°"
+          }
+         ],
+         "description": "Trajets à 45°. Sur 3,5 MHz et 7 MHz, l'onde revient au sol. Sur 8 MHz, 10 MHz et 14 MHz, elle traverse l'ionosphère."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À retenir : plus l'ionisation de l'ionosphère est forte, plus la MUF est en règle générale élevée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus d'électrons libres : l'ionosphère renvoie des fréquences plus élevées."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Plus d'ionisation, MUF plus élevée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-011"
+        }
+       ]
+      },
+      {
+       "titre": "La fréquence la plus basse",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vers le bas, la limite est la "
+          },
+          {
+           "t": "LUF",
+           "b": true
+          },
+          {
+           "t": " (« lowest usable frequency »), la fréquence utilisable la plus basse. Au-dessous, l'atténuation est trop forte. La LUF est déterminée en premier lieu par l'ionisation de la "
+          },
+          {
+           "t": "région D",
+           "b": true
+          },
+          {
+           "t": ", mais dépend aussi de l'équipement (puissance d'émission, antennes, sensibilité du récepteur)."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "C'est l'absorption dans la région D qui fixe la limite basse."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Quand plus rien ne passe",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En particulier lors d'une activité solaire très faible ou pendant de fortes tempêtes magnétiques, un cas particulier peut se produire : pour un trajet de signal donné, la LUF se situe au-dessus de la MUF. Dans ce cas, aucun trafic radio par l'onde d'espace n'est possible entre les lieux concernés. Sur la figure de l'étape 2, c'est le cas le matin, entre 7 h et 11 h environ : la courbe bleue de la LUF passe alors au-dessus de la courbe rouge de la MUF."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "MUF : la fréquence la plus élevée encore renvoyée vers le correspondant."
+       }
+      ],
+      [
+       {
+        "t": "LUF : la plus basse encore utilisable, à cause de la région D."
+       }
+      ],
+      [
+       {
+        "t": "Plus d'ionisation dans la région F2 : MUF plus élevée."
+       }
+      ],
+      [
+       {
+        "t": "LUF au-dessus de la MUF : pas de liaison par l'onde d'espace."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "muf_luf_2",
+     "titre": "Calculer la MUF",
+     "niveau": "A",
+     "duree": 13,
+     "objectif": [
+      {
+       "t": "Passer de la fréquence critique à la MUF."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "MUF et angle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "MUF",
+           "b": true
+          },
+          {
+           "t": " est la fréquence la plus élevée que l'ionosphère renvoie encore vers le correspondant. Elle dépend de la densité des électrons libres, et aussi de l'angle de rayonnement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH206",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "MUF : la fréquence la plus élevée utilisable. La fréquence critique ne vaut que pour la verticale."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH207",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le M de MUF veut dire « maximum »."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus l'onde frappe l'ionosphère de manière rasante, plus la réfraction se produit facilement. Cette relation vaut aussi pour la MUF : la fréquence tout juste encore renvoyée, la "
+          },
+          {
+           "t": "MUF",
+           "b": true
+          },
+          {
+           "t": ", est d'autant plus élevée que notre signal pénètre dans l'ionosphère de manière rasante. La figure ci-dessous montre une simulation de la distance de saut pour un jour d'été de l'année 2024 pour un signal radioamateur autour de 7 MHz. À 45°, la MUF était ce jour-là de 7,5 MHz. Si l'on modifie l'angle de rayonnement, la MUF change elle aussi : si l'on rayonne plus haut (par exemple 60°), la MUF baisse et l'onde radio n'est plus réfractée. Si l'on rayonne au contraire plus bas (par exemple 30°), la MUF augmente."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-998",
+         "legende": [
+          {
+           "t": "Distance de saut à 7 MHz à l'été 2024"
+          }
+         ],
+         "description": "Trajets sur 7 MHz. À 30°, l'onde retombe vers 1 050 km. À 45°, vers 800 km. À 60°, elle traverse l'ionosphère."
+        }
+       ]
+      },
+      {
+       "titre": "La fréquence critique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les stations de mesure ionosphérique mesurent ce qu'on appelle la fréquence critique "
+          },
+          {
+           "m": "f_\\text{c}"
+          },
+          {
+           "t": " (ou souvent aussi "
+          },
+          {
+           "m": "f_\\text{k}"
+          },
+          {
+           "t": ", "
+          },
+          {
+           "m": "f_\\text{krit}"
+          },
+          {
+           "t": " ou "
+          },
+          {
+           "m": "f_\\text{oF2}"
+          },
+          {
+           "t": "). C'est la fréquence la plus élevée pour laquelle l'onde d'espace pénétrant verticalement dans l'ionosphère est tout juste encore réfléchie (cf. figure ci-dessous). Si nous rayonnons verticalement vers le haut, c'est-à-dire si notre signal pénètre dans l'ionosphère sous un angle de 90°, la MUF est à son minimum, car notre signal doit alors « faire complètement demi-tour » dans l'ionosphère, c'est-à-dire accomplir un virage à 180°. Cela signifie qu'à 90°, la MUF est égale à "
+          },
+          {
+           "m": "f_\\text{c}"
+          },
+          {
+           "t": "."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Comme symbole de grandeur, on utilise "
+            },
+            {
+             "m": "f_o"
+            },
+            {
+             "t": " (petite lettre « O » en indice pour "
+            },
+            {
+             "t": "ordinary wave",
+             "b": true
+            },
+            {
+             "t": ") suivie de la région ionosphérique à laquelle cette fréquence s'applique, par exemple "
+            },
+            {
+             "m": "f_\\text{oF2}"
+            },
+            {
+             "t": " pour la région F2. Cependant, "
+            },
+            {
+             "m": "f_\\text{c}"
+            },
+            {
+             "t": ", "
+            },
+            {
+             "m": "f_\\text{k}"
+            },
+            {
+             "t": " ou "
+            },
+            {
+             "m": "f_\\text{krit}"
+            },
+            {
+             "t": " sont aussi souvent utilisés comme symboles."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-870",
+         "legende": [
+          {
+           "t": "Les angles pour le calcul de la MUF"
+          }
+         ],
+         "description": "Une onde renvoyée par l'ionosphère, avec l'angle de rayonnement alpha au sol et l'angle phi dans la couche. Une onde plus verticale traverse. La fréquence critique fc est marquée à la verticale."
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La fréquence critique est donc la fréquence la plus élevée qui revient de l'ionosphère lorsqu'on rayonne verticalement vers le haut. Une règle empirique dit que la fréquence la plus élevée encore renvoyée pour une incidence "
+            },
+            {
+             "t": "rasante",
+             "b": true
+            },
+            {
+             "t": " vaut environ le triple de la fréquence critique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH204",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Critique : rayonnement vertical, fréquence la plus élevée encore renvoyée."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH205",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La fréquence critique vaut pour la verticale, soit 90°. À 45°, la limite serait plus élevée : environ 17 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-002"
+        }
+       ]
+      },
+      {
+       "titre": "De la fréquence critique à la MUF",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre l'évolution temporelle de la MUF et de "
+          },
+          {
+           "m": "f_\\text{c}"
+          },
+          {
+           "t": " le 8 septembre 2025, mesurée avec la station de Juliusruh, en Allemagne. « MUF 3 000 km » signifie dans ce cas que l'on rayonne de façon très rasante pour atteindre une distance de saut de 3 000 km."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-999",
+         "legende": [
+          {
+           "t": "MUF et fréquence critique le 8 septembre 2025"
+          }
+         ],
+         "description": "Sur 24 heures, la fréquence critique va de 3 à 8 MHz et la MUF pour 3 000 km de 8 à 27 MHz environ."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour d'autres angles de rayonnement, la MUF peut se déterminer approximativement à partir de la "
+          },
+          {
+           "m": "f_\\text{c}"
+          },
+          {
+           "t": " à l'aide de la formule suivante (valable pour "
+          },
+          {
+           "m": "\\alpha > \\mathrm{40°}"
+          },
+          {
+           "t": ") :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "\\textrm{MUF} \\approx \\frac{f_\\text{c}}{\\sin(\\alpha)}"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "où "
+          },
+          {
+           "m": "\\alpha"
+          },
+          {
+           "t": " désigne l'angle de rayonnement. En regardant la formule de plus près, on reconnaît que la MUF est toujours plus élevée que la fréquence critique, et ce d'autant plus que l'antenne d'émission rayonne bas, ou que l'antenne de réception capte bas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH208",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "On divise par un sinus, toujours inférieur à 1 : la MUF est plus élevée que la fréquence critique. Plus l'angle est bas, plus elle monte."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La fréquence optimale",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour la planification commerciale des fréquences, où il importe qu'une liaison radio réussisse avec une forte probabilité, il existe en outre la notion de "
+          },
+          {
+           "t": "FOT",
+           "b": true
+          },
+          {
+           "t": ", la fréquence optimale de transmission, aussi notée "
+          },
+          {
+           "m": "f_\\text{opt}"
+          },
+          {
+           "t": ". C'est la fréquence qui, sur un trajet de signal donné, permet statistiquement une liaison radio 90 % des jours ; elle se situe habituellement 15 % en dessous de la moyenne mensuelle de la MUF. La formule est :"
+          }
+         ]
+        },
+        {
+         "type": "formule",
+         "lignes": [
+          "f_\\textrm{opt} = \\textrm{MUF} \\cdot 0{,}85"
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Exemple : la fréquence critique est de 5 MHz et l'angle de 60°. Le sinus de 60° vaut environ 0,87. La MUF est de 5 / 0,87 ≈ 5,8 MHz et la fréquence optimale de 5,8 × 0,85 ≈ 4,9 MHz."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH209",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "sin 45° ≈ 0,71. MUF : 3 / 0,71 ≈ 4,2 MHz. Fréquence optimale : 4,2 × 0,85 ≈ 3,6 MHz."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Pour les liaisons DX en radioamateurisme, la "
+            },
+            {
+             "m": "f_\\text{opt}"
+            },
+            {
+             "t": " ne joue aucun rôle, car on y choisit en règle générale la bande de fréquences la plus haute permettant encore une liaison (donc au plus près de la MUF), puisque c'est là que le plancher de bruit le plus faible, et donc le meilleur signal, est à attendre (rapport signal/bruit SNR le plus élevé)."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "La LUF",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La LUF est déterminée par la région D. C'est la fréquence utilisable la plus basse : au-dessous, l'atténuation est trop forte. La région D "
+          },
+          {
+           "t": "atténue",
+           "b": true
+          },
+          {
+           "t": " en effet notre signal radio, et par saut, ce signal doit en plus traverser cette région D "
+          },
+          {
+           "t": "deux",
+           "b": true
+          },
+          {
+           "t": " fois. En même temps, cette atténuation est d'autant plus élevée que la fréquence est basse (la relation est quadratique : si l'on divise la fréquence par deux, l'atténuation est multipliée par quatre). C'est pourquoi, en diminuant continuellement la fréquence, on finira également par atteindre le point où le signal renvoyé n'est plus utilisable ; c'est la LUF."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH210",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le L de LUF veut dire « lowest » : la plus basse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH211",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Au-dessous de 6 MHz, l'atténuation est trop forte pour l'onde d'espace."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Fréquence critique : la plus élevée renvoyée à la verticale."
+       }
+      ],
+      [
+       {
+        "t": "MUF ≈ fréquence critique / sin α."
+       }
+      ],
+      [
+       {
+        "t": "Fréquence optimale = 0,85 × MUF."
+       }
+      ],
+      [
+       {
+        "t": "Fréquence deux fois plus basse : quatre fois plus d'atténuation dans la région D."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "moegel_dellinger_effekt",
+     "titre": "L'effet Mögel-Dellinger",
+     "niveau": "E",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Savoir ce qu'une éruption solaire fait aux ondes courtes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Trop de rayonnement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus le Soleil est actif, plus des "
+          },
+          {
+           "t": "flares",
+           "b": true
+          },
+          {
+           "t": " (de puissantes éruptions de rayonnement) se produisent fréquemment à sa surface. Ils émettent un rayonnement de courte longueur d'onde dans l'ultraviolet et dans le domaine des rayons X, ainsi que des protons, des électrons et des ions. En principe, c'est une bonne chose : ce sont précisément ces longueurs d'onde qui arrachent des électrons dans l'ionosphère terrestre. Il en résulte des ions chargés positivement et des électrons libres, sans lesquels les ondes courtes ne se propageraient pas aussi loin. Mais ici aussi, tout est question de dose, et dans ce cas elle est décidément trop élevée : c'est en premier lieu la région D qui est ainsi ionisée, et son effet atténuateur s'en trouve massivement accru."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De puissants flares font donc que la région D atténue l'onde d'espace beaucoup plus fortement et, contrairement à l'ordinaire, jusqu'à des fréquences nettement plus élevées. Le trafic radio en ondes courtes sur la face ensoleillée de la Terre en est fortement perturbé, voire totalement interrompu. Cet événement s'appelle l'"
+          },
+          {
+           "t": "effet Mögel-Dellinger",
+           "b": true
+          },
+          {
+           "t": ", d'après les physiciens Hans Mögel et John Dellinger, qui ont décrit pour la première fois de tels black-out radio dans les années 1930. Dans le monde anglophone, on parle le plus souvent de "
+          },
+          {
+           "t": "Shortwave Fade-Out",
+           "b": true
+          },
+          {
+           "t": " ou de "
+          },
+          {
+           "t": "Sudden Ionospheric Disturbance",
+           "b": true
+          },
+          {
+           "t": " ("
+          },
+          {
+           "t": "SID",
+           "b": true
+          },
+          {
+           "t": ")."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un silence soudain",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'effet survient brutalement, en quelques secondes, puis se résorbe lentement, en commençant par les fréquences élevées. Selon la puissance et la durée du flare déclencheur, il peut s'écouler de quelques minutes à bien plus d'une heure avant que les signaux des autres stations n'émergent à nouveau, tout doucement, du bruit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Éruption solaire, région D trop ionisée, silence sur les ondes courtes : c'est l'effet Mögel-Dellinger."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH215",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'onde d'espace est absorbée pendant quelques minutes à quelques heures."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "L'éruption du 3 octobre 2024",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le 3 octobre 2024, vers 12 h 19 UTC, s'est produite une éruption solaire exceptionnellement puissante, de classe X9.0. L'intense rayonnement libéré provoqua une forte ionisation de la couche D de l'ionosphère et déclencha l'effet Mögel-Dellinger. Il s'ensuivit, en particulier sur la face ensoleillée de la Terre, une absorption considérable des signaux radio en ondes courtes, les liaisons HF étant fortement atténuées ou complètement interrompues."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La figure ci-dessous montre où l'effet était le plus fort sur la Terre. La seconde figure ci-dessous représente l'atténuation des bandes radioamateur causée par l'effet Mögel-Dellinger ; on y voit clairement que les effets diminuent quand la fréquence augmente."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1011",
+         "legende": [
+          {
+           "t": "Fréquence la plus élevée absorbée d'au moins 1 dB, en MHz, le 3 octobre 2024 à 12 h 19 UTC. Source : NOAA"
+          }
+         ],
+         "description": "Carte du monde. Une grande tache rouge couvre l'Afrique et l'Atlantique, sur la face éclairée de la Terre. La face de nuit reste bleue."
+        },
+        {
+         "type": "figure",
+         "id": "cours-1010",
+         "legende": [
+          {
+           "t": "Atténuation au cours de la journée du 3 octobre 2024. Source : NOAA"
+          }
+         ],
+         "description": "Atténuation sur 24 heures. Un peu après 12 h, elle bondit à plus de 20 dB sur 3,6 MHz, à 8 dB environ sur 7,1 MHz et à moins de 3 dB sur 14,15 MHz."
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une forte éruption solaire ionise trop la région D."
+       }
+      ],
+      [
+       {
+        "t": "L'onde d'espace est absorbée sur la face éclairée de la Terre."
+       }
+      ],
+      [
+       {
+        "t": "L'effet arrive d'un coup et disparaît lentement."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "greyline",
+     "titre": "La greyline",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Savoir pourquoi le crépuscule est un bon moment."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La limite entre le jour et la nuit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La "
+          },
+          {
+           "t": "greyline",
+           "b": true
+          },
+          {
+           "t": " est la zone de la limite jour/nuit, c'est-à-dire l'ensemble des régions qui, à un instant donné, se trouvent peu avant ou peu après le lever ou le coucher du Soleil. Elle forme un anneau faisant le tour du globe terrestre, dans lequel règnent des conditions de propagation particulières pour les ondes courtes. En effet, l'effet atténuateur de la région D y est affaibli, pas encore présent (au lever du Soleil) ou déjà disparu (au coucher du Soleil), tandis que l'effet réfractant des régions E et F est encore ou déjà actif."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ainsi, particulièrement à la période des équinoxes, des liaisons DX sont possibles surtout sur les bandes basses des ondes courtes et sur la bande des 160 m, pouvant mener depuis l'Europe jusqu'en Australie, en Nouvelle-Zélande et dans le Pacifique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH213",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« Grey line » veut dire « ligne grise » : la zone du crépuscule."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Greyline : la zone du crépuscule, au lever et au coucher du Soleil."
+       }
+      ],
+      [
+       {
+        "t": "La région D y est faible et la région F encore active : les bandes basses portent très loin."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "fading",
+     "titre": "L'évanouissement (fading)",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Comprendre pourquoi un signal monte et descend."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux ondes qui se superposent",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque deux signaux (ou plus) de même fréquence se superposent, leurs amplitudes s'additionnent dans le récepteur. Selon la relation de phase, il en résulte un renforcement ou un affaiblissement du signal somme résultant. Si les amplitudes de deux signaux sont égales mais que leur phase est décalée de 180°, leur signal somme devient même nul : il disparaît."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le fading",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De telles superpositions sont appelées "
+          },
+          {
+           "t": "interférences",
+           "b": true
+          },
+          {
+           "t": ". Elles se produisent par exemple lorsqu'on reçoit d'un émetteur à la fois l'onde de sol et l'onde d'espace, ou lorsque l'onde d'espace parvient au récepteur par plusieurs chemins ("
+          },
+          {
+           "t": "propagation par trajets multiples",
+           "b": true
+          },
+          {
+           "t": "). Si, de plus, l'amplitude et/ou la phase de ces ondes radio varient, il en résulte dans le récepteur une intensité de champ du signal en fluctuation permanente. Le terme technique désignant ce phénomène est "
+          },
+          {
+           "t": "fading",
+           "b": true
+          },
+          {
+           "t": " ("
+          },
+          {
+           "t": "évanouissement",
+           "b": true
+          },
+          {
+           "t": "). Il existe même une abréviation pour cela : "
+          },
+          {
+           "t": "QSB",
+           "b": true
+          },
+          {
+           "t": ", ce qui permet de le signaler à son correspondant. La fluctuation d'amplitude et/ou de phase est causée, sur ondes courtes, par la réfraction sur l'ionosphère, et en VHF et au-dessus, souvent par la réflexion du signal sur des objets en mouvement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH203",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Fading veut dire évanouissement. Le backscatter est un retour en arrière de l'onde."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH202",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les deux ondes s'ajoutent ou se contrarient, et cela change sans cesse."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-007"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Deux ondes en phase se renforcent, deux ondes en opposition s'annulent."
+       }
+      ],
+      [
+       {
+        "t": "Le fading vient d'ondes arrivées par des chemins différents."
+       }
+      ],
+      [
+       {
+        "t": "QSB : « la force de vos signaux varie »."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mehrwegeausbreitung",
+     "titre": "Les trajets multiples",
+     "niveau": "A",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Savoir d'où viennent les interférences."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Plusieurs chemins",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsqu'un signal radio parvient de l'émetteur au récepteur par plus d'un chemin, on parle de "
+          },
+          {
+           "t": "propagation par trajets multiples",
+           "b": true
+          },
+          {
+           "t": ". Une cause importante est la réflexion du signal sur des surfaces (bâtiments, avions, relief), comme sur la figure ci-dessous. Sur les ondes courtes s'ajoute le fait que le signal est fréquemment réfracté à plusieurs endroits de l'ionosphère. Presque toute liaison radio est de ce fait concernée par la propagation par trajets multiples."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1064",
+         "legende": [
+          {
+           "t": "Propagation par trajets multiples due à la réflexion. Le déphasage lors de la réflexion, combiné à la différence de longueur des trajets, peut entraîner, lors de la superposition des signaux au récepteur, un renforcement ou un affaiblissement du signal reçu."
+          }
+         ],
+         "description": "L'onde atteint le récepteur par deux chemins : en ligne droite, et après une réflexion au sol qui tourne sa phase de 180°."
+        }
+       ]
+      },
+      {
+       "titre": "Les interférences",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le récepteur reçoit donc simultanément "
+          },
+          {
+           "t": "plusieurs",
+           "b": true
+          },
+          {
+           "t": " signaux qui, en raison de longueurs de trajet différentes, arrivent avec des temps de parcours divergents et donc des phases différentes. Ces signaux s'additionnent dans le récepteur. C'est ce qu'on appelle une "
+          },
+          {
+           "t": "interférence",
+           "b": true
+          },
+          {
+           "t": ". Selon la différence de phase, le signal somme résultant peut être soit renforcé, soit affaibli, dans le cas extrême jusqu'à l'extinction complète."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Interférence (du latin inter = « entre » et ferire, via l'ancien français s'entreferir = « se frapper mutuellement ») désigne de manière générale la modification de l'amplitude qui apparaît lors de la superposition, c'est-à-dire l'addition, de deux ondes ou plus."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH222",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Deux ondes de même fréquence qui se superposent : ce sont des interférences. La fréquence ne change pas."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque l'un des milieux impliqués se déplace (par exemple lors du trafic radio depuis une voiture en marche, un avion servant de réflecteur aux signaux radio ou, fondamentalement, les zones réfractantes de l'ionosphère, surtout pendant le crépuscule), le signal somme dans le récepteur change lui aussi continuellement. Cela conduit à un QSB permanent ainsi que, selon le mode de modulation, à des distorsions plus ou moins fortes et donc à une moins bonne intelligibilité."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une onde peut arriver par plusieurs chemins à la fois."
+       }
+      ],
+      [
+       {
+        "t": "Selon leur phase, les signaux se renforcent ou s'annulent."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "langer_kurzer_weg_1",
+     "titre": "Chemin court, chemin long",
+     "niveau": "E",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Savoir qu'on peut joindre une station par l'autre côté de la Terre."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Deux directions possibles",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les ondes radio se propagent en ligne droite. Pour relier deux lieux à la surface de la Terre, il existe donc toujours exactement deux chemins (sauf si les deux lieux se trouvent exactement aux antipodes l'un de l'autre). Il en découle la direction dans laquelle une antenne directive doit être orientée. Par le chemin long, l'antenne vise à l'opposé du chemin le plus court."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Le chemin long part à l'opposé du chemin le plus court."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Le court et le long",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'un des deux chemins est plus court que l'autre : c'est pourquoi nous parlons du chemin "
+          },
+          {
+           "t": "court",
+           "b": true
+          },
+          {
+           "t": " et du chemin "
+          },
+          {
+           "t": "long",
+           "b": true
+          },
+          {
+           "t": " (parfois aussi de « chemin direct » et « chemin indirect »). Normalement, la liaison s'établit par le chemin court, car plus de distance signifie toujours plus d'atténuation, et l'on peut donc compter sur une meilleure force de signal sur le chemin court. Selon les conditions de propagation, l'heure de la journée et la fréquence utilisée, il est toutefois possible d'atteindre la zone visée par le chemin long."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-873",
+         "legende": [
+          {
+           "t": "Chemin court et chemin long"
+          }
+         ],
+         "description": "La Terre entourée de l'ionosphère. Entre TX et RX, le trajet court compte trois sauts et le trajet long en compte beaucoup plus."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, « VK » est le préfixe des indicatifs australiens."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH217",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "VK, c'est l'Australie. Le chemin court passe par l'Asie, le chemin long par l'Amérique du Sud."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Deux chemins relient toujours deux stations : le court et le long."
+       }
+      ],
+      [
+       {
+        "t": "Le chemin long part dans la direction opposée."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "langer_kurzer_weg_2",
+     "titre": "Orienter une antenne directive",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Lire une carte centrée sur sa station."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le grand cercle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une liaison rectiligne entre deux lieux sur une sphère suit toujours le grand cercle. Les directions du chemin court et du chemin long vers l'autre lieu diffèrent donc exactement de 180°. La figure ci-dessous montre le grand cercle sur le globe terrestre : en bleu le chemin court et en rouge le chemin long, qui passe par l'autre côté du globe."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans la question suivante, « PY » est le préfixe des indicatifs brésiliens."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH216",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'antenne visait à 180° de la direction la plus courte vers le Brésil : c'est le chemin long."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-867",
+         "legende": [
+          {
+           "t": "Chemin long et chemin court sur une sphère"
+          }
+         ],
+         "description": "Un globe avec deux points. En bleu, le trajet court entre eux. En rouge, le trajet long, par l'autre côté du globe."
+        }
+       ]
+      },
+      {
+       "titre": "La carte des directions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour les antennes directives, il existe des cartes centrées sur la station, qui montrent la direction de chaque point du globe. Il s'agit d'une projection azimutale équidistante, c'est-à-dire une projection du globe sur un disque, dans laquelle tant la distance que la direction de chaque point vers le centre de la carte sont restituées exactement. Le radioamateur utilise cette représentation cartographique pour tourner son antenne directive dans la bonne direction. L'angle indiqué correspond à l'angle également affiché sur les commandes de rotor habituelles. La figure ci-dessous montre une telle carte, centrée sur Paris. Que la représentation dépende de l'emplacement de la station se voit sur la seconde carte, centrée sur Sydney, en Australie."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-1000",
+         "legende": [
+          {
+           "t": "Carte centrée sur Paris"
+          }
+         ],
+         "description": "Carte du monde ronde, centrée sur Paris et graduée de 0° à 360°. Une flèche verte va vers Sydney par l'est, une flèche orange part à l'opposé."
+        },
+        {
+         "type": "figure",
+         "id": "cours-1001",
+         "legende": [
+          {
+           "t": "Carte centrée sur Sydney"
+          }
+         ],
+         "description": "Carte du monde ronde, centrée sur Sydney. Paris y est vers 320°, près du bord."
+        }
+       ]
+      },
+      {
+       "titre": "Un exemple : l'Australie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "De Paris à Sydney, le chemin court passe par l'Asie. Il mesure environ 17 000 km, avec un azimut d'environ 69°. Par le chemin long, on ajoute 180° et l'on oriente l'antenne à 249°. Le signal parcourt alors environ 23 000 km, en passant par l'Amérique du Sud et le Pacifique Sud."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "tip",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Retenez les directions approximatives des continents. Depuis Paris : New York vers 290°, Tokyo vers 35°, Rio de Janeiro vers 220°."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le chemin le plus court sur une sphère suit un grand cercle."
+       }
+      ],
+      [
+       {
+        "t": "Azimut du chemin long = azimut du chemin court + 180°."
+       }
+      ],
+      [
+       {
+        "t": "Une carte des directions n'est juste que pour la station au centre."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "troposphaere",
+     "titre": "L'inversion de température",
+     "niveau": "N",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Savoir comment la météo allonge la portée en VHF."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La couche de la météo",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans le domaine VHF, un effet particulier conduit parfois à ce qu'on appelle des portées exceptionnelles. Des portées considérablement plus grandes peuvent alors être atteintes. La cause de ce phénomène se situe dans la troposphère. C'est la couche la plus basse de l'atmosphère terrestre. Elle s'étend jusqu'à une altitude de 10 km à 15 km environ et on l'appelle aussi la couche météorologique, car l'essentiel des phénomènes météo s'y déroule."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il arrive, en particulier au printemps et en automne, que des couches d'air chaud se superposent à des couches d'air froid. On parle alors d'une "
+          },
+          {
+           "t": "situation d'inversion",
+           "b": true
+          },
+          {
+           "t": ". À la transition entre les couches d'air de températures différentes, les ondes radio sont réfléchies vers la Terre (figure ci-dessous)."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-734",
+         "legende": [
+          {
+           "t": "Situation d'inversion : des couches de températures différentes se superposent ; à la frontière entre les couches, les ondes radio du domaine VHF sont réfléchies"
+          }
+         ],
+         "description": "Au-dessus d'une ville, une couche d'air froid, puis une couche d'air chaud, puis de l'air très froid."
+        }
+       ]
+      },
+      {
+       "titre": "Des liaisons de 1 000 km",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les portées exceptionnelles qui en résultent permettent des liaisons avec des stations distantes d'environ 800 à plus de 1 000 km. Dans le domaine VHF, c'est un chemin de propagation fréquent pour les liaisons à grande distance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NH304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La troposphère est la couche de la météo. Une inversion de température y renvoie les ondes VHF."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-009"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Troposphère : la couche la plus basse, celle de la météo."
+       }
+      ],
+      [
+       {
+        "t": "Inversion : de l'air chaud au-dessus de l'air froid."
+       }
+      ],
+      [
+       {
+        "t": "En VHF, elle permet des liaisons de 800 km à plus de 1 000 km."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "troposphaere_2",
+     "titre": "Au-delà de l'horizon par la troposphère",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Reconnaître la propagation troposphérique dans une question."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Diffraction, réflexion et diffusion",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Rappel : la troposphère est la couche météorologique de l'atmosphère dans laquelle, par diffraction, réflexion et diffusion sur des zones de température et de densité différentes, des liaisons trans-horizon de l'ordre de 800 à 1 000 km peuvent s'établir dans le domaine VHF/UHF."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« Tropo » n'a rien à voir avec les tropiques ici. La couche E sporadique et les aurores sont bien plus haut."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Dans la troposphère, ce sont les écarts de température et de densité qui comptent. La région D est bien plus haut."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En VHF, l'ionosphère renvoie rarement les ondes. La troposphère sert bien plus souvent."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Diffraction, réflexion et diffusion dans la troposphère portent la VHF au-delà de l'horizon."
+       }
+      ],
+      [
+       {
+        "t": "C'est le chemin le plus courant pour les grandes distances en VHF."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "troposphaere_3",
+     "titre": "Les conduits troposphériques",
+     "niveau": "A",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Comprendre le « duct », un guide d'ondes naturel."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Un guide d'ondes naturel",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En VHF, une inversion de température allonge la portée. Aux transitions entre couches d'air chaudes et froides, les ondes radio peuvent être réfléchies et ramenées vers la Terre sur de plus grandes distances."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il se forme parfois un véritable canal entre deux couches. On l'appelle "
+          },
+          {
+           "t": "conduit",
+           "b": true
+          },
+          {
+           "t": ", ou « duct » en anglais. Dans ce mode de propagation (cf. figure ci-dessous), les ondes radio se retrouvent entre des couches d'air de températures différentes et sont guidées dans ce canal formant un guide d'ondes naturel. De cette manière, des distances dépassant nettement 1 000 km peuvent même être franchies."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-987",
+         "legende": [
+          {
+           "t": "Propagation par ducting"
+          }
+         ],
+         "description": "L'onde monte de l'émetteur, rebondit plusieurs fois entre deux couches d'inversion, puis redescend vers le récepteur."
+        },
+        {
+         "type": "question",
+         "id": "AH309",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "« Duct » : l'onde est guidée entre deux couches d'inversion."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Entre deux couches d'air, l'onde peut être guidée comme dans un tube."
+       }
+      ],
+      [
+       {
+        "t": "Les distances dépassent alors nettement 1 000 km."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sporadic_e_1",
+     "titre": "La couche E sporadique",
+     "niveau": "N",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Connaître ce phénomène d'été en VHF."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des nuages très ionisés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Des portées encore plus grandes, de 1 000 à 2 000 km, sont rendues possibles durant les mois d'été par la "
+          },
+          {
+           "t": "couche E sporadique",
+           "b": true
+          },
+          {
+           "t": ", en anglais "
+          },
+          {
+           "t": "Sporadic-E",
+           "b": true
+          },
+          {
+           "t": ". Il apparaît alors, à une altitude d'environ 100 à 110 km, des zones le plus souvent nettement délimitées et de petite étendue (d'où le mot « sporadique »), mais extraordinairement fortement ionisées. Ces zones réfractent les ondes radio vers la Terre ("
+          },
+          {
+           "t": "réfraction",
+           "b": true
+          },
+          {
+           "t": ") (figure ci-dessous). Quand et où le Sporadic-E se produit exactement ne peut pas être prédit."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "cours-733",
+         "legende": [
+          {
+           "t": "Réfraction des ondes radio sur des zones fortement ionisées de la couche E"
+          }
+         ],
+         "description": "Un signal VHF est renvoyé vers le sol par une petite zone Sporadic-E de la région E. À côté de cette zone, les signaux traversent et partent dans l'espace."
+        },
+        {
+         "type": "question",
+         "id": "NH306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des zones très ionisées apparaissent en été vers 100 km d'altitude, dans la région E."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "NH305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Avec un saut par la région E, on atteint 1 000 km à 2 000 km."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-008"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Vers 100 km d'altitude, de petites zones très ionisées renvoient la VHF."
+       }
+      ],
+      [
+       {
+        "t": "C'est fréquent en été, mais imprévisible."
+       }
+      ],
+      [
+       {
+        "t": "Portée : 1 000 km à 2 000 km."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sporadic_e_2",
+     "titre": "Les sauts courts",
+     "niveau": "E",
+     "duree": 4,
+     "objectif": [
+      {
+       "t": "Savoir ce que veut dire « short skip »."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Une région plus basse, des sauts plus courts",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Comme la réfraction lors du Sporadic-E se produit dans la région E, située à plus basse altitude, la distance de saut maximale, d'au plus 2 200 km, est plus faible que lors d'une propagation par la région F. En revanche, la zone de silence est nettement plus petite, si bien que des liaisons radio réussissent sur des distances nettement plus courtes. On parle donc aussi, pour le Sporadic-E, de conditions de "
+          },
+          {
+           "t": "short skip",
+           "b": true
+          },
+          {
+           "t": ", « saut court » en anglais."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH218",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Des sauts très courts sur 10 m : c'est la couche E sporadique."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Trois points : zones limitées, forte ionisation, région E. Les traînées de météores sont un autre phénomène."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un saut par la région E fait au plus 2 200 km environ."
+       }
+      ],
+      [
+       {
+        "t": "La zone de silence est plus petite : des stations proches deviennent audibles sur 10 m."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "sporadic_e_3",
+     "titre": "Sporadic-E sur les bandes hautes",
+     "niveau": "A",
+     "duree": 5,
+     "objectif": [
+      {
+       "t": "Connaître l'effet de la couche E sporadique sur les ondes courtes."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Du haut des ondes courtes aux 2 m",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "cours-733",
+         "legende": [
+          {
+           "t": "Réfraction lors de Sporadic-E"
+          }
+         ],
+         "description": "Un signal VHF est renvoyé vers le sol par une petite zone Sporadic-E de la région E. À côté de cette zone, les signaux partent dans l'espace."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les liaisons radio par Sporadic E (zones particulièrement fortement ionisées de la région E) se pratiquent surtout du haut du spectre des ondes courtes jusqu'à la bande des 2 m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH301",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La couche E sporadique se compose de zones très ionisées. L'inversion est un phénomène de la troposphère."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un obstacle devant la région F",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Plus la fréquence est élevée, plus la propagation par Sporadic E est rare. En période d'activité solaire moyenne à élevée, c'est-à-dire lorsque la propagation via la région F est possible en particulier sur la bande des 10 m, le Sporadic E est plutôt un inconvénient sur les ondes courtes, car il empêche les ondes radio d'atteindre la région F : les distances de saut sont ainsi limitées à 2 200 km au plus et la zone de silence peut même disparaître."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH214",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Par la région E, un saut fait au plus 2 200 km environ. Par la région F2, 4 000 km."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH220",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'onde est renvoyée plus tôt, dès la région E : elle retombe plus près."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La couche E sporadique agit de la bande des 10 m à celle des 2 m."
+       }
+      ],
+      [
+       {
+        "t": "Elle peut empêcher l'onde d'atteindre la région F."
+       }
+      ],
+      [
+       {
+        "t": "La zone de silence se réduit ou disparaît."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "aurora_1",
+     "titre": "Les aurores polaires",
+     "niveau": "E",
+     "duree": 6,
+     "objectif": [
+      {
+       "t": "Reconnaître un signal renvoyé par une aurore."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Des particules venues du Soleil",
+       "blocs": [
+        {
+         "type": "figure",
+         "id": "photo-217",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Aurore polaire, photographiée en mai 2024"
+          }
+         ],
+         "description": "Lueur rouge dans un ciel étoilé, au-dessus d'une ligne d'arbres noirs."
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lorsque des particules chargées issues du vent solaire se couplent au champ magnétique terrestre, elles sont déviées vers les pôles. Elles y rencontrent une atmosphère de plus en plus dense et y ionisent surtout l'oxygène et l'azote de la haute atmosphère, jusqu'à une altitude d'environ 90 km, c'est-à-dire le domaine de la région E. Les atomes et molécules ainsi excités produisent d'une part les phénomènes lumineux des aurores polaires, et d'autre part réfractent les ondes radio. On exploite ce phénomène principalement dans le domaine VHF (bandes des 6 m et des 2 m) pour des liaisons DX."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Un signal rauque",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les zones réfractantes sont très dynamiques ; le trajet du signal radio change donc constamment et massivement. Il en résulte des fluctuations rapides du signal (fading) ainsi qu'un élargissement du signal en fréquence, appelé étalement Doppler ("
+          },
+          {
+           "t": "Doppler-Spread",
+           "b": true
+          },
+          {
+           "t": "). C'est pourquoi les liaisons en téléphonie sont difficiles, la parole devenant peu intelligible. Les signaux de télégraphie (CW) s'y prêtent mieux, mais leur tonalité est elle aussi très rauque, presque comme un souffle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-010"
+        }
+       ]
+      },
+      {
+       "titre": "Le report",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En télégraphie, le report habituel, le RST, note la lisibilité (R), la force du signal (S) et la tonalité (T). La tonalité d'un signal d'aurore est trop rauque pour être notée. On remplace donc le T par la lettre A, comme « Aurora »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "EH305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "R et S comme d'habitude, puis A à la place de T."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Des particules chargées du Soleil ionisent la région E près des pôles."
+       }
+      ],
+      [
+       {
+        "t": "Les liaisons se font surtout en VHF, sur 6 m et sur 2 m."
+       }
+      ],
+      [
+       {
+        "t": "La tonalité est rauque : la télégraphie passe mieux que la parole."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "aurora_2",
+     "titre": "Trafiquer par une aurore",
+     "niveau": "A",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Savoir où pointer l'antenne et quel mode choisir."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Ce qui se passe près des pôles",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Retenez les points suivants :"
+          }
+         ]
+        },
+        {
+         "type": "puces",
+         "elements": [
+          [
+           {
+            "t": "L'aurore se produit dans la région E (90 à 130 km) à proximité des pôles."
+           }
+          ],
+          [
+           {
+            "t": "Des particules chargées du Soleil pénètrent dans l'atmosphère."
+           }
+          ],
+          [
+           {
+            "t": "Pour nous en Europe, la région polaire est au nord."
+           }
+          ],
+          [
+           {
+            "t": "C'est la CW, la télégraphie, qui convient le mieux."
+           }
+          ],
+          [
+           {
+            "t": "Le signal est « flottant » et « rauque »."
+           }
+          ]
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH302",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les particules descendent près des pôles, jusque dans la région E."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH303",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Ce sont des particules chargées, éjectées par le Soleil. Les taches solaires n'en sont que le signe."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH304",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'aurore ionise fortement l'air, et c'est l'air ionisé qui renvoie les ondes."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH305",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les ondes ont été renvoyées par l'air ionisé d'une aurore boréale."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En pratique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En Europe, on pointe l'antenne vers le nord, et non vers la station à joindre. Les deux stations visent l'aurore. On choisit la télégraphie, qui reste lisible même avec une tonalité rauque."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH306",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Depuis l'Europe, les aurores sont au nord."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH307",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "En CW, il suffit d'entendre s'il y a un signal ou non."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH308",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les zones ionisées bougent vite : la tonalité devient rauque et flottante."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Depuis l'Europe, l'antenne vise le nord."
+       }
+      ],
+      [
+       {
+        "t": "Le meilleur mode est la CW."
+       }
+      ],
+      [
+       {
+        "t": "Le signal est flottant et rauque."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "scatter",
+     "titre": "Pluie, ionosphère et avions",
+     "niveau": "A",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Distinguer trois formes de « scatter »."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Sur la pluie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le terme "
+          },
+          {
+           "t": "scatter",
+           "b": true
+          },
+          {
+           "t": " est utilisé de manière englobante pour différentes formes particulières de réflexion et de diffusion d'un signal radio, grâce auxquelles de plus grandes distances peuvent être franchies."
+          }
+         ]
+        },
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "« Scatter » veut dire diffusion en anglais. Avec la "
+          },
+          {
+           "t": "diffusion par la pluie",
+           "b": true
+          },
+          {
+           "t": " (« rainscatter »), les ondes sont diffusées sur des gouttes de pluie (pour qui veut approfondir : c'est une diffusion de Rayleigh, car les gouttes sont petites devant la longueur d'onde). Elle augmente très vite avec la fréquence. On obtient les meilleurs résultats dans les bandes des 6 cm et des 3 cm (à 5,7 GHz et 10 GHz). La diffusion se fait dans toutes les directions, c'est-à-dire qu'on oriente habituellement l'antenne vers le nuage de pluie et non vers l'emplacement de la station correspondante. Les signaux CW et SSB ont alors souvent un son rugueux, semblable à la propagation par aurore."
+          }
+         ]
+        },
+        {
+         "type": "figure",
+         "id": "photo-331",
+         "photo": true,
+         "legende": [
+          {
+           "t": "Diffusion par la pluie sur 10 GHz, en juin 2025"
+          }
+         ],
+         "description": "Une parabole et un émetteur-récepteur au bord d'un champ. L'antenne vise des nuages sombres à l'horizon."
+        },
+        {
+         "type": "question",
+         "id": "AH311",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "La pluie agit surtout sur les ondes de quelques centimètres : bandes de 6 cm et de 3 cm."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "En retour, par l'ionosphère",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur les ondes courtes, la zone de l'ionosphère qui réfracte l'onde d'espace vers la Terre peut être très dynamique, surtout pendant le crépuscule. Des parties du signal peuvent ainsi être diffusées aussi sur le côté et même en retour vers l'émetteur. C'est ce qu'on appelle le "
+          },
+          {
+           "t": "backscatter",
+           "b": true
+          },
+          {
+           "t": ". De tels signaux ont typiquement une puissance de signal fluctuant très fortement et rapidement ("
+          },
+          {
+           "t": "évanouissement papillotant",
+           "b": true
+          },
+          {
+           "t": ")."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH223",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Les zones de l'ionosphère bougent : le signal varie vite et sans régularité."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "titre": "Sur les avions",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Enfin, sur VHF, UHF et SHF, on peut encore se faire aider d'un tout autre côté pour émettre au-delà de l'horizon, à savoir par "
+          },
+          {
+           "t": "aircraft-scatter",
+           "b": true
+          },
+          {
+           "t": " : ici, des avions servent de réflecteurs momentanés lorsqu'ils se trouvent sur la ligne reliant l'émetteur au récepteur ou à proximité de celle-ci. En raison du déplacement rapide de l'avion, de telles opportunités de liaison sont assez brèves, si bien qu'un déroulement rapide du QSO est de mise."
+          }
+         ]
+        },
+        {
+         "type": "encart",
+         "genre": "indepth",
+         "blocs": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "Subtilité : bien que l'"
+            },
+            {
+             "t": "aircraft-scatter",
+             "b": true
+            },
+            {
+             "t": " soit désigné comme « scatter », il ne s'agit d'ailleurs physiquement pas d'une diffusion, mais d'une réflexion."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "AH310",
+         "corrige": [
+          {
+           "type": "texte",
+           "contenu": [
+            {
+             "t": "L'avion sert de réflecteur, par hasard, entre deux stations."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Rainscatter : diffusion par la pluie, surtout sur 6 cm et 3 cm."
+       }
+      ],
+      [
+       {
+        "t": "Backscatter : retour vers l'émetteur, avec un signal qui varie très vite."
+       }
+      ],
+      [
+       {
+        "t": "Aircraft-scatter : réflexion sur un avion, pour une liaison brève."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
