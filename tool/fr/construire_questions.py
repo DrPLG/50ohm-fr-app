@@ -146,9 +146,7 @@ shutil.rmtree(QD); os.makedirs(QD); shutil.rmtree(SVG); os.makedirs(SVG)
 ecrire('Questions.json',{**meta,'sections':[{'title':EPR['R'],'sections':R},{'title':EPR['T'],'sections':Te}]})
 ecrire('R.json',{'title':EPR['R'],'sections':R}); ecrire('T.json',{'title':EPR['T'],'sections':Te})
 ecrire('RT.json',{'title':'Examen complet','sections':R+Te})
-retenues={q['number'] for _,q in DE}
-sol=json.load(open(ORIG+'/assets/questions/solutions.json'))
-ecrire('solutions.json',{'question_ids':[i for i in sol['question_ids'] if i in retenues]})
+# corriges.json est écrit ensuite par construire_corriges.py.
 
 # --- figures
 for n,s in figs.items(): open(SVG+n+'.svg','w').write(s)

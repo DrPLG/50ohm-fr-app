@@ -81,14 +81,16 @@ void main() {
     expect(errors, isEmpty, reason: errors.join('\n'));
   });
 
-  test('chaque question a une explication ou un lien', () async {
+  test('chaque question française a une explication, chaque corrigé une question', () async {
     await SolutionIndex.load();
     for (final q in catalog) {
       if (q.isTranslated) continue;
       expect(q.data['explanation'], isNotEmpty, reason: q.id);
       expect(q.data['source'], isNotEmpty, reason: q.id);
     }
-    expect(SolutionIndex.hasSolution('AB101'), isTrue);
-    expect(SolutionIndex.urlFor('AB101'), 'https://50ohm.de/AB101.html');
+    final ids = {for (final q in catalog) q.id};
+    expect(SolutionIndex.questionIds, hasLength(270));
+    expect(ids.containsAll(SolutionIndex.questionIds), isTrue);
+    expect(SolutionIndex.blocksFor('AB101'), isNotEmpty);
   });
 }

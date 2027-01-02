@@ -356,8 +356,13 @@ class _Questionstate extends State<Question> with TickerProviderStateMixin {
             if (SolutionIndex.hasSolution(_questionId))
               IconButton(
                 icon: Icon(Icons.lightbulb, color: Colors.amber),
-                tooltip: "Explication sur 50ohm.de (en allemand)",
-                onPressed: () => launchURL(_getSolutionUrl()),
+                tooltip: 'Voir le corrigé',
+                onPressed: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => SolutionPage(questionId: _questionId),
+                  ),
+                ),
               ),
             QuestionActionsMenu(
               onSelected: _selectMenuAction,
@@ -455,10 +460,6 @@ class _Questionstate extends State<Question> with TickerProviderStateMixin {
             ],
           ),
         ));
-  }
-
-  String _getSolutionUrl() {
-    return SolutionIndex.urlFor(_questionId);
   }
 
   Widget questionImage(BuildContext context, String url,

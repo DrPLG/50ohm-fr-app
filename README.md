@@ -53,6 +53,20 @@ python3 construire_questions.py banque_app.json <50ohm-fr> <50ohm-pocket d'origi
 l'écarte ; `figures.py` traduit les légendes des schémas. Ces scripts recréent
 `assets/questions` et `assets/svgs`.
 
+## Mettre à jour les corrigés
+
+À lancer après `construire_questions.py`, qui vide `assets/questions` :
+
+```bash
+python3 tool/fr/construire_corriges.py <50ohm-fr> <50ohm-contents-dl>
+```
+
+Les corrigés traduits sont dans 50ohm-fr (`traductions/<classe>/corriges/`), qui
+sert aussi aux manuels : corriger une traduction là-bas, jamais dans
+`assets/questions/corriges.json`. Le script ne garde que les corrigés des
+questions présentes dans l'application et contient les adaptations propres à
+l'examen français.
+
 ## Mettre à jour le cours
 
 ```bash

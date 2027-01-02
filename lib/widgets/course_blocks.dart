@@ -103,6 +103,14 @@ class CourseBlocks extends StatelessWidget {
   Widget _block(BuildContext context, Map<String, dynamic> block) =>
       switch (block['type']) {
         'texte' => CourseText(block['contenu'] as List),
+        'titre' => Semantics(
+            header: true,
+            child: CourseText(block['contenu'] as List,
+                style: Theme.of(context)
+                    .textTheme
+                    .titleMedium!
+                    .copyWith(fontWeight: FontWeight.w700)),
+          ),
         'formule' => CourseFormula((block['lignes'] as List).cast<String>()),
         'puces' || 'numeros' => _list(context, block),
         'tableau' => _table(context, block),
@@ -126,7 +134,9 @@ class CourseBlocks extends StatelessWidget {
                 ConstrainedBox(
                   constraints: const BoxConstraints(minWidth: 24),
                   child: Text(
-                    block['type'] == 'numeros' ? '${index + 1}.' : '•',
+                    block['type'] == 'numeros'
+                        ? '${index + (block['debut'] as int? ?? 1)}.'
+                        : '•',
                     style: style.copyWith(
                         color: primary, fontWeight: FontWeight.w800),
                   ),

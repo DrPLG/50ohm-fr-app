@@ -7,8 +7,6 @@ import 'package:share_plus/share_plus.dart';
 
 import 'package:fuenfzigohm/constants.dart';
 import 'package:fuenfzigohm/custom_libs/database.dart';
-import 'package:fuenfzigohm/custom_libs/solution_index.dart';
-import 'package:fuenfzigohm/custom_libs/url_launcher.dart';
 import 'package:fuenfzigohm/exam/exam_simulation.dart';
 import 'package:fuenfzigohm/screens/question.dart';
 import 'package:fuenfzigohm/style/style.dart';
@@ -852,16 +850,6 @@ class ExamReviewPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(result.question.id),
-        actions: [
-          if (SolutionIndex.hasSolution(result.question.id))
-            IconButton(
-              icon: const Icon(Icons.lightbulb, color: Colors.amber),
-              tooltip: 'Explication sur 50ohm.de (en allemand)',
-              onPressed: () => launchURL(
-                SolutionIndex.urlFor(result.question.id),
-              ),
-            ),
-        ],
       ),
       body: SafeArea(
         child: ExamQuestionCard(

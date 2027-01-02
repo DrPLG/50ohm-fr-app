@@ -234,10 +234,10 @@ void main() {
 
 
 
-  testWidgets('exam review uses training feedback and shows solution hint',
+  testWidgets('exam review uses training feedback and shows the solution',
       (tester) async {
     await SolutionIndex.load(
-      loadAsset: (_) async => '{"question_ids":["AB101"]}',
+      loadAsset: (_) async => '{"AB101":[{"type":"texte","contenu":[{"t":"Loi d’Ohm"}]}]}',
     );
     final result = ExamQuestionResult(
       question: const ExamCatalogQuestion(
@@ -262,8 +262,8 @@ void main() {
       MaterialApp(home: ExamReviewPage(result: result)),
     );
 
-    expect(find.byTooltip('Explication sur 50ohm.de (en allemand)'), findsOneWidget);
-    expect(find.text('Explication'), findsOneWidget);
+    expect(find.text('Corrigé'), findsOneWidget);
+    expect(find.text('Loi d’Ohm', findRichText: true), findsOneWidget);
     expect(find.text('AB101'), findsOneWidget);
     expect(find.text('Frage AB101'), findsNothing);
     expect(

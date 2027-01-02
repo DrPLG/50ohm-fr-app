@@ -23,6 +23,15 @@ Modifications : traduction, choix des questions conformes au programme
 français, remplacement de quelques mentions propres à l'Allemagne, traduction
 des légendes des figures, corrections mineures.
 
+## Corrigés des questions traduites
+
+50ohm.de (équipe d'auteurs 50ohm.de, DARC e. V.),
+https://github.com/DARC-e-V/50ohm-contents-dl, CC BY 4.0. Traduction
+française : 50ohm-fr, F4JWI (https://github.com/DrPLG/50ohm-fr), CC BY 4.0.
+
+Modifications : traduction, notations françaises, mentions de l'examen allemand
+remplacées, corrections. Le détail est dans `tool/fr/construire_corriges.py`.
+
 ## Cours
 
 Texte, figures et photos : 50ohm.de (équipe d'auteurs 50ohm.de, DARC e. V.),
