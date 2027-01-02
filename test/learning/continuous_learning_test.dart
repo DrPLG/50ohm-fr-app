@@ -404,7 +404,7 @@ void main() {
     expect(find.text('Continuer'), findsOneWidget);
     await tester.tap(find.text('Continuer'));
     await tester.pumpAndSettle();
-    expect(find.text('50ohm traduit : bases'), findsOneWidget);
+    expect(find.text('Questions pièges'), findsOneWidget);
     expect(find.textContaining('Leçon 2 sur '), findsOneWidget);
   });
 

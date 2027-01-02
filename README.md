@@ -12,21 +12,23 @@ Application non officielle : elle n'est éditée ni par l'ANFR ni par le DARC.
 
 ## Ce qui change par rapport à 50ohm-pocket
 
-- 1 884 questions : 600 écrites pour l'examen français et 1 284 questions
-  allemandes traduites (50ohm-fr), choisies selon le programme français.
+- 2 156 questions : 872 écrites pour l'examen français, dont 272 questions
+  pièges, et 1 284 questions allemandes traduites (50ohm-fr), choisies selon
+  le programme français.
 - Rangement par épreuve (réglementation, technique) et par famille (20).
 - Examen blanc au format ANFR : 20 questions par épreuve, 2 par famille,
   15 et 30 minutes, 10/20 à chaque épreuve.
 - Explication et source après chaque réponse, recherche dans le texte.
 - Cours intégré, à lire étape par étape, avec les questions dans le texte (trois
-  cent quarante leçons : électricité de base, groupements de résistances,
+  cent soixante leçons : électricité de base, groupements de résistances,
   courant alternatif et ondes, condensateurs, bobines et transformateurs,
   diodes et transistors, alimentations, filtres et circuits oscillants,
   oscillateurs, décibels et amplificateurs, modulations,
   récepteurs, émetteurs, antennes, rayonnement et puissance,
   lignes et ROS, propagation,
   perturbations, sécurité, mesures, numérique,
-  réglementation, indicatifs, bandes et puissances, trafic).
+  réglementation, indicatifs, bandes et puissances, trafic,
+  pièges de l'examen famille par famille).
 - Écrans en français. Vidéos, aides PDF et liens d'adhésion allemands retirés.
 
 ## Signaler une erreur

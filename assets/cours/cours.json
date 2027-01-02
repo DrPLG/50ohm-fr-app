@@ -87704,6 +87704,3218 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Les pièges de l'examen",
+   "icone": "flag",
+   "lecons": [
+    {
+     "id": "pieges_r1",
+     "titre": "R1 · Code Q",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Question ou affirmation ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le point d'interrogation change tout. QRO ? demande « dois-je augmenter ma puissance ? ». QRO sans point d'interrogation donne l'ordre « augmentez votre puissance »."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-031"
+        },
+        {
+         "type": "question",
+         "id": "R1-032"
+        },
+        {
+         "type": "question",
+         "id": "R1-033"
+        },
+        {
+         "type": "question",
+         "id": "R1-034"
+        },
+        {
+         "type": "question",
+         "id": "R1-035"
+        }
+       ]
+      },
+      {
+       "titre": "Les codes qui se ressemblent",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Retenez-les par paires. QRM : brouillage par une station, QRN : parasites naturels. QRO : plus de puissance, QRP : moins. QRK : clarté, QSA : force. QSB : évanouissement."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-036"
+        },
+        {
+         "type": "question",
+         "id": "R1-037"
+        },
+        {
+         "type": "question",
+         "id": "R1-038"
+        },
+        {
+         "type": "question",
+         "id": "R1-039"
+        }
+       ]
+      },
+      {
+       "titre": "Les échelles de 1 à 5",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour QSA et QRK, 5 est la meilleure note. Pour QRM et QRN, 5 est la pire : le brouillage est le plus fort."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R1-040"
+        },
+        {
+         "type": "question",
+         "id": "R1-041"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le point d'interrogation change tout. QRO ? demande « dois-je augmenter ma puissance ? ». QRO sans point d'interrogation donne l'ordre « augmentez votre puissance »."
+       }
+      ],
+      [
+       {
+        "t": "Retenez-les par paires. QRM : brouillage par une station, QRN : parasites naturels. QRO : plus de puissance, QRP : moins. QRK : clarté, QSA : force. QSB : évanouissement."
+       }
+      ],
+      [
+       {
+        "t": "Pour QSA et QRK, 5 est la meilleure note. Pour QRM et QRN, 5 est la pire : le brouillage est le plus fort."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r2",
+     "titre": "R2 · Adaptation, ROS, affaiblissement",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "ROS et TOS n'ont pas la même échelle",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le ROS parfait vaut 1, et le TOS parfait vaut 0 %. Un ROS est toujours supérieur ou égal à 1 : si vous trouvez 0,5, inversez la division."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-031"
+        },
+        {
+         "type": "question",
+         "id": "R2-032"
+        },
+        {
+         "type": "question",
+         "id": "R2-033"
+        }
+       ]
+      },
+      {
+       "titre": "Tension ou puissance réfléchie ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le TOS est un rapport de tensions. Pour passer aux puissances, il faut l'élever au carré. 50 % de TOS, c'est 25 % de puissance réfléchie."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-034"
+        },
+        {
+         "type": "question",
+         "id": "R2-035"
+        }
+       ]
+      },
+      {
+       "titre": "Ce qui ne change pas avec la longueur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'impédance caractéristique d'un câble ne dépend pas de sa longueur. Un ohmmètre ne la mesure pas. Seules les pertes augmentent avec la longueur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-036"
+        },
+        {
+         "type": "question",
+         "id": "R2-037"
+        },
+        {
+         "type": "question",
+         "id": "R2-038"
+        }
+       ]
+      },
+      {
+       "titre": "Les pertes en décibels",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Calculez d'abord la perte totale, puis le rapport. 3 dB : moitié. 6 dB : quart. 10 dB : dixième. Entre deux tensions, un rapport 2 vaut 6 dB."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R2-039"
+        },
+        {
+         "type": "question",
+         "id": "R2-040"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Le ROS parfait vaut 1, et le TOS parfait vaut 0 %. Un ROS est toujours supérieur ou égal à 1 : si vous trouvez 0,5, inversez la division."
+       }
+      ],
+      [
+       {
+        "t": "Le TOS est un rapport de tensions. Pour passer aux puissances, il faut l'élever au carré. 50 % de TOS, c'est 25 % de puissance réfléchie."
+       }
+      ],
+      [
+       {
+        "t": "L'impédance caractéristique d'un câble ne dépend pas de sa longueur. Un ohmmètre ne la mesure pas. Seules les pertes augmentent avec la longueur."
+       }
+      ],
+      [
+       {
+        "t": "Calculez d'abord la perte totale, puis le rapport. 3 dB : moitié. 6 dB : quart. 10 dB : dixième. Entre deux tensions, un rapport 2 vaut 6 dB."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r3",
+     "titre": "R3 · Antennes, longueur d'onde et fréquence",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Entier, demi ou quart ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "λ = 300 / f. Un doublet mesure λ / 2, et chacun de ses brins λ / 4. Lisez si l'on demande la longueur totale ou celle d'un brin."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-031"
+        },
+        {
+         "type": "question",
+         "id": "R3-032"
+        },
+        {
+         "type": "question",
+         "id": "R3-033"
+        },
+        {
+         "type": "question",
+         "id": "R3-034"
+        }
+       ]
+      },
+      {
+       "titre": "dBi et dBd, PIRE et PAR",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le doublet gagne 2,15 dB sur l'antenne isotrope. La PIRE va avec les dBi et la PAR avec les dBd. PIRE = 1,64 × PAR."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-035"
+        },
+        {
+         "type": "question",
+         "id": "R3-036"
+        },
+        {
+         "type": "question",
+         "id": "R3-037"
+        },
+        {
+         "type": "question",
+         "id": "R3-038"
+        }
+       ]
+      },
+      {
+       "titre": "Les éléments d'une Yagi",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le réflecteur est le plus long et se trouve derrière. Les directeurs sont plus courts et devant. Seul l'élément alimenté est relié au câble."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-039"
+        },
+        {
+         "type": "question",
+         "id": "R3-040"
+        }
+       ]
+      },
+      {
+       "titre": "Directif, omnidirectionnel, fictif",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un doublet horizontal rayonne en huit. Une verticale rayonne autant dans toutes les directions de l'horizon. L'antenne isotrope n'existe pas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R3-041"
+        },
+        {
+         "type": "question",
+         "id": "R3-042"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "λ = 300 / f. Un doublet mesure λ / 2, et chacun de ses brins λ / 4. Lisez si l'on demande la longueur totale ou celle d'un brin."
+       }
+      ],
+      [
+       {
+        "t": "Le doublet gagne 2,15 dB sur l'antenne isotrope. La PIRE va avec les dBi et la PAR avec les dBd. PIRE = 1,64 × PAR."
+       }
+      ],
+      [
+       {
+        "t": "Le réflecteur est le plus long et se trouve derrière. Les directeurs sont plus courts et devant. Seul l'élément alimenté est relié au câble."
+       }
+      ],
+      [
+       {
+        "t": "Un doublet horizontal rayonne en huit. Une verticale rayonne autant dans toutes les directions de l'horizon. L'antenne isotrope n'existe pas."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r4",
+     "titre": "R4 · Classes d'émission",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La même lettre, deux places, deux sens",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La première lettre donne la modulation, la dernière l'information. F veut dire modulation de fréquence au début et télévision à la fin. A veut dire modulation d'amplitude au début et Morse à l'oreille à la fin."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-031"
+        },
+        {
+         "type": "question",
+         "id": "R4-032"
+        },
+        {
+         "type": "question",
+         "id": "R4-033"
+        },
+        {
+         "type": "question",
+         "id": "R4-034"
+        },
+        {
+         "type": "question",
+         "id": "R4-035"
+        }
+       ]
+      },
+      {
+       "titre": "Quatre lettres pour la bande latérale unique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "J : porteuse supprimée. R : porteuse réduite. H : porteuse complète. B : bandes latérales indépendantes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-036"
+        },
+        {
+         "type": "question",
+         "id": "R4-037"
+        }
+       ]
+      },
+      {
+       "titre": "Ce qu'on demande vraiment",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La question porte-t-elle sur la modulation, sur le signal ou sur l'information ? A1B et A1A ont la même modulation, mais pas la même information."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-038"
+        },
+        {
+         "type": "question",
+         "id": "R4-039"
+        },
+        {
+         "type": "question",
+         "id": "R4-040"
+        }
+       ]
+      },
+      {
+       "titre": "La classe qui n'existe pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Vérifiez que les trois caractères vont ensemble. La télégraphie ne va pas avec le chiffre 3, réservé aux signaux analogiques comme la voix ou l'image."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R4-041"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La première lettre donne la modulation, la dernière l'information. F veut dire modulation de fréquence au début et télévision à la fin. A veut dire modulation d'amplitude au début et Morse à l'oreille à la fin."
+       }
+      ],
+      [
+       {
+        "t": "J : porteuse supprimée. R : porteuse réduite. H : porteuse complète. B : bandes latérales indépendantes."
+       }
+      ],
+      [
+       {
+        "t": "La question porte-t-elle sur la modulation, sur le signal ou sur l'information ? A1B et A1A ont la même modulation, mais pas la même information."
+       }
+      ],
+      [
+       {
+        "t": "Vérifiez que les trois caractères vont ensemble. La télégraphie ne va pas avec le chiffre 3, réservé aux signaux analogiques comme la voix ou l'image."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r5",
+     "titre": "R5 · Gammes d'onde, décibels, CEM, protection",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les noms des gammes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Chaque nom français suit la longueur d'onde. Décamétriques : 10 à 100 m, HF. Décimétriques : 10 cm à 1 m, UHF. Un « a » et un « i » séparent les deux."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-031"
+        },
+        {
+         "type": "question",
+         "id": "R5-032"
+        },
+        {
+         "type": "question",
+         "id": "R5-033"
+        }
+       ]
+      },
+      {
+       "titre": "Les décibels ne s'additionnent pas comme des watts",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les décibels s'ajoutent, les rapports se multiplient. 20 dB = × 100, et non × 20. 13 dB = 10 + 3, donc × 10 × 2."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-034"
+        },
+        {
+         "type": "question",
+         "id": "R5-035"
+        },
+        {
+         "type": "question",
+         "id": "R5-036"
+        },
+        {
+         "type": "question",
+         "id": "R5-037"
+        },
+        {
+         "type": "question",
+         "id": "R5-038"
+        }
+       ]
+      },
+      {
+       "titre": "Filtre, boîte d'accord, saturation",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Passe-bas à l'émetteur contre les harmoniques. Passe-haut sur le téléviseur contre un signal HF trop fort. Une boîte d'accord adapte l'impédance, ce n'est pas un remède aux brouillages."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-039"
+        },
+        {
+         "type": "question",
+         "id": "R5-040"
+        },
+        {
+         "type": "question",
+         "id": "R5-041"
+        }
+       ]
+      },
+      {
+       "titre": "La sécurité : les couleurs et les seuils",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Bleu : neutre. Vert et jaune : terre, et rien d'autre. Un fusible protège l'installation, un différentiel de 30 mA protège les personnes."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R5-042"
+        },
+        {
+         "type": "question",
+         "id": "R5-043"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Chaque nom français suit la longueur d'onde. Décamétriques : 10 à 100 m, HF. Décimétriques : 10 cm à 1 m, UHF. Un « a » et un « i » séparent les deux."
+       }
+      ],
+      [
+       {
+        "t": "Les décibels s'ajoutent, les rapports se multiplient. 20 dB = × 100, et non × 20. 13 dB = 10 + 3, donc × 10 × 2."
+       }
+      ],
+      [
+       {
+        "t": "Passe-bas à l'émetteur contre les harmoniques. Passe-haut sur le téléviseur contre un signal HF trop fort. Une boîte d'accord adapte l'impédance, ce n'est pas un remède aux brouillages."
+       }
+      ],
+      [
+       {
+        "t": "Bleu : neutre. Vert et jaune : terre, et rien d'autre. Un fusible protège l'installation, un différentiel de 30 mA protège les personnes."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r6",
+     "titre": "R6 · Indicatifs et préfixes",
+     "niveau": "N",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le préfixe trompeur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "FG n'est pas la Guyane, FK n'est pas la Corse, FR n'est pas la France entière. Apprenez la liste, ne devinez pas."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-031"
+        },
+        {
+         "type": "question",
+         "id": "R6-032"
+        },
+        {
+         "type": "question",
+         "id": "R6-033"
+        }
+       ]
+      },
+      {
+       "titre": "L'indicatif qui n'existe pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un indicatif personnel a un préfixe, un chiffre, puis le suffixe. Sans chiffre, il n'existe pas. L'indicatif spécial finit toujours par une lettre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-034"
+        },
+        {
+         "type": "question",
+         "id": "R6-035"
+        },
+        {
+         "type": "question",
+         "id": "R6-036"
+        },
+        {
+         "type": "question",
+         "id": "R6-037"
+        }
+       ]
+      },
+      {
+       "titre": "Devant ou derrière ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le préfixe du pays visité se place devant l'indicatif. /P, /M et /MM se placent derrière."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-038"
+        },
+        {
+         "type": "question",
+         "id": "R6-039"
+        },
+        {
+         "type": "question",
+         "id": "R6-040"
+        }
+       ]
+      },
+      {
+       "titre": "/P, /M ou /MM ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "/M : la station fonctionne pendant le déplacement. /P : la station est transportée, puis utilisée à l'arrêt. /MM : en mer seulement, pas sur un fleuve."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-041"
+        },
+        {
+         "type": "question",
+         "id": "R6-042"
+        },
+        {
+         "type": "question",
+         "id": "R6-043"
+        }
+       ]
+      },
+      {
+       "titre": "Les pays qui se ressemblent",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "SP : Pologne, pas Espagne. OZ : Danemark. OE : Autriche. EI : Irlande. LX : Luxembourg. HB0 : Liechtenstein, et non la Suisse, HB9."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R6-044"
+        },
+        {
+         "type": "question",
+         "id": "R6-045"
+        },
+        {
+         "type": "question",
+         "id": "R6-046"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "FG n'est pas la Guyane, FK n'est pas la Corse, FR n'est pas la France entière. Apprenez la liste, ne devinez pas."
+       }
+      ],
+      [
+       {
+        "t": "Un indicatif personnel a un préfixe, un chiffre, puis le suffixe. Sans chiffre, il n'existe pas. L'indicatif spécial finit toujours par une lettre."
+       }
+      ],
+      [
+       {
+        "t": "Le préfixe du pays visité se place devant l'indicatif. /P, /M et /MM se placent derrière."
+       }
+      ],
+      [
+       {
+        "t": "/M : la station fonctionne pendant le déplacement. /P : la station est transportée, puis utilisée à l'arrêt. /MM : en mer seulement, pas sur un fleuve."
+       }
+      ],
+      [
+       {
+        "t": "SP : Pologne, pas Espagne. OZ : Danemark. OE : Autriche. EI : Irlande. LX : Luxembourg. HB0 : Liechtenstein, et non la Suisse, HB9."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r7",
+     "titre": "R7 · Fréquences et puissances",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "18 MHz n'est pas 18 m",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une bande porte le nom de sa longueur d'onde approchée. 18 MHz : 17 m. 14 MHz : 20 m. 10 MHz : 30 m. Il n'y a ni bande des 14 m, ni bande des 18 m."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-031"
+        },
+        {
+         "type": "question",
+         "id": "R7-032"
+        },
+        {
+         "type": "question",
+         "id": "R7-033"
+        }
+       ]
+      },
+      {
+       "titre": "Limites, largeur, unités",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Lisez si l'on demande les limites ou la largeur, et surveillez les kHz et les MHz. Largeur = limite haute − limite basse."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-034"
+        },
+        {
+         "type": "question",
+         "id": "R7-035"
+        },
+        {
+         "type": "question",
+         "id": "R7-036"
+        }
+       ]
+      },
+      {
+       "titre": "La même bande, pas la même région",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les limites dépendent de la région de l'UIT, donc du territoire. La Réunion et Mayotte sont en région 1. Saint-Pierre-et-Miquelon est en région 2."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-037"
+        },
+        {
+         "type": "question",
+         "id": "R7-038"
+        },
+        {
+         "type": "question",
+         "id": "R7-039"
+        }
+       ]
+      },
+      {
+       "titre": "Les statuts, morceau par morceau",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "70 cm : secondaire de 430 à 434 MHz, primaire partagé de 434 à 440 MHz. 80 m : partagé à égalité de droits. 30 m : la bande HF secondaire la plus connue."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-040"
+        },
+        {
+         "type": "question",
+         "id": "R7-041"
+        },
+        {
+         "type": "question",
+         "id": "R7-042"
+        }
+       ]
+      },
+      {
+       "titre": "Quelle puissance, mesurée où ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "500 W sous 28 MHz, 250 W de 28 à 29,7 MHz, 120 W au-dessus. C'est la sortie de l'émetteur qui compte, sauf sur 60 m, 472 kHz et 136 kHz, où c'est la PIRE."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R7-043"
+        },
+        {
+         "type": "question",
+         "id": "R7-044"
+        },
+        {
+         "type": "question",
+         "id": "R7-045"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une bande porte le nom de sa longueur d'onde approchée. 18 MHz : 17 m. 14 MHz : 20 m. 10 MHz : 30 m. Il n'y a ni bande des 14 m, ni bande des 18 m."
+       }
+      ],
+      [
+       {
+        "t": "Lisez si l'on demande les limites ou la largeur, et surveillez les kHz et les MHz. Largeur = limite haute − limite basse."
+       }
+      ],
+      [
+       {
+        "t": "Les limites dépendent de la région de l'UIT, donc du territoire. La Réunion et Mayotte sont en région 1. Saint-Pierre-et-Miquelon est en région 2."
+       }
+      ],
+      [
+       {
+        "t": "70 cm : secondaire de 430 à 434 MHz, primaire partagé de 434 à 440 MHz. 80 m : partagé à égalité de droits. 30 m : la bande HF secondaire la plus connue."
+       }
+      ],
+      [
+       {
+        "t": "500 W sous 28 MHz, 250 W de 28 à 29,7 MHz, 120 W au-dessus. C'est la sortie de l'émetteur qui compte, sauf sur 60 m, 472 kHz et 136 kHz, où c'est la PIRE."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r8",
+     "titre": "R8 · Sanctions, examen, perturbation, bande passante",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La largeur maximale par paliers",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "6 kHz en dessous de 28 MHz, 12 kHz de 28 à 144 MHz, 20 kHz sur 2 m. La bande des 10 m a donc 12 kHz, et non 6."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-031"
+        },
+        {
+         "type": "question",
+         "id": "R8-032"
+        }
+       ]
+      },
+      {
+       "titre": "Émettre au bord de la bande",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Toute l'émission doit tenir dans la bande. En AM et en FM, comptez la moitié de la largeur de chaque côté. En BLU, l'émission est d'un seul côté de la porteuse supprimée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-033"
+        },
+        {
+         "type": "question",
+         "id": "R8-034"
+        },
+        {
+         "type": "question",
+         "id": "R8-035"
+        }
+       ]
+      },
+      {
+       "titre": "Le seuil de 5 W",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le seuil de déclaration porte sur la PAR, pas sur la puissance de l'émetteur. Il faut compter le gain de l'antenne et les pertes du câble."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-036"
+        }
+       ]
+      },
+      {
+       "titre": "Reçu ou non ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Il faut 10 sur 20 à chaque épreuve, sans moyenne. 10 tout juste suffit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-037"
+        },
+        {
+         "type": "question",
+         "id": "R8-038"
+        }
+       ]
+      },
+      {
+       "titre": "Les durées qui se confondent",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Deux mois : se représenter, ou signaler un déménagement. Un an : garder une épreuve. Trois ans : suspension-sanction. Dix ans : suspension volontaire."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R8-039"
+        },
+        {
+         "type": "question",
+         "id": "R8-040"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "6 kHz en dessous de 28 MHz, 12 kHz de 28 à 144 MHz, 20 kHz sur 2 m. La bande des 10 m a donc 12 kHz, et non 6."
+       }
+      ],
+      [
+       {
+        "t": "Toute l'émission doit tenir dans la bande. En AM et en FM, comptez la moitié de la largeur de chaque côté. En BLU, l'émission est d'un seul côté de la porteuse supprimée."
+       }
+      ],
+      [
+       {
+        "t": "Le seuil de déclaration porte sur la PAR, pas sur la puissance de l'émetteur. Il faut compter le gain de l'antenne et les pertes du câble."
+       }
+      ],
+      [
+       {
+        "t": "Il faut 10 sur 20 à chaque épreuve, sans moyenne. 10 tout juste suffit."
+       }
+      ],
+      [
+       {
+        "t": "Deux mois : se représenter, ou signaler un déménagement. Un an : garder une épreuve. Trois ans : suspension-sanction. Dix ans : suspension volontaire."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r9",
+     "titre": "R9 · Table d'épellation",
+     "niveau": "N",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les mots voisins",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les mauvaises réponses emploient des mots connus mais faux : Sugar, Canada, Mexico, Océan, Santiago. Un seul mot par lettre appartient à la table."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-031"
+        },
+        {
+         "type": "question",
+         "id": "R9-032"
+        },
+        {
+         "type": "question",
+         "id": "R9-033"
+        },
+        {
+         "type": "question",
+         "id": "R9-034"
+        },
+        {
+         "type": "question",
+         "id": "R9-035"
+        },
+        {
+         "type": "question",
+         "id": "R9-036"
+        }
+       ]
+      },
+      {
+       "titre": "Les lettres qu'on confond",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À l'oreille, D, T, B, P et V se ressemblent. C'est justement l'intérêt de la table."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-037"
+        },
+        {
+         "type": "question",
+         "id": "R9-038"
+        },
+        {
+         "type": "question",
+         "id": "R9-039"
+        },
+        {
+         "type": "question",
+         "id": "R9-040"
+        }
+       ]
+      },
+      {
+       "titre": "J, Q et les lettres rares",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "J : Juliett. Q : Quebec. I : India. X : X-ray. On les oublie parce qu'on les rencontre moins souvent."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-041"
+        },
+        {
+         "type": "question",
+         "id": "R9-042"
+        },
+        {
+         "type": "question",
+         "id": "R9-043"
+        }
+       ]
+      },
+      {
+       "titre": "Un mot faux dans une suite juste",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans une épellation complète, vérifiez chaque mot. Une seule erreur suffit à rendre la réponse fausse."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R9-044"
+        },
+        {
+         "type": "question",
+         "id": "R9-045"
+        },
+        {
+         "type": "question",
+         "id": "R9-046"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Les mauvaises réponses emploient des mots connus mais faux : Sugar, Canada, Mexico, Océan, Santiago. Un seul mot par lettre appartient à la table."
+       }
+      ],
+      [
+       {
+        "t": "À l'oreille, D, T, B, P et V se ressemblent. C'est justement l'intérêt de la table."
+       }
+      ],
+      [
+       {
+        "t": "J : Juliett. Q : Quebec. I : India. X : X-ray. On les oublie parce qu'on les rencontre moins souvent."
+       }
+      ],
+      [
+       {
+        "t": "Dans une épellation complète, vérifiez chaque mot. Une seule erreur suffit à rendre la réponse fausse."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_r10",
+     "titre": "R10 · Messages, matériel obligatoire, exposition",
+     "niveau": "N",
+     "duree": 7,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Avoir réussi l'examen ne suffit pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Pour émettre en son nom, il faut le certificat et l'indicatif. En attendant l'indicatif, on écoute : l'écoute est libre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-031"
+        },
+        {
+         "type": "question",
+         "id": "R10-032"
+        }
+       ]
+      },
+      {
+       "titre": "Le journal de bord : obligatoire ou non ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Obligatoires : date et heure, indicatifs, fréquence, classe d'émission, lieu d'émission. Le reste est facultatif, même s'il est souvent noté."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-033"
+        },
+        {
+         "type": "question",
+         "id": "R10-034"
+        }
+       ]
+      },
+      {
+       "titre": "T/R 61-01 ou T/R 61-02 ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "T/R 61-01 : voyager, trois mois au plus. T/R 61-02 : reconnaître le certificat HAREC."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-035"
+        },
+        {
+         "type": "question",
+         "id": "R10-036"
+        }
+       ]
+      },
+      {
+       "titre": "Qui fait quoi ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ARCEP fixe les conditions d'utilisation des fréquences. L'ANFR organise l'examen, délivre les indicatifs et contrôle. L'UIT publie le Règlement des radiocommunications."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-037"
+        },
+        {
+         "type": "question",
+         "id": "R10-038"
+        }
+       ]
+      },
+      {
+       "titre": "Codé, chiffré ou simplement numérique ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le Morse et les modes numériques publics sont permis. Seul est interdit un code destiné à cacher le sens, sauf pour commander un satellite."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-039"
+        }
+       ]
+      },
+      {
+       "titre": "Le champ et la puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le champ électrique suit la racine carrée de la puissance : deux fois plus de puissance, 1,41 fois plus de champ. Il diminue comme la distance."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "R10-040"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Pour émettre en son nom, il faut le certificat et l'indicatif. En attendant l'indicatif, on écoute : l'écoute est libre."
+       }
+      ],
+      [
+       {
+        "t": "Obligatoires : date et heure, indicatifs, fréquence, classe d'émission, lieu d'émission. Le reste est facultatif, même s'il est souvent noté."
+       }
+      ],
+      [
+       {
+        "t": "T/R 61-01 : voyager, trois mois au plus. T/R 61-02 : reconnaître le certificat HAREC."
+       }
+      ],
+      [
+       {
+        "t": "L'ARCEP fixe les conditions d'utilisation des fréquences. L'ANFR organise l'examen, délivre les indicatifs et contrôle. L'UIT publie le Règlement des radiocommunications."
+       }
+      ],
+      [
+       {
+        "t": "Le Morse et les modes numériques publics sont permis. Seul est interdit un code destiné à cacher le sens, sauf pour commander un satellite."
+       }
+      ],
+      [
+       {
+        "t": "Le champ électrique suit la racine carrée de la puissance : deux fois plus de puissance, 1,41 fois plus de champ. Il diminue comme la distance."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t1",
+     "titre": "T1 · Antennes, couplage, propagation, lignes",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Capacité ou bobine, trop court ou trop long",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un doublet trop court est capacitif : on l'accorde avec une bobine. Trop long, il est inductif : on l'accorde avec un condensateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-031"
+        },
+        {
+         "type": "question",
+         "id": "T1-032"
+        }
+       ]
+      },
+      {
+       "titre": "Tension et courant le long de l'antenne",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Aux extrémités d'un fil, le courant est nul et la tension maximale. Au centre d'un doublet demi-onde, c'est l'inverse. Tout change si on l'utilise sur une autre fréquence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-033"
+        },
+        {
+         "type": "question",
+         "id": "T1-034"
+        },
+        {
+         "type": "question",
+         "id": "T1-035"
+        }
+       ]
+      },
+      {
+       "titre": "Quart d'onde ou demi-onde ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une ligne quart d'onde inverse : un court-circuit devient un circuit ouvert. Une ligne demi-onde répète : on retrouve la charge, quelle que soit l'impédance de la ligne."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-036"
+        },
+        {
+         "type": "question",
+         "id": "T1-037"
+        }
+       ]
+      },
+      {
+       "titre": "Les couches de l'ionosphère",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "D absorbe, E est au milieu, F réfléchit le mieux. F se divise en F1 et F2 le jour. F2 est la plus haute. La nuit, D disparaît et il faut descendre en fréquence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-038"
+        },
+        {
+         "type": "question",
+         "id": "T1-039"
+        },
+        {
+         "type": "question",
+         "id": "T1-040"
+        }
+       ]
+      },
+      {
+       "titre": "MUF, LUF, fréquence critique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La MUF est la limite haute, la LUF la limite basse. La fréquence critique vaut pour un trajet vertical, et la MUF d'une liaison lointaine est plus élevée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-041"
+        },
+        {
+         "type": "question",
+         "id": "T1-042"
+        }
+       ]
+      },
+      {
+       "titre": "Portée en VHF",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La portée suit la racine carrée de la hauteur. Et les deux stations doivent utiliser la même polarisation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T1-043"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un doublet trop court est capacitif : on l'accorde avec une bobine. Trop long, il est inductif : on l'accorde avec un condensateur."
+       }
+      ],
+      [
+       {
+        "t": "Aux extrémités d'un fil, le courant est nul et la tension maximale. Au centre d'un doublet demi-onde, c'est l'inverse. Tout change si on l'utilise sur une autre fréquence."
+       }
+      ],
+      [
+       {
+        "t": "Une ligne quart d'onde inverse : un court-circuit devient un circuit ouvert. Une ligne demi-onde répète : on retrouve la charge, quelle que soit l'impédance de la ligne."
+       }
+      ],
+      [
+       {
+        "t": "D absorbe, E est au milieu, F réfléchit le mieux. F se divise en F1 et F2 le jour. F2 est la plus haute. La nuit, D disparaît et il faut descendre en fréquence."
+       }
+      ],
+      [
+       {
+        "t": "La MUF est la limite haute, la LUF la limite basse. La fréquence critique vaut pour un trajet vertical, et la MUF d'une liaison lointaine est plus élevée."
+       }
+      ],
+      [
+       {
+        "t": "La portée suit la racine carrée de la hauteur. Et les deux stations doivent utiliser la même polarisation."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t2",
+     "titre": "T2 · Code des couleurs",
+     "niveau": "N",
+     "duree": 16,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le noir ne commence jamais",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une première bague noire donnerait un premier chiffre nul, comme 04 au lieu de 4. Cela n'existe pas. Si vous croyez lire du noir en premier, vous tenez la résistance à l'envers. Seule exception : une bague noire unique désigne une résistance de 0 Ω."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-031"
+        },
+        {
+         "type": "question",
+         "id": "T2-032"
+        },
+        {
+         "type": "question",
+         "id": "T2-033"
+        }
+       ]
+      },
+      {
+       "titre": "La résistance dessinée à l'envers",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La bague de tolérance, or ou argent le plus souvent, est la dernière. Si elle est à gauche, lisez de droite à gauche. Cette bague est aussi un peu écartée des autres."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-034"
+        },
+        {
+         "type": "question",
+         "id": "T2-035"
+        },
+        {
+         "type": "question",
+         "id": "T2-036"
+        },
+        {
+         "type": "question",
+         "id": "T2-037"
+        },
+        {
+         "type": "question",
+         "id": "T2-038"
+        }
+       ]
+      },
+      {
+       "titre": "Le multiplicateur n'est pas un chiffre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La troisième bague donne le nombre de zéros. Noir : aucun zéro. Or : on divise par 10. Argent : on divise par 100."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-039"
+        },
+        {
+         "type": "question",
+         "id": "T2-040"
+        },
+        {
+         "type": "question",
+         "id": "T2-041"
+        },
+        {
+         "type": "question",
+         "id": "T2-042"
+        },
+        {
+         "type": "question",
+         "id": "T2-043"
+        }
+       ]
+      },
+      {
+       "titre": "La tolérance oubliée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Or : ± 5 %. Argent : ± 10 %. Pas de quatrième bague : ± 20 %. Un pourcentage ne s'ajoute pas quand on groupe des résistances."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-044"
+        },
+        {
+         "type": "question",
+         "id": "T2-045"
+        }
+       ]
+      },
+      {
+       "titre": "Le condensateur se lit en picofarads",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les condensateurs marqués utilisent le même code, mais la valeur obtenue est en picofarads, pas en ohms ni en microfarads. Rappel : 1 000 pF = 1 nF."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-046"
+        },
+        {
+         "type": "question",
+         "id": "T2-047"
+        },
+        {
+         "type": "question",
+         "id": "T2-048"
+        },
+        {
+         "type": "question",
+         "id": "T2-049"
+        }
+       ]
+      },
+      {
+       "titre": "Les valeurs écrites en chiffres",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sur un petit condensateur, 104 veut dire 10 suivi de quatre zéros, en picofarads. Dans 4K7, 2n2 ou R47, la lettre remplace la virgule."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T2-050"
+        },
+        {
+         "type": "question",
+         "id": "T2-051"
+        },
+        {
+         "type": "question",
+         "id": "T2-052"
+        },
+        {
+         "type": "question",
+         "id": "T2-053"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Une première bague noire donnerait un premier chiffre nul, comme 04 au lieu de 4. Cela n'existe pas. Si vous croyez lire du noir en premier, vous tenez la résistance à l'envers. Seule exception : une bague noire unique désigne une résistance de 0 Ω."
+       }
+      ],
+      [
+       {
+        "t": "La bague de tolérance, or ou argent le plus souvent, est la dernière. Si elle est à gauche, lisez de droite à gauche. Cette bague est aussi un peu écartée des autres."
+       }
+      ],
+      [
+       {
+        "t": "La troisième bague donne le nombre de zéros. Noir : aucun zéro. Or : on divise par 10. Argent : on divise par 100."
+       }
+      ],
+      [
+       {
+        "t": "Or : ± 5 %. Argent : ± 10 %. Pas de quatrième bague : ± 20 %. Un pourcentage ne s'ajoute pas quand on groupe des résistances."
+       }
+      ],
+      [
+       {
+        "t": "Les condensateurs marqués utilisent le même code, mais la valeur obtenue est en picofarads, pas en ohms ni en microfarads. Rappel : 1 000 pF = 1 nF."
+       }
+      ],
+      [
+       {
+        "t": "Sur un petit condensateur, 104 veut dire 10 suivi de quatre zéros, en picofarads. Dans 4K7, 2n2 ou R47, la lettre remplace la virgule."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t3",
+     "titre": "T3 · Condensateurs et bobines",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les condensateurs font l'inverse des résistances",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En parallèle, les capacités s'ajoutent. En série, elles se combinent comme des résistances en parallèle : le résultat est plus petit que la plus petite. Les bobines, elles, suivent la règle des résistances."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T3-031"
+        },
+        {
+         "type": "question",
+         "id": "T3-032"
+        },
+        {
+         "type": "question",
+         "id": "T3-033"
+        },
+        {
+         "type": "question",
+         "id": "T3-034"
+        }
+       ]
+      },
+      {
+       "titre": "Microfarad, nanofarad, picofarad",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "1 µF = 1 000 nF et 1 nF = 1 000 pF. Avant tout calcul, mettez les valeurs dans la même unité."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T3-035"
+        },
+        {
+         "type": "question",
+         "id": "T3-036"
+        }
+       ]
+      },
+      {
+       "titre": "Distance, surface, diamètre, spires",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Écarter les armatures diminue la capacité. L'inductance varie avec le carré du nombre de spires, et avec la surface d'une spire, donc avec le carré du diamètre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T3-037"
+        },
+        {
+         "type": "question",
+         "id": "T3-038"
+        },
+        {
+         "type": "question",
+         "id": "T3-039"
+        },
+        {
+         "type": "question",
+         "id": "T3-040"
+        }
+       ]
+      },
+      {
+       "titre": "La constante de temps",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "τ = R × C, mais τ = L / R pour une bobine. Après une constante de temps, la charge atteint 63 %. À la décharge, il reste 37 %."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T3-041"
+        },
+        {
+         "type": "question",
+         "id": "T3-042"
+        },
+        {
+         "type": "question",
+         "id": "T3-043"
+        }
+       ]
+      },
+      {
+       "titre": "Continu, alternatif et déphasage",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En continu, un condensateur chargé bloque le courant et une bobine le laisse passer. En alternatif, le courant est en avance dans un condensateur et en retard dans une bobine."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T3-044"
+        },
+        {
+         "type": "question",
+         "id": "T3-045"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "En parallèle, les capacités s'ajoutent. En série, elles se combinent comme des résistances en parallèle : le résultat est plus petit que la plus petite. Les bobines, elles, suivent la règle des résistances."
+       }
+      ],
+      [
+       {
+        "t": "1 µF = 1 000 nF et 1 nF = 1 000 pF. Avant tout calcul, mettez les valeurs dans la même unité."
+       }
+      ],
+      [
+       {
+        "t": "Écarter les armatures diminue la capacité. L'inductance varie avec le carré du nombre de spires, et avec la surface d'une spire, donc avec le carré du diamètre."
+       }
+      ],
+      [
+       {
+        "t": "τ = R × C, mais τ = L / R pour une bobine. Après une constante de temps, la charge atteint 63 %. À la décharge, il reste 37 %."
+       }
+      ],
+      [
+       {
+        "t": "En continu, un condensateur chargé bloque le courant et une bobine le laisse passer. En alternatif, le courant est en avance dans un condensateur et en retard dans une bobine."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t4",
+     "titre": "T4 · Courants alternatifs",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Crête, crête à crête, efficace",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Du sommet au zéro : valeur maximale. Du sommet au creux : crête à crête, soit le double. La valeur efficace est la valeur maximale divisée par 1,41. Repérez d'abord laquelle est donnée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-031"
+        },
+        {
+         "type": "question",
+         "id": "T4-032"
+        },
+        {
+         "type": "question",
+         "id": "T4-033"
+        },
+        {
+         "type": "question",
+         "id": "T4-034"
+        }
+       ]
+      },
+      {
+       "titre": "La tension décalée",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une tension qui varie de 2 V à 8 V n'a pas une amplitude de 8 V. Sa composante continue est au milieu, et l'amplitude se compte à partir de ce milieu."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-035"
+        }
+       ]
+      },
+      {
+       "titre": "Compter les périodes",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une période va d'un point au même point du motif suivant. Comptez-les avant de diviser, et regardez l'unité de l'axe."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-036"
+        },
+        {
+         "type": "question",
+         "id": "T4-037"
+        }
+       ]
+      },
+      {
+       "titre": "Octave, décade, harmonique",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une octave : fréquence doublée. Une décade : fréquence multipliée par 10. L'harmonique 2 est le double de la fondamentale, et l'harmonique 1 est la fondamentale."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-038"
+        },
+        {
+         "type": "question",
+         "id": "T4-039"
+        },
+        {
+         "type": "question",
+         "id": "T4-040"
+        }
+       ]
+      },
+      {
+       "titre": "La pulsation et l'impédance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La pulsation s'exprime en rad/s : ω = 2πf. Dans un circuit série, une résistance et une réactance ne s'additionnent pas directement, et XL et XC se retranchent."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T4-041"
+        },
+        {
+         "type": "question",
+         "id": "T4-042"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Du sommet au zéro : valeur maximale. Du sommet au creux : crête à crête, soit le double. La valeur efficace est la valeur maximale divisée par 1,41. Repérez d'abord laquelle est donnée."
+       }
+      ],
+      [
+       {
+        "t": "Une tension qui varie de 2 V à 8 V n'a pas une amplitude de 8 V. Sa composante continue est au milieu, et l'amplitude se compte à partir de ce milieu."
+       }
+      ],
+      [
+       {
+        "t": "Une période va d'un point au même point du motif suivant. Comptez-les avant de diviser, et regardez l'unité de l'axe."
+       }
+      ],
+      [
+       {
+        "t": "Une octave : fréquence doublée. Une décade : fréquence multipliée par 10. L'harmonique 2 est le double de la fondamentale, et l'harmonique 1 est la fondamentale."
+       }
+      ],
+      [
+       {
+        "t": "La pulsation s'exprime en rad/s : ω = 2πf. Dans un circuit série, une résistance et une réactance ne s'additionnent pas directement, et XL et XC se retranchent."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t5",
+     "titre": "T5 · Diodes, transistors, classes d'amplification",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La diode : anode, cathode et seuil",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La diode conduit si l'anode est plus positive que la cathode, même quand les deux tensions sont négatives. Seuil : environ 0,6 V au silicium, 0,3 V au germanium."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-031"
+        },
+        {
+         "type": "question",
+         "id": "T5-032"
+        },
+        {
+         "type": "question",
+         "id": "T5-033"
+        }
+       ]
+      },
+      {
+       "titre": "L'alimentation : la crête, pas l'efficace",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Après un redresseur et un condensateur, sans charge, on obtient la valeur maximale : 1,41 fois la valeur efficace du secondaire."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-034"
+        },
+        {
+         "type": "question",
+         "id": "T5-035"
+        },
+        {
+         "type": "question",
+         "id": "T5-036"
+        }
+       ]
+      },
+      {
+       "titre": "Ib, Ic, Ie et le gain",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Ie = Ic + Ib, et le gain β = Ic / Ib. Si l'énoncé donne le courant d'émetteur, retirez d'abord le courant de base. Attention aux µA et aux mA."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-037"
+        },
+        {
+         "type": "question",
+         "id": "T5-038"
+        }
+       ]
+      },
+      {
+       "titre": "NPN et PNP",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La flèche du symbole est toujours sur l'émetteur. Elle sort pour un NPN et entre pour un PNP. Pour un PNP, toutes les polarités sont inversées."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-039"
+        },
+        {
+         "type": "question",
+         "id": "T5-040"
+        },
+        {
+         "type": "question",
+         "id": "T5-041"
+        }
+       ]
+      },
+      {
+       "titre": "Les classes d'amplification",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Classe A : la plus linéaire, mais le plus mauvais rendement. Classe C : le meilleur rendement des trois, mais seulement pour la FM et la télégraphie."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-042"
+        },
+        {
+         "type": "question",
+         "id": "T5-043"
+        }
+       ]
+      },
+      {
+       "titre": "Les portes logiques",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "OU : la sortie vaut 1 dès qu'une entrée est à 1. OU exclusif : la sortie vaut 1 si une seule entrée est à 1. NON-ET : l'inverse du ET."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T5-044"
+        },
+        {
+         "type": "question",
+         "id": "T5-045"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La diode conduit si l'anode est plus positive que la cathode, même quand les deux tensions sont négatives. Seuil : environ 0,6 V au silicium, 0,3 V au germanium."
+       }
+      ],
+      [
+       {
+        "t": "Après un redresseur et un condensateur, sans charge, on obtient la valeur maximale : 1,41 fois la valeur efficace du secondaire."
+       }
+      ],
+      [
+       {
+        "t": "Ie = Ic + Ib, et le gain β = Ic / Ib. Si l'énoncé donne le courant d'émetteur, retirez d'abord le courant de base. Attention aux µA et aux mA."
+       }
+      ],
+      [
+       {
+        "t": "La flèche du symbole est toujours sur l'émetteur. Elle sort pour un NPN et entre pour un PNP. Pour un PNP, toutes les polarités sont inversées."
+       }
+      ],
+      [
+       {
+        "t": "Classe A : la plus linéaire, mais le plus mauvais rendement. Classe C : le meilleur rendement des trois, mais seulement pour la FM et la télégraphie."
+       }
+      ],
+      [
+       {
+        "t": "OU : la sortie vaut 1 dès qu'une entrée est à 1. OU exclusif : la sortie vaut 1 si une seule entrée est à 1. NON-ET : l'inverse du ET."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t6",
+     "titre": "T6 · Électricité de base",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Les unités avant le calcul",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Passez en volts, ampères, ohms et secondes avant de calculer. Raccourci sûr : des volts divisés par des kilohms donnent des milliampères."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-031"
+        },
+        {
+         "type": "question",
+         "id": "T6-032"
+        }
+       ]
+      },
+      {
+       "titre": "Les formules retournées",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Partez de U = R × I et P = U × I, et refaites les autres. Une formule fausse se repère aux unités."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-033"
+        },
+        {
+         "type": "question",
+         "id": "T6-034"
+        }
+       ]
+      },
+      {
+       "titre": "Temps, charge et énergie",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Coulombs et joules demandent des secondes. Ampères-heures et wattheures demandent des heures. 1 Ah = 3 600 C et 1 Wh = 3 600 J."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-035"
+        },
+        {
+         "type": "question",
+         "id": "T6-036"
+        },
+        {
+         "type": "question",
+         "id": "T6-037"
+        }
+       ]
+      },
+      {
+       "titre": "Section ou diamètre ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La résistance d'un fil est inversement proportionnelle à sa section. Si c'est le diamètre qui double, la section est multipliée par quatre."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-038"
+        }
+       ]
+      },
+      {
+       "titre": "Le bon calibre de puissance",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Calculez la puissance dissipée, puis prenez la valeur normalisée juste au-dessus, jamais en dessous."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-039"
+        },
+        {
+         "type": "question",
+         "id": "T6-040"
+        }
+       ]
+      },
+      {
+       "titre": "Ampèremètre, voltmètre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "L'ampèremètre se branche en série et a une résistance très faible. Le voltmètre se branche en parallèle et a une résistance très élevée."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-041"
+        },
+        {
+         "type": "question",
+         "id": "T6-042"
+        },
+        {
+         "type": "question",
+         "id": "T6-043"
+        }
+       ]
+      },
+      {
+       "titre": "Le sens du courant",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Le sens conventionnel du courant va du + au − à l'extérieur du générateur. Les électrons vont dans l'autre sens."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T6-044"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Passez en volts, ampères, ohms et secondes avant de calculer. Raccourci sûr : des volts divisés par des kilohms donnent des milliampères."
+       }
+      ],
+      [
+       {
+        "t": "Partez de U = R × I et P = U × I, et refaites les autres. Une formule fausse se repère aux unités."
+       }
+      ],
+      [
+       {
+        "t": "Coulombs et joules demandent des secondes. Ampères-heures et wattheures demandent des heures. 1 Ah = 3 600 C et 1 Wh = 3 600 J."
+       }
+      ],
+      [
+       {
+        "t": "La résistance d'un fil est inversement proportionnelle à sa section. Si c'est le diamètre qui double, la section est multipliée par quatre."
+       }
+      ],
+      [
+       {
+        "t": "Calculez la puissance dissipée, puis prenez la valeur normalisée juste au-dessus, jamais en dessous."
+       }
+      ],
+      [
+       {
+        "t": "L'ampèremètre se branche en série et a une résistance très faible. Le voltmètre se branche en parallèle et a une résistance très élevée."
+       }
+      ],
+      [
+       {
+        "t": "Le sens conventionnel du courant va du + au − à l'extérieur du générateur. Les électrons vont dans l'autre sens."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t7",
+     "titre": "T7 · Groupements de résistances",
+     "niveau": "N",
+     "duree": 9,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "En parallèle, c'est toujours moins",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La résistance équivalente de résistances en parallèle est plus petite que la plus petite. Éliminez d'abord les réponses plus grandes. Et n'oubliez pas d'inverser 1 / R à la fin."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-031"
+        },
+        {
+         "type": "question",
+         "id": "T7-032"
+        }
+       ]
+      },
+      {
+       "titre": "Les unités mélangées",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Écrivez toutes les résistances dans la même unité avant d'additionner."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-033"
+        },
+        {
+         "type": "question",
+         "id": "T7-034"
+        }
+       ]
+      },
+      {
+       "titre": "Quelle résistance, quelle tension ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un pont diviseur, lisez bien aux bornes de quelle résistance on demande la tension. La plus grande résistance reçoit la plus grande tension."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-035"
+        },
+        {
+         "type": "question",
+         "id": "T7-036"
+        }
+       ]
+      },
+      {
+       "titre": "Le courant se partage à l'envers",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "En parallèle, la plus petite résistance reçoit le plus grand courant."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-037"
+        }
+       ]
+      },
+      {
+       "titre": "Coupure ou court-circuit",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Une résistance coupée ne laisse passer aucun courant. Une résistance en court-circuit vaut 0 Ω, et met aussi hors jeu ce qui est en parallèle avec elle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-038"
+        },
+        {
+         "type": "question",
+         "id": "T7-039"
+        },
+        {
+         "type": "question",
+         "id": "T7-040"
+        }
+       ]
+      },
+      {
+       "titre": "Le pont de Wheatstone",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À l'équilibre, la tension entre les deux points milieux est nulle. Les rapports des deux branches sont égaux."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-041"
+        }
+       ]
+      },
+      {
+       "titre": "La puissance d'un groupement",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Dans un groupement, c'est l'élément le plus limité qui fixe le courant ou la tension maximale."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T7-042"
+        },
+        {
+         "type": "question",
+         "id": "T7-043"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La résistance équivalente de résistances en parallèle est plus petite que la plus petite. Éliminez d'abord les réponses plus grandes. Et n'oubliez pas d'inverser 1 / R à la fin."
+       }
+      ],
+      [
+       {
+        "t": "Écrivez toutes les résistances dans la même unité avant d'additionner."
+       }
+      ],
+      [
+       {
+        "t": "Dans un pont diviseur, lisez bien aux bornes de quelle résistance on demande la tension. La plus grande résistance reçoit la plus grande tension."
+       }
+      ],
+      [
+       {
+        "t": "En parallèle, la plus petite résistance reçoit le plus grand courant."
+       }
+      ],
+      [
+       {
+        "t": "Une résistance coupée ne laisse passer aucun courant. Une résistance en court-circuit vaut 0 Ω, et met aussi hors jeu ce qui est en parallèle avec elle."
+       }
+      ],
+      [
+       {
+        "t": "À l'équilibre, la tension entre les deux points milieux est nulle. Les rapports des deux branches sont égaux."
+       }
+      ],
+      [
+       {
+        "t": "Dans un groupement, c'est l'élément le plus limité qui fixe le courant ou la tension maximale."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t8",
+     "titre": "T8 · Étages RF, haut-parleur, micro",
+     "niveau": "N",
+     "duree": 8,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Mélanger n'est pas multiplier",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Un mélangeur déplace le signal sans changer l'excursion ni la largeur. Un multiplicateur multiplie tout : la fréquence et l'excursion."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-031"
+        },
+        {
+         "type": "question",
+         "id": "T8-032"
+        },
+        {
+         "type": "question",
+         "id": "T8-033"
+        },
+        {
+         "type": "question",
+         "id": "T8-034"
+        }
+       ]
+      },
+      {
+       "titre": "Chaque émission a son démodulateur",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Détecteur d'enveloppe : AM. Détecteur de produit avec BFO : BLU et télégraphie. Discriminateur : FM."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-035"
+        },
+        {
+         "type": "question",
+         "id": "T8-036"
+        }
+       ]
+      },
+      {
+       "titre": "Des étages aux noms voisins",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Désaccentuation, préaccentuation, silencieux, CAG : lisez bien le rôle demandé, et s'il s'agit de l'émetteur ou du récepteur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-037"
+        },
+        {
+         "type": "question",
+         "id": "T8-038"
+        },
+        {
+         "type": "question",
+         "id": "T8-039"
+        }
+       ]
+      },
+      {
+       "titre": "La PLL et son pas",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence de sortie est la fréquence de référence multipliée par le rapport de division. Le pas est égal à la référence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-040"
+        }
+       ]
+      },
+      {
+       "titre": "Haut-parleurs et microphones",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Les haut-parleurs se groupent comme des résistances. Un haut-parleur peut servir de microphone dynamique."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T8-041"
+        },
+        {
+         "type": "question",
+         "id": "T8-042"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Un mélangeur déplace le signal sans changer l'excursion ni la largeur. Un multiplicateur multiplie tout : la fréquence et l'excursion."
+       }
+      ],
+      [
+       {
+        "t": "Détecteur d'enveloppe : AM. Détecteur de produit avec BFO : BLU et télégraphie. Discriminateur : FM."
+       }
+      ],
+      [
+       {
+        "t": "Désaccentuation, préaccentuation, silencieux, CAG : lisez bien le rôle demandé, et s'il s'agit de l'émetteur ou du récepteur."
+       }
+      ],
+      [
+       {
+        "t": "La fréquence de sortie est la fréquence de référence multipliée par le rapport de division. Le pas est égal à la référence."
+       }
+      ],
+      [
+       {
+        "t": "Les haut-parleurs se groupent comme des résistances. Un haut-parleur peut servir de microphone dynamique."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t9",
+     "titre": "T9 · Synoptiques d'émetteurs et de récepteurs",
+     "niveau": "N",
+     "duree": 10,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "La fréquence image",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Elle est à deux fois la FI du signal reçu, de l'autre côté de l'oscillateur local. Ce n'est ni la FI, ni l'oscillateur."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-031"
+        },
+        {
+         "type": "question",
+         "id": "T9-032"
+        },
+        {
+         "type": "question",
+         "id": "T9-033"
+        }
+       ]
+      },
+      {
+       "titre": "Largeur, déviation et indice",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "AM : deux fois la plus haute fréquence BF. BLU : à peu près la largeur du signal BF. FM : deux fois la somme de la déviation et de la BF. La déviation se compte d'un seul côté."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-034"
+        },
+        {
+         "type": "question",
+         "id": "T9-035"
+        },
+        {
+         "type": "question",
+         "id": "T9-036"
+        },
+        {
+         "type": "question",
+         "id": "T9-037"
+        }
+       ]
+      },
+      {
+       "titre": "Le taux de modulation AM",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "m = (max − min) / (max + min). Diviser simplement le minimum par le maximum est faux. Au-delà de 100 %, le signal est déformé et s'élargit."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-038"
+        },
+        {
+         "type": "question",
+         "id": "T9-039"
+        },
+        {
+         "type": "question",
+         "id": "T9-040"
+        }
+       ]
+      },
+      {
+       "titre": "Superhétérodyne ou à amplification directe ?",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Sans mélangeur ni oscillateur local, ce n'est pas un superhétérodyne. Avec deux mélangeurs à FI, le récepteur est à double changement de fréquence."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-041"
+        },
+        {
+         "type": "question",
+         "id": "T9-042"
+        },
+        {
+         "type": "question",
+         "id": "T9-043"
+        }
+       ]
+      },
+      {
+       "titre": "Bande supérieure, bande inférieure",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "USB = BLS, LSB = BLI. Un oscillateur placé au-dessus du signal inverse les bandes latérales."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T9-044"
+        },
+        {
+         "type": "question",
+         "id": "T9-045"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "Elle est à deux fois la FI du signal reçu, de l'autre côté de l'oscillateur local. Ce n'est ni la FI, ni l'oscillateur."
+       }
+      ],
+      [
+       {
+        "t": "AM : deux fois la plus haute fréquence BF. BLU : à peu près la largeur du signal BF. FM : deux fois la somme de la déviation et de la BF. La déviation se compte d'un seul côté."
+       }
+      ],
+      [
+       {
+        "t": "m = (max − min) / (max + min). Diviser simplement le minimum par le maximum est faux. Au-delà de 100 %, le signal est déformé et s'élargit."
+       }
+      ],
+      [
+       {
+        "t": "Sans mélangeur ni oscillateur local, ce n'est pas un superhétérodyne. Avec deux mélangeurs à FI, le récepteur est à double changement de fréquence."
+       }
+      ],
+      [
+       {
+        "t": "USB = BLS, LSB = BLI. Un oscillateur placé au-dessus du signal inverse les bandes latérales."
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pieges_t10",
+     "titre": "T10 · Transformateurs, amplis op, filtres",
+     "niveau": "N",
+     "duree": 11,
+     "objectif": [
+      {
+       "t": "Déjouer les pièges classiques de cette famille de questions."
+      }
+     ],
+     "etapes": [
+      {
+       "titre": "Le transformateur et les carrés",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La tension suit le rapport des spires, le courant suit le rapport inverse, et l'impédance suit le carré du rapport."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-031"
+        },
+        {
+         "type": "question",
+         "id": "T10-032"
+        },
+        {
+         "type": "question",
+         "id": "T10-033"
+        },
+        {
+         "type": "question",
+         "id": "T10-034"
+        }
+       ]
+      },
+      {
+       "titre": "Reconnaître un filtre",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Cherchez le composant qui va à la masse. Un condensateur à la masse enlève les aigus : passe-bas. Une bobine à la masse enlève les graves : passe-haut."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-035"
+        },
+        {
+         "type": "question",
+         "id": "T10-036"
+        },
+        {
+         "type": "question",
+         "id": "T10-037"
+        },
+        {
+         "type": "question",
+         "id": "T10-038"
+        }
+       ]
+      },
+      {
+       "titre": "La pente et la coupure",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "À la fréquence de coupure, −3 dB : la puissance est divisée par 2, mais la tension est à 71 %. Un composant réactif donne 6 dB par octave, deux en donnent 12."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-039"
+        },
+        {
+         "type": "question",
+         "id": "T10-040"
+        },
+        {
+         "type": "question",
+         "id": "T10-041"
+        }
+       ]
+      },
+      {
+       "titre": "Le circuit accordé",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "La fréquence de résonance varie comme l'inverse de la racine de L × C. Le facteur Q se calcule à l'inverse selon que la résistance est en série ou en parallèle."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-042"
+        },
+        {
+         "type": "question",
+         "id": "T10-043"
+        }
+       ]
+      },
+      {
+       "titre": "L'amplificateur opérationnel",
+       "blocs": [
+        {
+         "type": "texte",
+         "contenu": [
+          {
+           "t": "Entrée sur la borne − : gain −R2 / R1. Entrée sur la borne + : gain 1 + R2 / R1. Regardez la borne, pas la position du dessin. La sortie ne peut pas dépasser l'alimentation."
+          }
+         ]
+        },
+        {
+         "type": "question",
+         "id": "T10-044"
+        },
+        {
+         "type": "question",
+         "id": "T10-045"
+        },
+        {
+         "type": "question",
+         "id": "T10-046"
+        }
+       ]
+      }
+     ],
+     "essentiel": [
+      [
+       {
+        "t": "La tension suit le rapport des spires, le courant suit le rapport inverse, et l'impédance suit le carré du rapport."
+       }
+      ],
+      [
+       {
+        "t": "Cherchez le composant qui va à la masse. Un condensateur à la masse enlève les aigus : passe-bas. Une bobine à la masse enlève les graves : passe-haut."
+       }
+      ],
+      [
+       {
+        "t": "À la fréquence de coupure, −3 dB : la puissance est divisée par 2, mais la tension est à 71 %. Un composant réactif donne 6 dB par octave, deux en donnent 12."
+       }
+      ],
+      [
+       {
+        "t": "La fréquence de résonance varie comme l'inverse de la racine de L × C. Le facteur Q se calcule à l'inverse selon que la résistance est en série ou en parallèle."
+       }
+      ],
+      [
+       {
+        "t": "Entrée sur la borne − : gain −R2 / R1. Entrée sur la borne + : gain 1 + R2 / R1. Regardez la borne, pas la position du dessin. La sortie ne peut pas dépasser l'alimentation."
+       }
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

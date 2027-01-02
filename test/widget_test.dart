@@ -520,7 +520,7 @@ void main() {
   test('la recherche trouve les numéros, puis les mots sans accents', () async {
     final raw = await rootBundle.loadString('assets/questions/Questions.json');
     final questions = buildQuestionSearchIndex(jsonDecode(raw));
-    expect(questions, hasLength(1884));
+    expect(questions, hasLength(2156));
     expect(searchQuestions(questions, 't5 003').first.questionId, 'T5-003');
     expect(searchQuestions(questions, 'ab101').single.questionId, 'AB101');
     final found = searchQuestions(questions, 'resistance');

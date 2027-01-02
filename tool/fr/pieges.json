@@ -1,0 +1,1608 @@
+[
+ {
+  "famille": "R1",
+  "titre_famille": "Code Q",
+  "titre": "Question ou affirmation ?",
+  "regle": "Le point d'interrogation change tout. QRO ? demande « dois-je augmenter ma puissance ? ». QRO sans point d'interrogation donne l'ordre « augmentez votre puissance ».",
+  "deja": [
+   "R1-001",
+   "R1-002",
+   "R1-008",
+   "R1-026",
+   "R1-028"
+  ],
+  "nouvelles": [
+   "R1-031",
+   "R1-032",
+   "R1-033",
+   "R1-034",
+   "R1-035"
+  ]
+ },
+ {
+  "famille": "R1",
+  "titre_famille": "Code Q",
+  "titre": "Les codes qui se ressemblent",
+  "regle": "Retenez-les par paires. QRM : brouillage par une station, QRN : parasites naturels. QRO : plus de puissance, QRP : moins. QRK : clarté, QSA : force. QSB : évanouissement.",
+  "deja": [
+   "R1-004",
+   "R1-006",
+   "R1-007",
+   "R1-021",
+   "R1-022",
+   "R1-030"
+  ],
+  "nouvelles": [
+   "R1-036",
+   "R1-037",
+   "R1-038",
+   "R1-039"
+  ]
+ },
+ {
+  "famille": "R1",
+  "titre_famille": "Code Q",
+  "titre": "Les échelles de 1 à 5",
+  "regle": "Pour QSA et QRK, 5 est la meilleure note. Pour QRM et QRN, 5 est la pire : le brouillage est le plus fort.",
+  "deja": [
+   "R1-023",
+   "R1-024",
+   "R1-025"
+  ],
+  "nouvelles": [
+   "R1-040",
+   "R1-041"
+  ]
+ },
+ {
+  "famille": "R2",
+  "titre_famille": "Adaptation, ROS, affaiblissement",
+  "titre": "ROS et TOS n'ont pas la même échelle",
+  "regle": "Le ROS parfait vaut 1, et le TOS parfait vaut 0 %. Un ROS est toujours supérieur ou égal à 1 : si vous trouvez 0,5, inversez la division.",
+  "deja": [
+   "R2-002",
+   "R2-003",
+   "R2-004",
+   "R2-005",
+   "R2-007",
+   "R2-008"
+  ],
+  "nouvelles": [
+   "R2-031",
+   "R2-032",
+   "R2-033"
+  ]
+ },
+ {
+  "famille": "R2",
+  "titre_famille": "Adaptation, ROS, affaiblissement",
+  "titre": "Tension ou puissance réfléchie ?",
+  "regle": "Le TOS est un rapport de tensions. Pour passer aux puissances, il faut l'élever au carré. 50 % de TOS, c'est 25 % de puissance réfléchie.",
+  "deja": [
+   "R2-006",
+   "R2-009",
+   "R2-010"
+  ],
+  "nouvelles": [
+   "R2-034",
+   "R2-035"
+  ]
+ },
+ {
+  "famille": "R2",
+  "titre_famille": "Adaptation, ROS, affaiblissement",
+  "titre": "Ce qui ne change pas avec la longueur",
+  "regle": "L'impédance caractéristique d'un câble ne dépend pas de sa longueur. Un ohmmètre ne la mesure pas. Seules les pertes augmentent avec la longueur.",
+  "deja": [
+   "R2-011",
+   "R2-023",
+   "R2-024",
+   "R2-026"
+  ],
+  "nouvelles": [
+   "R2-036",
+   "R2-037",
+   "R2-038"
+  ]
+ },
+ {
+  "famille": "R2",
+  "titre_famille": "Adaptation, ROS, affaiblissement",
+  "titre": "Les pertes en décibels",
+  "regle": "Calculez d'abord la perte totale, puis le rapport. 3 dB : moitié. 6 dB : quart. 10 dB : dixième. Entre deux tensions, un rapport 2 vaut 6 dB.",
+  "deja": [
+   "R2-012",
+   "R2-013"
+  ],
+  "nouvelles": [
+   "R2-039",
+   "R2-040"
+  ]
+ },
+ {
+  "famille": "R3",
+  "titre_famille": "Antennes, longueur d'onde et fréquence",
+  "titre": "Entier, demi ou quart ?",
+  "regle": "λ = 300 / f. Un doublet mesure λ / 2, et chacun de ses brins λ / 4. Lisez si l'on demande la longueur totale ou celle d'un brin.",
+  "deja": [
+   "R3-001",
+   "R3-002",
+   "R3-004",
+   "R3-005",
+   "R3-006",
+   "R3-007"
+  ],
+  "nouvelles": [
+   "R3-031",
+   "R3-032",
+   "R3-033",
+   "R3-034"
+  ]
+ },
+ {
+  "famille": "R3",
+  "titre_famille": "Antennes, longueur d'onde et fréquence",
+  "titre": "dBi et dBd, PIRE et PAR",
+  "regle": "Le doublet gagne 2,15 dB sur l'antenne isotrope. La PIRE va avec les dBi et la PAR avec les dBd. PIRE = 1,64 × PAR.",
+  "deja": [
+   "R3-020",
+   "R3-021",
+   "R3-022",
+   "R3-023"
+  ],
+  "nouvelles": [
+   "R3-035",
+   "R3-036",
+   "R3-037",
+   "R3-038"
+  ]
+ },
+ {
+  "famille": "R3",
+  "titre_famille": "Antennes, longueur d'onde et fréquence",
+  "titre": "Les éléments d'une Yagi",
+  "regle": "Le réflecteur est le plus long et se trouve derrière. Les directeurs sont plus courts et devant. Seul l'élément alimenté est relié au câble.",
+  "deja": [
+   "R3-014",
+   "R3-015"
+  ],
+  "nouvelles": [
+   "R3-039",
+   "R3-040"
+  ]
+ },
+ {
+  "famille": "R3",
+  "titre_famille": "Antennes, longueur d'onde et fréquence",
+  "titre": "Directif, omnidirectionnel, fictif",
+  "regle": "Un doublet horizontal rayonne en huit. Une verticale rayonne autant dans toutes les directions de l'horizon. L'antenne isotrope n'existe pas.",
+  "deja": [
+   "R3-018",
+   "R3-019",
+   "R3-030"
+  ],
+  "nouvelles": [
+   "R3-041",
+   "R3-042"
+  ]
+ },
+ {
+  "famille": "R4",
+  "titre_famille": "Classes d'émission",
+  "titre": "La même lettre, deux places, deux sens",
+  "regle": "La première lettre donne la modulation, la dernière l'information. F veut dire modulation de fréquence au début et télévision à la fin. A veut dire modulation d'amplitude au début et Morse à l'oreille à la fin.",
+  "deja": [
+   "R4-012",
+   "R4-014",
+   "R4-020",
+   "R4-021",
+   "R4-022",
+   "R4-023",
+   "R4-026"
+  ],
+  "nouvelles": [
+   "R4-031",
+   "R4-032",
+   "R4-033",
+   "R4-034",
+   "R4-035"
+  ]
+ },
+ {
+  "famille": "R4",
+  "titre_famille": "Classes d'émission",
+  "titre": "Quatre lettres pour la bande latérale unique",
+  "regle": "J : porteuse supprimée. R : porteuse réduite. H : porteuse complète. B : bandes latérales indépendantes.",
+  "deja": [
+   "R4-001",
+   "R4-003",
+   "R4-025"
+  ],
+  "nouvelles": [
+   "R4-036",
+   "R4-037"
+  ]
+ },
+ {
+  "famille": "R4",
+  "titre_famille": "Classes d'émission",
+  "titre": "Ce qu'on demande vraiment",
+  "regle": "La question porte-t-elle sur la modulation, sur le signal ou sur l'information ? A1B et A1A ont la même modulation, mais pas la même information.",
+  "deja": [
+   "R4-015",
+   "R4-016",
+   "R4-017",
+   "R4-018",
+   "R4-019"
+  ],
+  "nouvelles": [
+   "R4-038",
+   "R4-039",
+   "R4-040"
+  ]
+ },
+ {
+  "famille": "R4",
+  "titre_famille": "Classes d'émission",
+  "titre": "La classe qui n'existe pas",
+  "regle": "Vérifiez que les trois caractères vont ensemble. La télégraphie ne va pas avec le chiffre 3, réservé aux signaux analogiques comme la voix ou l'image.",
+  "deja": [
+   "R4-027",
+   "R4-028"
+  ],
+  "nouvelles": [
+   "R4-041"
+  ]
+ },
+ {
+  "famille": "R5",
+  "titre_famille": "Gammes d'onde, décibels, CEM, protection",
+  "titre": "Les noms des gammes",
+  "regle": "Chaque nom français suit la longueur d'onde. Décamétriques : 10 à 100 m, HF. Décimétriques : 10 cm à 1 m, UHF. Un « a » et un « i » séparent les deux.",
+  "deja": [
+   "R5-002",
+   "R5-003",
+   "R5-004",
+   "R5-005",
+   "R5-006",
+   "R5-007"
+  ],
+  "nouvelles": [
+   "R5-031",
+   "R5-032",
+   "R5-033"
+  ]
+ },
+ {
+  "famille": "R5",
+  "titre_famille": "Gammes d'onde, décibels, CEM, protection",
+  "titre": "Les décibels ne s'additionnent pas comme des watts",
+  "regle": "Les décibels s'ajoutent, les rapports se multiplient. 20 dB = × 100, et non × 20. 13 dB = 10 + 3, donc × 10 × 2.",
+  "deja": [
+   "R5-008",
+   "R5-009",
+   "R5-010",
+   "R5-011",
+   "R5-012"
+  ],
+  "nouvelles": [
+   "R5-034",
+   "R5-035",
+   "R5-036",
+   "R5-037",
+   "R5-038"
+  ]
+ },
+ {
+  "famille": "R5",
+  "titre_famille": "Gammes d'onde, décibels, CEM, protection",
+  "titre": "Filtre, boîte d'accord, saturation",
+  "regle": "Passe-bas à l'émetteur contre les harmoniques. Passe-haut sur le téléviseur contre un signal HF trop fort. Une boîte d'accord adapte l'impédance, ce n'est pas un remède aux brouillages.",
+  "deja": [
+   "R5-001",
+   "R5-017",
+   "R5-018",
+   "R5-021",
+   "R5-022"
+  ],
+  "nouvelles": [
+   "R5-039",
+   "R5-040",
+   "R5-041"
+  ]
+ },
+ {
+  "famille": "R5",
+  "titre_famille": "Gammes d'onde, décibels, CEM, protection",
+  "titre": "La sécurité : les couleurs et les seuils",
+  "regle": "Bleu : neutre. Vert et jaune : terre, et rien d'autre. Un fusible protège l'installation, un différentiel de 30 mA protège les personnes.",
+  "deja": [
+   "R5-024",
+   "R5-025",
+   "R5-026",
+   "R5-030"
+  ],
+  "nouvelles": [
+   "R5-042",
+   "R5-043"
+  ]
+ },
+ {
+  "famille": "R6",
+  "titre_famille": "Indicatifs et préfixes",
+  "titre": "Le préfixe trompeur",
+  "regle": "FG n'est pas la Guyane, FK n'est pas la Corse, FR n'est pas la France entière. Apprenez la liste, ne devinez pas.",
+  "deja": [
+   "R6-002",
+   "R6-003",
+   "R6-004",
+   "R6-005",
+   "R6-006",
+   "R6-007",
+   "R6-008"
+  ],
+  "nouvelles": [
+   "R6-031",
+   "R6-032",
+   "R6-033"
+  ]
+ },
+ {
+  "famille": "R6",
+  "titre_famille": "Indicatifs et préfixes",
+  "titre": "L'indicatif qui n'existe pas",
+  "regle": "Un indicatif personnel a un préfixe, un chiffre, puis le suffixe. Sans chiffre, il n'existe pas. L'indicatif spécial finit toujours par une lettre.",
+  "deja": [
+   "R6-014",
+   "R6-017"
+  ],
+  "nouvelles": [
+   "R6-034",
+   "R6-035",
+   "R6-036",
+   "R6-037"
+  ]
+ },
+ {
+  "famille": "R6",
+  "titre_famille": "Indicatifs et préfixes",
+  "titre": "Devant ou derrière ?",
+  "regle": "Le préfixe du pays visité se place devant l'indicatif. /P, /M et /MM se placent derrière.",
+  "deja": [
+   "R6-028",
+   "R6-029",
+   "R6-030"
+  ],
+  "nouvelles": [
+   "R6-038",
+   "R6-039",
+   "R6-040"
+  ]
+ },
+ {
+  "famille": "R6",
+  "titre_famille": "Indicatifs et préfixes",
+  "titre": "/P, /M ou /MM ?",
+  "regle": "/M : la station fonctionne pendant le déplacement. /P : la station est transportée, puis utilisée à l'arrêt. /MM : en mer seulement, pas sur un fleuve.",
+  "deja": [],
+  "nouvelles": [
+   "R6-041",
+   "R6-042",
+   "R6-043"
+  ]
+ },
+ {
+  "famille": "R6",
+  "titre_famille": "Indicatifs et préfixes",
+  "titre": "Les pays qui se ressemblent",
+  "regle": "SP : Pologne, pas Espagne. OZ : Danemark. OE : Autriche. EI : Irlande. LX : Luxembourg. HB0 : Liechtenstein, et non la Suisse, HB9.",
+  "deja": [
+   "R6-019",
+   "R6-020",
+   "R6-021",
+   "R6-022",
+   "R6-023",
+   "R6-024",
+   "R6-025",
+   "R6-026",
+   "R6-027"
+  ],
+  "nouvelles": [
+   "R6-044",
+   "R6-045",
+   "R6-046"
+  ]
+ },
+ {
+  "famille": "R7",
+  "titre_famille": "Fréquences et puissances",
+  "titre": "18 MHz n'est pas 18 m",
+  "regle": "Une bande porte le nom de sa longueur d'onde approchée. 18 MHz : 17 m. 14 MHz : 20 m. 10 MHz : 30 m. Il n'y a ni bande des 14 m, ni bande des 18 m.",
+  "deja": [
+   "R7-008",
+   "R7-029"
+  ],
+  "nouvelles": [
+   "R7-031",
+   "R7-032",
+   "R7-033"
+  ]
+ },
+ {
+  "famille": "R7",
+  "titre_famille": "Fréquences et puissances",
+  "titre": "Limites, largeur, unités",
+  "regle": "Lisez si l'on demande les limites ou la largeur, et surveillez les kHz et les MHz. Largeur = limite haute − limite basse.",
+  "deja": [
+   "R7-001",
+   "R7-006",
+   "R7-007",
+   "R7-009",
+   "R7-013"
+  ],
+  "nouvelles": [
+   "R7-034",
+   "R7-035",
+   "R7-036"
+  ]
+ },
+ {
+  "famille": "R7",
+  "titre_famille": "Fréquences et puissances",
+  "titre": "La même bande, pas la même région",
+  "regle": "Les limites dépendent de la région de l'UIT, donc du territoire. La Réunion et Mayotte sont en région 1. Saint-Pierre-et-Miquelon est en région 2.",
+  "deja": [
+   "R7-003",
+   "R7-004",
+   "R7-005",
+   "R7-028"
+  ],
+  "nouvelles": [
+   "R7-037",
+   "R7-038",
+   "R7-039"
+  ]
+ },
+ {
+  "famille": "R7",
+  "titre_famille": "Fréquences et puissances",
+  "titre": "Les statuts, morceau par morceau",
+  "regle": "70 cm : secondaire de 430 à 434 MHz, primaire partagé de 434 à 440 MHz. 80 m : partagé à égalité de droits. 30 m : la bande HF secondaire la plus connue.",
+  "deja": [
+   "R7-014",
+   "R7-015",
+   "R7-016",
+   "R7-017",
+   "R7-018",
+   "R7-030"
+  ],
+  "nouvelles": [
+   "R7-040",
+   "R7-041",
+   "R7-042"
+  ]
+ },
+ {
+  "famille": "R7",
+  "titre_famille": "Fréquences et puissances",
+  "titre": "Quelle puissance, mesurée où ?",
+  "regle": "500 W sous 28 MHz, 250 W de 28 à 29,7 MHz, 120 W au-dessus. C'est la sortie de l'émetteur qui compte, sauf sur 60 m, 472 kHz et 136 kHz, où c'est la PIRE.",
+  "deja": [
+   "R7-019",
+   "R7-020",
+   "R7-021",
+   "R7-022",
+   "R7-023",
+   "R7-024",
+   "R7-025"
+  ],
+  "nouvelles": [
+   "R7-043",
+   "R7-044",
+   "R7-045"
+  ]
+ },
+ {
+  "famille": "R8",
+  "titre_famille": "Sanctions, examen, perturbation, bande passante",
+  "titre": "La largeur maximale par paliers",
+  "regle": "6 kHz en dessous de 28 MHz, 12 kHz de 28 à 144 MHz, 20 kHz sur 2 m. La bande des 10 m a donc 12 kHz, et non 6.",
+  "deja": [
+   "R8-024",
+   "R8-025",
+   "R8-026",
+   "R8-027"
+  ],
+  "nouvelles": [
+   "R8-031",
+   "R8-032"
+  ]
+ },
+ {
+  "famille": "R8",
+  "titre_famille": "Sanctions, examen, perturbation, bande passante",
+  "titre": "Émettre au bord de la bande",
+  "regle": "Toute l'émission doit tenir dans la bande. En AM et en FM, comptez la moitié de la largeur de chaque côté. En BLU, l'émission est d'un seul côté de la porteuse supprimée.",
+  "deja": [
+   "R8-028",
+   "R8-029"
+  ],
+  "nouvelles": [
+   "R8-033",
+   "R8-034",
+   "R8-035"
+  ]
+ },
+ {
+  "famille": "R8",
+  "titre_famille": "Sanctions, examen, perturbation, bande passante",
+  "titre": "Le seuil de 5 W",
+  "regle": "Le seuil de déclaration porte sur la PAR, pas sur la puissance de l'émetteur. Il faut compter le gain de l'antenne et les pertes du câble.",
+  "deja": [
+   "R8-021"
+  ],
+  "nouvelles": [
+   "R8-036"
+  ]
+ },
+ {
+  "famille": "R8",
+  "titre_famille": "Sanctions, examen, perturbation, bande passante",
+  "titre": "Reçu ou non ?",
+  "regle": "Il faut 10 sur 20 à chaque épreuve, sans moyenne. 10 tout juste suffit.",
+  "deja": [
+   "R8-005",
+   "R8-006",
+   "R8-007",
+   "R8-009"
+  ],
+  "nouvelles": [
+   "R8-037",
+   "R8-038"
+  ]
+ },
+ {
+  "famille": "R8",
+  "titre_famille": "Sanctions, examen, perturbation, bande passante",
+  "titre": "Les durées qui se confondent",
+  "regle": "Deux mois : se représenter, ou signaler un déménagement. Un an : garder une épreuve. Trois ans : suspension-sanction. Dix ans : suspension volontaire.",
+  "deja": [
+   "R8-001",
+   "R8-008",
+   "R8-015",
+   "R8-018",
+   "R8-020"
+  ],
+  "nouvelles": [
+   "R8-039",
+   "R8-040"
+  ]
+ },
+ {
+  "famille": "R9",
+  "titre_famille": "Table d'épellation",
+  "titre": "Les mots voisins",
+  "regle": "Les mauvaises réponses emploient des mots connus mais faux : Sugar, Canada, Mexico, Océan, Santiago. Un seul mot par lettre appartient à la table.",
+  "deja": [
+   "R9-002",
+   "R9-029",
+   "R9-030"
+  ],
+  "nouvelles": [
+   "R9-031",
+   "R9-032",
+   "R9-033",
+   "R9-034",
+   "R9-035",
+   "R9-036"
+  ]
+ },
+ {
+  "famille": "R9",
+  "titre_famille": "Table d'épellation",
+  "titre": "Les lettres qu'on confond",
+  "regle": "À l'oreille, D, T, B, P et V se ressemblent. C'est justement l'intérêt de la table.",
+  "deja": [
+   "R9-015",
+   "R9-016"
+  ],
+  "nouvelles": [
+   "R9-037",
+   "R9-038",
+   "R9-039",
+   "R9-040"
+  ]
+ },
+ {
+  "famille": "R9",
+  "titre_famille": "Table d'épellation",
+  "titre": "J, Q et les lettres rares",
+  "regle": "J : Juliett. Q : Quebec. I : India. X : X-ray. On les oublie parce qu'on les rencontre moins souvent.",
+  "deja": [
+   "R9-001",
+   "R9-013",
+   "R9-018",
+   "R9-022"
+  ],
+  "nouvelles": [
+   "R9-041",
+   "R9-042",
+   "R9-043"
+  ]
+ },
+ {
+  "famille": "R9",
+  "titre_famille": "Table d'épellation",
+  "titre": "Un mot faux dans une suite juste",
+  "regle": "Dans une épellation complète, vérifiez chaque mot. Une seule erreur suffit à rendre la réponse fausse.",
+  "deja": [
+   "R9-021",
+   "R9-023",
+   "R9-024",
+   "R9-025",
+   "R9-026"
+  ],
+  "nouvelles": [
+   "R9-044",
+   "R9-045",
+   "R9-046"
+  ]
+ },
+ {
+  "famille": "R10",
+  "titre_famille": "Messages, matériel obligatoire, exposition",
+  "titre": "Avoir réussi l'examen ne suffit pas",
+  "regle": "Pour émettre en son nom, il faut le certificat et l'indicatif. En attendant l'indicatif, on écoute : l'écoute est libre.",
+  "deja": [
+   "R10-013"
+  ],
+  "nouvelles": [
+   "R10-031",
+   "R10-032"
+  ]
+ },
+ {
+  "famille": "R10",
+  "titre_famille": "Messages, matériel obligatoire, exposition",
+  "titre": "Le journal de bord : obligatoire ou non ?",
+  "regle": "Obligatoires : date et heure, indicatifs, fréquence, classe d'émission, lieu d'émission. Le reste est facultatif, même s'il est souvent noté.",
+  "deja": [
+   "R10-007",
+   "R10-008",
+   "R10-009"
+  ],
+  "nouvelles": [
+   "R10-033",
+   "R10-034"
+  ]
+ },
+ {
+  "famille": "R10",
+  "titre_famille": "Messages, matériel obligatoire, exposition",
+  "titre": "T/R 61-01 ou T/R 61-02 ?",
+  "regle": "T/R 61-01 : voyager, trois mois au plus. T/R 61-02 : reconnaître le certificat HAREC.",
+  "deja": [
+   "R10-024",
+   "R10-025",
+   "R10-026",
+   "R10-027"
+  ],
+  "nouvelles": [
+   "R10-035",
+   "R10-036"
+  ]
+ },
+ {
+  "famille": "R10",
+  "titre_famille": "Messages, matériel obligatoire, exposition",
+  "titre": "Qui fait quoi ?",
+  "regle": "L'ARCEP fixe les conditions d'utilisation des fréquences. L'ANFR organise l'examen, délivre les indicatifs et contrôle. L'UIT publie le Règlement des radiocommunications.",
+  "deja": [],
+  "nouvelles": [
+   "R10-037",
+   "R10-038"
+  ]
+ },
+ {
+  "famille": "R10",
+  "titre_famille": "Messages, matériel obligatoire, exposition",
+  "titre": "Codé, chiffré ou simplement numérique ?",
+  "regle": "Le Morse et les modes numériques publics sont permis. Seul est interdit un code destiné à cacher le sens, sauf pour commander un satellite.",
+  "deja": [
+   "R10-001"
+  ],
+  "nouvelles": [
+   "R10-039"
+  ]
+ },
+ {
+  "famille": "R10",
+  "titre_famille": "Messages, matériel obligatoire, exposition",
+  "titre": "Le champ et la puissance",
+  "regle": "Le champ électrique suit la racine carrée de la puissance : deux fois plus de puissance, 1,41 fois plus de champ. Il diminue comme la distance.",
+  "deja": [
+   "R10-016",
+   "R10-017",
+   "R10-018",
+   "R10-019",
+   "R10-020"
+  ],
+  "nouvelles": [
+   "R10-040"
+  ]
+ },
+ {
+  "famille": "T1",
+  "titre_famille": "Antennes, couplage, propagation, lignes",
+  "titre": "Capacité ou bobine, trop court ou trop long",
+  "regle": "Un doublet trop court est capacitif : on l'accorde avec une bobine. Trop long, il est inductif : on l'accorde avec un condensateur.",
+  "deja": [
+   "T1-021",
+   "T1-022",
+   "T1-023"
+  ],
+  "nouvelles": [
+   "T1-031",
+   "T1-032"
+  ]
+ },
+ {
+  "famille": "T1",
+  "titre_famille": "Antennes, couplage, propagation, lignes",
+  "titre": "Tension et courant le long de l'antenne",
+  "regle": "Aux extrémités d'un fil, le courant est nul et la tension maximale. Au centre d'un doublet demi-onde, c'est l'inverse. Tout change si on l'utilise sur une autre fréquence.",
+  "deja": [
+   "T1-019",
+   "T1-020"
+  ],
+  "nouvelles": [
+   "T1-033",
+   "T1-034",
+   "T1-035"
+  ]
+ },
+ {
+  "famille": "T1",
+  "titre_famille": "Antennes, couplage, propagation, lignes",
+  "titre": "Quart d'onde ou demi-onde ?",
+  "regle": "Une ligne quart d'onde inverse : un court-circuit devient un circuit ouvert. Une ligne demi-onde répète : on retrouve la charge, quelle que soit l'impédance de la ligne.",
+  "deja": [
+   "T1-024",
+   "T1-025",
+   "T1-026",
+   "T1-028"
+  ],
+  "nouvelles": [
+   "T1-036",
+   "T1-037"
+  ]
+ },
+ {
+  "famille": "T1",
+  "titre_famille": "Antennes, couplage, propagation, lignes",
+  "titre": "Les couches de l'ionosphère",
+  "regle": "D absorbe, E est au milieu, F réfléchit le mieux. F se divise en F1 et F2 le jour. F2 est la plus haute. La nuit, D disparaît et il faut descendre en fréquence.",
+  "deja": [
+   "T1-003",
+   "T1-004",
+   "T1-005",
+   "T1-008",
+   "T1-011"
+  ],
+  "nouvelles": [
+   "T1-038",
+   "T1-039",
+   "T1-040"
+  ]
+ },
+ {
+  "famille": "T1",
+  "titre_famille": "Antennes, couplage, propagation, lignes",
+  "titre": "MUF, LUF, fréquence critique",
+  "regle": "La MUF est la limite haute, la LUF la limite basse. La fréquence critique vaut pour un trajet vertical, et la MUF d'une liaison lointaine est plus élevée.",
+  "deja": [
+   "T1-001",
+   "T1-002",
+   "T1-012"
+  ],
+  "nouvelles": [
+   "T1-041",
+   "T1-042"
+  ]
+ },
+ {
+  "famille": "T1",
+  "titre_famille": "Antennes, couplage, propagation, lignes",
+  "titre": "Portée en VHF",
+  "regle": "La portée suit la racine carrée de la hauteur. Et les deux stations doivent utiliser la même polarisation.",
+  "deja": [
+   "T1-013",
+   "T1-014"
+  ],
+  "nouvelles": [
+   "T1-043"
+  ]
+ },
+ {
+  "famille": "T2",
+  "titre_famille": "Code des couleurs",
+  "titre": "Le noir ne commence jamais",
+  "regle": "Une première bague noire donnerait un premier chiffre nul, comme 04 au lieu de 4. Cela n'existe pas. Si vous croyez lire du noir en premier, vous tenez la résistance à l'envers. Seule exception : une bague noire unique désigne une résistance de 0 Ω.",
+  "deja": [],
+  "nouvelles": [
+   "T2-031",
+   "T2-032",
+   "T2-033"
+  ]
+ },
+ {
+  "famille": "T2",
+  "titre_famille": "Code des couleurs",
+  "titre": "La résistance dessinée à l'envers",
+  "regle": "La bague de tolérance, or ou argent le plus souvent, est la dernière. Si elle est à gauche, lisez de droite à gauche. Cette bague est aussi un peu écartée des autres.",
+  "deja": [],
+  "nouvelles": [
+   "T2-034",
+   "T2-035",
+   "T2-036",
+   "T2-037",
+   "T2-038"
+  ]
+ },
+ {
+  "famille": "T2",
+  "titre_famille": "Code des couleurs",
+  "titre": "Le multiplicateur n'est pas un chiffre",
+  "regle": "La troisième bague donne le nombre de zéros. Noir : aucun zéro. Or : on divise par 10. Argent : on divise par 100.",
+  "deja": [
+   "T2-007",
+   "T2-010",
+   "T2-015",
+   "T2-023",
+   "T2-029"
+  ],
+  "nouvelles": [
+   "T2-039",
+   "T2-040",
+   "T2-041",
+   "T2-042",
+   "T2-043"
+  ]
+ },
+ {
+  "famille": "T2",
+  "titre_famille": "Code des couleurs",
+  "titre": "La tolérance oubliée",
+  "regle": "Or : ± 5 %. Argent : ± 10 %. Pas de quatrième bague : ± 20 %. Un pourcentage ne s'ajoute pas quand on groupe des résistances.",
+  "deja": [
+   "T2-001",
+   "T2-021",
+   "T2-022",
+   "T2-024",
+   "T2-025",
+   "T2-026"
+  ],
+  "nouvelles": [
+   "T2-044",
+   "T2-045"
+  ]
+ },
+ {
+  "famille": "T2",
+  "titre_famille": "Code des couleurs",
+  "titre": "Le condensateur se lit en picofarads",
+  "regle": "Les condensateurs marqués utilisent le même code, mais la valeur obtenue est en picofarads, pas en ohms ni en microfarads. Rappel : 1 000 pF = 1 nF.",
+  "deja": [],
+  "nouvelles": [
+   "T2-046",
+   "T2-047",
+   "T2-048",
+   "T2-049"
+  ]
+ },
+ {
+  "famille": "T2",
+  "titre_famille": "Code des couleurs",
+  "titre": "Les valeurs écrites en chiffres",
+  "regle": "Sur un petit condensateur, 104 veut dire 10 suivi de quatre zéros, en picofarads. Dans 4K7, 2n2 ou R47, la lettre remplace la virgule.",
+  "deja": [],
+  "nouvelles": [
+   "T2-050",
+   "T2-051",
+   "T2-052",
+   "T2-053"
+  ]
+ },
+ {
+  "famille": "T3",
+  "titre_famille": "Condensateurs et bobines",
+  "titre": "Les condensateurs font l'inverse des résistances",
+  "regle": "En parallèle, les capacités s'ajoutent. En série, elles se combinent comme des résistances en parallèle : le résultat est plus petit que la plus petite. Les bobines, elles, suivent la règle des résistances.",
+  "deja": [
+   "T3-007",
+   "T3-008",
+   "T3-009",
+   "T3-010",
+   "T3-011",
+   "T3-030"
+  ],
+  "nouvelles": [
+   "T3-031",
+   "T3-032",
+   "T3-033",
+   "T3-034"
+  ]
+ },
+ {
+  "famille": "T3",
+  "titre_famille": "Condensateurs et bobines",
+  "titre": "Microfarad, nanofarad, picofarad",
+  "regle": "1 µF = 1 000 nF et 1 nF = 1 000 pF. Avant tout calcul, mettez les valeurs dans la même unité.",
+  "deja": [],
+  "nouvelles": [
+   "T3-035",
+   "T3-036"
+  ]
+ },
+ {
+  "famille": "T3",
+  "titre_famille": "Condensateurs et bobines",
+  "titre": "Distance, surface, diamètre, spires",
+  "regle": "Écarter les armatures diminue la capacité. L'inductance varie avec le carré du nombre de spires, et avec la surface d'une spire, donc avec le carré du diamètre.",
+  "deja": [
+   "T3-015",
+   "T3-016",
+   "T3-018",
+   "T3-020"
+  ],
+  "nouvelles": [
+   "T3-037",
+   "T3-038",
+   "T3-039",
+   "T3-040"
+  ]
+ },
+ {
+  "famille": "T3",
+  "titre_famille": "Condensateurs et bobines",
+  "titre": "La constante de temps",
+  "regle": "τ = R × C, mais τ = L / R pour une bobine. Après une constante de temps, la charge atteint 63 %. À la décharge, il reste 37 %.",
+  "deja": [
+   "T3-001",
+   "T3-012",
+   "T3-013",
+   "T3-014"
+  ],
+  "nouvelles": [
+   "T3-041",
+   "T3-042",
+   "T3-043"
+  ]
+ },
+ {
+  "famille": "T3",
+  "titre_famille": "Condensateurs et bobines",
+  "titre": "Continu, alternatif et déphasage",
+  "regle": "En continu, un condensateur chargé bloque le courant et une bobine le laisse passer. En alternatif, le courant est en avance dans un condensateur et en retard dans une bobine.",
+  "deja": [
+   "T3-005",
+   "T3-006",
+   "T3-027",
+   "T3-028"
+  ],
+  "nouvelles": [
+   "T3-044",
+   "T3-045"
+  ]
+ },
+ {
+  "famille": "T4",
+  "titre_famille": "Courants alternatifs",
+  "titre": "Crête, crête à crête, efficace",
+  "regle": "Du sommet au zéro : valeur maximale. Du sommet au creux : crête à crête, soit le double. La valeur efficace est la valeur maximale divisée par 1,41. Repérez d'abord laquelle est donnée.",
+  "deja": [
+   "T4-002",
+   "T4-003",
+   "T4-004",
+   "T4-005",
+   "T4-012",
+   "T4-016",
+   "T4-030"
+  ],
+  "nouvelles": [
+   "T4-031",
+   "T4-032",
+   "T4-033",
+   "T4-034"
+  ]
+ },
+ {
+  "famille": "T4",
+  "titre_famille": "Courants alternatifs",
+  "titre": "La tension décalée",
+  "regle": "Une tension qui varie de 2 V à 8 V n'a pas une amplitude de 8 V. Sa composante continue est au milieu, et l'amplitude se compte à partir de ce milieu.",
+  "deja": [
+   "T4-023",
+   "T4-029"
+  ],
+  "nouvelles": [
+   "T4-035"
+  ]
+ },
+ {
+  "famille": "T4",
+  "titre_famille": "Courants alternatifs",
+  "titre": "Compter les périodes",
+  "regle": "Une période va d'un point au même point du motif suivant. Comptez-les avant de diviser, et regardez l'unité de l'axe.",
+  "deja": [
+   "T4-001",
+   "T4-007",
+   "T4-008",
+   "T4-009",
+   "T4-013",
+   "T4-014"
+  ],
+  "nouvelles": [
+   "T4-036",
+   "T4-037"
+  ]
+ },
+ {
+  "famille": "T4",
+  "titre_famille": "Courants alternatifs",
+  "titre": "Octave, décade, harmonique",
+  "regle": "Une octave : fréquence doublée. Une décade : fréquence multipliée par 10. L'harmonique 2 est le double de la fondamentale, et l'harmonique 1 est la fondamentale.",
+  "deja": [
+   "T4-021",
+   "T4-022"
+  ],
+  "nouvelles": [
+   "T4-038",
+   "T4-039",
+   "T4-040"
+  ]
+ },
+ {
+  "famille": "T4",
+  "titre_famille": "Courants alternatifs",
+  "titre": "La pulsation et l'impédance",
+  "regle": "La pulsation s'exprime en rad/s : ω = 2πf. Dans un circuit série, une résistance et une réactance ne s'additionnent pas directement, et XL et XC se retranchent.",
+  "deja": [
+   "T4-010",
+   "T4-011",
+   "T4-028"
+  ],
+  "nouvelles": [
+   "T4-041",
+   "T4-042"
+  ]
+ },
+ {
+  "famille": "T5",
+  "titre_famille": "Diodes, transistors, classes d'amplification",
+  "titre": "La diode : anode, cathode et seuil",
+  "regle": "La diode conduit si l'anode est plus positive que la cathode, même quand les deux tensions sont négatives. Seuil : environ 0,6 V au silicium, 0,3 V au germanium.",
+  "deja": [
+   "T5-002",
+   "T5-003"
+  ],
+  "nouvelles": [
+   "T5-031",
+   "T5-032",
+   "T5-033"
+  ]
+ },
+ {
+  "famille": "T5",
+  "titre_famille": "Diodes, transistors, classes d'amplification",
+  "titre": "L'alimentation : la crête, pas l'efficace",
+  "regle": "Après un redresseur et un condensateur, sans charge, on obtient la valeur maximale : 1,41 fois la valeur efficace du secondaire.",
+  "deja": [
+   "T5-013",
+   "T5-015"
+  ],
+  "nouvelles": [
+   "T5-034",
+   "T5-035",
+   "T5-036"
+  ]
+ },
+ {
+  "famille": "T5",
+  "titre_famille": "Diodes, transistors, classes d'amplification",
+  "titre": "Ib, Ic, Ie et le gain",
+  "regle": "Ie = Ic + Ib, et le gain β = Ic / Ib. Si l'énoncé donne le courant d'émetteur, retirez d'abord le courant de base. Attention aux µA et aux mA.",
+  "deja": [
+   "T5-017",
+   "T5-018",
+   "T5-019"
+  ],
+  "nouvelles": [
+   "T5-037",
+   "T5-038"
+  ]
+ },
+ {
+  "famille": "T5",
+  "titre_famille": "Diodes, transistors, classes d'amplification",
+  "titre": "NPN et PNP",
+  "regle": "La flèche du symbole est toujours sur l'émetteur. Elle sort pour un NPN et entre pour un PNP. Pour un PNP, toutes les polarités sont inversées.",
+  "deja": [
+   "T5-016",
+   "T5-020"
+  ],
+  "nouvelles": [
+   "T5-039",
+   "T5-040",
+   "T5-041"
+  ]
+ },
+ {
+  "famille": "T5",
+  "titre_famille": "Diodes, transistors, classes d'amplification",
+  "titre": "Les classes d'amplification",
+  "regle": "Classe A : la plus linéaire, mais le plus mauvais rendement. Classe C : le meilleur rendement des trois, mais seulement pour la FM et la télégraphie.",
+  "deja": [
+   "T5-001",
+   "T5-025",
+   "T5-026",
+   "T5-027"
+  ],
+  "nouvelles": [
+   "T5-042",
+   "T5-043"
+  ]
+ },
+ {
+  "famille": "T5",
+  "titre_famille": "Diodes, transistors, classes d'amplification",
+  "titre": "Les portes logiques",
+  "regle": "OU : la sortie vaut 1 dès qu'une entrée est à 1. OU exclusif : la sortie vaut 1 si une seule entrée est à 1. NON-ET : l'inverse du ET.",
+  "deja": [
+   "T5-029",
+   "T5-030"
+  ],
+  "nouvelles": [
+   "T5-044",
+   "T5-045"
+  ]
+ },
+ {
+  "famille": "T6",
+  "titre_famille": "Électricité de base",
+  "titre": "Les unités avant le calcul",
+  "regle": "Passez en volts, ampères, ohms et secondes avant de calculer. Raccourci sûr : des volts divisés par des kilohms donnent des milliampères.",
+  "deja": [
+   "T6-002",
+   "T6-003"
+  ],
+  "nouvelles": [
+   "T6-031",
+   "T6-032"
+  ]
+ },
+ {
+  "famille": "T6",
+  "titre_famille": "Électricité de base",
+  "titre": "Les formules retournées",
+  "regle": "Partez de U = R × I et P = U × I, et refaites les autres. Une formule fausse se repère aux unités.",
+  "deja": [
+   "T6-007",
+   "T6-030"
+  ],
+  "nouvelles": [
+   "T6-033",
+   "T6-034"
+  ]
+ },
+ {
+  "famille": "T6",
+  "titre_famille": "Électricité de base",
+  "titre": "Temps, charge et énergie",
+  "regle": "Coulombs et joules demandent des secondes. Ampères-heures et wattheures demandent des heures. 1 Ah = 3 600 C et 1 Wh = 3 600 J.",
+  "deja": [
+   "T6-008",
+   "T6-009",
+   "T6-010"
+  ],
+  "nouvelles": [
+   "T6-035",
+   "T6-036",
+   "T6-037"
+  ]
+ },
+ {
+  "famille": "T6",
+  "titre_famille": "Électricité de base",
+  "titre": "Section ou diamètre ?",
+  "regle": "La résistance d'un fil est inversement proportionnelle à sa section. Si c'est le diamètre qui double, la section est multipliée par quatre.",
+  "deja": [
+   "T6-011",
+   "T6-012"
+  ],
+  "nouvelles": [
+   "T6-038"
+  ]
+ },
+ {
+  "famille": "T6",
+  "titre_famille": "Électricité de base",
+  "titre": "Le bon calibre de puissance",
+  "regle": "Calculez la puissance dissipée, puis prenez la valeur normalisée juste au-dessus, jamais en dessous.",
+  "deja": [
+   "T6-005",
+   "T6-006"
+  ],
+  "nouvelles": [
+   "T6-039",
+   "T6-040"
+  ]
+ },
+ {
+  "famille": "T6",
+  "titre_famille": "Électricité de base",
+  "titre": "Ampèremètre, voltmètre",
+  "regle": "L'ampèremètre se branche en série et a une résistance très faible. Le voltmètre se branche en parallèle et a une résistance très élevée.",
+  "deja": [
+   "T6-023",
+   "T6-024",
+   "T6-025",
+   "T6-026"
+  ],
+  "nouvelles": [
+   "T6-041",
+   "T6-042",
+   "T6-043"
+  ]
+ },
+ {
+  "famille": "T6",
+  "titre_famille": "Électricité de base",
+  "titre": "Le sens du courant",
+  "regle": "Le sens conventionnel du courant va du + au − à l'extérieur du générateur. Les électrons vont dans l'autre sens.",
+  "deja": [],
+  "nouvelles": [
+   "T6-044"
+  ]
+ },
+ {
+  "famille": "T7",
+  "titre_famille": "Groupements de résistances",
+  "titre": "En parallèle, c'est toujours moins",
+  "regle": "La résistance équivalente de résistances en parallèle est plus petite que la plus petite. Éliminez d'abord les réponses plus grandes. Et n'oubliez pas d'inverser 1 / R à la fin.",
+  "deja": [
+   "T7-003",
+   "T7-004",
+   "T7-005",
+   "T7-006",
+   "T7-030"
+  ],
+  "nouvelles": [
+   "T7-031",
+   "T7-032"
+  ]
+ },
+ {
+  "famille": "T7",
+  "titre_famille": "Groupements de résistances",
+  "titre": "Les unités mélangées",
+  "regle": "Écrivez toutes les résistances dans la même unité avant d'additionner.",
+  "deja": [],
+  "nouvelles": [
+   "T7-033",
+   "T7-034"
+  ]
+ },
+ {
+  "famille": "T7",
+  "titre_famille": "Groupements de résistances",
+  "titre": "Quelle résistance, quelle tension ?",
+  "regle": "Dans un pont diviseur, lisez bien aux bornes de quelle résistance on demande la tension. La plus grande résistance reçoit la plus grande tension.",
+  "deja": [
+   "T7-015",
+   "T7-018",
+   "T7-019",
+   "T7-020"
+  ],
+  "nouvelles": [
+   "T7-035",
+   "T7-036"
+  ]
+ },
+ {
+  "famille": "T7",
+  "titre_famille": "Groupements de résistances",
+  "titre": "Le courant se partage à l'envers",
+  "regle": "En parallèle, la plus petite résistance reçoit le plus grand courant.",
+  "deja": [
+   "T7-001",
+   "T7-016",
+   "T7-021",
+   "T7-025"
+  ],
+  "nouvelles": [
+   "T7-037"
+  ]
+ },
+ {
+  "famille": "T7",
+  "titre_famille": "Groupements de résistances",
+  "titre": "Coupure ou court-circuit",
+  "regle": "Une résistance coupée ne laisse passer aucun courant. Une résistance en court-circuit vaut 0 Ω, et met aussi hors jeu ce qui est en parallèle avec elle.",
+  "deja": [
+   "T7-027",
+   "T7-028"
+  ],
+  "nouvelles": [
+   "T7-038",
+   "T7-039",
+   "T7-040"
+  ]
+ },
+ {
+  "famille": "T7",
+  "titre_famille": "Groupements de résistances",
+  "titre": "Le pont de Wheatstone",
+  "regle": "À l'équilibre, la tension entre les deux points milieux est nulle. Les rapports des deux branches sont égaux.",
+  "deja": [],
+  "nouvelles": [
+   "T7-041"
+  ]
+ },
+ {
+  "famille": "T7",
+  "titre_famille": "Groupements de résistances",
+  "titre": "La puissance d'un groupement",
+  "regle": "Dans un groupement, c'est l'élément le plus limité qui fixe le courant ou la tension maximale.",
+  "deja": [
+   "T7-009",
+   "T7-022",
+   "T7-026"
+  ],
+  "nouvelles": [
+   "T7-042",
+   "T7-043"
+  ]
+ },
+ {
+  "famille": "T8",
+  "titre_famille": "Étages RF, haut-parleur, micro",
+  "titre": "Mélanger n'est pas multiplier",
+  "regle": "Un mélangeur déplace le signal sans changer l'excursion ni la largeur. Un multiplicateur multiplie tout : la fréquence et l'excursion.",
+  "deja": [
+   "T8-002",
+   "T8-003",
+   "T8-011"
+  ],
+  "nouvelles": [
+   "T8-031",
+   "T8-032",
+   "T8-033",
+   "T8-034"
+  ]
+ },
+ {
+  "famille": "T8",
+  "titre_famille": "Étages RF, haut-parleur, micro",
+  "titre": "Chaque émission a son démodulateur",
+  "regle": "Détecteur d'enveloppe : AM. Détecteur de produit avec BFO : BLU et télégraphie. Discriminateur : FM.",
+  "deja": [
+   "T8-008",
+   "T8-020",
+   "T8-021"
+  ],
+  "nouvelles": [
+   "T8-035",
+   "T8-036"
+  ]
+ },
+ {
+  "famille": "T8",
+  "titre_famille": "Étages RF, haut-parleur, micro",
+  "titre": "Des étages aux noms voisins",
+  "regle": "Désaccentuation, préaccentuation, silencieux, CAG : lisez bien le rôle demandé, et s'il s'agit de l'émetteur ou du récepteur.",
+  "deja": [
+   "T8-005",
+   "T8-006",
+   "T8-012"
+  ],
+  "nouvelles": [
+   "T8-037",
+   "T8-038",
+   "T8-039"
+  ]
+ },
+ {
+  "famille": "T8",
+  "titre_famille": "Étages RF, haut-parleur, micro",
+  "titre": "La PLL et son pas",
+  "regle": "La fréquence de sortie est la fréquence de référence multipliée par le rapport de division. Le pas est égal à la référence.",
+  "deja": [
+   "T8-018",
+   "T8-019"
+  ],
+  "nouvelles": [
+   "T8-040"
+  ]
+ },
+ {
+  "famille": "T8",
+  "titre_famille": "Étages RF, haut-parleur, micro",
+  "titre": "Haut-parleurs et microphones",
+  "regle": "Les haut-parleurs se groupent comme des résistances. Un haut-parleur peut servir de microphone dynamique.",
+  "deja": [
+   "T8-023",
+   "T8-024",
+   "T8-025"
+  ],
+  "nouvelles": [
+   "T8-041",
+   "T8-042"
+  ]
+ },
+ {
+  "famille": "T9",
+  "titre_famille": "Synoptiques d'émetteurs et de récepteurs",
+  "titre": "La fréquence image",
+  "regle": "Elle est à deux fois la FI du signal reçu, de l'autre côté de l'oscillateur local. Ce n'est ni la FI, ni l'oscillateur.",
+  "deja": [
+   "T9-018",
+   "T9-019",
+   "T9-020",
+   "T9-021",
+   "T9-022"
+  ],
+  "nouvelles": [
+   "T9-031",
+   "T9-032",
+   "T9-033"
+  ]
+ },
+ {
+  "famille": "T9",
+  "titre_famille": "Synoptiques d'émetteurs et de récepteurs",
+  "titre": "Largeur, déviation et indice",
+  "regle": "AM : deux fois la plus haute fréquence BF. BLU : à peu près la largeur du signal BF. FM : deux fois la somme de la déviation et de la BF. La déviation se compte d'un seul côté.",
+  "deja": [
+   "T9-023",
+   "T9-024",
+   "T9-025",
+   "T9-026"
+  ],
+  "nouvelles": [
+   "T9-034",
+   "T9-035",
+   "T9-036",
+   "T9-037"
+  ]
+ },
+ {
+  "famille": "T9",
+  "titre_famille": "Synoptiques d'émetteurs et de récepteurs",
+  "titre": "Le taux de modulation AM",
+  "regle": "m = (max − min) / (max + min). Diviser simplement le minimum par le maximum est faux. Au-delà de 100 %, le signal est déformé et s'élargit.",
+  "deja": [],
+  "nouvelles": [
+   "T9-038",
+   "T9-039",
+   "T9-040"
+  ]
+ },
+ {
+  "famille": "T9",
+  "titre_famille": "Synoptiques d'émetteurs et de récepteurs",
+  "titre": "Superhétérodyne ou à amplification directe ?",
+  "regle": "Sans mélangeur ni oscillateur local, ce n'est pas un superhétérodyne. Avec deux mélangeurs à FI, le récepteur est à double changement de fréquence.",
+  "deja": [
+   "T9-008",
+   "T9-017",
+   "T9-029"
+  ],
+  "nouvelles": [
+   "T9-041",
+   "T9-042",
+   "T9-043"
+  ]
+ },
+ {
+  "famille": "T9",
+  "titre_famille": "Synoptiques d'émetteurs et de récepteurs",
+  "titre": "Bande supérieure, bande inférieure",
+  "regle": "USB = BLS, LSB = BLI. Un oscillateur placé au-dessus du signal inverse les bandes latérales.",
+  "deja": [
+   "T9-027",
+   "T9-028"
+  ],
+  "nouvelles": [
+   "T9-044",
+   "T9-045"
+  ]
+ },
+ {
+  "famille": "T10",
+  "titre_famille": "Transformateurs, amplis op, filtres",
+  "titre": "Le transformateur et les carrés",
+  "regle": "La tension suit le rapport des spires, le courant suit le rapport inverse, et l'impédance suit le carré du rapport.",
+  "deja": [
+   "T10-002",
+   "T10-003",
+   "T10-004",
+   "T10-005"
+  ],
+  "nouvelles": [
+   "T10-031",
+   "T10-032",
+   "T10-033",
+   "T10-034"
+  ]
+ },
+ {
+  "famille": "T10",
+  "titre_famille": "Transformateurs, amplis op, filtres",
+  "titre": "Reconnaître un filtre",
+  "regle": "Cherchez le composant qui va à la masse. Un condensateur à la masse enlève les aigus : passe-bas. Une bobine à la masse enlève les graves : passe-haut.",
+  "deja": [
+   "T10-012",
+   "T10-013",
+   "T10-014",
+   "T10-015"
+  ],
+  "nouvelles": [
+   "T10-035",
+   "T10-036",
+   "T10-037",
+   "T10-038"
+  ]
+ },
+ {
+  "famille": "T10",
+  "titre_famille": "Transformateurs, amplis op, filtres",
+  "titre": "La pente et la coupure",
+  "regle": "À la fréquence de coupure, −3 dB : la puissance est divisée par 2, mais la tension est à 71 %. Un composant réactif donne 6 dB par octave, deux en donnent 12.",
+  "deja": [
+   "T10-017",
+   "T10-018"
+  ],
+  "nouvelles": [
+   "T10-039",
+   "T10-040",
+   "T10-041"
+  ]
+ },
+ {
+  "famille": "T10",
+  "titre_famille": "Transformateurs, amplis op, filtres",
+  "titre": "Le circuit accordé",
+  "regle": "La fréquence de résonance varie comme l'inverse de la racine de L × C. Le facteur Q se calcule à l'inverse selon que la résistance est en série ou en parallèle.",
+  "deja": [
+   "T10-001",
+   "T10-019",
+   "T10-020",
+   "T10-021",
+   "T10-022",
+   "T10-023",
+   "T10-024",
+   "T10-025"
+  ],
+  "nouvelles": [
+   "T10-042",
+   "T10-043"
+  ]
+ },
+ {
+  "famille": "T10",
+  "titre_famille": "Transformateurs, amplis op, filtres",
+  "titre": "L'amplificateur opérationnel",
+  "regle": "Entrée sur la borne − : gain −R2 / R1. Entrée sur la borne + : gain 1 + R2 / R1. Regardez la borne, pas la position du dessin. La sortie ne peut pas dépasser l'alimentation.",
+  "deja": [
+   "T10-008",
+   "T10-009",
+   "T10-010"
+  ],
+  "nouvelles": [
+   "T10-044",
+   "T10-045",
+   "T10-046"
+  ]
+ }
+]

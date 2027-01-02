@@ -16,11 +16,11 @@ void main() {
   });
 
   test('le catalogue couvre les 20 familles', () {
-    expect(catalog.map((q) => q.id).toSet(), hasLength(1884));
+    expect(catalog.map((q) => q.id).toSet(), hasLength(2156));
     expect(catalog.map((q) => q.family).toSet(), {
       for (var i = 1; i <= 10; i++) ...['R$i', 'T$i'],
     });
-    expect(catalog.where((q) => !q.isTranslated), hasLength(600));
+    expect(catalog.where((q) => !q.isTranslated), hasLength(872));
   });
 
   test('durées et parties conformes à l’examen de l’ANFR', () {

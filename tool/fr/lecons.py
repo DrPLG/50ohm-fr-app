@@ -29,6 +29,7 @@ from lecons_modulations import LECONS as MODULATIONS
 from lecons_numerique import LECONS as NUMERIQUE
 from lecons_reglementation import LECONS as REGLEMENTATION
 from lecons_trafic import LECONS as TRAFIC
+from lecons_pieges import CHAPITRE as CHAPITRE_PIEGES, LECONS as PIEGES
 from lecons_oscillateurs import LECONS as OSCILLATEURS
 from lecons_perturbations import LECONS as PERTURBATIONS
 from lecons_propagation import LECONS as PROPAGATION
@@ -2042,5 +2043,7 @@ LECONS.update(NUMERIQUE)
 LECONS.update(COMPLEMENTS)
 LECONS.update(REGLEMENTATION)
 LECONS.update(TRAFIC)
+LECONS.update(PIEGES)
+CHAPITRES.append(CHAPITRE_PIEGES)
 for _lecon, _etapes in AJOUTS.items():
     LECONS[_lecon]['ajouter'] = LECONS[_lecon].get('ajouter', []) + _etapes

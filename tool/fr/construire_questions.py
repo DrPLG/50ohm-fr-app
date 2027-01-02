@@ -90,7 +90,7 @@ def texte(k,s):
     return insecables(unites(s))
 
 FAM={}; EPR={'R':'Réglementation','T':'Technique'}
-FR=[]; figs={}
+FR=[]; figs={}; PIEGES=set()  # questions pièges : une section à part
 for q in json.load(open(BANQUE)):
     FAM[q['famille']]=q['titreFamille']
     e=lambda s:s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
@@ -100,6 +100,7 @@ for q in json.load(open(BANQUE)):
     n['explanation']=e(q['explication']); n['source']=e(q['source'])
     if 'figure' in q:
         nom=q['id']+'_q'; n['picture_question']=nom; n['picture_label']=q['figure']['description']; n['picture_width']=float(re.search(r'viewBox="([^"]*)"',q['figure']['svg'])[1].split()[2]); figs[nom]=q['figure']['svg']
+    if 'piege' in q: PIEGES.add(q['id'])
     FR.append((q['famille'],n))
 DE=[]
 for k in T:
@@ -128,7 +129,9 @@ for _,q in FR+DE:
 # --- assemblage : épreuve > famille > leçon
 NIV={'N':'50ohm traduit : bases','E':'50ohm traduit : intermédiaire','A':'50ohm traduit : avancé'}
 def lecons(f):
-    L=[{'title':'Questions françaises','questions':[q for g,q in FR if g==f]}]
+    L=[{'title':t,'questions':[q for g,q in FR if g==f and (q['number'] in PIEGES)==p]}
+       for t,p in (('Questions françaises',False),('Questions pièges',True))]
+    L=[s for s in L if s['questions']]
     for v in 'NEA':
         qs=sorted((q for g,q in DE if g==f and q['level']==v),key=lambda q:(q['number'][1:3],q['number']))
         if qs: L.append({'title':NIV[v],'questions':qs})

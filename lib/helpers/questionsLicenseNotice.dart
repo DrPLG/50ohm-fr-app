@@ -15,7 +15,7 @@ class QuestionsLicensePage extends StatelessWidget {
           title: const Text('Questions françaises'),
           tiles: [
             SettingsTile(
-              title: const Text('600 questions originales'),
+              title: const Text('872 questions originales'),
               description: const Text(
                   'Écrites pour cette application d’après le programme de '
                   'l’examen français. Ce ne sont pas les questions de l’ANFR. '

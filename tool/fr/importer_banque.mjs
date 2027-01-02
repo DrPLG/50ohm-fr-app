@@ -17,7 +17,7 @@ const conv=s=>{
   const corps=s.replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'').replace(/<(path|rect|line|circle|text)\b([^>]*?)(\/?)>/g,(_,t,a,e)=>`<${t}${attrs(t,a)}${e}>`);
   return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}">${corps}</svg>`,description:alt};
 };
-const out=Q.map(q=>({id:q.id,famille:q.famille,epreuve:q.epreuve,titreFamille:q.titre_famille,enonce:q.enonce,reponses:['A','B','C','D'].map(k=>q.reponses[k]),bonne:'ABCD'.indexOf(q.bonne),explication:q.explication,source:q.source,...(q.figure?{figure:conv(typeof q.figure=='string'?F[q.figure]:q.figure.svg||syn(q.figure))}:{})}));
+const out=Q.map(q=>({id:q.id,famille:q.famille,epreuve:q.epreuve,titreFamille:q.titre_famille,enonce:q.enonce,reponses:['A','B','C','D'].map(k=>q.reponses[k]),bonne:'ABCD'.indexOf(q.bonne),explication:q.explication,source:q.source,...(q.piege?{piege:q.piege}:{}),...(q.figure?{figure:conv(typeof q.figure=='string'?F[q.figure]:q.figure.svg||syn(q.figure))}:{})}));
 if(out.some(q=>/undefined/.test(JSON.stringify(q)))) throw Error('champ manquant');
 fs.writeFileSync(sortie,JSON.stringify(out));
 console.log(out.length,'questions,',out.filter(q=>q.figure).length,'figures');

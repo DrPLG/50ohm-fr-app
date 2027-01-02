@@ -36,6 +36,6 @@ dans `tool/fr/lecons.py`.
 
 ## Questions françaises
 
-600 questions écrites pour ce projet d'après le programme de l'arrêté du
+872 questions écrites pour ce projet d'après le programme de l'arrêté du
 21 septembre 2000 et les textes cités sous chaque explication. Ce ne sont pas
 les questions de l'ANFR.
